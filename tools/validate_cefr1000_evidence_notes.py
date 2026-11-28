@@ -24,7 +24,7 @@ SHA_RE = re.compile(r"\b[0-9a-f]{40}\b", re.IGNORECASE)
 # "**Observed:** 2026-11-29", "Observed 2026-11-24", and
 # "**Observation date:** 2026-11-28". The date itself is still parsed strictly.
 DATE_RE = re.compile(
-    r"(?:\*\*)?(?:Observation date|Observed)(?:\*\*)?\s*:?\s*(\d{4}-\d{2}-\d{2})",
+    r"\b(?:Observation date|Observed)\b[^\r\n]{0,160}?(\d{4}-\d{2}-\d{2})",
     re.IGNORECASE,
 )
 AUTHOR_RE = re.compile(r"author[- ](?:side|collected)", re.IGNORECASE)
