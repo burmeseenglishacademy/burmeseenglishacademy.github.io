@@ -71,7 +71,7 @@ class EvidenceNoteTests(unittest.TestCase):
 
     def test_missing_author_side_scope_fails(self):
         self.assertTrue(any("author-side scope" in x for x in validate_note_text(
-            VALID.replace("author-side", "editorial"), TASKS
+            VALID.replace("author-side", "editorial").replace("Author-side", "editorial"), TASKS
         )))
 
     def test_unknown_task_id_fails(self):
