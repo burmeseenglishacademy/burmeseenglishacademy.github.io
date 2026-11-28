@@ -19,15 +19,23 @@ NOTE_GLOB = "CEFR-1000-EVIDENCE-*.md"
 TASK_ID_RE = re.compile(r"\bCEFR1000-(A1|A2|B1|B2|C1)-(\d{4})\b")
 URL_RE = re.compile(r"https?://[^\s<>()\]]+", re.IGNORECASE)
 SHA_RE = re.compile(r"\b[0-9a-f]{40}\b", re.IGNORECASE)
+
+# Accept the date styles already used by the historical evidence notes:
+# "**Observed:** 2026-11-29", "Observed 2026-11-24", and
+# "**Observation date:** 2026-11-28". The date itself is still parsed strictly.
 DATE_RE = re.compile(
-    r"\*\*(?:Observation date|Observed):\*\*\s*(\d{4}-\d{2}-\d{2})",
+    r"(?:\*\*)?(?:Observation date|Observed)(?:\*\*)?\s*:?\s*(\d{4}-\d{2}-\d{2})",
     re.IGNORECASE,
 )
-AUTHOR_RE = re.compile(r"author[- ]side", re.IGNORECASE)
+AUTHOR_RE = re.compile(r"author[- ](?:side|collected)", re.IGNORECASE)
 NON_INDEPENDENT_RE = re.compile(
-    r"(?:not\s+(?:an?\s+)?independent\s+(?:review|signoff|approval|verification)"
+    r"(?:"
+    r"not\s+(?:an?\s+)?independent(?:\s+[a-z-]+){0,3}\s+"
+    r"(?:review|signoff|approval|verification)"
     r"|does\s+not\s+constitute\s+(?:an?\s+)?independent"
-    r"|no\s+independent\s+(?:review|signoff|approval))",
+    r"|no\s+independent(?:\s+[a-z-]+){0,3}\s+"
+    r"(?:review|signoff|approval|verification)"
+    r")",
     re.IGNORECASE,
 )
 
@@ -37,7 +45,7 @@ def validate_note_text(text: str, task_by_id: dict, label: str = "<note>") -> li
 
     date_match = DATE_RE.search(text)
     if not date_match:
-        errors.append(f"{label}: missing bold Observed/Observation date (YYYY-MM-DD)")
+        errors.append(f"{label}: missing observation date (YYYY-MM-DD)")
     else:
         try:
             date.fromisoformat(date_match.group(1))
@@ -53,19 +61,15 @@ def validate_note_text(text: str, task_by_id: dict, label: str = "<note>") -> li
     if not SHA_RE.search(text):
         errors.append(f"{label}: no 40-character source/provenance SHA")
 
-    task_ids = set()
     for match in TASK_ID_RE.finditer(text):
         level, serial = match.groups()
         task_id = f"CEFR1000-{level}-{serial}"
-        task_ids.add(task_id)
         task = task_by_id.get(task_id)
         if task is None:
             errors.append(f"{label}: unknown review task {task_id}")
         elif task.get("level") != level:
             errors.append(f"{label}: task-level mismatch for {task_id}")
 
-    # A general provenance note may contain no candidate task IDs. Candidate
-    # notes with IDs must resolve every ID to the canonical independent task.
     return errors
 
 
@@ -84,7 +88,7 @@ def main() -> int:
             raise ValueError(f"no {NOTE_GLOB} files found")
 
         errors: list[str] = []
-        referenced = set()
+        referenced: set[tuple[str, str]] = set()
         for path in notes:
             content = path.read_text(encoding="utf-8")
             errors.extend(validate_note_text(content, task_by_id, path.relative_to(ROOT).as_posix()))
@@ -96,10 +100,7 @@ def main() -> int:
             print(f"BLOCKED: {len(errors)} evidence-note provenance failure(s); no approval inferred")
             return 1
 
-        unique_ids = {
-            f"CEFR1000-{level}-{serial}"
-            for level, serial in referenced
-        }
+        unique_ids = {f"CEFR1000-{level}-{serial}" for level, serial in referenced}
         print(
             f"PASS: {len(notes)} author-side evidence notes; "
             f"{len(unique_ids)} canonical task IDs referenced; "
