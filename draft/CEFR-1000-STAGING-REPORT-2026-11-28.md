@@ -1,4 +1,4 @@
-# CEFR-1000 staging report — 2026-11-28
+# CEFR-1000 staging report — updated 2026-11-29 (initial report 2026-11-28)
 
 **Status: STAGING ONLY — DO NOT PUBLISH.** This report covers the user-approved 1,000-entry CEFR A1–C1 project only. The superseded 5,000-word plan is out of scope.
 
@@ -1015,3 +1015,35 @@ The current shortlist and task files were read from `cefr-5000-bilingual-qa-stag
 The audio candidate provides 4,000 voice/utterance slot mappings (1,000 headwords plus 1,000 examples for each of George and Emma), backed by 3,992 distinct recordings because exact repeated text can share the same voice-specific recording. Real listening signoff remains 0/3,992. Physical iPhone Safari evidence remains absent. GitHub Pages hosting/capacity limits for the proposed release remain unassessed. Production deployment remains not performed/not confirmed.
 
 **Decision: remain staging-only; do not merge or publish.**
+
+
+## Read-only author-side evidence-note validator added — 2026-11-29
+
+A new read-only validator, `tools/validate_cefr1000_evidence_notes.py`, now checks every `draft/CEFR-1000-EVIDENCE-*.md` note for an ISO observation date, explicit author-side/non-independent scope, at least one retained source URL, at least one 40-character provenance SHA, and valid canonical task IDs/level codes. It reads the shortlist review-task inventory but never writes reviewer, evidence, approval or release fields. Eight synthetic unit tests cover valid notes and missing/forged date, URL, SHA, disclaimer and task identity cases; local synthetic execution passed **8/8**.
+
+The go-live QC workflow now runs this validator and its tests and is configured to trigger when any matching evidence note changes. The workflow commit is `d1697839a769f145e73234602a0ddc46088480e4`; validator commit `7f54c3f005c45ec44a72eac9cc5ea61b58f3502b`; test commit `893b8b0d78a2f1f37db60216e34643ea29efc108`. The push-triggered repository-wide note scan has not yet had a retrievable run/job conclusion in this report, so its CI result is **pending**, not claimed successful.
+
+## GitHub Actions Node.js 24 migration — 2026-11-29
+
+The preceding audio and browser logs emitted Node.js 20 deprecation warnings from older GitHub-maintained action majors. Nine staging workflows were upgraded to Node.js 24-compatible releases while preserving their job logic, branch filters, least-privilege permissions and no-deploy safeguards:
+
+- `actions/checkout@v4` → `@v7`
+- `actions/setup-python@v5` → `@v7`
+- `actions/setup-node@v4` → `@v7`
+- `actions/upload-artifact@v4` → `@v7`
+- `actions/download-artifact@v4` → `@v8`
+
+Workflow commits:
+- Full audio candidate: `dc5bf9043a8ba72b3748cb0a670319a84a4d51e8`
+- Browser regression: `54a8567d3f8c1913329ac861bbbf6ef219c523fa`
+- Production preservation guard: `544e60ab2e779ea76fe2352be9b07f2ff4bdd401`
+- Audio readiness: `d036daada2f1e261056c977c5af0b69939d9a935`
+- Staging release preflight: `498e5ec9bd459baf88dd56f48238492a9e1f406f`
+- Go-live evidence QC: `bf709c3d9c27e6a2c712f091a8472e6ef1eff2c5`
+- Release-guard negative QA: `1567ab16b1610f25f2f11330828b197ef0f533bc`
+- Evidence-gate regression: `fafb3e2264d0bd5683eee10dbd70a54378ba8d52`
+- Independent-evidence gate: `9fc23efd599062e1556e27c405ad81593dce1809`
+
+Official upstream references: [checkout](https://github.com/actions/checkout), [setup-python](https://github.com/actions/setup-python), [setup-node](https://github.com/actions/setup-node), [upload-artifact releases](https://github.com/actions/upload-artifact/releases), and [download-artifact releases](https://github.com/actions/download-artifact/releases). These upgrades are configuration changes only; new push-triggered workflow conclusions have not yet been fetched, so no green status is claimed for the upgraded runs.
+
+**Release status remains unchanged:** A1/A2/B1/B2/C1 each have 200 written, 0 independent signoffs, 200 pending tasks and 200 editorial holds. All 1,000 remain on hold. The 3,992 audio files remain an unreviewed technical candidate; real listening signoff remains 0. Physical iPhone Safari, hosting/capacity clearance and confirmed production deployment remain outstanding. Staging only.
