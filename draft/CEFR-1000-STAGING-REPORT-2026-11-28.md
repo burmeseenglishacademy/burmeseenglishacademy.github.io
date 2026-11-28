@@ -1047,3 +1047,65 @@ Workflow commits:
 Official upstream references: [checkout](https://github.com/actions/checkout), [setup-python](https://github.com/actions/setup-python), [setup-node](https://github.com/actions/setup-node), [upload-artifact releases](https://github.com/actions/upload-artifact/releases), and [download-artifact releases](https://github.com/actions/download-artifact/releases). These upgrades are configuration changes only; new push-triggered workflow conclusions have not yet been fetched, so no green status is claimed for the upgraded runs.
 
 **Release status remains unchanged:** A1/A2/B1/B2/C1 each have 200 written, 0 independent signoffs, 200 pending tasks and 200 editorial holds. All 1,000 remain on hold. The 3,992 audio files remain an unreviewed technical candidate; real listening signoff remains 0. Physical iPhone Safari, hosting/capacity clearance and confirmed production deployment remain outstanding. Staging only.
+
+
+## Latest A1 verb sense research and evidence-QC repair — 2026-11-29
+
+The new author-side note `draft/CEFR-1000-EVIDENCE-2026-11-29-A1-THANK-WAKE-SPEAK-CROSS-PUBLISHER.md` was added at commit `ae4b173d23004c1145bcd26ca8df383bd487a8e2`. It is bound to shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`, task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`, and original A1 source blob `ff1e93f60828ef2f94c9146522ce94075183b0ae`. It records three candidates without changing the shortlist or independent-review tasks:
+
+- `thank` (CEFR1000-A1-0020, A1 verb): Cambridge Essential British English labels the selected gratitude verb sense A2, while the Oxford 3000 search-indexed word/POS list lists `thank verb` at A1. This is a genuine cross-publisher level conflict. Cambridge's A1 `thank you` exclamation is a separate lexical unit and cannot be used to prove the standalone verb A1. Keep held pending independent adjudication.
+- `wake` (CEFR1000-A1-0199, A1 verb): Cambridge Essential British English labels the stop-sleeping verb sense A1. The existing “I wake at seven.” is grammatical; “I wake up at seven.” is a more idiomatic alternative for human review. Do not transfer the A1 evidence to the distinct funeral-gathering or water-trail noun senses.
+- `speak` (CEFR1000-A1-0200, A1 verb): Cambridge Learner's and Essential British English both label everyday saying-words, language-use and speaking-to-someone senses A1. The shortlist example “I speak English at school.” selects language-use; a natural Myanmar rendering proposed for review is `ကျောင်းမှာ အင်္ဂလိပ်လို ပြောတယ်။`. Do not transfer the B2 formal-public-speaking sense to this entry.
+
+Publisher references and the 2026-11-29 observation date are recorded in the note. These are author-side research leads, not independent English, Myanmar, example, pronunciation or CEFR signoffs. No audio was generated or listened to in this research run.
+
+## Evidence-note validator compatibility repair — 2026-11-29
+
+The first repository-wide validator run exposed a real documentation-format compatibility issue: historical author-side notes used valid date formats such as “Observed 2026-11-24” and “Observed Cambridge search extracts on 2026-11-24”, while the initial validator accepted only one bold label format. It also required explicit non-independent wording that some earlier notes did not state. The validator was corrected to accept a date attached to an explicit Observed/Observation date label, while still strictly parsing the ISO date and still requiring author-side scope, explicit non-independent scope, at least one HTTPS/source URL, a 40-character provenance SHA and valid canonical task IDs/levels. It remains read-only and cannot grant approval.
+
+The three older notes lacking explicit non-independent wording were amended to state the author-side/no-signoff boundary, and the 2026-11-27 possessives/responses note received an explicit observation-date line. The synthetic negative-test fixture was also corrected after a case-sensitive test mutation initially failed to remove both occurrences of “author-side”; this was a test-fixture defect, not a validator bypass.
+
+Final relevant commits:
+- Validator date-label compatibility: `f7320cdf16f861ccde206313a18d43b6aac2a042`.
+- Evidence-note test coverage and case-sensitive fixture correction: `88bd6b80b8063d037989ec9dc9088068a43e024a`, then `33a02f548e820035348a081910857a6dc860ace2`.
+- Legacy disclaimer/date corrections: `efab30ba083a6570ad36c264e93289458ddfb884`, `5bf91485b2958a6dc73275effa68b9be75990977`, `89fe3cc0a193dee61e739c16708ab57d256865e9`, `4a9b2b489f8f19ce6a9084e5e472c97b56a5018b`.
+
+At head `4a9b2b489f8f19ce6a9084e5e472c97b56a5018b`, the go-live QC run `46182450285` completed successfully with its single documentary-gate job successful. Its actual log reports **34 author-side evidence notes**, **126 canonical task IDs referenced**, and dates, source URLs, provenance SHAs and non-independent scope present. This is documentary provenance validation only; it does not change review tasks or approve entries.
+
+The same run deliberately produced a successful *blocked-release* result. Its log explicitly reports 0/1,000 independently approved, no separately approved manifest, no real George/Emma listening receipts, no matched release-bound desktop/mobile Chromium/WebKit regression evidence, no physical iPhone Safari evidence, no measured final Pages artifact/hosting evidence, no final release-evidence record of production preservation, and no formal release-candidate approval. It uploaded the blocker report as artifact `15278480640` (1,524 bytes; SHA-256 `c2aff4c031e1827232c274253960ce832771ed923c6d644d62911cc8549c87b2`). The job's preservation step itself passed; a separate direct comparison at this head also confirmed all eight protected file blob SHAs and the complete `audio/` tree are identical to `main`. The mismatch is that the release-evidence packet still lacks the required final, release-bound preservation receipt. No merge or deployment occurred.
+
+## Current structural CI and production preservation — 2026-11-29
+
+At staging head `4a9b2b489f8f19ce6a9084e5e472c97b56a5018b`, structural run [`46182450288`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46182450288) completed with **14/14 jobs successful**. The actual job list confirms five Python level-specific structural jobs (A1–C1), five Node cross-level/task-ID jobs (A1–C1), the twenty-case corrupted-provisional mutation job, the adversarial audio-evidence job, and both release-denial jobs. Every job conclusion was fetched from GitHub Actions. The release-denial jobs passing means the provisional project remains correctly blocked.
+
+The go-live evidence QC [run `46182450285`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46182450285) also completed successfully, but its success is a successful documentation/negative-QA result, **not a go-live approval**. Its log explicitly records the blockers above. The preservation step reports PASS for protected production assets.
+
+A fresh recursive tree comparison at this same head found:
+- `main` head: `dca0db7aa30118ecc18350db8dc406e6cac91554`.
+- Staging head: `4a9b2b489f8f19ce6a9084e5e472c97b56a5018b`.
+- All eight protected production paths (`content.js`, `ielts-vocabulary-data.js`, `audio-manifest.js`, `audio-player.js`, `audio-integration.js`, `privacy-tools.js`, `privacy.html`, `site-config.js`) have identical blob SHAs between branches.
+- The full `audio/` tree is identical: 4,654 tree entries on each branch.
+- Repository API size is 126,880 KB (about 124 MiB). The current `main` tree contains 4,681 files totaling 124,527,887 bytes (about 118.7 MiB); staging contains 6,094 files totaling 154,707,456 bytes (about 147.6 MiB). These source-tree measurements are below the GitHub Pages recommended 1 GB source-repository threshold, but they are not a measured Pages deployment artifact.
+
+## GitHub Pages limits — official documentation and remaining measurement
+
+The current official [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) state: recommended source repository size 1 GB; published site maximum 1 GB; deployment timeout 10 minutes; soft bandwidth limit 100 GB/month; and soft limit 10 builds/hour, with the 10-build/hour limit not applying when using a custom GitHub Actions workflow. GitHub's [custom-workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) says the Pages artifact tar must be under 10 GB.
+
+The current repository-size/tree measurements are recorded above. The final approved 1,000-entry Pages build artifact, its compressed/uncompressed size, deployment duration and projected monthly bandwidth have **not** been measured because there is no independently approved manifest or release candidate to build. Therefore the Pages hosting gate remains blocked despite the source tree being below the recommended source-repository threshold. Synthetic limit tests are not actual hosting clearance.
+
+## Reconciled inventory after this run
+
+The frozen provisional shortlist and review-task files remain unchanged at their original blob SHAs. Each level still has 200 written entries, 200 pending independent-review tasks, 200 editorial holds and **0 independently approved** entries:
+
+| Level | Written | Independent signoffs | Pending tasks | Editorial holds |
+|---|---:|---:|---:|---:|
+| A1 | 200 | 0 | 200 | 200 |
+| A2 | 200 | 0 | 200 | 200 |
+| B1 | 200 | 0 | 200 | 200 |
+| B2 | 200 | 0 | 200 | 200 |
+| C1 | 200 | 0 | 200 | 200 |
+| **Total** | **1,000** | **0** | **1,000** | **1,000** |
+
+The technical candidate still contains 3,992 George/Emma recordings and 4,000 voice/utterance slot mappings, but actual listening approval remains 0/3,992. Existing production audio remains untouched. Desktop/mobile emulation exists from prior staging browser runs, but the current release gate requires browser evidence tied to the final approved manifest; physical iPhone Safari evidence remains absent.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.** The 1,000 entries remain provisional and held. No merge, public release, production write, or change to `main` has occurred.
