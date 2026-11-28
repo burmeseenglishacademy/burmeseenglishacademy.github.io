@@ -1235,3 +1235,33 @@ Actual job log confirms:
 The report update and preservation recheck are recorded at staging commit `779ffa625e7aa1bb7dff23346c4a429b09092ded`. The subsequent report-only update does not alter the shortlist, tasks, reviewer/approval fields or production files.
 
 **Decision remains STAGING ONLY — DO NOT PUBLISH.**
+
+## A2 ten-word exact-sense and Myanmar triage — 2026-11-29
+
+Added author-side research note `draft/CEFR-1000-EVIDENCE-2026-11-29-A2-TEN-WORD-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`, commit `8a222dbea8acf4ae5f589b41b33b7c6da0db07c4`. It records Cambridge Essential British English exact-sense labels, URLs and the 2026-11-29 observation date for ten frozen A2 tasks: `world`, `life`, `through`, `while`, `part`, `team`, `someone`, `must`, `company` and `side`. It preserves the frozen shortlist/task provenance and does not alter either JSON file.
+
+Key author-side findings:
+- `world`: the selected general Earth/world sense is Cambridge A1; the separate `your world` life/experience sense is A2. The shortlist definition and example select the A1 sense.
+- `life`: the current definition is too broad to separate Cambridge A1 lifespan from B1 way-of-living/state senses; the example is grammatical but semantically under-specified.
+- `part`: the current component/section definition and example align with Cambridge A1. Cambridge's A2 noun sense is “some but not all of a thing”; an alternative definition/example and Myanmar rendering are proposed for independent consideration only.
+- `team`: the shortlist merges Cambridge A2 sports-team and B1 work-team senses. The current Monday-meeting example most naturally suggests the B1 work-team sense; a sports example is proposed for review.
+- `through`, `while`, `someone`, `must`, `company` and `side`: the selected sense/POS is supported at A2 by the inspected Cambridge Essential entry. B1 or other senses are kept separate.
+- Myanmar notes distinguish precise business `ကုမ္ပဏီ` from broader `လုပ်ငန်း`, and suggest more conversational context-specific renderings for `through`, `while`, `must` and `side`. These are author suggestions, not independent language approval.
+- No named entity appears in this batch. Historical WordNet/source-lineage risk remains unresolved; this note does not claim a complete provenance audit. Oxford 3000 was not independently adjudicated in this batch.
+
+## Actual Actions audit and new-note CI state — 2026-11-29
+
+- Structural run [`46190289106`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46190289106): actual jobs endpoint confirms **14/14 jobs completed successfully**, including Python structural jobs for A1, A2, B1, B2 and C1, five Node cross-level jobs, corrupted-data rejection, adversarial audio evidence and explicit release-denial checks. The five Python level logs each report `independent_approval_inferred: false`. This is structural validation only.
+- Documentary go-live run [`46190289048`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46190289048): the actual job endpoint confirms its single `documentary-launch-gate` job completed successfully. Its decoded 865-line log reports 137/137 and 168/168 synthetic forgery/negative cases rejected, no independent approvals, and release blocked. It also confirms the existing six-card A2 Oxford/Cambridge research lane is structurally held; these are source research cards, not review approvals.
+- For new evidence-note commit `8a222dbea8acf4ae5f589b41b33b7c6da0db07c4`, the combined commit-status endpoint returned no status contexts at the time checked. The new note's push-triggered validator/CI result is therefore **pending/unverified**, not assumed successful. The note has the validator-required observation date, author-side scope, explicit non-independent disclaimer, source URLs, frozen provenance SHAs and canonical task IDs.
+- Latest previously verified full-audio candidate remains run [`46175585629`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46175585629): 18/18 jobs successful, 3,992 distinct unreviewed recordings and 4,000 voice/utterance slot mappings. Real listening signoff remains 0/3,992.
+- Latest previously verified browser emulation remains run [`46175589165`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46175589165): Chromium/WebKit desktop and Pixel 7/iPhone 13 emulation passed. iPhone 13 emulation is not physical iPhone Safari review.
+- Latest previously verified preservation workflow remains [`46175593081`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46175593081), 1/1 job success. It predates the new evidence-only commit; a final release-bound preservation receipt is still required.
+
+## Inventory and release blockers reaffirmed — 2026-11-29
+
+The frozen shortlist and task files were re-read from staging after the evidence-note commit. A1, A2, B1, B2 and C1 each remain 200 written, 200 unique, 200 pending review tasks, 200 editorial holds and 0 independent approvals: 1,000 written, 1,000 unique, 1,000 pending and 0/1,000 independently approved. Shortlist blob SHA remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; task blob SHA remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+No shortlist, review task, reviewer, approval, production asset, existing audio or privacy file was changed by this evidence note. Remaining blockers: 0/1,000 independent English/Myanmar/example/CEFR signoffs; 0/3,992 real audio listening signoffs; no final approved-manifest browser/mobile evidence; no physical iPhone Safari review; no measured final Pages artifact/hosting clearance; no final release-bound preservation receipt; and no confirmed production deployment.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.**
