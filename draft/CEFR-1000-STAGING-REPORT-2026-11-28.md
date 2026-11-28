@@ -1205,3 +1205,16 @@ The frozen shortlist and task files were re-read from this branch: 1,000 entries
 Audio candidate evidence remains technical/unreviewed only: 3,992 distinct provisional recordings and 4,000 voice/utterance slot mappings; actual listening signoff 0/3,992. Physical iPhone Safari review remains absent. Final approved-manifest browser/mobile regression, final Pages artifact/hosting measurement, formal release-candidate approval, and confirmed production deployment remain missing. Protected production assets must still be verified at the final release candidate.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, production modification, or deployment is authorised by this report.
+
+
+## Post-A2-note push CI and current preservation recheck — 2026-11-29
+
+The A2 note commit `1350e3ba749f935da248ebf702ab8e9bd29afe2c` triggered:
+- Structural run [`46190289106`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46190289106): completed `success`, **14/14 jobs successful**. The five Python level-specific jobs (A1, A2, B1, B2, C1) all completed with `errors: []` and `independent_approval_inferred: false`. The A2 Node cross-level log reported 200 provisional entries, 200 review tasks, 0 independently verified, release `BLOCKED`, and scope `STRUCTURAL_ONLY_NOT_APPROVAL`. The five Node level-specific cross-level/task-ID checks, corrupted-data mutations, audio-evidence adversarial tests and explicit release-denial checks also succeeded.
+- Documentary go-live run [`46190289048`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46190289048): **still in progress** at this report update. Its author-side evidence-note provenance validator step completed successfully. The workflow had completed 41 of 78 steps and was still running its negative evidence/release tests; no final conclusion is claimed yet.
+
+A fresh recursive Git-tree comparison at current staging head `96b515be6952a399518fe8e0f9c3dfcc0f930e11` versus `main` head `dca0db7aa30118ecc18350db8dc406e6cac91554` confirms all eight designated protected production files have identical blob SHAs: `content.js`, `ielts-vocabulary-data.js`, `audio-manifest.js`, `audio-player.js`, `audio-integration.js`, `privacy-tools.js`, `privacy.html`, and `site-config.js`. The complete `audio/` tree is also identical, with 4,654 entries on each branch. This confirms the 54-lesson content, separate IELTS bank, established production audio and privacy/site-control baseline remain unchanged. It is not a final release-bound preservation receipt.
+
+The evidence-note validator success is documentary provenance validation only. It does not validate Myanmar fluency or grant any review/approval status. The frozen inventory remains 200 written / 0 independently approved / 200 pending tasks / 200 holds for each of A1, A2, B1, B2 and C1. Audio remains an unreviewed technical candidate (3,992 distinct recordings; 4,000 voice/utterance slot mappings; 0/3,992 real listening signoffs). Physical iPhone Safari evidence, final approved-manifest browser/mobile evidence, final Pages artifact and hosting measurements, formal release-candidate approval and confirmed production deployment remain absent.
+
+**Decision remains STAGING ONLY — DO NOT PUBLISH.**
