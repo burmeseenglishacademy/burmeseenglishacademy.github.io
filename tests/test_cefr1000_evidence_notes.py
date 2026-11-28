@@ -24,11 +24,30 @@ Shortlist blob SHA: `aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`
 Task: CEFR1000-A1-0001
 Source: https://dictionary.cambridge.org/dictionary/learner-english/book
 """
+LEGACY_VALID = """# Author-side evidence
+Observed 2026-11-24 via Cambridge indexed extracts.
+Not independent human review; no approval or audio listening implied.
+Source shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551.
+Source: https://dictionary.cambridge.org/dictionary/learner-english/book
+Task: CEFR1000-A1-0001
+"""
+AUTHOR_COLLECTED_VALID = """# Evidence
+**Observation date:** 2026-11-28
+Author-collected dictionary evidence only; not an independent vocabulary review or approval.
+Provenance SHA: `bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb`
+Source: https://dictionary.cambridge.org/dictionary/learner-english/book
+"""
 
 
 class EvidenceNoteTests(unittest.TestCase):
     def test_valid_author_side_note_passes(self):
         self.assertEqual(validate_note_text(VALID, TASKS), [])
+
+    def test_historical_observed_date_and_human_review_disclaimer_pass(self):
+        self.assertEqual(validate_note_text(LEGACY_VALID, TASKS), [])
+
+    def test_author_collected_and_observation_date_conventions_pass(self):
+        self.assertEqual(validate_note_text(AUTHOR_COLLECTED_VALID, TASKS), [])
 
     def test_missing_observation_date_fails(self):
         self.assertTrue(any("observation date" in x for x in validate_note_text(
@@ -48,6 +67,11 @@ class EvidenceNoteTests(unittest.TestCase):
     def test_missing_non_independent_disclaimer_fails(self):
         self.assertTrue(any("not independent signoff" in x for x in validate_note_text(
             VALID.replace("this is not an independent review or approval", "review notes"), TASKS
+        )))
+
+    def test_missing_author_side_scope_fails(self):
+        self.assertTrue(any("author-side scope" in x for x in validate_note_text(
+            VALID.replace("author-side", "editorial"), TASKS
         )))
 
     def test_unknown_task_id_fails(self):
