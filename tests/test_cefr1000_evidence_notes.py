@@ -25,7 +25,7 @@ Task: CEFR1000-A1-0001
 Source: https://dictionary.cambridge.org/dictionary/learner-english/book
 """
 LEGACY_VALID = """# Author-side evidence
-Observed 2026-11-24 via Cambridge indexed extracts.
+Observed Cambridge search extracts on 2026-11-24.
 Not independent human review; no approval or audio listening implied.
 Source shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551.
 Source: https://dictionary.cambridge.org/dictionary/learner-english/book
