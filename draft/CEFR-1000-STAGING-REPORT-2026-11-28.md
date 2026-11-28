@@ -1177,3 +1177,31 @@ This section records actual job conclusions and decoded logs fetched from GitHub
 The new evidence note commit is `477b0f8568b5cd3862e93f269c6fccf0dc3a8536`; the staging-report refresh commit is recorded separately in the branch history. The evidence-note push is configured to trigger the existing go-live evidence-QC path pattern. A post-commit run ID and job conclusion for that new push have not been retrieved through the available Actions read interface, so the new note's CI result remains **pending/unverified** and is not represented as a pass.
 
 The shortlist and independent-review-task blob SHAs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `77abf35146825f05e3e58cfdd7a73b3c7302c967`. Each level remains 200 written, 200 unique, 200 pending tasks, 200 editorial holds and 0 independent approvals. No reviewer, approval, audio-listening, physical-device, hosting or deployment evidence has been manufactured. **STAGING ONLY — DO NOT PUBLISH.**
+
+
+## 2026-11-29 A2 twelve-word exact-sense and level triage
+
+Author-side evidence note added: `draft/CEFR-1000-EVIDENCE-2026-11-29-A2-TWELVE-EXACT-SENSE-LEVEL-AND-MYANMAR-TRIAGE.md`, commit `1350e3ba749f935da248ebf702ab8e9bd29afe2c`. The note preserves the frozen shortlist/task provenance and Cambridge source URLs observed on 2026-11-29. It covers A2 tasks CEFR1000-A2-0206, -0210, -0212, -0213, -0214, -0215, -0216, -0217, -0218, -0220, -0221 and -0222.
+
+Main author-side findings:
+- A1 challenges in the selected A2 senses: `better` (adjective), `show` (verb), `group` (noun), `person` (noun) and `job` (paid-employment noun).
+- B1 challenges: `public` (general-public noun) and `case` (particular-situation noun). `case` also has a separate A2 container sense, but changing to it requires changing definition, Myanmar gloss and example together.
+- `system` needs tighter exact-sense matching: the equipment sense is labelled B1, while the abstract method sense is not separately levelled in the inspected Cambridge Essential entry.
+- `power` is a high-risk mismatch: the shortlist selects authority/control, not electrical energy; Cambridge labels a control sense B2 and a political-control sense C1, while the official-right sense is not explicitly levelled in the inspected entry.
+- A2 is supported for the selected senses of `change`, `enough` and `believe`.
+
+No shortlist or independent-review task fields were changed. All twelve tasks remain pending; no reviewer, signature or approval was added. These source observations are not independent adjudication.
+
+## Latest verified automated test evidence at this report update
+
+- Structural run [`46187891718`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46187891718), head `21f653a84494457b4286bcf8aaaf676fdeeac2fb`: overall success; actual jobs endpoint returned 14/14 successful. Logs for Python A1, A2, B1 and B2 structural jobs showed empty error lists and `independent_approval_inferred: false`; the Node A2 cross-level job reported 200 provisional entries, 200 review tasks, 0 independently verified, and release blocked. The controlled release-denial job confirmed the expected explicit denial.
+- Documentary gate run [`46187766513`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46187766513), head `477b0f8568b5cd3862e93f269c6fccf0dc3a8536`: overall success, one documentary job. Its log explicitly retained blockers for missing matched desktop/mobile Chromium and WebKit evidence, no verified physical iPhone Safari and British-audio listening evidence, no measured Pages hosting limits, no final protected-asset evidence, and no formally approved release candidate. It uploaded a blocker report; it did not approve or deploy.
+- The new A2 evidence-note commit's push-triggered validator run had not yet appeared in the Actions runs list when this report update was prepared. Its validation result is therefore pending, not assumed.
+
+## Inventory and release blockers reaffirmed — 2026-11-29
+
+The frozen shortlist and task files were re-read from this branch: 1,000 entries and 1,000 unique NFC/case-folded headwords, with exactly 200 entries and 200 pending tasks at each level. Independent approvals remain 0/1,000; editorial holds remain 1,000/1,000. All five levels remain: written 200, independent approvals 0, pending review tasks 200.
+
+Audio candidate evidence remains technical/unreviewed only: 3,992 distinct provisional recordings and 4,000 voice/utterance slot mappings; actual listening signoff 0/3,992. Physical iPhone Safari review remains absent. Final approved-manifest browser/mobile regression, final Pages artifact/hosting measurement, formal release-candidate approval, and confirmed production deployment remain missing. Protected production assets must still be verified at the final release candidate.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, production modification, or deployment is authorised by this report.
