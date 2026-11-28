@@ -1,4 +1,6 @@
 # Author-side evidence — 2026-11-27 (Singapore)
+
+**Observation date:** 2026-11-27 (Asia/Singapore).
 Not independent review. No approval or release permission. Shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551; original A1 starter blob ff1e93f60828ef2f94c9146522ce94075183b0ae, indices 12–16. Sources observed through indexed page text on this date.
 
 - my (12): Cambridge grammar https://dictionary.cambridge.org/grammar/british-grammar/determiners-the-my-some-this. supports possessive determiner before noun; explicit CEFR not observed. Broaden definition to association with speaker, not just ownership. Proposed Myanmar: ကျွန်တော့်၊ ကျွန်မရဲ့ (ပြောသူနှင့် သက်ဆိုင်ကြောင်း ဖော်ပြသည်)။ Existing “My name is May.” grammatical; ကျွန်မနာမည် မေ ပါ။ May is a personal name here, not a separate headword; check TTS pronunciation in context.
