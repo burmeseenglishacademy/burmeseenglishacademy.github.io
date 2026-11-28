@@ -1218,3 +1218,20 @@ A fresh recursive Git-tree comparison at current staging head `96b515be6952a3995
 The evidence-note validator success is documentary provenance validation only. It does not validate Myanmar fluency or grant any review/approval status. The frozen inventory remains 200 written / 0 independently approved / 200 pending tasks / 200 holds for each of A1, A2, B1, B2 and C1. Audio remains an unreviewed technical candidate (3,992 distinct recordings; 4,000 voice/utterance slot mappings; 0/3,992 real listening signoffs). Physical iPhone Safari evidence, final approved-manifest browser/mobile evidence, final Pages artifact and hosting measurements, formal release-candidate approval and confirmed production deployment remain absent.
 
 **Decision remains STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Completion of the A2-note documentary QC run — 2026-11-29
+
+The previously in-progress go-live documentary run [`46190289048`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46190289048), head `1350e3ba749f935da248ebf702ab8e9bd29afe2c`, has now completed with overall conclusion `success` and its sole `documentary-launch-gate` job successful. This is a successful report/negative-QA workflow, **not** a go-live approval.
+
+Actual job log confirms:
+- Evidence-note provenance validator: **36 author-side evidence notes**, **139 canonical task IDs** referenced; observation dates, source URLs, provenance SHAs and explicit non-independent scope present.
+- The A2 publisher/source audit reports 21 A2 observations, 20 absent from the inspected Oxford core list, 1 Oxford B2 word/POS observation, 4 direct dictionary sense leads and 0 independent approvals. Absence from a wordlist is not itself a CEFR level.
+- Synthetic source, bilingual, grammar, provenance, reviewer, audio, device and release forgery tests completed successfully; these are mechanical negative tests, not human review.
+- Final release check reports source-reviewed 0/1,000, both-voice listening 0/1,000, and actual production confirmed false.
+- Explicit blockers remain: no separately approved 1,000-entry release manifest; 0/1,000 independent review packets; no complete independent signoffs at each level; no real George/Emma listening receipts; no final-manifest matched desktop/mobile Chromium/WebKit regression; no physical iPhone Safari and British-audio test evidence; no measured final Pages hosting limits; no final release-bound preservation receipt; and no formal release-candidate approval.
+- The workflow uploaded blocker artifact ID `15281765233` (1,524 bytes; SHA-256 `a84135dae61d87fddbc5d82f7a9681f2b8968254d2658e144f31cbc17be1cd53`).
+
+The report update and preservation recheck are recorded at staging commit `779ffa625e7aa1bb7dff23346c4a429b09092ded`. The subsequent report-only update does not alter the shortlist, tasks, reviewer/approval fields or production files.
+
+**Decision remains STAGING ONLY — DO NOT PUBLISH.**
