@@ -7,3 +7,5 @@ Frozen shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551; original A1 star
 - it (index 11): singular referential pronoun for a thing or animal; not the dummy weather/time subject. Myanmar: အဲဒါ၊ အဲဒီအရာ (အခြေအနေအလိုက် နာမ်ကို ပြန်သုံးနိုင်သည်)။ “It is a small cat.” grammatical; အဲဒါ ကြောင်လေးတစ်ကောင်ပါ။ Avoid presenting ၎င်း as the normal spoken equivalent. Distinguish animal referents from human referents.
 
 All proposals require independent review. No audio or originality verification. Recount of actual shortlist records: {"A1":{"written":200,"approved":0},"A2":{"written":200,"approved":0},"B1":{"written":200,"approved":0},"B2":{"written":200,"approved":0},"C1":{"written":200,"approved":0}}. Historical run 45235724342 rechecked: five structural jobs and intake job successful; release veto failed (job 137906790608). Current CI, listening, physical iPhone, hosting, production preservation and deployment not established. Staging only.
+
+**Scope clarification:** This is author-side source research only, not independent review or signoff; all candidates remain pending independent English, Myanmar, example and exact-sense CEFR review.
