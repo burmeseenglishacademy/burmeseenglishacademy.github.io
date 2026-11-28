@@ -1109,3 +1109,10 @@ The frozen provisional shortlist and review-task files remain unchanged at their
 The technical candidate still contains 3,992 George/Emma recordings and 4,000 voice/utterance slot mappings, but actual listening approval remains 0/3,992. Existing production audio remains untouched. Desktop/mobile emulation exists from prior staging browser runs, but the current release gate requires browser evidence tied to the final approved manifest; physical iPhone Safari evidence remains absent.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.** The 1,000 entries remain provisional and held. No merge, public release, production write, or change to `main` has occurred.
+
+
+## Latest Node.js 24-compatible full audio candidate — 2026-11-29
+
+The full audio workflow was re-run after the staging action-version migration. GitHub Actions run [`46175585629`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46175585629), head `dc5bf9043a8ba72b3748cb0a670319a84a4d51e8`, completed successfully with **18/18 jobs** (preflight, all 16 deterministic shards and final assembly). The final job log confirms **3,992 technically complete recordings**, valid downloaded shard digests and no listening/approval/deployment claim.
+
+The current complete candidate artifact is `15275888315`, `73,903,124` bytes, SHA-256 `54c72abdd2a1f9bf23e20743e8fb7aca8b44974f208beffeb630f7523a925502`, expiring 2026-12-28 18:40:34 UTC. All 16 shard artifacts were also present and downloaded by the assembly job. This newer candidate supersedes the earlier artifact reference in this report; it is still **UNREVIEWED** and generated from the provisional shortlist, not an independently approved final manifest. Real George/Emma listening approval remains **0/3,992**.
