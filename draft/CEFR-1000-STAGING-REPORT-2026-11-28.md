@@ -1127,3 +1127,38 @@ The Node.js 24-compatible preservation workflow run [`46175593081`](https://gith
 The report refresh and latest audio-artifact update triggered another structural workflow: run [`46182755594`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46182755594), head `12d3736ab65a2acda3443e89fdbbef29b5f2a378`, completed with **14/14 jobs successful**. The actual jobs endpoint confirms all five Python A1–C1 structural checks, all five Node A1–C1 cross-level/task-ID checks, corrupted-provisional mutations, adversarial audio-evidence checks and both explicit release-denial jobs succeeded. Each level's Python log retained `independent_approval_inferred: false`; the release-denial job passed, so the provisional release remains blocked.
 
 These runs supersede the earlier “post-migration conclusions pending” note above. They verify automated staging behaviour and production-asset preservation only; they do not supply independent linguistic signoff, real audio listening, physical iPhone Safari evidence, a final approved-manifest browser run, measured final Pages artifact/bandwidth, or production deployment.
+
+
+## Additional A1 exact-sense, POS and Myanmar/example triage — 2026-11-29
+
+Added author-side evidence note `draft/CEFR-1000-EVIDENCE-2026-11-29-A1-EIGHT-CORE-NOUN-EXACT-SENSE-AND-POS-TRIAGE.md` in commit `477b0f8568b5cd3862e93f269c6fccf0dc3a8536`. The note covers A1 tasks CEFR1000-A1-0021, -0022, -0023, -0024, -0027, -0028, -0029 and -0030 (`water`, `food`, `home`, `family`, `school`, `teacher`, `student`, `book`). It records the frozen shortlist/task/source blob SHAs, source URLs and the 2026-11-29 observation date. It is author-side research only; it does not alter the shortlist, tasks, reviewer fields, approval flags or editorial holds.
+
+Key exact-sense findings:
+- `water`: Cambridge Essential British English labels the selected uncountable noun A1, while the official Oxford 3000 PDF places `water n.` in A2. This is a real publisher-level discrepancy requiring independent adjudication.
+- `home`: the shortlist POS is noun, but “I go home after school” uses `home` adverbially. Cambridge separates A1 noun “the place where you live” from A2 adverb “to the place where you live”. A noun-focused example is proposed but not applied.
+- `family`: Cambridge labels the related-people group sense A1 and a separate “children of two parents” sense B1.
+- `school`: the physical place sense is A1; time spent at school and a specialist school are separate A2 senses.
+- `book`: the physical noun is A1, while the reservation verb is A2.
+- `food`, `teacher` and `student`: selected noun senses are A1 in Cambridge Essential; Oxford's A1 list also includes these headword/POS entries. For `student`, Cambridge's general dictionary and Essential dictionary phrase the study context differently, so the note preserves that scope difference.
+- Myanmar glosses were checked for ordinary usage; the note proposes clearer examples/definitions for `home`, `family`, `teacher` and `student`. These are recommendations for independent review, not edits to the frozen entries.
+
+Sources:
+- Cambridge Essential entries: https://dictionary.cambridge.org/dictionary/essential-british-english/water ; https://dictionary.cambridge.org/dictionary/essential-british-english/food ; https://dictionary.cambridge.org/dictionary/essential-british-english/home ; https://dictionary.cambridge.org/dictionary/essential-british-english/family ; https://dictionary.cambridge.org/dictionary/essential-british-english/school ; https://dictionary.cambridge.org/dictionary/essential-british-english/teacher ; https://dictionary.cambridge.org/dictionary/essential-british-english/student ; https://dictionary.cambridge.org/dictionary/essential-british-english/book
+- Oxford University Press, *The Oxford 3000 by CEFR level* (publisher PDF; historical list copy): https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf
+
+The new evidence-note path is included in the existing go-live evidence-QC workflow's `draft/CEFR-1000-EVIDENCE-*.md` trigger. The commit has been verified on the staging branch; a post-commit GitHub Actions run ID/job conclusion for this new commit has not yet been retrieved, so no new CI pass is claimed here.
+
+### Reconciled inventory after the 2026-11-29 A1 note
+
+Frozen shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Review-task blob SHA: `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+| Level | Written | Unique headwords | Independent approvals | Pending tasks | Editorial holds |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 0 | 200 | 200 |
+| A2 | 200 | 200 | 0 | 200 | 200 |
+| B1 | 200 | 200 | 0 | 200 | 200 |
+| B2 | 200 | 200 | 0 | 200 | 200 |
+| C1 | 200 | 200 | 0 | 200 | 200 |
+| **Total** | **1000** | **1000** | **0** | **1000** | **1000** |
+
+No review task has been assigned or approved. This new batch adds source evidence leads only; independent approvals remain zero. The release remains blocked and staging-only.
