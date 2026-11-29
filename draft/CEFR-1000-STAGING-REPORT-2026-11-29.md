@@ -162,3 +162,14 @@ Cambridge supports the selected exact A1 senses for all ten entries; the Oxford 
 The note proposes only targeted editorial refinements: simplify `love` to the family/friend sense selected by its example, make the `help` example state the task, use `အသက်ကြီးသော` for the grandfather context, and use `သေးငယ်သော` for the dog context. These are author-side observations only, not independent review. All ten entries remain on editorial hold. No shortlist or review-task JSON fields, CEFR levels, reviewer identities, signatures, review flags or approval fields were changed.
 
 The note was committed as `4214fc3e7a6b647e2f55e3f14aa6baf40318e6a0`. Post-commit workflow verification for this exact note/report state is pending and must be recorded below only after actual GitHub Actions job conclusions and logs have been fetched.
+
+## Post-note CI verification — A1 tasks 0054–0063
+
+The exact-sense note commit `4214fc3e7a6b647e2f55e3f14aa6baf40318e6a0` was checked by GitHub Actions:
+
+- [Structural QA run 46247553800](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247553800): **14/14 jobs concluded success, 0 failed steps**. All five level-specific Python integrity jobs, all five Node cross-level/task-ID jobs, corrupted-data rejection, audio adversarial checks and release-denial jobs passed.
+- [Independent evidence gate run 46247553794](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247553794): controlled-denial job concluded success. The actual Node release gate still rejects missing authenticated independent evidence; no approval was created.
+- The report-refresh commit `e28c72aa0db96118ddd9a450f01f410745941708` was also checked: [Structural QA run 46247582209](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247582209) passed **14/14 jobs with no failed steps**, and [independent evidence gate run 46247582230](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247582230) completed its controlled-denial check successfully.
+- [Go-live documentary QC run 46247553825](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247553825), triggered by the exact-sense note commit, was still in progress at the last check: 16/78 steps completed, 0 failed steps observed, and no final conclusion yet. It is not a deployment run. Its result must not be described as successful until it finishes.
+
+The note and report commits leave the frozen shortlist and independent-review tasks unchanged. Structural and denial checks passing confirms repository integrity and fail-closed behaviour only; it does not independently approve any of the ten A1 entries or satisfy audio, device, hosting or production gates.
