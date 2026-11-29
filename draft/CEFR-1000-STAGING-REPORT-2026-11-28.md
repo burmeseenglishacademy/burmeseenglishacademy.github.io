@@ -1402,20 +1402,27 @@ Release blockers remain unchanged: 0/1,000 independent review approvals; 0/3,992
 **Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, deployment, or change to `main` or protected production assets was made.
 
 
-## B1 nine-word exact-sense and Myanmar evidence batch — 2026-11-29
+## B1 eleven-word exact-sense and Myanmar evidence batch — 2026-11-29
 
-Added author-side evidence note `draft/CEFR-1000-EVIDENCE-2026-11-29-B1-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`, commit `477644b5209c741cb27d442042db6eff51de6c26`. It records Cambridge source URLs observed on 2026-11-29, exact sense-level CEFR labels, current shortlist wording and original examples, Myanmar editorial proposals, provenance SHAs and the nine original B1 task IDs.
+The final expanded author-side evidence note is `draft/CEFR-1000-EVIDENCE-2026-11-29-B1-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`, latest note commit `9738d1c85991b0e6cb5b3cf1aedee311061cfaf3` (blob `d7f965c7697d32909b0f7eeb4ecb96849695fd3a`). It retains Cambridge and Oxford source URLs observed on 2026-11-29, exact-sense/word-level distinctions, the original shortlist/task/source-starter SHAs, all eleven B1 task IDs, example grammar assessments and Myanmar editorial proposals.
 
-Findings for the nine existing B1 candidates:
-- `direction`, `wonder`, `effort`, `imagine`, and `none`: the selected senses have B1 support. `none` needs a broader “not any” definition and Myanmar/context validation; its plural example verb agreement is grammatical.
+Findings for the eleven existing B1 candidates:
+- `direction`, `wonder`, `effort`, `imagine`, `none`, and `cancer`: the selected senses have B1 evidence. `none` needs a broader “not any” definition and Myanmar/context validation. Its source POS needs transparent treatment: Cambridge Learner’s Dictionary labels the B1 entry a quantifier, while Cambridge English Dictionary and Cambridge Grammar analyse the use as a pronoun. The plural example agreement is grammatical.
 - `independent`: a B1 self-sufficiency sense exists, but the current definition and “independent decision” example select the B2 not-controlled/not-influenced sense.
 - `cash`: B1 money-in-any-form exists, but the current notes-and-coins definition, `ငွေသား` gloss and “accepts cash only” example select the A2 sense.
 - `clearly`: a B1 obvious/certain stance use exists, but the current “speak clearly” wording and example select the A2 manner sense.
 - `impact`: the selected effect noun is B2 in Cambridge Learner’s Dictionary; the current B1 label is unsupported by that exact-sense source.
+- `civil`: Oxford lists the adjective at B2 by word/POS, while the Cambridge Learner’s entry confirms senses but displays no CEFR label. The B1 shortlist level is not corroborated; the exact-sense level remains unresolved.
 
-No shortlist or review-task data was changed. All nine entries remain on editorial hold; their independent review task records remain pending, with empty source URL arrays, no reviewer identity/signature and approval false. The evidence note proposes alternative definitions/examples and Myanmar wording for independent review; it does not apply them.
+No shortlist or review-task data was changed. All eleven entries remain on editorial hold; their independent review task records remain pending, with empty source URL arrays, no reviewer identity/signature and approval false. The evidence note proposes alternative definitions/examples and Myanmar wording for independent review; it does not apply them.
 
-The previously pending documentary run 46212872358 is now confirmed **success** (one job completed successfully). The structural workflow [run 46212996240](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46212996240) on evidence commit `d1419c4b95bf61d8233a847832c517469ea04937` completed **14/14 jobs successfully**: Python structural integrity and Node cross-level checks for A1, A2, B1, B2 and C1, plus corrupted-data, approval-denial and audio-evidence adversarial jobs. The five Python level-job logs report `independent_approval_inferred: false`; the negative gate job still lists the missing real approvals/listening/mobile/iPhone/hosting evidence as blockers. These results validate safeguards and current structure only, not editorial correctness or independent signoff.
+Structural QA [run 46221655172](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46221655172) on note commit `9738d1c85991b0e6cb5b3cf1aedee311061cfaf3` completed **14/14 jobs successfully**. The five Python A1–C1 logs each show `errors: []` and `independent_approval_inferred: false`; Node cross-level, corrupted-data, release-denial and audio adversarial jobs also passed. The documentary go-live gate [run 46221655228](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46221655228) completed successfully and validated the evidence-note provenance without treating it as reviewer signoff. Its log still records all missing release evidence as BLOCK conditions.
+
+### Technical audio candidate verification
+
+The full audio candidate workflow [run 46155834034](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46155834034) completed successfully: preflight, all 16 parallel shards and final assembly. The assembler log confirms **3,992 technically complete unreviewed recordings**: 1,996 British George and 1,996 British Emma clips, covering 1,000 provisional entries / 1,996 unique text strings. The complete unreviewed candidate artifact is 73,904,115 bytes. The same log explicitly records `human_listening_signoffs: 0` and warns that the British pronunciation/accent has not been verified by a human listener. Technical generation is complete; real listening approval is not.
+
+The documentary gate checked the published GitHub Pages policy limits (1 GB site size, 100 GB monthly bandwidth, 600-second deployment, 10 native builds/hour) and scoped the custom Actions exception. It did not measure a final release artifact or establish that the final build fits. The same run confirmed staging did not alter protected production assets, but a final release-bound preservation receipt is still missing.
 
 ### Verified inventory at this report update
 
