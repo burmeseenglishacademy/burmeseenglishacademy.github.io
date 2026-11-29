@@ -551,3 +551,19 @@ These are the actual push-triggered runs on the pre-research staging SHA `543e7e
 The research-note path, release-evidence JSON and this report path are configured in the relevant workflow path filters. The new commits after SHA `543e7eb...` were not included in the runs listed above. A push of this report refresh is expected to trigger the configured checks; their exact-head runs must be checked separately. Do not infer a pass for SHA `516ce7f...` or for this report commit from the successful older baseline.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Exact-head Actions verification after the report append — SHA 0c0f8b8a4da4bb8ad1e8e03d0c195db6d78d7bd7
+
+The four configured push workflows were fetched after they completed and their actual job lists, conclusions, selected decoded logs and go-live step summaries were inspected. All four runs were triggered on the exact report-append SHA `0c0f8b8a4da4bb8ad1e8e03d0c195db6d78d7bd7`:
+
+- [Five-level structural QA run 46322668304](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322668304): **7/7 jobs successful**. Each A1, A2, B1, B2 and C1 level log records 200 provisional entries, 200 review tasks, 0 independently verified and `release: BLOCKED`; the intake refusal and staging release-veto jobs also succeeded.
+- [Staging structural QA run 46322668258](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322668258): **14/14 jobs successful**. All five structural integrity jobs, all five Node cross-level jobs, corrupted-provisional-data rejection, audio/release adversarial checks and release-denial checks concluded success.
+- [Independent evidence gate run 46322668314](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322668314): **1/1 job successful**. The decoded log confirms independently verified counts remain zero at every level and no unsupported approval claim is present.
+- [Go-live documentary QC run 46322668278](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322668278): **1/1 job successful; 79/80 steps successful; one conditional step skipped**. The skipped step is “Explicitly enforce ALL evidence if release candidate manually checked”; no release candidate exists. The decoded log reports source-reviewed 0/1,000, both-voice listening 0/1,000, actual production confirmed false; it blocks the missing approved manifest, independent packets/signoffs, real George/Emma listening, desktop/mobile regression, physical iPhone Safari evidence, measured Pages hosting evidence, final 54-lesson/IELTS/audio/privacy preservation evidence and formal release approval. Synthetic Pages-limit and adversarial-evidence tests passed; these are not real hosting measurements or real device/listening checks. The production-protection comparison logged `PASS: protected production assets untouched by staging migration`; this is not a final privacy/preservation attestation.
+
+All jobs and steps that were not conditionally skipped concluded success; no failure was found and no rerun was needed. The workflow source uses checkout/setup-node/setup-python v7 as applicable. These are CI/mechanical integrity results only, not human linguistic approval or launch authorization.
+
+At this exact-head verification, the report-append commit under test was `0c0f8b8a4da4bb8ad1e8e03d0c195db6d78d7bd7`; production main remained `dca0db7aa30118ecc18350db8dc406e6cac91554`. The following report-only refresh is another staging commit and will trigger the configured push checks again; its runs must be inspected separately.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
