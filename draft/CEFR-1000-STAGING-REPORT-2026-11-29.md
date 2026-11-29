@@ -393,3 +393,17 @@ The research note commit is `2524969af6c57b3828959e66234a6a6d0c0697a1`. The froz
 Inventory remains 200 written entries and 200 pending review tasks in each of A1, A2, B1, B2 and C1; independently approved remains 0 in every level. British George/Emma final-manifest listening, matched final-manifest browser/mobile regression, physical iPhone Safari, actual measured hosting limits, final preservation/privacy receipts and confirmed production deployment remain blockers.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+### CI verification for A1 colour/time note and report refresh — 2026-11-29
+
+Research note commit `2524969af6c57b3828959e66234a6a6d0c0697a1`:
+- [Parallel structural QA run 46273484854](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46273484854): all 14 jobs concluded `success`; A1 Python structural log showed `errors: []` and `independent_approval_inferred: false`. The level-specific Node output remained 200 provisional / 200 tasks / 0 independently verified / `BLOCKED` for each level.
+- [Independent evidence gate run 46273484720](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46273484720): authenticated-evidence-missing denial job concluded `success`; logs retained 200 written and 0 independently verified for each level.
+- [Go-live documentary QC run 46273484783](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46273484783): documentary gate concluded `success`. The log explicitly passed the A1 noun-subject time-word regression (“Today is Monday” must not silently pass as an adverb example), and checked the Pages quota guard and false-ready-flag denial. It reported source-reviewed 0/1,000, both-voice listening 0/1,000, actual production confirmed `False`, no verified physical iPhone Safari/audio evidence, no measured Pages hosting evidence, and protected production assets untouched. The success is a successful blocked-staging audit, not a release approval.
+
+Report-refresh commit `ca23619a14085b8c0d00fce6f9a36b3b88a43ef0`:
+- [Parallel structural QA run 46273509237](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46273509237): all 14 jobs concluded `success`; the five level-specific Python structural checks and five Node level checks were successful, including canonical task-order corruption rejection. Actual A1/A2/B1/B2/C1 Node log outputs each stated 200 provisional, 200 review tasks, 0 independently verified and `BLOCKED`.
+- [Independent evidence gate run 46273509226](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46273509226): controlled-denial job concluded `success`; log asserted 200 written, 0 independently verified and 0 unverified approval claims in every level.
+
+No independent reviewer, audio listening, physical-device or production deployment evidence was created by these workflow runs. No release candidate was promoted; no merge, publication or deployment occurred.
