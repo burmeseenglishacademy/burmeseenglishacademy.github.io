@@ -1,0 +1,78 @@
+# CEFR-1000 staging report — 2026-11-29
+
+**Release status: STAGING ONLY — DO NOT PUBLISH.** This report is for the user-approved 1,000-entry CEFR A1–C1 project only. The superseded 5,000-word plan is out of scope.
+
+## Scope and verified inventory
+
+Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
+Working branch: `cefr-5000-bilingual-qa-staging`  
+Branch head at report preparation: `b5460af510b92a952964ed87fe0a2d5762e26efe` (this report commit will become the next branch head).
+
+The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
+- Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Independent review tasks: `77abf35146825f05e3e58cfdd7a73b3c7302c967`
+
+| CEFR level | Written entries | Unique headwords | Editorial holds | Pending review tasks | Independent approvals |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+Both JSON files still carry their explicit do-not-publish states. All provisional English, Myanmar, example, level, pronunciation and release-approval flags remain false. Every review task remains pending; no reviewer identity, signature, source observation date or independent evidence URL has been added. The evidence notes below are author-side research only and do not count as independently checked words.
+
+## Editorial evidence added on 2026-11-29
+
+Two new B1 research notes were added without changing the shortlist or task files:
+
+- [B1 second exact-sense pass — 26 candidates](CEFR-1000-EVIDENCE-2026-11-29-B1-SECOND-23-CANDIDATES.md). It records exact-sense conflicts such as ship (A2), worst adjective (A2, distinct from noun B1), band (A1), address (A1), learning (B2), anyway (A2 despite sense versus B1 reason-giving use), competition (A2 event versus B2 competitive situation), dream (A2), easily (A2), grow (A2 plant sense versus B1 increase sense), machine (A2), notice (A2 sign sense versus B1 advance-notice sense) and effective (B2). It also records B1 matches for fan, lack noun, organization, protect, secret, basic, crime and fully; a B2 conflict for highly; and unresolved exact-sense evidence for multiple and analysis. Operation's B1 medical label is not transferred to warehouse/business operation. Direct's B1 film/play sense is separated from its C1 control/management sense.
+- [B1 third exact-sense pass — tasks 0451–0475](CEFR-1000-EVIDENCE-2026-11-29-B1-THIRD-25-CANDIDATES.md). It records further B1 support for male adjective, spot round-mark noun, challenge, agency service-business noun, purpose, responsible duty sense, avoid stay-away sense, coast and environment natural-world sense. It flags A1 plant noun; A2 advice and flight; B2 reality, agreement, award, comment, nation, theory and economy; A2/B2 activity senses; plus unresolved exact-sense evidence for block, equipment, eventually, otherwise and primary. It also records countability requirements for advice/equipment and topic-tag versus word-level CEFR risks.
+
+These research notes retain source URLs, observation date, task IDs, Myanmar and example observations, and editorial recommendations. Some Cambridge direct page opens returned HTTP 403 during this research session; search-indexed extracts are leads, not a substitute for a human reviewer independently opening and confirming the source. No independent review is claimed.
+
+## Release-gate hardening completed
+
+Commit `8a2777cc5b2cddea6818b32aae9b5cc53eb2cb8d` strengthens `scripts/cefr-1000-release-readiness-gate.cjs`:
+- Desktop and mobile browser regression evidence must identify the exact production commit tested.
+- Desktop, mobile and physical-iPhone QA must bind to the SHA-256 of the exact approved release manifest, preventing old or unrelated test results from satisfying the release.
+- Each browser QA record must identify its test-plan version.
+- Physical iPhone Safari evidence must identify a physical iPhone (not a simulator), device model, iOS version, Safari version and a screen-evidence URL.
+
+The synthetic adversarial suite now verifies rejection of browser evidence bound to the wrong commit, mobile evidence bound to a different manifest, and simulator evidence presented as physical iPhone QA. The tests create temporary fixture data only; they do not create real approvals or device evidence.
+
+The go-live QC workflow's path filters were updated in commit `b5460af510b92a952964ed87fe0a2d5762e26efe` so future changes to the release-gate script and its adversarial tests trigger the documentary launch QC as well as the structural workflow.
+
+## CI evidence
+
+- [Structural QA run 46225033584](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46225033584), head `8a2777cc5b2cddea6818b32aae9b5cc53eb2cb8d`: **14/14 jobs successful**. This includes five Python A1–C1 structural jobs, five Node cross-level/task-ID jobs, twenty provisional-data mutation checks, Python and Node release-denial jobs, and the adversarial release-evidence job. Its logs explicitly passed the three new browser/device negative cases. B1 structural output retained `independent_approval_inferred: false`.
+- [Go-live documentary QC run 46225064650](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46225064650), head `b5460af510b92a952964ed87fe0a2d5762e26efe`: overall `success`, **78 successful steps; one conditional step skipped** because no release candidate was approved for deployment. The actual logs report 0/1,000 source-reviewed, 0/1,000 both-voice listened, and production not confirmed. The run explicitly blocked for missing independent manifest/reviews, matched desktop/mobile regression evidence, physical iPhone Safari and British-audio evidence, measured Pages limits, final preservation evidence and formal release approval. It is documentary/readiness QC, not release approval.
+
+## Audio and browser evidence
+
+- [Audio candidate run 46155834034](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46155834034) successfully generated and assembled **3,992 unreviewed candidate recordings** (George 1,996; Emma 1,996), uploaded as a 73,904,115-byte artifact. This is technical candidate generation only; it is not a final approved-manifest mapping or listening signoff. Actual George/Emma listening receipts remain **0**.
+- [Browser regression run 46157999098](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46157999098) passed Chromium desktop, WebKit desktop, Pixel 7 emulation and iPhone 13 emulation checks, plus the vocabulary UI smoke test and existing production lesson/IELTS/privacy checks. This is useful automated staging evidence, but it is not final release QA bound to an approved manifest and production commit under the strengthened gate. iPhone emulation is not physical iPhone Safari review.
+
+## GitHub Pages limits and production protection
+
+The current [official GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) state a recommended 1 GB source-repository limit, 1 GB maximum published site, 10-minute deployment timeout, 100 GB/month soft bandwidth limit, and 10 builds/hour soft limit unless using a custom GitHub Actions publishing workflow. The [upload-pages-artifact documentation](https://github.com/actions/upload-pages-artifact#artifact-validation) describes the under-10-GB absolute artifact ceiling and recommends under 1 GB.
+
+Synthetic tests verify rejection of oversized site/repository/artifact measurements, slow deployment, bandwidth without mitigation, non-custom build frequency over ten per hour, and missing artifact checksum. They do **not** measure the actual proposed release. Current go-live logs confirm actual Pages measurements are still missing.
+
+The go-live workflow logged that protected production assets were untouched by this staging migration. However, the final release still lacks the required release-bound preservation evidence for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy. No merge, deployment or change to `main` was made.
+
+## Remaining gates — all still blocking
+
+1. Independent English-definition review: **0/1,000**.
+2. Fluent Myanmar meaning review: **0/1,000**.
+3. Original example grammar and Myanmar translation review: **0/1,000**.
+4. Exact-sense, source-backed CEFR review: **0/1,000**.
+5. Approved 1,000-entry release manifest: missing.
+6. George and Emma headword/example recordings: candidate files exist, but final manifest mapping and actual listening signoff are not complete; **0 listened/signoff**.
+7. Desktop/mobile browser regression bound to the exact approved manifest and production commit: missing.
+8. Physical iPhone Safari review with real device/version and screen evidence: missing.
+9. Actual measured GitHub Pages repository/site/artifact size, deployment duration, bandwidth estimate and checksum bound to the production commit: missing.
+10. Final preservation/privacy attestations and confirmed production deployment: missing.
+
+**Decision: remain staging-only.** The release gate must stay closed until every independent review, audio/listening, browser/device, hosting, preservation and deployment requirement has genuine evidence. Do not publish or merge to `main`.
