@@ -1,4 +1,4 @@
-# B1 exact-sense and level-boundary triage — 2026-11-29 (23 additional candidates)
+# B1 exact-sense and level-boundary triage — 2026-11-29 (26 candidates examined; three follow-up checks added)
 
 **Observation date:** 2026-11-29  
 **Scope:** Author-side dictionary research and editorial proposals only. This note is not independent review, human signoff or approval.  
