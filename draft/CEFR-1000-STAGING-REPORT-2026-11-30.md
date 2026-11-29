@@ -172,3 +172,45 @@ The same go-live log tests the **policy thresholds** for the 1 GB published-site
 The staging branch head at the end of this verification was `f1e5395329aa6ecdebf834592161c4eab0e4888e`. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, production edit, publication or deployment occurred.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.** The next report append will trigger the staging workflows again; their actual run conclusions must be checked before recording final exact-head CI status.
+
+
+## Post-report exact-head refresh — 2026-11-30 (C1 fifth ten-word research)
+
+The working branch was verified as `cefr-5000-bilingual-qa-staging`. Immediately before this update, `compare_commits(main...branch)` showed the branch at `0d8aac1d3df9ce59040d85bcfa63faa452175654` (identical to the branch head), with production `main` still at `dca0db7aa30118ecc18350db8dc406e6cac91554`. The shortlist and independent-review task blobs remain unchanged at `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+Added the author-side note [C1 fifth ten-word exact-sense and CEFR triage](CEFR-1000-EVIDENCE-2026-11-30-C1-FIFTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md) in commit `70974a318ac68f86f78a3e7228a71804c8429b1e`. It covers `CEFR1000-C1-0893`–`CEFR1000-C1-0902`: premises, probability, adaptation, harassment, evaluate, consecutive, preliminary, inevitable, emphasis and census. The earlier fourth ten-word note is also present at [C1 fourth ten-word triage](CEFR-1000-EVIDENCE-2026-11-30-C1-FOURTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), covering `CEFR1000-C1-0883`–`CEFR1000-C1-0892`.
+
+Key fifth-pass results:
+- **Convergent C1 publisher signals:** adaptation, harassment and preliminary (Cambridge exact-sense C1 plus Oxford 5000 C1 word/POS).
+- **Cambridge C1 exact-sense leads without matching Oxford 5000 entries:** premises and evaluate. Oxford's singular `premise` entry is not transferable to the plural property sense `premises`.
+- **Publisher-level challenges:** probability and inevitable (Cambridge C1 vs Oxford B2 word/POS); consecutive (Cambridge C2 vs Oxford C1 word/POS); emphasis (Cambridge B2 for the selected noun sense).
+- **Unsubstantiated C1 placement:** census had no displayed Cambridge CEFR label in the retrieved extracts and no Oxford 5000 entry.
+- Cambridge direct page opens returned HTTP 403; search-indexed Cambridge extracts were retained as research leads, not direct-page verification. The Oxford 5000 PDF was opened directly and its word/POS positions recorded. No WordNet, frequency-only, historical lexicon or named-entity inference was used.
+- The note records Myanmar and example refinements, exact URLs, observation date, task IDs and frozen source-blob provenance. All ten entries remain held; no review or approval flags changed.
+
+**Task/source join caution:** source index alone is not a sufficient key when entries originate from different starter files. This pass matched each task to the shortlist using task ID, level, headword, POS, source path and source index. The canonical review-task inventory remains unchanged.
+
+## Exact-head CI verification before the new research/report commits
+
+The latest completed runs verified against the then-current staging head `0d8aac1d3df9ce59040d85bcfa63faa452175654` (not the later research/report commits) were inspected through their actual job conclusions, steps and decoded logs:
+
+- [Structural QA run 46291344767](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291344767): **14/14 jobs successful**. All five Python structural jobs and all five Node level-specific structural jobs concluded success. Each Node log reported 200 provisional entries, 200 matching review tasks, 0 independently verified and `release: BLOCKED`; all five canonical task-ID swap negative regressions were rejected. The Python logs included `independent_approval_inferred: false`.
+- [Independent evidence gate run 46291344803](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291344803): controlled-denial job successful. The log asserted `BLOCKED`, 0 independently verified at every level and 0 unverified claimed approvals.
+- [Go-live documentary QC run 46291344857](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291344857): job conclusion success; **78 of 79 steps succeeded and the conditional full-evidence enforcement step was skipped** because no independently approved release candidate exists. The decoded log reported source-reviewed 0/1,000, both-voice George/Emma listening 0/1,000 and production confirmed false. It explicitly blocked the missing approved manifest, independent review packets and per-level signoffs, real listening receipts, physical iPhone Safari/British-audio evidence, measured Pages limits and formal release approval. The protected-production-assets check passed. These are report-only/no-deploy checks, not launch approval.
+
+The complete provisional inventory remains:
+
+| CEFR level | Written | Unique headwords | Pending tasks | Independently checked / approved |
+|---|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | **0** |
+| A2 | 200 | 200 | 200 | **0** |
+| B1 | 200 | 200 | 200 | **0** |
+| B2 | 200 | 200 | 200 | **0** |
+| C1 | 200 | 200 | 200 | **0** |
+| **Total** | **1,000** | **1,000** | **1,000** | **0** |
+
+All 1,000 entries remain on editorial hold. The fifth research pass is author-side evidence collection only and does not change independent-check counts.
+
+The structural and go-live runs above predate the new C1 fifth-note and report commits; no post-update workflow conclusion is claimed here. Their push-triggered exact-head reruns must be checked separately. No merge, publication, production edit or deployment occurred. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
