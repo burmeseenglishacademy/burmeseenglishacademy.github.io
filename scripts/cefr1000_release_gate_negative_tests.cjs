@@ -96,6 +96,25 @@ for(const gate of gates)evidence[gate]={
  passed:true,evidence_url:'https://fixture.invalid/evidence/'+gate,
  checked_at:'2026-11-28T08:00:00Z',reviewer_id:'fixture-independent-reviewer'
 };
+for(const gate of ['protected_54_lessons','protected_ielts_bank','protected_production_audio']){
+ Object.assign(evidence[gate],{
+  checked_commit_sha:evidence.production_commit_sha,
+  baseline_sha256:'c'.repeat(64),
+  current_sha256:'c'.repeat(64)
+ });
+}
+Object.assign(evidence.privacy,{
+ checked_commit_sha:evidence.production_commit_sha,
+ policy_version:'fixture-privacy-policy-v1',
+ audit_scope:'Synthetic fixture only: learner data and analytics handling'
+});
+Object.assign(evidence.production_deployment,{
+ commit_sha:evidence.production_commit_sha,
+ deployment_id:'fixture-github-pages-deployment-123',
+ live_url:'https://fixture.invalid/production/',
+ deployed_at:'2026-11-28T08:00:00Z',
+ verified_live_at:'2026-11-28T08:05:00Z'
+});
 evidence.github_pages_limits={
  passed:true,
  evidence_url:'https://fixture.invalid/evidence/github_pages_limits',
@@ -147,6 +166,49 @@ try{
  assert.equal(baseline.status,0,'Synthetic complete schema fixture should pass schema validation');
  assert.equal(baseline.report.release,'EVIDENCE_SCHEMA_CHECK_PASSED_NOT_DEPLOYMENT_AUTHORIZATION');
  console.log('PASS: complete synthetic fixture satisfies evidence schema only (not deployment authorization)');
+
+ const deployment=evidence.production_deployment;
+ const originalDeploymentCommit=deployment.commit_sha;
+ deployment.commit_sha='f'.repeat(40);
+ writeEvidence();
+ const wrongDeploymentCommit=runGate();
+ assert.equal(wrongDeploymentCommit.status,1,'Production deployment for a different commit must be rejected');
+ assert.ok(wrongDeploymentCommit.report.blockers.some(x=>x.includes('production deployment commit does not match verified production commit')));
+ deployment.commit_sha=originalDeploymentCommit;
+ writeEvidence();
+ console.log('PASS: production deployment evidence bound to a different commit is rejected');
+
+ const originalLiveUrl=deployment.live_url;
+ deployment.live_url='';
+ writeEvidence();
+ const missingLiveUrl=runGate();
+ assert.equal(missingLiveUrl.status,1,'A deployment without a verified live URL must be rejected');
+ assert.ok(missingLiveUrl.report.blockers.some(x=>x.includes('production deployment must include the verified live URL')));
+ deployment.live_url=originalLiveUrl;
+ writeEvidence();
+ console.log('PASS: missing live production URL is rejected');
+
+ const protectedLessons=evidence.protected_54_lessons;
+ const originalCurrentHash=protectedLessons.current_sha256;
+ protectedLessons.current_sha256='d'.repeat(64);
+ writeEvidence();
+ const changedProtectedAsset=runGate();
+ assert.equal(changedProtectedAsset.status,1,'Changed protected production assets must be rejected');
+ assert.ok(changedProtectedAsset.report.blockers.some(x=>x.includes('protected_54_lessons baseline/current SHA-256 must match')));
+ protectedLessons.current_sha256=originalCurrentHash;
+ writeEvidence();
+ console.log('PASS: changed 54-lesson preservation hash is rejected');
+
+ const privacy=evidence.privacy;
+ const originalPrivacyCommit=privacy.checked_commit_sha;
+ privacy.checked_commit_sha='e'.repeat(40);
+ writeEvidence();
+ const stalePrivacy=runGate();
+ assert.equal(stalePrivacy.status,1,'Privacy evidence for another commit must be rejected');
+ assert.ok(stalePrivacy.report.blockers.some(x=>x.includes('privacy evidence must be bound to production commit')));
+ privacy.checked_commit_sha=originalPrivacyCommit;
+ writeEvidence();
+ console.log('PASS: privacy evidence bound to a different production commit is rejected');
 
  const desktop=evidence.desktop_browser_regression;
  const originalDesktopCommit=desktop.tested_commit_sha;
