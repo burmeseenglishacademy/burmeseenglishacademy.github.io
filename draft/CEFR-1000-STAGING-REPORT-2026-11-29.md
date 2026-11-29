@@ -6,7 +6,7 @@
 
 Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
 Working branch: `cefr-5000-bilingual-qa-staging`  
-Branch head immediately before this report refresh: `c75541f5745d606a0747cbd289277c80743768fd` (this report refresh will become the next branch head).
+Branch head immediately before this report refresh: `d1639729d836e356d4150bd6973d8151e6421d51` (this report refresh will become the next branch head).
 
 The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
 - Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
@@ -105,3 +105,14 @@ The note was joined to the unchanged frozen shortlist/task files by canonical ta
 - [Go-live documentary QC run 46234077340](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46234077340), head `a41e7e4fd803f1bf58d5ddedc98f94f9b78b5eb2` (the commit that added the C1 note): job concluded successfully. Its fetched step records show the C1 evidence-note audit, inventory checks, 90+ forged-evidence mutation suites, missing-real-evidence blocker report and protected-production check all succeeded. The conditional step that enforces every gate for an approved release candidate was skipped because no release candidate was approved. This was documentary QC only; no deployment occurred.
 
 The report-only correction commit `bd750533a5ad08cb2b9f3e97429e6e4e1b41770d` did not change the frozen shortlist or review tasks. The structural and independent-evidence workflows were rerun on that exact head and both passed as stated above.
+
+
+## Additional A2 exact-sense and CEFR-boundary audit — 2026-11-29
+
+A fifth dated research note was added without changing the frozen shortlist or independent-review tasks:
+
+- [A2 ten-word CEFR-boundary and example-alignment audit](CEFR-1000-EVIDENCE-2026-11-29-A2-TEN-CEFR-BOUNDARY-AND-EXAMPLE-ALIGNMENT-AUDIT.md). It covers canonical tasks CEFR1000-A2-0211, 0214, 0215, 0217, 0218, 0219, 0220, 0221, 0222 and 0226: company, system, case, change, enough, support, power, believe, job and order. The note records the original A2 definition/example/POS, exact source sense, publisher level, Myanmar gloss observations, source URLs and 2026-11-29 observation date.
+
+Key findings: company, change and order have Cambridge A2 support for the selected senses. Case has Cambridge B1 situation-sense evidence versus Oxford 3000 A2 list evidence; believe has Cambridge A2 versus Oxford 3000 A1. The current senses for system (Cambridge B1), support (Cambridge B1), power-control noun (Cambridge B2) and job-paid-employment noun (Cambridge A1) are level-placement challenges. Enough is a determiner in the current example; Oxford 3000 lists the determiner at A1, while Cambridge Grammar confirms the POS but does not provide a CEFR label in the cited page. Job's distinct task/piece-of-work noun is A2, but that is not the sense used by the current definition/example. These are author-side research findings, not independent reviews or approvals; no level changes or quota replacements were made.
+
+The note is joined to the unchanged frozen JSON files by task ID, headword, POS, source index and source blob SHA. It proposes editorial dispositions only and does not alter the provisional entries. The previous exact-head verification before adding this note found 14/14 structural QA jobs successful in run [46234308255](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46234308255) and the one-job controlled independent-evidence denial successful in run [46234308242](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46234308242), both on head `caaf19f95f7a6df36a5afa239bd60e1b77ce9f2b`. The note/report commit requires its own post-commit workflow verification.
