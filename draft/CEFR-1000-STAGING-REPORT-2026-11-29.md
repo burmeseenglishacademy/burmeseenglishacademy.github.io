@@ -358,3 +358,17 @@ This is author-side source research only. All ten tasks remain pending independe
 The per-level inventory remains 200 written entries / 200 pending tasks / **0 independently approved**. All 1,000 remain on editorial hold. Audio/listening, final-manifest browser/mobile, physical iPhone Safari, measured hosting, final preservation/privacy and production deployment gates remain blocked.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+### Post-note and report-head CI verification — 2026-11-29
+
+The new A1 morphology/numeral note commit `a48a43aaf36a0b0ce69fb59bd38d719aaabd80db` completed:
+- [Structural QA run 46272896027](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46272896027): **14/14 jobs successful**. The A1 Python structural log returned `errors: []` and `independent_approval_inferred: false`; the A1 Node job reported 200 provisional entries, 200 review tasks, 0 independently verified and `BLOCKED`. All five CEFR-level Python checks, all five Node cross-level checks, corruption rejection, audio adversarial checks and controlled release denial completed successfully.
+- [Independent evidence gate run 46272896076](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46272896076): controlled-denial job successful. This validates that missing human evidence continues to block; it does not create approvals.
+- [Go-live documentary QC run 46272896161](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46272896161): job conclusion `success`. The actual log reports 56 author-side notes / 288 canonical task IDs validated, source-reviewed **0/1,000**, both-voice listening **0/1,000**, production confirmed `False`, no verified physical iPhone Safari evidence and no actual measured Pages-limit evidence. The protected-production check passed. The conditional full-evidence enforcement step did not run because there is no approved release candidate. This is a successful documentary denial/readiness audit, not a release pass.
+
+The subsequent report-refresh commit `2559a23dc3273f502e461ccd9e70eb46385e7d44` completed:
+- [Structural QA run 46272957557](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46272957557): **14/14 jobs successful** on the exact report commit.
+- [Independent evidence gate run 46272957496](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46272957496): controlled-denial job successful. Its log asserts 200 written entries in every level, 0 independently verified in every level, 0 unverified approval claims, and a blocked release.
+
+The successful workflow conclusions mean the staging safeguards and controlled-denial paths passed; they do not mean the vocabulary was independently reviewed. No go-live, merge, publication or deployment occurred.
