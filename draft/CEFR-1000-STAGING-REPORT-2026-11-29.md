@@ -6,7 +6,7 @@
 
 Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
 Working branch: `cefr-5000-bilingual-qa-staging`  
-Branch head immediately before this report refresh: `5e71f9f4848d46a8d9d480facb4579d9d5e931af` (the A1 tasks 0064–0073 evidence note had just been added on this staging branch).
+Branch head immediately before this report refresh: `a83143ebcbed9a70545527ad5f154ccfd66d463b` (the A1 tasks 0064–0073 evidence note had just been added on this staging branch).
 
 The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
 - Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
@@ -251,3 +251,32 @@ Two staging-only commits strengthen `scripts/cefr-1000-release-readiness-gate.cj
 - [Go-live documentary QC run 46251267622](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46251267622), same final gate/test head: overall success. The evidence-note validator again passed **52 author-side notes / 251 canonical task IDs** and confirmed read-only behavior. It reported source-reviewed **0/1,000**, both-voice listening **0/1,000**, production confirmed `False`; it passed the protected-production-assets-untouched check. The explicit release-candidate enforcement step was skipped because no approved candidate exists. [Blocker artifact](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46251267622/artifacts/15306222720) was uploaded.
 
 These changes close an evidence-binding gap in the readiness schema; they do not produce the required real-world receipts. The release remains blocked until actual preservation hashes, privacy evidence and a verified production deployment exist, alongside all editorial, audio, browser/device and hosting gates.
+
+
+## Additional A1 exact-sense research — tasks 0084–0093 (2026-11-29)
+
+A new source-backed research note was added on the staging branch:
+
+- [A1 girl-to-street exact-sense and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-29-A1-GIRL-TO-STREET-EXACT-SENSE-AND-MYANMAR-TRIAGE.md). It covers canonical tasks CEFR1000-A1-0084 through CEFR1000-A1-0093: girl, boy, woman, child, car, bus, train, city, country and street. The note retains Cambridge source URLs, 2026-11-29 observation date, exact POS/sense, current example, Myanmar gloss, source index and original source blob provenance.
+
+Cambridge Dictionary's exact selected noun senses carry A1 labels for all ten. Oxford 3000 returned A1 word/POS corroboration for girl, child, city and bus; the note does not treat Oxford topic tags (such as Life stages or Geography) as CEFR word-level labels and does not infer missing Oxford entries from partial search extracts.
+
+Editorial triage: the current car definition should include its engine and passenger seats; train's “set of connected vehicles” wording is less learner-friendly than a connected-carriages/railway definition; country should explicitly mention borders and government, and its A1 political-unit sense must remain separate from Cambridge's C2 “the country” countryside sense; street's Myanmar gloss `လမ်း` is broad, with `မြို့တွင်းလမ်း` more discriminating. The note also keeps girl distinct from woman in adult/formal contexts, separates child's age-based sense from the son/daughter relation sense, and distinguishes the A1 train noun from the B1 verb. All ten examples are grammatically sound; the note flags “The car is outside” as context-dependent and suggests a more self-contained location phrase. These are author-side recommendations, not approved edits.
+
+The note is joined to the unchanged frozen shortlist and review tasks by canonical task ID, headword, POS, source index and source blob SHA. The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the independent-review task blob remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`. All ten entries remain on editorial hold and their tasks remain pending. No reviewer identity, signature, review flag, approval, level, audio status or release field was changed.
+
+## Post-note CI verification — A1 tasks 0084–0093
+
+The exact-sense note commit `a83143ebcbed9a70545527ad5f154ccfd66d463b` was checked by three GitHub Actions workflows:
+
+- [Structural QA run 46254972549](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46254972549), exact note head `a83143ebcbed9a70545527ad5f154ccfd66d463b`: **14/14 jobs successful**. All five Python level-specific structural jobs returned `errors: []` and `independent_approval_inferred: false`. All five Node cross-level jobs reported 200 provisional entries, 200 review tasks, 0 independently verified and `release: BLOCKED`. Corrupted-data rejection, canonical task-ID swap rejection, audio adversarial checks and explicit release-denial jobs all concluded success.
+- [Independent evidence gate run 46254972550](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46254972550), same head: controlled-denial job successful. Its actual assertions confirmed A1–C1 independently verified counts are all zero, claimed independent approvals are all zero, and the Node release gate remains blocked.
+- [Go-live documentary QC run 46254972537](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46254972537), same head: overall conclusion `success`; **78 successful steps, 1 conditional step skipped, 0 failures**. The evidence-note validator passed **53 author-side notes and 261 canonical task IDs**, confirmed dates/source URLs/provenance SHAs/non-independent scope, and explicitly reported read-only behaviour with no shortlist/task/reviewer/approval/release fields changed. The skipped step was the explicit full-evidence enforcement branch for an approved release candidate; no approved candidate exists.
+
+The go-live log records source-reviewed **0/1,000**, George+Emma both-voice listening **0/1,000**, and actual production confirmed `False`. It explicitly blocks for the missing independently approved manifest, real George/Emma listening receipts, physical iPhone Safari/British-audio evidence, actual measured GitHub Pages limits, final 54-lesson/IELTS/audio/privacy preservation evidence, and formal release approval. Synthetic negative tests passed for wrong production commit, missing live URL, changed 54-lesson hash, stale privacy commit, wrong-commit browser evidence, wrong-manifest mobile evidence, simulator presented as physical iPhone, Pages repository/site/artifact/bandwidth/build/deployment/checksum limits, author self-review, stale signoff, conflicting CEFR label and incorrect voice/audio content. The protected-production check passed. [Blocker report artifact](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46254972537/artifacts/15307556860) was uploaded (1,524 bytes; SHA-256 `bbdce7e0a67081c5015021f2e722295b38a1b57ba1a7bfa0a24bfffdf005e690`).
+
+The latest technical audio candidate remains [run 46155834034](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46155834034): preflight, 16 generation shards and final assembly all succeeded, producing the 3,992-sample unreviewed George/Emma candidate artifact (73,904,115 bytes). This is not final approved-manifest mapping or listening approval; actual listening signoffs remain **0**. The prior browser regression [run 46157999098](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46157999098) is successful staging/emulation evidence only, not final approved-manifest/production-commit-bound QA and not physical iPhone Safari review.
+
+These workflow successes verify staging integrity, research-note provenance and fail-closed denial behaviour only. They do not independently approve any candidate or authorize deployment. The production `main` HEAD remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; this work did not modify `main`, merge, publish or deploy.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
