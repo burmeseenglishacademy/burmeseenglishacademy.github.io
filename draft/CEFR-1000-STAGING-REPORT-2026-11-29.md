@@ -407,3 +407,24 @@ Report-refresh commit `ca23619a14085b8c0d00fce6f9a36b3b88a43ef0`:
 - [Independent evidence gate run 46273509226](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46273509226): controlled-denial job concluded `success`; log asserted 200 written, 0 independently verified and 0 unverified approval claims in every level.
 
 No independent reviewer, audio listening, physical-device or production deployment evidence was created by these workflow runs. No release candidate was promoted; no merge, publication or deployment occurred.
+
+
+## Additional C1 exact-sense and publisher-level boundary audit — 2026-11-29
+
+A new author-side research note was added on the staging branch without changing the frozen shortlist or review-task files:
+
+- [C1 second exact-sense, CEFR-boundary and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-29-C1-SECOND-LEVEL-CHALLENGES.md). It covers canonical tasks CEFR1000-C1-0820, 0828, 0832, 0835, 0837, 0839, 0840 and 0841: suspension, charter, discipline, invasion, regulatory, integration, integrity and interpretation. Each record was matched against the frozen shortlist and separate review-task inventory by task ID, headword, POS, source index and source blob SHA. The note records publisher URLs, the 2026-11-29 observation date, selected-sense distinctions, British-English example grammar, Myanmar meaning refinements and conservative editorial dispositions.
+
+Key findings:
+- **Convergent C1 evidence:** integration — Cambridge C1 for the exact combining sense and Oxford 5000 C1 for the noun.
+- **Strong C1 placement challenge:** invasion — Cambridge B2 for the exact military sense and Oxford 5000 B2 noun.
+- **Cross-publisher conflicts:** integrity — Cambridge C2 exact moral-honesty sense versus Oxford 5000 C1 noun; interpretation — Cambridge C2 exact explanation sense versus Oxford 5000 B2 noun.
+- **B2 challenge with sense nuance:** discipline — Oxford 5000 B2 noun and Cambridge B2 for external behavioural control, while the shortlist example selects the separate self-control sense, which Cambridge does not level-label.
+- **C1 word/POS support but no inspected Cambridge exact-sense CEFR label:** suspension, charter and regulatory. The note does not transfer a topic tag or a different sense's label to the selected sense.
+- Myanmar/example triage narrows discipline to self-discipline, makes invasion explicitly military, avoids the permission ambiguity in suspension, removes repetition from integration, and distinguishes moral integrity from technical/data integrity.
+
+The note is author-side research only. It does not populate independent-review task evidence fields or alter the shortlist, review tasks, CEFR levels, reviewer identity, signatures, review flags, approval flags, audio status or release state. All eight tasks remain pending independent review; all eight entries remain on editorial hold. No independent approval is claimed. The original starter's historical WordNet provenance remains unverified; no WordNet-derived level was used in this pass.
+
+The research-note commit is `09b94fc9f26095d592eab997c92e383c00453a1a`. Exact-head structural, independent-evidence and any applicable go-live documentary workflows must be checked before this report is treated as CI-verified. The inventory remains 200 written entries and 200 pending review tasks per level, with 0 independently approved in every level. George/Emma actual listening, approved-manifest desktop/mobile regression, physical iPhone Safari review, measured Pages limits, final preservation/privacy attestations and confirmed production deployment remain release blockers.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
