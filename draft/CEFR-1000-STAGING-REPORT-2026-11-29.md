@@ -6,7 +6,7 @@
 
 Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
 Working branch: `cefr-5000-bilingual-qa-staging`  
-Branch head immediately before this report refresh: `08cb65448ffc12012d802df31e749be5a686eebb` (this report refresh will become the next branch head).
+Branch head immediately before this report refresh: `e2af9ad9e2213fbd439f0c1510d90d52803c428b` (this report refresh will become the next branch head).
 
 The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
 - Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
@@ -138,3 +138,15 @@ A seventh dated A1 evidence note was added without changing the frozen shortlist
 Important findings: Cambridge labels the selected senses A1 for all ten. Oxford 3000 also lists `good`, `know`, `see`, `go`, `need`, `here` and `day` at A1, but places `two number`, `want v.` and combined `work v., n.` at A2. These are publisher-list conflicts to disclose and adjudicate independently; the Oxford entries are not exact-sense explanations. The note also flags that the `day` example “Today is a busy day” may evoke an A2 working/daytime sense; `see` should use `မြင်သည်` as the primary Myanmar gloss for visual perception; `know` should avoid blending A1 information with B1 understanding; and `work` should be narrowed to the A1 paid-job verb sense. All are author-side recommendations only.
 
 The new note is source research, not independent signoff. All ten entries remain on editorial hold and their review tasks remain pending. No shortlist or review-task field, level, reviewer identity, signature, source observation, approval or release state was changed.
+
+
+## Post-audit workflow verification — both new A1 notes and report refresh
+
+The two A1 evidence notes and the report-only refresh were checked by GitHub Actions on their exact staging heads:
+
+- [Structural QA run 46244294697](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244294697), head `08cb65448ffc12012d802df31e749be5a686eebb`: **14/14 jobs successful**. All five Python level-specific checks, all five Node cross-level/task-ID checks, corrupted-data rejection, audio adversarial checks and release-denial checks passed. A1 structural output was `errors: []` and `independent_approval_inferred: false`.
+- [Independent evidence gate run 46244294701](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244294701), same head: controlled-denial job successful. The gate continues to reject a release with no authenticated independent review.
+- [Go-live documentary QC run 46244294672](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244294672), same head: overall job conclusion `success`; **78 successful steps, 1 conditional step skipped, 0 failures**. The evidence-note validator passed **49 author-side notes and 238 canonical task IDs**, confirming source URLs, observation dates, provenance SHAs and non-independent scope. It is read-only and does not sign off or mutate review data. The skipped step was the explicit full-evidence enforcement branch for an approved release candidate; no candidate exists. The run recorded source-reviewed **0/1,000**, both-voice listening **0/1,000**, and actual production confirmed `False`. The protected-production/privacy check succeeded. [Blocker report artifact](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244294672/artifacts/15302818127) was uploaded.
+- After the report-only refresh to head `e2af9ad9e2213fbd439f0c1510d90d52803c428b`, [Structural QA run 46244319304](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244319304) again passed **14/14 jobs**, and [independent evidence gate run 46244319309](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244319309) completed its controlled-denial check successfully. The final A1 log still returned `errors: []` and `independent_approval_inferred: false`; Node cross-level output remained 200 written / 200 review tasks / 0 independently verified / release BLOCKED.
+
+These are successful staging-integrity and fail-closed denial checks, not editorial approvals, listening signoff or release authorization. The latest verified production branch `main` HEAD remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no merge, publish or deployment was performed.
