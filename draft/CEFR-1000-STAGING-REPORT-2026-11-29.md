@@ -428,3 +428,29 @@ The note is author-side research only. It does not populate independent-review t
 The research-note commit is `09b94fc9f26095d592eab997c92e383c00453a1a`. Exact-head structural, independent-evidence and any applicable go-live documentary workflows must be checked before this report is treated as CI-verified. The inventory remains 200 written entries and 200 pending review tasks per level, with 0 independently approved in every level. George/Emma actual listening, approved-manifest desktop/mobile regression, physical iPhone Safari review, measured Pages limits, final preservation/privacy attestations and confirmed production deployment remain release blockers.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+### Exact-head CI verification — C1 second evidence note and report refresh (2026-11-29)
+
+The new C1 source-research note commit `09b94fc9f26095d592eab997c92e383c00453a1a` completed all three applicable workflows:
+
+- [Parallel structural QA run 46277068485](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46277068485): **14/14 jobs successful**. The C1 Python structural log returned `errors: []` and `independent_approval_inferred: false`. The C1 Node cross-level log reported 200 provisional entries, 200 review tasks, 0 independently verified and `BLOCKED`. The adversarial audio/release suite passed its negative tests for mismatched headword audio, voice mismatch, invalid audio, false human review, conflicting CEFR evidence, simulated iPhone evidence, wrong-manifest browser evidence and production-commit mismatch.
+- [Independent evidence gate run 46277068438](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46277068438): controlled-denial job concluded `success`; the gate did not infer independent approvals.
+- [Go-live documentary QC run 46277068470](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46277068470): **79/79 steps concluded successfully**. The evidence-note validator accepted **58 author-side notes / 306 canonical task IDs**, including the new C1 note, with dates, source URLs, provenance SHAs and non-independent scope. Its source-research and adversarial audit steps completed; the report-only gate still records source-reviewed **0/1,000**, George+Emma both-voice listening **0/1,000**, and actual production confirmed `False`. The actual blocker log states:
+  - no separately independently approved 1,000-entry release manifest;
+  - no real George/Emma listening receipts;
+  - no matched desktop/mobile Chromium and WebKit regression evidence;
+  - no verified physical iPhone Safari and British-audio test evidence;
+  - no actual measured GitHub Pages hosting-limit evidence;
+  - no final preservation evidence for the 54 lessons, separate IELTS bank, established audio and privacy.
+  
+  The conditional step enforcing all release evidence was **skipped** because no approved release candidate exists. The production-protection step passed and logged that protected production assets were untouched. This is successful documentary denial/readiness QC, not a release pass. [Blocker artifact 15316122502](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46277068470/artifacts/15316122502) was uploaded (1,524 bytes; SHA-256 `694e2d3d98a86e70327102a823ccf522abf7374365ab4bad1bd0da0c7f8e9f42`).
+
+The subsequent staging-report commit is `e476db51ff1da3b588c4fed1bb0e993427ee1ef5`:
+
+- [Structural QA run 46277072216](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46277072216): **14/14 jobs successful**. The C1 Python check returned no errors and did not infer independent approval; the C1 Node check retained 200 provisional / 200 tasks / 0 independently verified / `BLOCKED`. All five level-specific structural checks, all five Node cross-level checks, corrupted-data rejection and audio/release adversarial checks completed successfully.
+- [Independent evidence gate run 46277072189](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46277072189): controlled-denial job concluded `success`. Its actual log asserts 200 written and 0 independently verified in each of A1, A2, B1, B2 and C1, with 0 unverified approval claims.
+
+After these commits, the staging branch head is `e476db51ff1da3b588c4fed1bb0e993427ee1ef5`; production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. The frozen shortlist and task blobs are unchanged. Per level the inventory remains 200 written / 200 unique headwords / 200 pending tasks / **0 independently approved**. The eight newly researched C1 tasks remain pending with no reviewer assigned, no review flags and `approval: false`.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.** No merge, publication, production change or deployment occurred.
