@@ -85,3 +85,14 @@ The go-live workflow logged that protected production assets were untouched by t
 10. Final preservation/privacy attestations and confirmed production deployment: missing.
 
 **Decision: remain staging-only.** The release gate must stay closed until every independent review, audio/listening, browser/device, hosting, preservation and deployment requirement has genuine evidence. Do not publish or merge to `main`.
+
+
+## Additional C1 exact-sense evidence added on 2026-11-29
+
+A fourth dated research note was added without changing either frozen JSON file:
+
+- [C1 first-ten exact-sense, CEFR-boundary and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-29-C1-FIRST-10-EXACT-SENSE-AND-MYANMAR-TRIAGE.md). It covers tasks CEFR1000-C1-0801 through CEFR1000-C1-0810: tribute, trigger, racism, signature, abortion, consistently, conversion, copyright, diverse and exclusively. It records source URLs, observation date, task/source provenance, exact POS/sense, English example alignment, Myanmar gloss observations and cautious dispositions.
+
+Key C1 risks found: racism has Cambridge B2 and Oxford B2 signals; signature's selected handwritten-name sense is Cambridge B1; consistently has Cambridge C2 and Oxford B2 signals; diverse has Cambridge B2 and Oxford B2 signals. Tribute and conversion retain Cambridge/Oxford publisher-level conflicts. Abortion and exclusively have convergent C1 signals. Copyright has an Oxford C1 list signal and Cambridge sense confirmation without a displayed Cambridge CEFR label; trigger has an Oxford C1 verb-list signal but no Cambridge CEFR label confirmed. These are author-side research leads, not independent review or approvals. No level changes or quota replacements were made.
+
+The note was joined to the unchanged frozen shortlist/task files by canonical task ID, headword, POS, source index and source blob SHA. It proposes Myanmar/example refinements but does not write them into the provisional entries. The existing CI evidence at the prior report head remains: structural run 46229820504 (14/14 jobs successful), independent-evidence denial run 46229820496 (controlled denial successful), and go-live documentary QC run 46229820496? No: the go-live documentary QC remains run 46229676133; the independent-evidence gate is run 46229820496. These are prior-commit checks; the new note/report commit requires its own workflow run verification.
