@@ -1,0 +1,82 @@
+# CEFR-1000 staging report — 2026-11-30
+
+**Release status: STAGING ONLY — DO NOT PUBLISH.** This report covers only the user-approved 1,000-entry CEFR A1–C1 project. The superseded 5,000-word plan is out of scope.
+
+## Repository and frozen inventory
+
+- Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`
+- Working branch: `cefr-5000-bilingual-qa-staging`
+- Research-note commit at this report snapshot: `5e45b38ee18ce66631be77f8f88bf99a5bbc1e61`
+- Production `main` observed at: `dca0db7aa30118ecc18350db8dc406e6cac91554`
+- Provisional shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Independent-review task blob: `77abf35146825f05e3e58cfdd7a73b3c7302c967`
+- Release-evidence register blob: `cb126183b6814f510a3eb01148eeb122812998c0`
+
+The complete shortlist and task JSON were parsed on 2026-11-30. Exact per-level inventory:
+
+| CEFR level | Written | Unique headwords | Editorial holds | Pending tasks | Independently checked / approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | **0** |
+| A2 | 200 | 200 | 200 | 200 | **0** |
+| B1 | 200 | 200 | 200 | 200 | **0** |
+| B2 | 200 | 200 | 200 | 200 | **0** |
+| C1 | 200 | 200 | 200 | 200 | **0** |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+All English definitions, Myanmar meanings and original examples remain first-pass/unverified. The shortlist still has 1,000 editorial holds and 0 release approvals. Every independent-review task remains pending with no reviewer identity or signed decision. The frozen shortlist and task JSON were not edited in this run.
+
+## New C1 source and bilingual triage
+
+Added [C1 third ten-word exact-sense and CEFR triage](CEFR-1000-EVIDENCE-2026-11-30-C1-THIRD-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), covering existing tasks:
+
+- `CEFR1000-C1-0872` identical
+- `CEFR1000-C1-0873` legally
+- `CEFR1000-C1-0874` usage
+- `CEFR1000-C1-0877` demonstrate
+- `CEFR1000-C1-0878` nonetheless
+- `CEFR1000-C1-0879` cease
+- `CEFR1000-C1-0880` thereby
+- `CEFR1000-C1-0881` threshold
+- `CEFR1000-C1-0882` verdict
+- `CEFR1000-C1-0885` aesthetic
+
+Key exact-sense findings:
+
+- **Convergent C1 publisher signals:** `nonetheless` and `thereby` have Cambridge C1 sense labels and Oxford 5000 C1 word/POS entries.
+- **Lower-level placement challenges:** Cambridge labels the selected `identical` sense B2, the selected `demonstrate` prove/evidence sense B2, and `legally` B2; Oxford 5000 lists `identical` and `usage` at B2 word/POS level.
+- **Publisher disagreements:** `cease` is Cambridge B2 / Oxford C1; `threshold` is Cambridge C2 / Oxford C1 for the level sense; `verdict` is Cambridge C2 / Oxford C1 for the court/jury decision sense.
+- **Granularity caution:** Cambridge's C1 label for the show-how sense of `demonstrate` must not be transferred to the selected prove-with-evidence sense. Oxford's C1 listing for `aesthetic` is word/POS evidence; the inspected Cambridge extract showed no matching CEFR label.
+- The note also records Myanmar refinements and example concerns for `identical`, `legally` and `threshold`.
+
+Oxford's official 5000 PDF was opened and checked on 2026-11-30. Cambridge search-indexed extracts were retrieved on that date, but direct Cambridge page opens returned HTTP 403. Those extracts are research leads for a human reviewer to reopen; they are not independent source inspection or approval. The note retains URLs, observation date, exact task IDs and source-blob provenance. No review task, source receipt, reviewer identity, approval or CEFR field was changed.
+
+## Exact-head CI evidence
+
+For commit `5e45b38ee18ce66631be77f8f88bf99a5bbc1e61`:
+
+- [Staging structural QA run 46284405231](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46284405231): **14/14 jobs successful**. All five Python level checks and all five Node cross-level/task-ID checks completed; corrupted-provisional-data rejection, audio/release adversarial tests and release-denial checks also passed.
+  - C1 Python job `141413634908` completed successfully and logged `independent_approval_inferred: false`.
+  - C1 Node job `141413634889` logged `provisional_written: 200`, `review_tasks: 200`, `independently_verified: 0`, `release: BLOCKED`; its canonical task-ID swap negative test was rejected.
+  - Audio/release adversarial job `141413634835` passed synthetic negative tests for wrong-commit deployment evidence, missing live URL, changed 54-lesson hash, wrong-manifest browser evidence, simulator-as-iPhone evidence, Pages limits, author self-review, pending/conflicting CEFR receipts and mismatched George/Emma audio. The log explicitly says no real review or audio evidence was created.
+- [Independent evidence gate run 46284405184](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46284405184): controlled-denial job `141413634460` completed successfully. Its assertions/logs confirm 200 written and 0 independently verified at each level, with 0 unverified approval claims. A successful denial check is not approval.
+
+## Audio, browser, device, hosting and production blockers
+
+The current release-evidence register remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`:
+
+- Approved release manifest: not present as a verified independent manifest; approved dataset SHA-256 is null.
+- Independent English, fluent Myanmar, original-example and exact-sense CEFR review receipts: **0**.
+- George/Emma final-approved-manifest audio listening receipts: **0**. No final-shortlist audio has been listened to and signed off. Earlier generated candidate recordings, where present, are unreviewed candidates and do not satisfy final headword/example mapping or human listening.
+- Approved-manifest desktop/mobile browser regression evidence: empty.
+- Physical iPhone Safari evidence: null; no physical-device listening or QA is claimed.
+- Measured GitHub Pages hosting/build-limit evidence: null.
+- Final preservation evidence for all 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy: null in the release-evidence register.
+- Production deployment confirmation: null. No production deployment is claimed.
+
+The latest completed go-live documentary QC available at this report snapshot is [run 46277068470](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46277068470), on earlier commit `09b94fc9f26095d592eab997c92e383c00453a1a`. It completed 79/79 steps as a report-only QC run; the evidence-note validator accepted 58 author-side notes / 306 canonical task IDs at that earlier snapshot. Its actual launch-readiness output still reported 0/1,000 source-reviewed, 0/1,000 both-voice listened and production not confirmed. It blocked for the missing independent manifest/reviews, real audio listening, matched desktop/mobile regression, physical iPhone Safari, measured Pages limits, final preservation/privacy evidence and release approval. The conditional full-QC step was skipped because no approved release candidate existed. This older go-live run is not represented as a run on the 2026-11-30 research-note commit.
+
+## Decision
+
+All five levels remain 200 written / 200 unique / 200 pending tasks / **0 independently checked or approved**. The new C1 evidence note is author-side research only. Human-independent English, Myanmar, example and exact-sense CEFR signoff, final George/Emma audio and real listening, browser/mobile regression, physical iPhone Safari QA, measured hosting limits, preservation/privacy evidence and confirmed production deployment remain mandatory.
+
+**STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** Production `main` remains at `dca0db7aa30118ecc18350db8dc406e6cac91554`; no production files were changed by the research-note commit.
