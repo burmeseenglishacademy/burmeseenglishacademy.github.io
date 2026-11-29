@@ -1,4 +1,4 @@
-# B1 exact-sense, CEFR and Myanmar triage: nine existing shortlist candidates
+# B1 exact-sense, CEFR and Myanmar triage: eleven existing shortlist candidates
 
 **Observation date:** 2026-11-29  
 **Scope:** Author-side dictionary evidence and editorial proposals only. This is not independent review, signoff or approval.  
@@ -99,6 +99,28 @@
 - **Material mismatch:** The current definition and example both select the B2 effect noun, while the shortlist assigns B1. The Myanmar gloss `သက်ရောက်မှု` is appropriate for the selected effect sense; the issue is the level, not a translation error.
 - **Decision for independent reviewer:** Require a documented B1 exact-sense source if retaining B1; otherwise recommend B2 for this noun sense. Do not use evidence for the verb `impact` or for another headword to justify the B1 noun.
 
+
+## 10. cancer — B1 noun, disease sense
+
+- **Task / source index:** `CEFR1000-B1-0410` / 50.
+- **Shortlist:** “A serious illness in which some cells in the body grow without control.” Myanmar `ကင်ဆာရောဂါ`; example “The doctor explained how cancer treatment works.”
+- **Exact-sense evidence:** Cambridge Learner’s Dictionary labels the disease noun B1 and defines it as a serious disease caused by uncontrolled, abnormal cell growth. Cambridge Essential British English also labels the disease sense B1.
+- **Sources:** https://dictionary.cambridge.org/us/dictionary/learner-english/cancer ; https://dictionary.cambridge.org/us/dictionary/essential-british-english/cancer
+- **Editorial assessment:** The definition, Myanmar gloss and example all select the disease sense and are consistent with the B1 evidence. The example is grammatical and natural. The shortlist correctly uses lower-case `cancer` for the disease; the zodiac sign `Cancer` is a separate proper-name use.
+- **Alternative original example:** “Early tests helped the doctors find the cancer.” / `စောစီးစွာ စစ်ဆေးမှုတွေကြောင့် ဆရာဝန်တွေက ကင်ဆာရောဂါကို ရှာဖွေတွေ့ရှိနိုင်ခဲ့တယ်။`
+- **Risk note:** This note is lexical evidence only, not medical advice or a claim about the user's health.
+
+## 11. civil — B1 shortlist adjective, Oxford B2 word-level conflict
+
+- **Task / source index:** `CEFR1000-B1-0411` / 51.
+- **Shortlist:** “Connected with ordinary citizens rather than the military.” Myanmar `အရပ်ဘက်ဆိုင်ရာ`; example “The group works to protect civil rights.”
+- **Sense evidence:** Cambridge Learner’s Dictionary distinguishes the adjective sense relating to ordinary people/things in a country rather than military or religious organisations, but its displayed entry does not assign a CEFR label to that sense. Oxford Learner’s Dictionaries lists `civil` as an adjective at B2 in its Oxford 3000/5000 word list.
+- **Sources:** https://dictionary.cambridge.org/us/dictionary/learner-english/civil ; https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b2&list=ox3000 ; https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+- **CEFR limitation:** The Oxford B2 signal is word/POS-level, not a separate CEFR label for the specific “non-military / ordinary people” sense. Cambridge confirms the sense but provides no displayed CEFR level. Therefore B1 is not corroborated by these sources, and B2 is a material cross-source level lead rather than a final exact-sense verdict.
+- **Example assessment:** “The group works to protect civil rights.” is grammatical, but `civil rights` is a fixed collocation and may not make the ordinary/non-military sense transparent to a learner.
+- **Alternative original example:** “The airport is used for both military and civil flights.” / `လေဆိပ်ကို စစ်ဘက်နှင့် အရပ်ဘက် လေကြောင်းခရီးစဉ် နှစ်မျိုးလုံးအတွက် အသုံးပြုသည်။`
+- **Decision for independent reviewer:** Check the Oxford list's B2 word/POS assignment against the Cambridge sense and the chosen example. Do not claim Cambridge labels this sense B1 or B2; its displayed entry does not supply that evidence.
+
 ## Cross-level triage summary
 
 | Candidate | Cambridge exact-sense signal | Current shortlist fit |
@@ -112,9 +134,11 @@
 | imagine | B1 mental picture; B2 believe probably true | B1 wording and example fit |
 | none | B1 “not any” | B1 example fits; definition and Myanmar scope need refinement |
 | impact | B2 effect noun (and B2 physical-force noun in Learner's Dictionary) | Current B1 label unsupported for selected noun sense |
+| cancer | B1 disease noun in Cambridge Learner’s and Essential British entries | B1 wording, Myanmar and example fit |
+| civil | Oxford B2 word/POS list; Cambridge sense entry has no displayed CEFR label | B1 not corroborated; exact-sense level remains unresolved |
 
 ## Provenance and limits
 
-Cambridge pages above were observed on **2026-11-29**. Their URLs are retained per task so an independent reviewer can revisit the exact entry and record their own observation date and evidence excerpt. The shortlist and task files were read at the blob SHAs stated above; all nine task IDs still have empty source-evidence URL arrays and remain `PENDING_INDEPENDENT_REVIEW` in the frozen task inventory at the time of this note.
+Cambridge pages above were observed on **2026-11-29**. Their URLs are retained per task so an independent reviewer can revisit the exact entry and record their own observation date and evidence excerpt. The shortlist and task files were read at the blob SHAs stated above; all eleven task IDs still have empty source-evidence URL arrays and remain `PENDING_INDEPENDENT_REVIEW` in the frozen task inventory at the time of this note.
 
 These are author-side research findings and proposed editorial changes only. No shortlist entry, task, CEFR level, translation, example, reviewer field, review flag or approval flag was changed. No independent review is inferred. All nine entries remain on editorial hold. The Myanmar proposals and example options require independent fluent Myanmar-English review. Cambridge IPA or dictionary playback availability is not a real project-audio listening receipt; no final George/Emma clip is signed off by this note.
