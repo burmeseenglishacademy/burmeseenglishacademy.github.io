@@ -1391,7 +1391,7 @@ Key author-side findings:
 
 Actual structural CI for evidence commit `b2df59ac50e6a1db907c4c750579443f04dadfef`: [run 46212872370](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46212872370), **14/14 jobs completed successfully**. The five Python A1–C1 structural jobs each logged `errors: []` and `independent_approval_inferred: false`; the five Node A1–C1 jobs, twenty-case corrupted-data suite, release-denial jobs and audio/Pages adversarial suite also succeeded. The negative tests rejected fabricated approvals, fake reviewers, wrong provenance, missing bilingual fields, invalid CEFR evidence, swapped task IDs, wrong audio text/voice, and invalid audio signatures. These are automated structural/forgery checks, not human editorial approval or real listening.
 
-The push-triggered documentary gate [run 46212872358](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46212872358) was still in progress at this report update. Its actual job had completed the provisional-inventory check and author-side evidence-note provenance validator successfully; the validator step accepted the note as documentary research only, not signoff. Final run conclusion and remaining audit steps are pending.
+The push-triggered documentary gate [run 46212872358](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46212872358) subsequently completed successfully. Its actual job log confirms the provisional inventory and evidence-note provenance checks passed; the Pages policy check recorded the 1 GB site, 100 GB monthly bandwidth, 600-second deployment and 10 native builds/hour limits. It also correctly reported the missing independent approvals, listening receipts, final approved-manifest browser/mobile evidence, physical iPhone review, measured final Pages artifact, preservation receipt and formal release approval as BLOCK conditions. The job explicitly states that a readiness flag cannot override missing evidence. This is a documentary gate pass, not release readiness or approval.
 
 The ten review tasks remain pending, reviewer identity/signature null, all review dimensions pending, `approval=false`; the ten shortlist entries remain on editorial hold. No shortlist, review-task, reviewer or approval data was modified.
 
@@ -1400,3 +1400,34 @@ Inventory remains A1/A2/B1/B2/C1 each 200 written, 200 unique, 200 pending revie
 Release blockers remain unchanged: 0/1,000 independent review approvals; 0/3,992 actual George/Emma listening signoffs; no final approved-manifest browser/mobile regression evidence; no physical iPhone Safari review; no final Pages artifact/hosting measurement; no final release-bound preservation receipt; and no confirmed production deployment.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, deployment, or change to `main` or protected production assets was made.
+
+
+## B1 nine-word exact-sense and Myanmar evidence batch — 2026-11-29
+
+Added author-side evidence note `draft/CEFR-1000-EVIDENCE-2026-11-29-B1-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`, commit `477644b5209c741cb27d442042db6eff51de6c26`. It records Cambridge source URLs observed on 2026-11-29, exact sense-level CEFR labels, current shortlist wording and original examples, Myanmar editorial proposals, provenance SHAs and the nine original B1 task IDs.
+
+Findings for the nine existing B1 candidates:
+- `direction`, `wonder`, `effort`, `imagine`, and `none`: the selected senses have B1 support. `none` needs a broader “not any” definition and Myanmar/context validation; its plural example verb agreement is grammatical.
+- `independent`: a B1 self-sufficiency sense exists, but the current definition and “independent decision” example select the B2 not-controlled/not-influenced sense.
+- `cash`: B1 money-in-any-form exists, but the current notes-and-coins definition, `ငွေသား` gloss and “accepts cash only” example select the A2 sense.
+- `clearly`: a B1 obvious/certain stance use exists, but the current “speak clearly” wording and example select the A2 manner sense.
+- `impact`: the selected effect noun is B2 in Cambridge Learner’s Dictionary; the current B1 label is unsupported by that exact-sense source.
+
+No shortlist or review-task data was changed. All nine entries remain on editorial hold; their independent review task records remain pending, with empty source URL arrays, no reviewer identity/signature and approval false. The evidence note proposes alternative definitions/examples and Myanmar wording for independent review; it does not apply them.
+
+The previously pending documentary run 46212872358 is now confirmed **success** (one job completed successfully). The structural workflow [run 46212996240](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46212996240) on evidence commit `d1419c4b95bf61d8233a847832c517469ea04937` completed **14/14 jobs successfully**: Python structural integrity and Node cross-level checks for A1, A2, B1, B2 and C1, plus corrupted-data, approval-denial and audio-evidence adversarial jobs. The five Python level-job logs report `independent_approval_inferred: false`; the negative gate job still lists the missing real approvals/listening/mobile/iPhone/hosting evidence as blockers. These results validate safeguards and current structure only, not editorial correctness or independent signoff.
+
+### Verified inventory at this report update
+
+| Level | Written | Unique | Editorial hold | Pending independent tasks | Independently approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+Frozen shortlist SHA remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task SHA remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`. The nine evidence-note URLs have not been inserted into task signoff fields because those fields are reserved for independently verified reviewer evidence.
+
+**Release decision remains STAGING ONLY — DO NOT PUBLISH.** Actual listening signoff remains 0/3,992. No final approved-manifest browser/mobile regression, physical iPhone Safari evidence, final Pages artifact measurement, final preservation receipt or confirmed production deployment exists. The documentary gate confirms policy limits, not that the final build fits those limits. The successful preservation check confirms the protected assets were untouched by this staging change; it is not a final release-bound preservation receipt.
