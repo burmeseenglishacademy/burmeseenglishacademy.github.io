@@ -280,3 +280,18 @@ The latest technical audio candidate remains [run 46155834034](https://github.co
 These workflow successes verify staging integrity, research-note provenance and fail-closed denial behaviour only. They do not independently approve any candidate or authorize deployment. The production `main` HEAD remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; this work did not modify `main`, merge, publish or deploy.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Additional A1 exact-sense research — tasks 0094–0102 (2026-11-29)
+
+A dated source-backed author-side note was added on the staging branch:
+
+- [A1 table-to-from exact-sense and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-29-A1-TABLE-TO-FROM-EXACT-SENSE-AND-MYANMAR-TRIAGE.md). It covers canonical tasks CEFR1000-A1-0094 through CEFR1000-A1-0102: `table`, `chair`, `door`, `window`, `pen`, `apple`, `and`, `to` and `from`. It records the 2026-11-29 observation date, Cambridge exact-sense/CEFR evidence, Oxford 3000 word/POS corroboration, source URLs, original source indices, frozen shortlist/task/source provenance, example alignment and Myanmar recommendations.
+
+Cambridge labels the selected senses A1 for all nine. Oxford 3000 also lists the matching word/POS entries as A1: table noun, chair noun, door noun, window noun, pen noun, apple noun, and conjunction, to preposition and from preposition. Oxford word/POS entries are corroboration only, not exact-sense signoff.
+
+Editorial findings: the current chair definition omits the back, and `ကုလားထိုင်` is more specific than generic `ထိုင်ခုံ`; window should include light, air and looking out; table's definition should explain its use; and should include phrases/clauses, not only words/ideas. The note separates chair's B2 meeting-title/verb uses, window's B1 computer sense, pen's animal-enclosure noun/literary verb, and's A2 purpose/B1 emphasis uses, to's A1 destination preposition from the separate infinitive marker, and from's A1 origin/time uses from A2 material and B2 uses. It also keeps lowercase fruit `apple` separate from the capitalized Apple company name. The nine current examples are grammatically sound and broadly select their intended senses; reviewers should still check naturalness and Myanmar translation.
+
+The note is author-side evidence research only. All nine entries remain on editorial hold and their review tasks remain pending. No shortlist or review-task JSON field, level, reviewer identity, signature, review flag, approval, audio status or release status was changed. The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the review-task blob remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+The note was committed as `3f4829433c74fc461d017a40bf28c6dacfa2a9d4`. Its post-commit structural, independent-evidence and go-live documentary workflow runs are to be checked before reporting verification. Research evidence and successful CI, if any, do not constitute independent review or release approval.
