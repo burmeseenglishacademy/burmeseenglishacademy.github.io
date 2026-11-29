@@ -4,6 +4,9 @@ on:
   push:
     branches: [cefr-5000-bilingual-qa-staging]
     paths:
+      - scripts/cefr-1000-release-readiness-gate.cjs
+      - scripts/cefr1000_release_gate_negative_tests.cjs
+      - .github/workflows/cefr-1000-go-live-qc-gate.yml
       - tools/check_cefr_1000_provisional_inventory.py
       - draft/CEFR-1000-PROVISIONAL-SHORTLIST.json
       - 'draft/CEFR-1000-EVIDENCE-*.md'
