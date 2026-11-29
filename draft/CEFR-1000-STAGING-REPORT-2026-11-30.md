@@ -423,3 +423,50 @@ A fresh source check of `scripts/cefr-1000-release-readiness-gate.cjs` confirms 
 The new research note matches both staging workflow path filters. The note and report changes will trigger the five-level structural workflow and report-only go-live QC. Their post-update run IDs, actual job conclusions and decoded logs must be inspected before claiming exact-head CI success; no result is inferred from a previous commit.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.** Production `main` is not modified; no merge, publication or deployment occurred.
+
+
+## C1 final-eight source triage and exact staging inventory — 2026-11-30
+
+Added the author-side research packet [C1 final-eight exact-sense and CEFR triage](CEFR-1000-EVIDENCE-2026-11-30-C1-NINTH-8-EXACT-SENSE-AND-CEFR-TRIAGE.md), commit `b4dea5dafb757747c88bfed5c6bee69cb68d76fb`, covering the final eight canonical C1 tasks `CEFR1000-C1-0993`–`CEFR1000-C1-1000`: relinquish, superfluous, salience, abstruse, acrimonious, adulation, affable and alacrity. The note index was updated separately in `draft/CEFR-1000-RELEASE-EVIDENCE.json`, commit `7d1a79f3cb029f3190ac27098dfb6ed0872c0a46`; the author-side notes array now contains 35 entries, with all independent receipt arrays still empty.
+
+### Main exact-sense / CEFR findings
+
+- Cambridge English entries support the selected modern senses and POS for all eight.
+- Cambridge translated-entry results surface C1 leads for **abstruse** and **salience**, but the English-entry pages themselves do not display an explicit CEFR label in the retrieved extracts. These remain indexed publisher leads requiring human reopening.
+- **superfluous** has a material Cambridge discrepancy: the English adjective page labels the selected sense **C2**, while a translated-entry result surfaces **C1**. It remains unresolved; no automatic retiering was made.
+- Oxford OALD explicitly labels **alacrity** as Oxford 3000 **A2**, a strong challenge to the provisional C1 placement. The source batch already marks this entry for reversible quarantine; its shortlist editorial hold remains true.
+- Oxford OALD topic tags **Feelings C2** for acrimonious and **Personal qualities C2** for affable are topic classifications, not headword CEFR labels.
+- Cambridge C1 markers for **affably** (adverb) and **affability** (noun), and Oxford 5000 C1 for **adulatory** (adjective), do not transfer to the shortlisted headwords/POS **affable** (adjective) or **adulation** (noun).
+- Cambridge's “Intermediate English” subentry for adulation is not an explicit CEFR code.
+- The official Oxford 5000 PDF was opened and searched for all eight exact headwords; none matched. Absence is not a CEFR level.
+- **relinquish**, **acrimonious**, **adulation** and **affable** have no exact headword/POS CEFR support established by the inspected word-list evidence. Formal register, related forms, topic tags and etymology were not treated as level evidence.
+- The note records Myanmar gloss and original-example grammar refinements for all eight, including removal of the over-specific “unusually complex ideas” condition from abstruse and the excessive “cheerful” requirement from alacrity. No shortlist wording or level was changed.
+
+Oxford sources were opened directly; Cambridge English entries and translated-entry results were retrieved from publisher-owned pages/search results. Source URLs, observation date 2026-11-30, task IDs, POS/senses, original batch blob SHAs and frozen shortlist/task blob SHAs are retained in the note. This is author-side research, not independent review.
+
+### Fresh frozen-inventory audit
+
+The original shortlist and separate task JSON were fetched again and parsed. Their blobs are unchanged: shortlist `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review tasks `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+| Level | Written | Unique | Editorial hold | Pending tasks | Reviewed flags (all five dimensions) | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+Cross-level duplicate headwords: **0**. Duplicate normalized headword/POS/English-definition sense keys: **0** in the frozen shortlist. These are structural counts only, not evidence of semantic or CEFR correctness.
+
+The release-evidence register remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`: author-side notes 35; independent word-review receipts 0; real George/Emma listening receipts 0; browser checks 0; physical iPhone Safari evidence null; measured Pages hosting evidence null; protected-asset/privacy attestations null; production deployment confirmation null.
+
+### Workflow trigger and exact-head CI limitation
+
+The new note and evidence-register update are included in the go-live documentary workflow's path filters. The five-level structural and independent-evidence workflows are triggered by their configured shortlist/task/report paths; the dated staging report is included in those filters, so this report append requests a fresh run of all three.
+
+After commit `7d1a79f3cb029f3190ac27098dfb6ed0872c0a46`, the GitHub combined-status endpoint returned an empty status list and the connector's commit-workflow-runs endpoint (which exposes PR-triggered runs only) returned no runs. No exact-head Actions run ID, job conclusion or decoded log was therefore available to verify at that point. This is **not** reported as a pass or as a failure. The actual run results after this report append must be inspected if GitHub exposes them; no result is inferred from older baseline runs.
+
+Before this report append, staging was 2,821 commits ahead of production main `dca0db7aa30118ecc18350db8dc406e6cac91554`. This run changes only the staging branch and author-side research/evidence documentation. The provisional shortlist, independent-review tasks and production files remain untouched.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
