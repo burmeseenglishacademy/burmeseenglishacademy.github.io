@@ -6,7 +6,7 @@
 
 Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
 Working branch: `cefr-5000-bilingual-qa-staging`  
-Branch head immediately before this report refresh: `8f54c057174104298cb1ab8842674c3c0a027bfb` (this report refresh will become the next branch head).
+Branch head immediately before this report refresh: `08cb65448ffc12012d802df31e749be5a686eebb` (this report refresh will become the next branch head).
 
 The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
 - Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
@@ -122,8 +122,19 @@ The note is joined to the unchanged frozen JSON files by task ID, headword, POS,
 
 A sixth dated A1 evidence note was added without changing the frozen shortlist or review tasks:
 
-- [A1 prepositions, negation, choice, pronouns and core verb exact-sense audit](CEFR-1000-EVIDENCE-2026-11-29-A1-PREPOSITIONS-NEGATION-CHOICE-AND-PRONOUNS.md). It covers canonical tasks CEFR1000-A1-0032 through 0041 (excluding no tasks in this ten-entry run; headwords: `in`, `on`, `have`, `not`, `but`, `or`, `all`, `me`, `one`, `like`). The note records exact POS/sense, Cambridge Learner's Dictionary CEFR labels, Oxford 3000 A1 word/POS cross-check, source URLs, observation date, grammar/example alignment, Myanmar rendering and editorial recommendations.
+- [A1 prepositions, negation, choice, pronouns and core verb exact-sense audit](CEFR-1000-EVIDENCE-2026-11-29-A1-PREPOSITIONS-NEGATION-CHOICE-AND-PRONOUNS.md). It covers canonical tasks CEFR1000-A1-0032 through CEFR1000-A1-0041 inclusive; headwords: `in`, `on`, `have`, `not`, `but`, `or`, `all`, `me`, `one`, `like`). The note records exact POS/sense, Cambridge Learner's Dictionary CEFR labels, Oxford 3000 A1 word/POS cross-check, source URLs, observation date, grammar/example alignment, Myanmar rendering and editorial recommendations.
 
 Key findings: Cambridge labels the selected exact senses A1 for all ten. Oxford's official A1 list also contains all ten selected word/POS forms, but its list is broad and is not sense-by-sense approval. Two important shortlist mismatches were found: `have` is defined as own/possess but the current example “I have two sisters” expresses a family relationship rather than literal possession; `all` is defined as “the whole number or amount” (Cambridge A2 whole-amount sense) while “All students are here” selects the Cambridge A1 every-member/group sense. The note proposes an object-possession example for `have` and a narrower A1 group definition for `all`. It also records minor learner-definition simplification for `me` and `like`, while retaining the other entries provisionally.
 
 The new note is author-side research only. All ten entries remain on editorial hold and their independent-review tasks remain pending. No source URLs, observation dates, reviewer identities, signatures, review statuses, levels, shortlist wording or approval fields were added to either frozen JSON file. These ten author-researched entries do not count as independently checked words.
+
+
+## Additional A1 core verb, adjective, numeral and time audit — 2026-11-29
+
+A seventh dated A1 evidence note was added without changing the frozen shortlist or review tasks:
+
+- [A1 core verbs, adjective, numeral and time exact-sense audit](CEFR-1000-EVIDENCE-2026-11-29-A1-CORE-VERBS-ADJECTIVE-NUMERAL-AND-TIME.md). It covers canonical tasks CEFR1000-A1-0044 through CEFR1000-A1-0053: `good`, `know`, `see`, `two`, `want`, `go`, `need`, `here`, `day` and `work`. The note records Cambridge exact-sense evidence, Oxford 3000 word/POS cross-checks, source URLs, 2026-11-29 observation date, POS/sense distinctions, English example grammar and Myanmar gloss recommendations.
+
+Important findings: Cambridge labels the selected senses A1 for all ten. Oxford 3000 also lists `good`, `know`, `see`, `go`, `need`, `here` and `day` at A1, but places `two number`, `want v.` and combined `work v., n.` at A2. These are publisher-list conflicts to disclose and adjudicate independently; the Oxford entries are not exact-sense explanations. The note also flags that the `day` example “Today is a busy day” may evoke an A2 working/daytime sense; `see` should use `မြင်သည်` as the primary Myanmar gloss for visual perception; `know` should avoid blending A1 information with B1 understanding; and `work` should be narrowed to the A1 paid-job verb sense. All are author-side recommendations only.
+
+The new note is source research, not independent signoff. All ten entries remain on editorial hold and their review tasks remain pending. No shortlist or review-task field, level, reviewer identity, signature, source observation, approval or release state was changed.
