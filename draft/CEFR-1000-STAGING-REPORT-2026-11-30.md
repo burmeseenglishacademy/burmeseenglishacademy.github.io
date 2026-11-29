@@ -488,3 +488,16 @@ Static inspection of the current workflow sources confirms the five-level workfl
 After the report commit immediately preceding this section, the combined-status endpoint returned no statuses and the connector's commit-workflow-runs endpoint returned no PR-triggered runs for SHA `7eadcc1d3c078f0c86849266d7191cceb594eff6`. Therefore exact-head Actions conclusions for that SHA remain unverified. The dated report append below is intended to trigger the configured staging workflows; their results must be inspected separately.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Final audit before this staging report refresh — 2026-11-30
+
+Immediately before this append, staging head was `4b6e8e9ce80daad9671d1ed95c4cdfc4771df0ad`; production main remained `dca0db7aa30118ecc18350db8dc406e6cac91554`, with staging 2,823 commits ahead and 0 behind. The combined-status endpoint returned an empty list and the connector's commit-workflow-runs endpoint returned no PR-triggered runs for that staging SHA; therefore no exact-head Actions result is claimed.
+
+A fresh read of the frozen inputs still returns shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`. All five levels remain exactly 200 written / 200 unique / 200 editorial holds / 200 pending tasks / 0 approved. The evidence register blob is `f0103d056ed27a2d623d217cb189ce6b10046655`, with 35 author-side notes, 0 independent word-review receipts, 0 real audio-listening receipts and 0 browser checks; iPhone, hosting, preservation and production-deployment fields remain null.
+
+The canonical approved-release manifest and canonical independent release-evidence file were both checked at their required paths and returned GitHub 404 / NOT_FOUND. They were not created as placeholders. The release-evidence status remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`.
+
+This append is staging documentation only. It does not modify the shortlist, task inventory, production main or protected production assets.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
