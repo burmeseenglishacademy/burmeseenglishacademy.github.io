@@ -1323,3 +1323,8 @@ The following earlier runs were re-fetched through their actual job lists and se
 - Preservation run `46175593081`: job `141073407550` conclusion `success`. Its actual log reports PASS for `content.js`, `ielts-vocabulary-data.js`, `audio-manifest.js`, `audio-player.js`, `audio-integration.js`, `privacy-tools.js`, `privacy.html`, `site-config.js` and the `audio/` tree. This is the protected-baseline check, not a production deployment receipt.
 
 **Current-tip limitation:** the GitHub connector's available commit-to-workflow lookup returns pull-request-triggered runs only; it returned no runs for the report update commit. A push-triggered run ID/job conclusion for the new note/report commits is therefore not claimed. The most recent inspected structural/documentary run results above are historical evidence and must not be represented as validation of those later commits.
+
+
+### Post-commit note metadata spot-check — not a CI result
+
+After note commit `5403d2c82a414015420f176dbca1a5048a8795e2`, a read-only check of the note against the evidence validator's documentary rules found: observation date present; author-side scope present; explicit non-independent disclaimer present; source URLs present; 40-character provenance SHAs present; eight task-ID occurrences/eight unique task IDs, all present in the frozen task file and all at the stated C1 level. This is a direct read-only spot-check, **not** a GitHub Actions run or independent review. The note's push-triggered workflow result remains pending/unverified.
