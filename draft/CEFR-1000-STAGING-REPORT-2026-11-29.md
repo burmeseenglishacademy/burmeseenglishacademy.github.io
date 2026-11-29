@@ -6,7 +6,7 @@
 
 Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
 Working branch: `cefr-5000-bilingual-qa-staging`  
-Branch head immediately before this report refresh: `e2af9ad9e2213fbd439f0c1510d90d52803c428b` (this report refresh will become the next branch head).
+Branch head immediately before this report refresh: `5e71f9f4848d46a8d9d480facb4579d9d5e931af` (the A1 tasks 0064–0073 evidence note had just been added on this staging branch).
 
 The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
 - Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
@@ -185,3 +185,16 @@ The go-live documentary QC for the A1 exact-sense note commit completed:
 - On the subsequent report-refresh head `7818abc511256ea5662755ef69d01797953acda0`, [Structural QA run 46247673376](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247673376) completed **14/14 jobs successfully, 0 failed steps**, and [independent evidence gate run 46247673327](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247673327) completed its controlled-denial check successfully.
 
 The go-live workflow's success means the documentary audit and fail-closed blocker reporting ran successfully; it is not a successful release-readiness result, a production deployment, or evidence that any human/device/audio gate passed. Release remains `STAGING ONLY`.
+
+
+## Additional A1 exact-sense audit — 2026-11-29 (tasks 0064–0073)
+
+An eighth dated A1 evidence note was added on the staging branch:
+
+- [A1 give-to-big exact-sense and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-29-A1-GIVE-TO-BIG-EXACT-SENSE-AND-MYANMAR-TRIAGE.md). It covers canonical tasks `CEFR1000-A1-0064` through `CEFR1000-A1-0073`: `give`, `new`, `make`, `look`, `take`, `very`, `many`, `three`, `small` and `big`. The note records source URLs, 2026-11-29 observation date, frozen shortlist/task/source provenance, exact POS/sense, Cambridge CEFR observations, limited Oxford 3000 word/POS cross-checks, example grammar and Myanmar gloss recommendations.
+
+Key findings: the current `give` definition (“hand something to someone”) and example (“Please give me the book”) align with Cambridge A2 handover sense, whereas Cambridge A1 evidence applies to the broader “provide someone with something” sense. Oxford 3000 lists `give` verb at A1, but that word/POS list does not resolve the selected sense; this is a high-priority A1 definition/example mismatch. The note recommends an A1 provide-sense definition/example if A1 is retained, without changing the shortlist. `take` needs a destination in its example to demonstrate movement to another place; `ယူဆောင်သွားသည်` is more exact than the broad `ယူသည်` gloss for this selected sense. `many` is used as a determiner in the example, while Cambridge Essential groups the entry as pronoun/quantifier; the Myanmar gloss `များစွာသော` is a pre-nominal phrase, not a complete sentence translation. `new`, `make`, `look`, `very`, `three`, `small` and `big` have Cambridge A1 support for the selected senses. The note distinguishes the A2 senses of `big`, `small`, `look`, `give` and other multi-sense headwords.
+
+The note was joined to the unchanged frozen shortlist and review tasks by canonical task ID, headword, POS, source index and source blob SHA. Cambridge entries were examined through indexed search extracts on the observation date; the note retains full URLs for independent reviewers to open and confirm. Oxford evidence is explicitly limited to word/POS list entries, not sense-level approval. All ten entries remain on editorial hold and their review tasks remain pending. No shortlist or review-task JSON field, level, reviewer identity, signature, review flag, approval or release status was changed.
+
+At the prior branch head `88d1171db8e31e02f8b54e8dc863fb129c50cb44`, [Structural QA run 46247769657](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247769657) passed 14/14 jobs and [independent evidence gate run 46247769679](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247769679) completed its controlled-denial check successfully. [Go-live documentary QC run 46247553825](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46247553825) had a successful documentary audit with the explicit release-candidate enforcement step skipped; it reported 0/1,000 source-reviewed, 0/1,000 both-voice listened, and production not confirmed. These are prior-head checks. The new note/report commit requires its own post-commit workflow verification.
