@@ -1376,3 +1376,27 @@ The frozen shortlist/task inventory remains unchanged: shortlist blob `475e68ae1
 Previously generated George/Emma technical candidate audio remains 3,992 recordings, but actual listening signoff remains 0/3,992. No final approved-manifest browser/mobile regression, physical iPhone Safari evidence, measured final Pages artifact/hosting clearance, final release-bound preservation receipt or production deployment confirmation exists.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, deployment, or change to `main` or protected production assets was made.
+
+
+## B2 ten-word exact-sense and level triage — 2026-11-29
+
+Added author-side evidence note `draft/CEFR-1000-EVIDENCE-2026-11-29-B2-TEN-WORD-EXACT-SENSE-LEVEL-AND-MYANMAR-TRIAGE.md`, commit `b2df59ac50e6a1db907c4c750579443f04dadfef`. It records source URLs, observation date, frozen shortlist/task/source-starter SHAs, and canonical pending task IDs for ten existing B2 candidates: `absolute`, `constant`, `client`, `empire`, `incident`, `manage`, `sight`, `significantly`, `widely`, and `worldwide`.
+
+Key author-side findings:
+- `manage` and the current `sight` ability-to-see sense/example are B1 in Cambridge evidence; Oxford also labels the matching `manage` success sense B1 by topic and `sight` B1 in its word list. Oxford's general `manage` verb word-list tag is A2, so exact-sense adjudication remains necessary.
+- `client` is Cambridge B2 versus Oxford word-list B1; `empire` is Cambridge C1 versus Oxford historical-topic/5000-list B2.
+- `constant` needs its B2 frequent/ongoing sense separated from its C2 unchanging sense.
+- `absolute`, `incident`, and `significantly` have aligned B2 support in Cambridge/Oxford list evidence; `widely` and `worldwide` have Cambridge B2 support, with more Oxford corroboration still desirable.
+- Myanmar refinements are proposed for `client`, `constant`, `sight`, and `significantly`; no source entry or review flag was changed.
+
+Actual structural CI for evidence commit `b2df59ac50e6a1db907c4c750579443f04dadfef`: [run 46212872370](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46212872370), **14/14 jobs completed successfully**. The five Python A1–C1 structural jobs each logged `errors: []` and `independent_approval_inferred: false`; the five Node A1–C1 jobs, twenty-case corrupted-data suite, release-denial jobs and audio/Pages adversarial suite also succeeded. The negative tests rejected fabricated approvals, fake reviewers, wrong provenance, missing bilingual fields, invalid CEFR evidence, swapped task IDs, wrong audio text/voice, and invalid audio signatures. These are automated structural/forgery checks, not human editorial approval or real listening.
+
+The push-triggered documentary gate [run 46212872358](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46212872358) was still in progress at this report update. Its actual job had completed the provisional-inventory check and author-side evidence-note provenance validator successfully; the validator step accepted the note as documentary research only, not signoff. Final run conclusion and remaining audit steps are pending.
+
+The ten review tasks remain pending, reviewer identity/signature null, all review dimensions pending, `approval=false`; the ten shortlist entries remain on editorial hold. No shortlist, review-task, reviewer or approval data was modified.
+
+Inventory remains A1/A2/B1/B2/C1 each 200 written, 200 unique, 200 pending review tasks, 200 editorial holds and 0 independent approvals: **1,000 written, 1,000 unique, 1,000 pending, 0 independently approved**. Frozen shortlist SHA `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; task SHA `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+Release blockers remain unchanged: 0/1,000 independent review approvals; 0/3,992 actual George/Emma listening signoffs; no final approved-manifest browser/mobile regression evidence; no physical iPhone Safari review; no final Pages artifact/hosting measurement; no final release-bound preservation receipt; and no confirmed production deployment.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, deployment, or change to `main` or protected production assets was made.
