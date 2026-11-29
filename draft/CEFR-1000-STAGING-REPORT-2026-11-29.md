@@ -372,3 +372,24 @@ The subsequent report-refresh commit `2559a23dc3273f502e461ccd9e70eb46385e7d44` 
 - [Independent evidence gate run 46272957496](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46272957496): controlled-denial job successful. Its log asserts 200 written entries in every level, 0 independently verified in every level, 0 unverified approval claims, and a blocked release.
 
 The successful workflow conclusions mean the staging safeguards and controlled-denial paths passed; they do not mean the vocabulary was independently reviewed. No go-live, merge, publication or deployment occurred.
+
+
+## Additional A1 numerals, colour adjectives and time-word POS audit — 2026-11-29
+
+A further dated source-research note was added on the staging branch:
+
+- [A1 nine-to-tomorrow: cardinal numbers, colour senses and time-word POS audit](CEFR-1000-EVIDENCE-2026-11-29-A1-NINE-TO-TOMORROW-COLOUR-AND-TIME-TRIAGE.md). It covers tasks CEFR1000-A1-0129 through CEFR1000-A1-0138: `nine`, `ten`, `yellow`, `pink`, `orange`, `brown`, `grey`, `purple`, `today` and `tomorrow`. It retains source URLs, observation date, source indices 130–139, frozen JSON provenance, exact POS/sense observations and Myanmar example/classifier triage.
+
+Key findings:
+- Cambridge and Oxford both support A1 for the cardinal-number senses `nine` and `ten`.
+- Cambridge supports A1 for the selected colour-adjective senses of `yellow`, `orange`, `brown` and British `grey`; it labels `orange` fruit noun A1 but colour noun A2, `yellow` colour noun A2 and `grey` colour noun A2. Those POS/sense distinctions must remain separate.
+- Cambridge labels the selected `pink` and `purple` colour adjectives A2, while Oxford's A1 list/topic evidence places them at A1. These are explicit publisher-level conflicts requiring independent adjudication; no automatic level change was made.
+- The current `grey` example “The sky is grey today” can be read as the separate cloudy/dull weather sense, so the note recommends an object example such as “The car is grey”.
+- The current `today` POS is `adverb`, but its example “Today is Monday” uses `today` as an uncountable noun subject. Cambridge and Oxford both document the noun/adverb distinction. The note recommends either an adverbial example (“I am busy today”) or a POS correction/dual-pattern record.
+- `tomorrow` remains an A1 adverb in the current “We have class tomorrow” example. Burmese numeral translations should use noun-specific classifiers rather than treating `ခု` as universal.
+
+The research note commit is `2524969af6c57b3828959e66234a6a6d0c0697a1`. The frozen shortlist/task files were not modified; all ten tasks remain pending and all ten entries remain on editorial hold. No reviewer, reviewed field, approval, CEFR adjudication or release state was changed.
+
+Inventory remains 200 written entries and 200 pending review tasks in each of A1, A2, B1, B2 and C1; independently approved remains 0 in every level. British George/Emma final-manifest listening, matched final-manifest browser/mobile regression, physical iPhone Safari, actual measured hosting limits, final preservation/privacy receipts and confirmed production deployment remain blockers.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
