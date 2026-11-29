@@ -324,6 +324,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
       - name: Fail-closed provisional 1000-word inventory integrity (never release approval)
         run: python3 tools/check_cefr_1000_provisional_inventory.py
       - name: Validate author-side evidence-note provenance (read-only; never sign off)
