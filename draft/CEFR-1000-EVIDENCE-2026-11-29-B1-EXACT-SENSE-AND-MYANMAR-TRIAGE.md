@@ -83,8 +83,8 @@
 
 - **Task / source index:** `CEFR1000-B1-0412` / 54.
 - **Shortlist:** “Not one person or thing from a group.” Myanmar `တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိ`; example “None of the boxes were damaged.”
-- **Exact-sense evidence:** Cambridge Learner’s Dictionary labels `none` “not any” B1. Cambridge Grammar explains that `none` is a pronoun used in place of countable or uncountable nouns, and that when it is the subject the verb may be singular or plural according to what it refers to.
-- **Sources:** https://dictionary.cambridge.org/us/dictionary/learner-english/none ; https://dictionary.cambridge.org/grammar/british-grammar/no-none-and-none-of
+- **Exact-sense evidence:** Cambridge Learner’s Dictionary labels the `none` “not any” sense B1 and classifies the entry as a quantifier. Cambridge English Dictionary labels the corresponding use as a pronoun, and Cambridge Grammar explicitly explains that `none` is a pronoun used in place of countable or uncountable nouns; when it is the subject, the verb may be singular or plural according to what it refers to. The shortlist's `pronoun` part-of-speech is consistent with the latter grammatical analysis, but a reviewer should preserve the source dictionary's own POS label rather than silently normalising it.
+- **Sources:** https://dictionary.cambridge.org/us/dictionary/learner-english/none ; https://dictionary.cambridge.org/dictionary/english/none ; https://dictionary.cambridge.org/grammar/british-grammar/no-none-and-none-of
 - **Editorial assessment:** The example is grammatical: plural `were` agrees with the plural referent `boxes`. The shortlist definition is narrower than the source's “not any”; it should also cover quantities and uncountable referents. The Myanmar fragment is understandable but needs sentence-context validation by a fluent reviewer.
 - **Definition proposal:** “Not any person or thing in a group or amount.” Myanmar: `အုပ်စုတစ်ခု သို့မဟုတ် ပမာဏတစ်ခုထဲမှ တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိခြင်း။`
 - **Alternative original example:** “None of the parts were missing.” / `အစိတ်အပိုင်းတွေထဲက တစ်ခုမျှ မပျောက်နေဘူး။`
