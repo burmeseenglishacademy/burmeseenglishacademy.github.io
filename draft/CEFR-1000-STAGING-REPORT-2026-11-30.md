@@ -345,3 +345,25 @@ The release-evidence status remains BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLIS
 Before this update, staging head was 1456fd529a89edc8847aa70431a1127eedcb6394 and production main was dca0db7aa30118ecc18350db8dc406e6cac91554. The branch was 2,808 commits ahead of main. This run changed only the staging branch. The new workflow changes trigger fresh Actions runs; those post-update exact-head runs must be inspected separately and must not be inferred from the pre-update runs above.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Final staging-file and safeguard verification — 2026-11-30
+
+A fresh read of the frozen shortlist and task inventory confirms the original files are unchanged:
+- Shortlist blob: 475e68ae17ab97bd937e73e5ce4794e0dcd76551
+- Independent-review task blob: 77abf35146825f05e3e58cfdd7a73b3c7302c967
+- Release-evidence register blob: 39aa6b1746c1953ded6bb2b16433dd141cf2285e; 33 author-side notes; status BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH.
+- Independent word-review receipts: 0; real audio-listening receipts: 0; browser checks: 0; physical iPhone Safari, measured hosting, production-preservation and deployment attestations: null.
+
+The final inventory read remains exactly 200 unique written entries, 200 held entries and 200 pending tasks per level A1/A2/B1/B2/C1; all English, Myanmar, example, CEFR and pronunciation review flags remain false; release approvals remain 0/1,000.
+
+Workflow source checks after the edits:
+- Five-level structural workflow: 3/3 checkout steps have exact-commit logging and staging-ref assertions; checkout/setup-node/setup-python all use v7; no checkout/setup-node/setup-python v4/v5 references remain.
+- Parallel structural workflow: 6/6 checkout steps have exact-commit logging and staging-ref assertions; no legacy v4/v5 references remain.
+- Go-live documentary workflow: 1/1 checkout has exact-commit logging and staging-ref assertion; no legacy v4/v5 references remain.
+
+These are static source checks only. The actual 46303053759, 46303053745, 46303053733 and 46303053849 Actions runs recorded above are pre-workflow-edit baseline runs. Post-edit exact-head run IDs, job conclusions and logs have not yet been verified, so the new commit-trace steps are not claimed to have passed.
+
+Immediately before this report-only append, the staging branch compared 2,814 commits ahead of main, with main still at dca0db7aa30118ecc18350db8dc406e6cac91554. No main or production files were changed.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
