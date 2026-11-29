@@ -376,3 +376,50 @@ The frozen provisional shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551 w
 Immediately before this report append, the verified branch head was 5300b2f23416f9332d672a90d9fcbce895571e72 and staging was 2,815 commits ahead of unchanged production main dca0db7aa30118ecc18350db8dc406e6cac91554. This report-only append changes no shortlist, task, production or release-evidence fields.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## C1 eighth ten-word source triage — 2026-11-30
+
+Added author-side note [C1 eighth ten-word exact-sense and CEFR triage](CEFR-1000-EVIDENCE-2026-11-30-C1-EIGHTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), file commit `79d9b930023e861e542d9cc5b89b68ddbec22ca8`, covering `CEFR1000-C1-0983`–`CEFR1000-C1-0992`: entrench, equanimity, equivocate, extrapolate, fortitude, inadvertent, irrevocable, misconstrue, obfuscate and perpetuate. The source-batch provenance is `draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json`, blob `da7df62123acfac89a0acedad4652ec499c7ed3d`, source indices 36–46 excluding 42. The frozen shortlist/task blobs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `77abf35146825f05e3e58cfdd7a73b3c7302c967`. The author-side note index was updated separately in `draft/CEFR-1000-RELEASE-EVIDENCE.json`, commit `e3352953e66b702bf08aee759bcd7aec14233c36`; notes array 34, with no receipt arrays populated.
+
+### Main exact-sense / CEFR findings
+
+- Cambridge translated-entry views show C1 markers for **entrench**, **extrapolate** and **misconstrue**. Their English dictionary extracts support the selected modern verb senses. These remain publisher-indexed leads because direct Cambridge English-entry opens returned HTTP 403.
+- Cambridge translated-entry views show B1 markers for **equanimity**, **fortitude**, **inadvertent**, **irrevocable**, **obfuscate** and **perpetuate**. These are material lower-level challenges to their provisional C1 placement and require independent adjudication, not automatic retiering.
+- **Equivocate**: the retrieved C1 marker belonged to the related noun **equivocation**, not the shortlisted verb. It was deliberately not transferred across POS; no reliable Cambridge CEFR marker for the verb was established in this pass.
+- The official Oxford 5000 PDF was opened directly and exact-text searches returned no match for all ten. Absence from the curated B2–C1 core list is not a CEFR level or proof of lower level.
+- Oxford topic C2 labels for **extrapolate** (Opinion and argument) and **fortitude** (Personal qualities) are topic tags, not headword CEFR labels. A nearby Transport topic C2 tag shown alongside **inadvertent** belonged to the adjacent headword **bollard**, not inadvertent.
+- **Irrevocable** needs special reconciliation: a search-indexed Oxford 3000 result showed A2, while the directly opened OALD page showed an OPAL spoken-words B2 tag. These are different list labels and the direct page did not corroborate the Oxford 3000 A2 snippet. The note records both without selecting a final level.
+- The note distinguishes modern senses from etymology: **entrench**'s older trench sense and **equivocate**'s older “use a word in more than one sense” sense are not the selected modern meanings. No WordNet synset or named-entity inference was used.
+
+### English / Myanmar / example handoff
+
+The note records author-side proposals only. Main points:
+- refine **equanimity** to calmness in difficult/upsetting situations without making “self-control” mandatory;
+- retain the deliberate truth-avoidance nuance for **equivocate**;
+- remove “patience” as a required part of **fortitude**;
+- clarify **irrevocable** as “cannot be changed or reversed”; the existing “after the final deadline” example is ambiguous, with “Once signed, the agreement becomes irrevocable” proposed;
+- preserve the usual-deliberate nuance for **obfuscate** and propose an example that makes intentionality explicit;
+- preserve uncountable noun use for **equanimity** and **fortitude**, and the transitive/intransitive patterns for the verbs.
+No shortlist text, source field, review task, reviewed flag or approval was changed.
+
+### Frozen inventory and release-gate state
+
+The shortlist and task JSON were re-read. Exact per-level inventory remains:
+
+| Level | Written | Unique | Editorial hold | Pending tasks | Independently checked / approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+All English, Myanmar, example, CEFR and pronunciation review flags remain false. The author-side note count is 34; independent word-review receipts 0, audio-listening receipts 0, browser checks 0; physical iPhone Safari, measured hosting, protected-production attestation and production deployment confirmation remain null.
+
+A fresh source check of `scripts/cefr-1000-release-readiness-gate.cjs` confirms the gate requires both `draft/CEFR-1000-APPROVED-RELEASE-MANIFEST.json` and `draft/CEFR-1000-INDEPENDENT-RELEASE-EVIDENCE.json`, and explicitly records a blocker if either is missing. Both files are currently absent on the staging branch. They were not created as placeholders. The legacy `CEFR-1000-RELEASE-EVIDENCE.json` file is only an author-note index; it is not the canonical approved manifest or independent release-evidence file. The gate also requires 1,000 exact manifest entries, per-entry source-backed CEFR evidence and four separate content-hash-bound independent signoffs.
+
+The new research note matches both staging workflow path filters. The note and report changes will trigger the five-level structural workflow and report-only go-live QC. Their post-update run IDs, actual job conclusions and decoded logs must be inspected before claiming exact-head CI success; no result is inferred from a previous commit.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.** Production `main` is not modified; no merge, publication or deployment occurred.
