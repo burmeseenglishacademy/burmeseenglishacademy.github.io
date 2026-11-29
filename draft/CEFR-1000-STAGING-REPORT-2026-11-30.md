@@ -567,3 +567,31 @@ All jobs and steps that were not conditionally skipped concluded success; no fai
 At this exact-head verification, the report-append commit under test was `0c0f8b8a4da4bb8ad1e8e03d0c195db6d78d7bd7`; production main remained `dca0db7aa30118ecc18350db8dc406e6cac91554`. The following report-only refresh is another staging commit and will trigger the configured push checks again; its runs must be inspected separately.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Exact-head CI on the preceding report commit and GitHub Pages source-limit evidence — 2026-11-30
+
+The preceding report commit `553fbb78931b64098c2daf8991b2febeda588b27` was checked against the actual push-triggered runs and decoded logs:
+
+- [Five-level structural QA run 46322877725](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322877725): **7/7 jobs successful**. A1, A2, B1, B2 and C1 each logged 200 provisional entries, 200 review tasks, 0 independently verified and `release: BLOCKED`; intake refusal and staging release-veto jobs succeeded.
+- [Staging structural QA run 46322877702](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322877702): **14/14 jobs successful**. All five structural integrity jobs, all five cross-level Node checks, corrupted-data rejection, audio/release adversarial tests and release-denial checks succeeded.
+- [Independent evidence gate run 46322877691](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322877691): **1/1 job successful**; no authenticated independent evidence was present.
+- [Go-live documentary QC run 46322877705](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46322877705): **1/1 job successful; 79/80 steps successful; one conditional step skipped** because no approved release candidate exists. Its log again records source-reviewed 0/1,000, both-voice listening 0/1,000 and actual production confirmed false. All required release blockers remain; the production-protection comparison passed. No failures or reruns were needed.
+
+### Official GitHub Pages limits — source checked 2026-11-30
+
+GitHub's official [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) page states:
+- source repositories have a **recommended** 1 GB limit;
+- a published Pages site may be **no larger than 1 GB**;
+- deployments time out after **10 minutes**;
+- bandwidth has a **soft 100 GB/month** limit;
+- native Pages builds have a **soft 10 builds/hour** limit, with an exception when a custom GitHub Actions workflow builds and publishes the site;
+- Pages must not be used as free hosting for an online business/e-commerce/SaaS site or for sensitive transactions.
+
+GitHub repository metadata on this date reports the entire source repository at **127,367 KiB (about 124.4 MiB)**, below the recommended 1 GB source-repository size. This is repository metadata only; it is **not** the generated/published Pages artifact size. The fetched workflow filenames on `main` were `academy-production-qa.yml`, `kokoro-full-audio.yml` and `kokoro-smoke.yml`; no Pages deployment workflow was identified by filename. The staging branch contains CEFR QA/audio workflows but no workflow named for Pages deployment. Therefore the custom-Actions 10-build exception is **not assumed** to apply; the actual Pages publishing configuration must be verified.
+
+Still missing: measured published-site artifact size, measured deployment duration, actual monthly bandwidth/traffic evidence, confirmed Pages publishing method, and privacy/policy confirmation that the site does not handle sensitive transactions. The synthetic threshold tests are mechanical policy checks only; they do not satisfy those real hosting measurements.
+
+At the time of this report update, production main remained `dca0db7aa30118ecc18350db8dc406e6cac91554`; the report refresh is staging-only and will trigger the configured workflows again. Check those new exact-head runs separately.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
