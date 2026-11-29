@@ -317,3 +317,18 @@ On parent report head `bd67575f589f297591c86cf6f88885e29c99b5c1`:
 The new research note commit is `fbb6b2be0a32495829957599f5eef69cb8f161e2`. Its exact-head structural, independent-evidence and go-live documentary runs are `46269026912`, `46269026911` and `46269026930`; they were still in progress when this report update was prepared and must be checked separately. The current release counts remain 200 written per level, 0 independently verified per level, and all 1,000 on editorial hold. Real George/Emma listening signoffs remain 0/1,000; final approved-manifest browser/mobile evidence, physical iPhone Safari review, measured hosting evidence, preservation/privacy receipts and confirmed production deployment remain absent.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+### Verified post-note CI — exact-sense note and report heads
+
+The new A1 note commit `fbb6b2be0a32495829957599f5eef69cb8f161e2` has now completed all three expected workflows:
+
+- [Structural QA run 46269026912](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269026912): **14/14 jobs successful**. The A1 Python level check returned no structural errors and explicitly kept `independent_approval_inferred: false`; the A1 Node cross-level check reported 200 provisional entries, 200 review tasks, 0 independently verified and `BLOCKED`. The five level-specific Python/Node checks, corrupted-data rejection, controlled release-denial and audio adversarial jobs all succeeded.
+- [Independent evidence gate run 46269026911](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269026911): controlled-denial job successful; its assertions require 200 written per level, 0 independently verified per level and 0 unverified approval claims.
+- [Go-live documentary QC run 46269026930](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269026930): job conclusion `success`. The read-only note validator passed **55 author-side evidence notes / 278 canonical task IDs**, with dates, source URLs, provenance SHAs and non-independent scope; it confirmed that no shortlist, task, reviewer, approval or release fields changed. The report-only gate still records source-reviewed **0/1,000**, George+Emma both-voice listening **0/1,000**, and actual production confirmed `False`. The explicit full-evidence enforcement step was skipped because no approved release candidate exists. The production-preservation check passed. [Blocker artifact](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269026930/artifacts/15313366439) was uploaded (1,524 bytes; SHA-256 `3a4b7bfcb1756bd62b773574932ded98a3e3707543cc0895a8bf41f143ccf51b`).
+
+The subsequent staging-report commit `7be6cad8a631bde899af6256ecdc1258e7b8aadb` also passed [Structural QA run 46269107001](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269107001) (14/14 jobs successful) and [Independent evidence gate run 46269107012](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269107012) (controlled-denial job successful). These are structural and denial checks only.
+
+The evidence note adds ten researched A1 candidates, not ten independent approvals. Per level, the inventory remains 200 written / 200 review tasks / **0 independently approved**. All 1,000 remain on editorial hold. The latest note's `by` A1/A2 mismatch is explicitly preserved for independent resolution; the shortlist and task files remain frozen.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
