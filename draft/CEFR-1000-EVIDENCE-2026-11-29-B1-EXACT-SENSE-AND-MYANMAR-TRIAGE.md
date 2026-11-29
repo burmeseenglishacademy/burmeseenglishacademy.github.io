@@ -25,7 +25,7 @@
 - **Source:** https://dictionary.cambridge.org/dictionary/learner-english/independent
 - **Material mismatch:** The current definition and “independent decision” example select the B2 not-influenced/not-controlled sense, while this entry is assigned B1. The B1 sense exists, but the current wording does not select it.
 - **B1 editorial proposal:** Definition: “Able to do things or manage without help from other people.” Myanmar: `အခြားသူများ၏ အကူအညီကို မလိုအပ်ဘဲ ကိုယ်တိုင်လုပ်ကိုင်နိုင်သော၊ ကိုယ်တိုင်ရပ်တည်နိုင်သော။`
-- **Alternative original B1 example:** “She became financially independent after finding a steady job.” / `အလုပ်တစ်ခုကို တည်တည်ငြိမ်ငြိမ် ရရှိပြီးနောက် သူမသည် ငွေရေးကြေးရေးအရ ကိုယ်တိုင်ရပ်တည်နိုင်လာခဲ့သည်။`
+- **Alternative original B1 example:** “She is now independent and pays all her bills herself.” / `ယခု သူမသည် အခြားသူများကို မမှီခိုဘဲ ကိုယ်တိုင်ရပ်တည်နိုင်ပြီး ကုန်ကျစရိတ်အားလုံးကို ကိုယ်တိုင်ပေးချေနိုင်သည်။`
 - **Decision for independent reviewer:** Either retain B1 with the help/financial-self-sufficiency sense and replace both definition and example, or defend a different level with separate exact-sense evidence. Do not silently treat the current B2 wording as B1.
 
 ## 3. wonder — B1 verb, wanting to know / questioning sense
@@ -87,7 +87,7 @@
 - **Sources:** https://dictionary.cambridge.org/us/dictionary/learner-english/none ; https://dictionary.cambridge.org/dictionary/english/none ; https://dictionary.cambridge.org/grammar/british-grammar/no-none-and-none-of
 - **Editorial assessment:** The example is grammatical: plural `were` agrees with the plural referent `boxes`. The shortlist definition is narrower than the source's “not any”; it should also cover quantities and uncountable referents. The Myanmar fragment is understandable but needs sentence-context validation by a fluent reviewer.
 - **Definition proposal:** “Not any person or thing in a group or amount.” Myanmar: `အုပ်စုတစ်ခု သို့မဟုတ် ပမာဏတစ်ခုထဲမှ တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိခြင်း။`
-- **Alternative original example:** “None of the parts were missing.” / `အစိတ်အပိုင်းတွေထဲက တစ်ခုမျှ မပျောက်နေဘူး။`
+- **Alternative original example:** “None of the parts were missing.” / `အစိတ်အပိုင်းတွေထဲက တစ်ခုမှ မပျောက်ပါဘူး။`
 - **Grammar warning:** Do not equate `none` with `no one/nobody`: `none` can refer to things and quantities as well as people.
 
 ## 9. impact — B1 shortlist candidate, but the selected noun sense is B2
