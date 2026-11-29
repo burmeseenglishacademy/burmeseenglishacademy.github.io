@@ -1297,3 +1297,29 @@ These are author-side findings only. No shortlist/task JSON, reviewer assignment
 The shortlist and task JSON were fetched and reparsed after the note commit. Each level still has exactly 200 written entries, 200 unique NFC/case-folded headwords, 200 pending review tasks, 200 editorial holds and zero independent approvals. Frozen blob SHAs remain shortlist `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and tasks `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
 
 **CI scope note:** structural run `46190289106` (14/14 jobs successful) and documentary QC run `46190289048` (1/1 successful) predate the new C1 note commit. They are not evidence that this new note passed its push-triggered checks. A current-tip run/job conclusion for commit `5403d2c82a414015420f176dbca1a5048a8795e2` has not been retrieved; its CI status remains pending/unverified. The older successes continue to show the fail-closed structural and documentary checks passing at their respective earlier commits, not approval of any vocabulary entry.
+
+
+## Rechecked GitHub Actions job conclusions and logs — 2026-11-29
+
+The following earlier runs were re-fetched through their actual job lists and selected job logs. They predate the new C1 evidence note commit `5403d2c82a414015420f176dbca1a5048a8795e2`; none validates that new note.
+
+### Structural/adversarial run `46190289106`
+
+- Overall jobs endpoint: **14/14 completed successfully**.
+- Python structural jobs, all conclusion `success`: A1 `141119285574`, A2 `141119285547`, B1 `141119285495`, B2 `141119285592`, C1 `141119285627`. Each actual log reports `"errors": []` and `"independent_approval_inferred": false`.
+- Node cross-level/task-ID jobs, all conclusion `success`: A1 `141119285556`, A2 `141119285626`, B1 `141119285544`, B2 `141119285853`, C1 `141119285692`. Each level log reports 200 provisional entries, 200 review tasks, 0 independently verified, release `BLOCKED`, and scope `STRUCTURAL_ONLY_NOT_APPROVAL`; each canonical task-ID swap negative test was rejected.
+- Python release-denial job `141119285582`, Node release-denial job `141119285594`, corrupted-provisional job `141119285577`, and adversarial audio-evidence job `141119285339`: all conclusion `success`. The adversarial log explicitly rejects author self-review, changed-text signoffs, pending exact-sense review, conflicting CEFR labels, generic list references, wrong headword audio, wrong voice, invalid audio and duplicate content. Its Pages checks enforce 1 GB site size, 100 GB/month bandwidth, 600-second deployment timeout, native 10 builds/hour policy and artifact checksum. The log also confirms that missing independent/listening/iPhone/hosting evidence keeps release blocked.
+
+### Documentary go-live QC run `46190289048`
+
+- Job `141119285153` (`documentary-launch-gate`): conclusion `success`; 76 steps completed, with the optional final-candidate manual-check step skipped because no release candidate exists.
+- Actual log confirms 1,000 written entries (200 each A1–C1), independent approvals 0, actual listening 0, and production not confirmed. It explicitly blocks on the absent independently approved manifest/review packets, absent George/Emma listening receipts, missing matched release-bound browser/mobile evidence, missing physical iPhone Safari evidence and missing measured Pages hosting limits.
+- The job's evidence-note validator and numerous source/bilingual/example/CEFR forgery tests passed at that earlier commit. This validator run predates C1 note `5403d2c82a414015420f176dbca1a5048a8795e2`; the new note's validator result is **not yet verified**.
+
+### Audio, browser and preservation runs
+
+- Audio candidate run `46175585629`: actual jobs endpoint **18/18 success** (preflight, 16 shards and assembly). Assembly job `141077457014` log reports 3,992 technically complete MP3s: George 1,996 and Emma 1,996; `human_listening_signoffs: 0`. Unreviewed artifact ID `15275888315`, size 73,903,124 bytes, SHA-256 `54c72abdd2a1f9bf23e20743e8fb7aca8b44974f208beffeb630f7523a925502`. The log explicitly says technical generation only, not human approval or deployment.
+- Browser run `46175589165`: job `141073394918` conclusion `success`. Its log reports Chromium desktop, WebKit desktop, Chromium Pixel 7 emulation, WebKit iPhone 13 emulation and 18 sample MP3 HTTP checks passed. One localhost readiness `curl` attempt failed before the later UI and browser test suites passed; the job still concluded success. iPhone 13 WebKit emulation is not physical iPhone Safari testing.
+- Preservation run `46175593081`: job `141073407550` conclusion `success`. Its actual log reports PASS for `content.js`, `ielts-vocabulary-data.js`, `audio-manifest.js`, `audio-player.js`, `audio-integration.js`, `privacy-tools.js`, `privacy.html`, `site-config.js` and the `audio/` tree. This is the protected-baseline check, not a production deployment receipt.
+
+**Current-tip limitation:** the GitHub connector's available commit-to-workflow lookup returns pull-request-triggered runs only; it returned no runs for the report update commit. A push-triggered run ID/job conclusion for the new note/report commits is therefore not claimed. The most recent inspected structural/documentary run results above are historical evidence and must not be represented as validation of those later commits.
