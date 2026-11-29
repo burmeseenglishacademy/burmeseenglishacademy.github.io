@@ -595,3 +595,27 @@ Still missing: measured published-site artifact size, measured deployment durati
 At the time of this report update, production main remained `dca0db7aa30118ecc18350db8dc406e6cac91554`; the report refresh is staging-only and will trigger the configured workflows again. Check those new exact-head runs separately.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Exact-head verification of the Pages-limit/report refresh — SHA 8d7fda604eb7a0f65eb839c75c598977245e8c76
+
+Actual push-triggered runs for the preceding report commit `8d7fda604eb7a0f65eb839c75c598977245e8c76` completed and their job conclusions/logs were inspected:
+
+- [Five-level structural QA run 46323106961](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323106961): **7/7 jobs successful**. Its five level logs each state 200 provisional entries, 200 review tasks, 0 independently verified, and `release: BLOCKED`; the intake refusal and staging release-veto jobs also succeeded.
+- [Staging structural QA run 46323106927](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323106927): **14/14 jobs successful**, including five structural-integrity jobs, five cross-level checks, corrupted-provisional-data rejection, audio/release adversarial tests and release-denial checks.
+- [Independent evidence gate run 46323106903](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323106903): **1/1 job successful**; no authenticated independent review evidence exists.
+- [Go-live documentary QC run 46323106931](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323106931): **1/1 job successful; 79/80 steps successful; one conditional step skipped** because no approved release candidate exists. The decoded log states source-reviewed 0/1,000, both-voice listening 0/1,000 and actual production confirmed false. It blocks the missing approved manifest, all independent packets/signoffs, real George/Emma listening, matched desktop/mobile regression, physical iPhone Safari evidence, measured Pages hosting evidence, final 54-lesson/IELTS/audio/privacy preservation evidence and formal approval. Synthetic Pages-limit checks passed, but real measurements remain absent. The production-protection comparison passed. Blocker artifact: `cefr-1000-go-live-blocker-report` (artifact ID `15334618569`).
+
+The five level logs independently report:
+
+| Level | Provisional written | Review tasks | Independently verified | Release |
+|---|---:|---:|---:|---|
+| A1 | 200 | 200 | 0 | BLOCKED |
+| A2 | 200 | 200 | 0 | BLOCKED |
+| B1 | 200 | 200 | 0 | BLOCKED |
+| B2 | 200 | 200 | 0 | BLOCKED |
+| C1 | 200 | 200 | 0 | BLOCKED |
+
+At that verification, staging head was `8d7fda604eb7a0f65eb839c75c598977245e8c76`; production main remained `dca0db7aa30118ecc18350db8dc406e6cac91554` (staging 2,829 ahead, 0 behind). The report-only commit that follows will trigger the configured checks again and must be checked separately.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
