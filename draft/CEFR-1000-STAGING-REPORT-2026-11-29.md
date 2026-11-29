@@ -150,3 +150,15 @@ The two A1 evidence notes and the report-only refresh were checked by GitHub Act
 - After the report-only refresh to head `e2af9ad9e2213fbd439f0c1510d90d52803c428b`, [Structural QA run 46244319304](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244319304) again passed **14/14 jobs**, and [independent evidence gate run 46244319309](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46244319309) completed its controlled-denial check successfully. The final A1 log still returned `errors: []` and `independent_approval_inferred: false`; Node cross-level output remained 200 written / 200 review tasks / 0 independently verified / release BLOCKED.
 
 These are successful staging-integrity and fail-closed denial checks, not editorial approvals, listening signoff or release authorization. The latest verified production branch `main` HEAD remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no merge, publish or deployment was performed.
+
+## Additional A1 exact-sense audit — 2026-11-29 (tasks 0054–0063)
+
+A new dated source note was added on the staging branch:
+
+- [A1 year, love, use and place exact-sense audit](CEFR-1000-EVIDENCE-2026-11-29-A1-YEAR-LOVE-USE-AND-PLACE-EXACT-SENSE-AUDIT.md). It covers canonical tasks `CEFR1000-A1-0054` through `CEFR1000-A1-0063`: `year`, `love`, `man`, `use`, `come`, `help`, `old`, `little`, `house` and `place`. The note records source URLs and 2026-11-29 observation date, frozen shortlist/task/source blob provenance, exact POS/sense, Cambridge CEFR labels, Oxford 3000 POS-level cross-checks, example alignment and Myanmar gloss observations.
+
+Cambridge supports the selected exact A1 senses for all ten entries; the Oxford 3000 list also lists all ten selected word/POS entries at A1. No publisher-level CEFR conflict was found in this batch. Important boundaries are preserved: `year` academic-year A2 and plural “years” B1; `love` verb senses vs noun; `man` adult-male noun vs B2 generic-humanity/verb senses; `use` purpose verb vs A2 noun, B1 use-up and C2 exploit; `come` movement/arrival vs B1 position; `help` A1 help-a-person sense vs B2 make-something-easier/better; `old` A1 age/long-existence vs A2 familiar/previous/used; `little` A1 adjective vs B1 quantifier/importance and A2 adverb; `house` A1 noun vs B2 verb; and `place` A1 location noun vs A2 informal home/B1 verb.
+
+The note proposes only targeted editorial refinements: simplify `love` to the family/friend sense selected by its example, make the `help` example state the task, use `အသက်ကြီးသော` for the grandfather context, and use `သေးငယ်သော` for the dog context. These are author-side observations only, not independent review. All ten entries remain on editorial hold. No shortlist or review-task JSON fields, CEFR levels, reviewer identities, signatures, review flags or approval fields were changed.
+
+The note was committed as `4214fc3e7a6b647e2f55e3f14aa6baf40318e6a0`. Post-commit workflow verification for this exact note/report state is pending and must be recorded below only after actual GitHub Actions job conclusions and logs have been fetched.
