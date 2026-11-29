@@ -214,3 +214,21 @@ All 1,000 entries remain on editorial hold. The fifth research pass is author-si
 The structural and go-live runs above predate the new C1 fifth-note and report commits; no post-update workflow conclusion is claimed here. Their push-triggered exact-head reruns must be checked separately. No merge, publication, production edit or deployment occurred. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Structural workflow trigger coverage improvement — 2026-11-30
+
+Updated `.github/workflows/cefr-1000-five-level-structural-qa.yml` in commit `4ad0118402543316d7abb4fb69032c0dc8298d18`. The push path filter now also includes `draft/CEFR-1000-EVIDENCE-*.md` and `draft/CEFR-1000-STAGING-REPORT-*.md`, while retaining the exact staging-branch restriction and the five-level parallel matrix. This closes a coverage gap: author-side research notes and dated staging-report updates now trigger the same five-level structural checks and adversarial task-ID regressions, rather than relying only on the earlier shortlist/task/script changes. The workflow remains structural-only and does not grant approval or deployment authority.
+
+The latest verified structural run before this trigger change remains [46291344767](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291344767), with 14/14 job conclusions successful and 200 written / 200 tasks / 0 independently verified for every level. The latest verified documentary gate remains [46291344857](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291344857), which reported blockers and skipped the conditional full-evidence enforcement step. These runs predate the new C1 fifth-note, report refresh and workflow-trigger commit. No post-change push-run conclusion or log is asserted here; the new report commit below will match both workflow path filters, and its exact-head runs still require inspection.
+
+## Current branch state before final report commit
+
+- C1 fifth research note commit: `70974a318ac68f86f78a3e7228a71804c8429b1e`.
+- Research/report refresh commit: `367c923972897aa75078b5c978024895e187a539`.
+- Structural workflow trigger-coverage commit: `4ad0118402543316d7abb4fb69032c0dc8298d18`.
+- Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no merge, production edit, publication or deployment occurred.
+
+All 1,000 provisional entries remain on editorial hold: A1/A2/B1/B2/C1 each 200 written, 200 unique, 200 pending tasks, 0 independently checked and 0 approved. The new research is author-side only. Audio listening, matched browser/mobile regression, physical iPhone Safari, measured Pages hosting, final preservation/privacy evidence and confirmed production deployment remain unverified blockers.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.**
