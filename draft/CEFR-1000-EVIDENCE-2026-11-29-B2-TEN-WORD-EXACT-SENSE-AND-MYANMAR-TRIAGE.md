@@ -29,7 +29,7 @@ Publisher disagreement is retained as a conflict. No level has been silently rea
 - **Current shortlist:** “A person who sees an event happen and can describe it.” Myanmar: `မျက်မြင်သက်သေ`. Example: “A witness described what happened at the crossing.”
 - **Cambridge Learner's Dictionary:** The noun sense “someone who sees an accident or crime” is explicitly **B2**. The legal-court witness and document-signing witness are separate senses. https://dictionary.cambridge.org/dictionary/learner-english/witness
 - **Oxford 3000:** `witness n., v.` is listed at **B2**. https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf
-- **Alignment:** The current definition and crossing example select the person-who-sees-an-event sense, not the court or document-signing sense. The example is grammatical and natural. `မျက်မြင်သက်သေ` is an accurate Myanmar equivalent.
+- **Alignment:** The definition selects the person-who-sees-an-event sense, not the court or document-signing sense. The sentence is grammatical, but “what happened at the crossing” does not explicitly identify an accident or crime, so it is less tightly aligned to Cambridge's B2 guideword than it could be. Consider “A witness described the accident at the crossing.” `မျက်မြင်သက်သေ` is an accurate Myanmar equivalent.
 - **Disposition:** Convergent B2 evidence lead. Keep on editorial hold.
 
 ### 3. peak — CEFR1000-B2-0639, noun; starter index 234
