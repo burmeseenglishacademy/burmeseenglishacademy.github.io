@@ -1277,3 +1277,23 @@ No shortlist, review task, reviewer, approval, production asset, existing audio 
 - No shortlist, review task, reviewer assignment, approval, production file, production audio or privacy file was changed by this run.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## C1 eight-word exact-sense and Myanmar triage — 2026-11-29
+
+Added author-side note `draft/CEFR-1000-EVIDENCE-2026-11-29-C1-EIGHT-WORD-LEVEL-AND-MYANMAR-TRIAGE.md` in staging commit `5403d2c82a414015420f176dbca1a5048a8795e2`. It records eight existing C1 tasks, with source URLs, 2026-11-29 observation date, original source-starter provenance, frozen shortlist/task blob SHAs, exact-sense distinctions, Myanmar refinements and example review:
+
+- `signature` (CEFR1000-C1-0804): Cambridge Learner's Dictionary B1 versus Oxford 5000 B2; both challenge provisional C1.
+- `consistently` (CEFR1000-C1-0806): Cambridge C2 versus Oxford 5000 B2; strong C1 challenge. The current example selects stable repeated quality, and the Myanmar gloss should not be reduced to uninterrupted frequency.
+- `noble` (CEFR1000-C1-0819): Cambridge moral adjective C1 and Oxford Personal qualities C1 topic support the selected sense.
+- `asset` (CEFR1000-C1-0826): Oxford 5000 B2; Cambridge confirms the useful-person/thing and owned-property senses but no explicit CEFR label was visible. The shortlist definition selects owned property while its employee example selects the useful-person sense.
+- `burden` (CEFR1000-C1-0827): Oxford 5000 C1 and Oxford Difficulty and failure C1 topic support; Cambridge confirms the responsibility/problem sense but no explicit CEFR label was visible.
+- `legendary` (CEFR1000-C1-0836): Cambridge and Oxford 5000 support C1; the Myanmar gloss should distinguish “famous and admired” from “from a legend”.
+- `subsequently` (CEFR1000-C1-0838): Cambridge C1 versus Oxford 5000 B2 for the same adverb sense.
+- `upgrade` (CEFR1000-C1-0823): Cambridge Learner's Dictionary B2 versus Oxford 5000 C1 for the verb; the current definition is too narrow because upgrading does not always require replacement.
+
+These are author-side findings only. No shortlist/task JSON, reviewer assignment, reviewer identity, source-evidence fields, review flags, approval flags, level or production asset was changed. All eight entries remain pending and on editorial hold.
+
+The shortlist and task JSON were fetched and reparsed after the note commit. Each level still has exactly 200 written entries, 200 unique NFC/case-folded headwords, 200 pending review tasks, 200 editorial holds and zero independent approvals. Frozen blob SHAs remain shortlist `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and tasks `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+**CI scope note:** structural run `46190289106` (14/14 jobs successful) and documentary QC run `46190289048` (1/1 successful) predate the new C1 note commit. They are not evidence that this new note passed its push-triggered checks. A current-tip run/job conclusion for commit `5403d2c82a414015420f176dbca1a5048a8795e2` has not been retrieved; its CI status remains pending/unverified. The older successes continue to show the fail-closed structural and documentary checks passing at their respective earlier commits, not approval of any vocabulary entry.
