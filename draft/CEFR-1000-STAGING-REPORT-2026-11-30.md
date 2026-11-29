@@ -232,3 +232,28 @@ The latest verified structural run before this trigger change remains [462913447
 All 1,000 provisional entries remain on editorial hold: A1/A2/B1/B2/C1 each 200 written, 200 unique, 200 pending tasks, 0 independently checked and 0 approved. The new research is author-side only. Audio listening, matched browser/mobile regression, physical iPhone Safari, measured Pages hosting, final preservation/privacy evidence and confirmed production deployment remain unverified blockers.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## C1 sixth ten-word source triage and exact-head workflow evidence — 2026-11-30
+
+Added [C1 sixth ten-word exact-sense and CEFR triage](CEFR-1000-EVIDENCE-2026-11-30-C1-SIXTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), commit `df3b16d393545956b55205af83f5cf3a51c7a4d0`, covering `CEFR1000-C1-0961`–`CEFR1000-C1-0970`: scrutinize, stringent, tenacious, ubiquitous, vindicate, vilify, whimsical, acquiescence, ameliorate and antagonistic. The release-evidence register's author-side notes index was updated in commit `9470f4ea64ff848637197ff800b53ab8c4e63b01`; no receipt arrays, approval fields or evidence attestations were populated.
+
+Key findings:
+- Cambridge indexed English-entry extracts support the selected senses for all ten; direct Cambridge opens returned HTTP 403, so these remain source leads for an independent reviewer, not direct-page verification.
+- The inspected official Oxford 5000 PDF has no matching word/POS entry for any of the ten. Absence from a curated B2–C1 list is not a CEFR downgrade, but it cannot support a C1 claim.
+- A Cambridge C1 marker appeared for `acquiescence` in translated-dictionary search extracts; the English definition extract did not itself display a CEFR code. Treat it as a C1 lead only, pending exact-sense human reconciliation.
+- Cambridge “Intermediate English” subentries for `ubiquitous`, `vilify` and `whimsical` are down-level challenges but are not CEFR codes and must not be mechanically mapped to B1/B2.
+- Cambridge explicitly says UK usually `scrutinise` for `scrutinize`; British headword spelling must be resolved before British voice production.
+- The note records bilingual and example suggestions, including the reluctance nuance in `acquiescence`, the positive/negative range of `whimsical`, and a more natural object phrase for `ameliorate`. These are author suggestions only.
+
+The latest actual workflow runs inspected before the sixth-note and register commits were all on exact staging head `e1cd364547b718426a8344ad182a8d222944296f`:
+- [Five-level structural QA run 46296072328](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46296072328): **7/7 jobs successful**. The five parallel Python level jobs each logged 200 provisional entries, 200 review tasks, 0 independently verified and `BLOCKED`; the intake/adversarial and release-denial jobs also passed.
+- [Staging structural QA run 46296072353](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46296072353): **14/14 jobs successful**. Five Node cross-level checks logged 200/200/0 and rejected canonical task-ID swaps; five level-specific structural checks, corrupted-data rejection, audio adversarial checks and release denial passed.
+- [Independent evidence gate run 46296072428](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46296072428): controlled-denial job successful. Its log asserted 200 written and 0 independently verified for each level, with zero unverified claimed approvals.
+- [Go-live documentary QC run 46296072268](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46296072268): job conclusion **success**, 78/79 steps successful and the conditional full-evidence enforcement step **skipped** because there is no independently approved release candidate. Its actual log reported source-reviewed 0/1,000, George/Emma both-voice listening 0/1,000 and actual production confirmed `False`. It blocked the missing approved manifest, independent review packets and per-level signoffs, real listening receipts, matched desktop/mobile regression, physical iPhone Safari, measured Pages limits, final 54-lesson/IELTS/audio/privacy preservation evidence and formal approval. The protected-production-assets step passed. Synthetic negative tests rejected wrong-commit deployment evidence, changed lesson hashes, mismatched privacy/browser/mobile receipts, simulator-as-iPhone evidence, Pages-limit breaches, author self-review, changed-example receipts, pending/conflicting CEFR receipts and mismatched George/Emma audio. These are safeguards, not real QA or release evidence.
+
+The sixth-note and register commits, followed by this report update, match the staging workflow path filters. Their new exact-head run conclusions must be inspected separately; the preceding runs above are not represented as runs on those later commits.
+
+The frozen shortlist/task inventory remains unchanged: A1/A2/B1/B2/C1 each 200 written, 200 unique, 200 pending tasks, 0 independently checked and 0 approved. All 1,000 remain on editorial hold. Final George/Emma listening, browser/mobile regression, physical iPhone Safari, measured hosting, final production-asset/privacy evidence and confirmed deployment remain unverified.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.**
