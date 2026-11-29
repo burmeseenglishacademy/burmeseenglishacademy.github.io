@@ -332,3 +332,12 @@ The subsequent staging-report commit `7be6cad8a631bde899af6256ecdc1258e7b8aadb` 
 The evidence note adds ten researched A1 candidates, not ten independent approvals. Per level, the inventory remains 200 written / 200 review tasks / **0 independently approved**. All 1,000 remain on editorial hold. The latest note's `by` A1/A2 mismatch is explicitly preserved for independent resolution; the shortlist and task files remain frozen.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+### Latest staging-report head verification
+
+The report update commit `1824327e65b7f58d1add64ce7c737bdcba2f216f` passed:
+- [Structural QA run 46269313308](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269313308): **14/14 jobs successful**. The A1 Node job reports 200 provisional / 200 tasks / 0 independently verified / `BLOCKED`; the A1 Python job reports no structural errors and does not infer independent approval.
+- [Independent evidence gate run 46269313259](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269313259): controlled-denial job successful. Its log asserts all five levels have 200 written and 0 independently verified, with 0 unverified approval claims.
+
+At this check, staging branch head was `1824327e65b7f58d1add64ce7c737bdcba2f216f`; production `main` remained `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, publication, main-branch modification or deployment occurred.
