@@ -501,3 +501,53 @@ The canonical approved-release manifest and canonical independent release-eviden
 This append is staging documentation only. It does not modify the shortlist, task inventory, production main or protected production assets.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## C1 tenth ten-word evidence triage and current staging verification — 2026-11-30
+
+Added [C1 tenth ten-word exact-sense, publisher-level and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-30-C1-TENTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), covering `CEFR1000-C1-0811`–`CEFR1000-C1-0820`: functional, divine, municipal, naval, neutral, popularity, sacred, spy (noun), noble and suspension. The note records the frozen shortlist/task SHAs, original `A2-C1-EDITORIAL-STARTER.json` blob SHA, source URLs, observation date, exact POS/sense, Myanmar and example triage, and access/version limitations. It is author-side research only.
+
+Key publisher conflicts and sense risks:
+- `functional`: Cambridge B2 practical/useful adjective sense vs Oxford 5000 C1 word/POS.
+- `naval`: Cambridge C2 vs Oxford 5000 C1 on the navy-related adjective.
+- `neutral`: Cambridge C1 for the non-partisan sense vs Oxford 5000 B2; a separate Oxford 3000 live-list extract surfaced A2, requiring list/version reconciliation.
+- `popularity`: Cambridge B2 vs Oxford 3000 B1; no matching entry was found in the opened Oxford 5000 additional-word PDF.
+- `spy`: Cambridge noun B1, while its C1 marker is for the verb; Oxford 5000 lists the noun/verb at C1. Do not transfer the verb label to the noun.
+- `suspension`: the shortlist definition mixes senses. Oxford's Education C1 topic tag is attached to disciplinary suspension, not automatically to the shortlisted classes-stopped sense.
+- `municipal`, `sacred` and `noble` have convergent Cambridge/Oxford C1 leads for the selected senses. `divine` has Oxford C1 word/POS support, while the retrieved Cambridge definition extract did not show a CEFR marker.
+
+Oxford 5000 PDF was opened directly; its indexed copy is several years old and should be reconciled against the current live Oxford word list. Cambridge pages were retrieved as official publisher search-result extracts, not independently reopened in a second review. Oxford topic tags are not interchangeable with Oxford 3000/5000 CEFR labels. No WordNet-derived level or named entity was used. All ten tasks remain pending; no shortlist/task/reviewer/approval flags changed.
+
+### Commits and frozen inventory
+
+- Research note commit: `a42f7b1b4700576545208711accde8d70951e6ee`
+- Author-side evidence-register update commit: `516ce7fdbba8881d04ae4123a0d5197ec13774e3`
+- At the time of this report refresh, staging head was `516ce7fdbba8881d04ae4123a0d5197ec13774e3`; production `main` was `dca0db7aa30118ecc18350db8dc406e6cac91554` (staging 2,826 ahead, 0 behind).
+- Frozen shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; independent-review tasks blob remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+- Release-evidence register blob is now `50d4555bbef419be8a1bb94433edf120f581b0bc`, with 36 author-side notes.
+
+Exact current inventory from freshly fetched JSON:
+
+| Level | Written | Unique | Editorial hold | Pending tasks | Independently approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+All entries remain first-pass/unverified. Independent word-review receipts: 0; real George/Emma listening receipts: 0; browser checks: 0; physical iPhone Safari evidence: null; measured Pages hosting evidence: null; protected-asset/privacy attestation: null; production deployment confirmation: null. The canonical approved-release manifest and canonical independent release-evidence file remain absent (GitHub 404) and were not created as placeholders.
+
+### Actual GitHub Actions runs and decoded job logs
+
+These are the actual push-triggered runs on the pre-research staging SHA `543e7eb259da1cc113ab8945a404e77a4835e948`, not runs on the newer research/evidence commits above:
+
+- [Five-level structural QA run 46319646203](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46319646203): **7/7 jobs successful**. Decoded level-job logs show A1, A2, B1, B2 and C1 each `provisional_written: 200`, `review_tasks: 200`, `independently_verified: 0`, `release: BLOCKED`; each logged the staging ref and exact checked-out SHA. The intake-refusal and release-veto jobs also succeeded.
+- [Staging structural QA run 46319646254](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46319646254): **14/14 jobs successful**. The five level-specific structural jobs, five cross-level Node checks, corrupted-provisional-data rejection, audio/release adversarial checks and staging release-denial checks all concluded success.
+- [Independent evidence gate run 46319646287](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46319646287): controlled-denial job **successful**. Its decoded log asserts independently verified counts of zero at all five levels and zero unverified approval claims.
+- [Go-live documentary QC run 46319646241](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46319646241): job conclusion **success**, 78/79 steps successful and one conditional full-evidence enforcement step skipped because no approved release candidate exists. The decoded log reports source-reviewed 0/1,000, both-voice listening 0/1,000 and actual production confirmed false. It explicitly blocks the missing approved manifest, 0/1,000 independent packets, incomplete per-level signoffs, absent George/Emma listening, absent desktop/mobile regression, absent physical iPhone Safari evidence, absent measured Pages hosting evidence, missing final 54-lesson/IELTS/audio/privacy preservation evidence and missing formal release approval. The protected-production-assets comparison passed for this staging snapshot; that is not final preservation/privacy attestation.
+
+The research-note path, release-evidence JSON and this report path are configured in the relevant workflow path filters. The new commits after SHA `543e7eb...` were not included in the runs listed above. A push of this report refresh is expected to trigger the configured checks; their exact-head runs must be checked separately. Do not infer a pass for SHA `516ce7f...` or for this report commit from the successful older baseline.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
