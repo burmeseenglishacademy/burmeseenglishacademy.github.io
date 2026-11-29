@@ -367,3 +367,12 @@ These are static source checks only. The actual 46303053759, 46303053745, 463030
 Immediately before this report-only append, the staging branch compared 2,814 commits ahead of main, with main still at dca0db7aa30118ecc18350db8dc406e6cac91554. No main or production files were changed.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Cross-level deduplication verification — 2026-11-30
+
+The frozen provisional shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551 was re-read without modification. It contains 1,000 entries; each level has exactly 200 entries and 200 unique headwords. Across all five levels there are **0 duplicate headwords** and **0 duplicate normalized headword + part-of-speech + English-definition sense keys**. This is a structural deduplication result only; it does not establish CEFR suitability, exact-sense approval, English/Myanmar quality approval or independent review.
+
+Immediately before this report append, the verified branch head was 5300b2f23416f9332d672a90d9fcbce895571e72 and staging was 2,815 commits ahead of unchanged production main dca0db7aa30118ecc18350db8dc406e6cac91554. This report-only append changes no shortlist, task, production or release-evidence fields.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
