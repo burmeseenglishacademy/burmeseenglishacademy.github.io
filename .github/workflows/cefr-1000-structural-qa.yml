@@ -27,6 +27,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -39,6 +46,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -51,6 +65,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -92,6 +113,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
@@ -144,6 +172,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
@@ -183,6 +218,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
