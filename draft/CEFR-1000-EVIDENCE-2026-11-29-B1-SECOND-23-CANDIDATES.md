@@ -161,3 +161,24 @@
 3. Do not transfer labels between parts of speech: worst adjective A2 versus noun B1; direct film/play verb B1 versus management/control verb C1; lack noun B1 versus verb B2.
 4. Preserve British house style as a separate editorial decision for organization/organisation.
 5. All findings and proposed rewrites are author-side research only. The 23 associated review tasks remain pending. No shortlist entry, CEFR level, source field, editorial hold, reviewer identity, signature, reviewed flag or approval flag was changed.
+
+
+## 6. Three further exact-sense checks from the same B1 range
+
+### crime — CEFR1000-B1-0446
+- **Current selection:** noun, action that breaks the law; example: “The police are investigating the crime.”
+- **Source finding:** Cambridge Learner's Dictionary labels both the illegal-activities noun and the countable illegal-act noun **B1**.
+- **Sources:** https://dictionary.cambridge.org/us/dictionary/learner-english/crime ; https://dictionary.cambridge.org/us/dictionary/essential-british-english/crime
+- **Editorial assessment:** The current countable noun sense and example fit B1. ရာဇဝတ်မှု is suitable. Keep the countable illegal-act sense distinct from the uncountable illegal-activity use, while noting Cambridge labels both B1.
+
+### fully — CEFR1000-B1-0449
+- **Current selection:** adverb, completely, with nothing missing; example: “The battery is fully charged.”
+- **Source finding:** Cambridge Learner's Dictionary labels the adverb meaning “completely” **B1**.
+- **Source:** https://dictionary.cambridge.org/us/dictionary/learner-english/fully
+- **Editorial assessment:** The selected meaning and example align with B1. အပြည့်အဝ is suitable in many contexts; a fluent reviewer should confirm whether a more natural contextual Myanmar rendering is preferable for “fully charged.”
+
+### highly — CEFR1000-B1-0450
+- **Current selection:** adverb, to a great degree / very much; example: “This course is highly recommended.”
+- **Source finding:** Cambridge English Dictionary labels the general degree/intensity adverb **B2** and separately labels the admiration sense (for example, “think highly of”) C2.
+- **Source:** https://dictionary.cambridge.org/us/dictionary/english/highly
+- **Recommendation:** The current general-intensity meaning and example align with the B2 sense, not B1. The Myanmar gloss အလွန်၊ မြင့်မားစွာ is broad and needs contextual review; do not transfer the C2 admiration label to the current example.
