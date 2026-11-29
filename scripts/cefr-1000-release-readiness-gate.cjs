@@ -143,6 +143,24 @@ if(exists(manifestPath)&&exists(evidencePath)){
    const g=ev[gate];
    check(!!g&&g.passed===true&&typeof g.evidence_url==='string'&&/^https:\/\//.test(g.evidence_url)&&typeof g.checked_at==='string'&&!!g.checked_at&&typeof g.reviewer_id==='string'&&!!g.reviewer_id,'missing externally evidenced '+gate);
   }
+  // Browser QA must be bound to the exact release candidate, not a previous build
+  // or an unrelated vocabulary manifest. This includes the real-device review.
+  const approvedManifestSha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,manifestPath))).digest('hex');
+  for(const gate of ['desktop_browser_regression','mobile_browser_regression','physical_iphone_safari']){
+   const g=ev[gate]||{};
+   check(g.tested_commit_sha===ev.production_commit_sha,gate+' evidence must be bound to production commit');
+   check(g.tested_manifest_sha256===approvedManifestSha256,gate+' evidence must be bound to exact approved manifest SHA-256');
+   check(typeof g.test_plan_version==='string'&&!!g.test_plan_version.trim(),gate+' missing test plan version');
+  }
+  const iphone=ev.physical_iphone_safari||{};
+  check(iphone.device_type==='physical'&&typeof iphone.device_model==='string'&&/iphone/i.test(iphone.device_model),
+    'physical_iphone_safari must identify a physical iPhone device');
+  check(typeof iphone.ios_version==='string'&&!!iphone.ios_version.trim(),
+    'physical_iphone_safari missing iOS version');
+  check(typeof iphone.safari_version==='string'&&!!iphone.safari_version.trim(),
+    'physical_iphone_safari missing Safari version');
+  check(typeof iphone.screen_evidence_url==='string'&&/^https:\/\//.test(iphone.screen_evidence_url),
+    'physical_iphone_safari missing screen evidence URL');
   // A generic "Pages passed" boolean is insufficient. Require measured evidence
   // against GitHub's published limits, bound to the exact deployment commit.
   const pages=ev.github_pages_limits||{};

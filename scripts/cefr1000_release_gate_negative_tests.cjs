@@ -114,6 +114,21 @@ evidence.github_pages_limits={
  limits_reference_url:'https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits',
  measured_at:'2026-11-28T08:00:00Z'
 };
+const approvedManifestSha256=digest(fs.readFileSync(manifestPath));
+for(const gate of ['desktop_browser_regression','mobile_browser_regression','physical_iphone_safari']){
+ Object.assign(evidence[gate],{
+  tested_commit_sha:evidence.production_commit_sha,
+  tested_manifest_sha256:approvedManifestSha256,
+  test_plan_version:'cefr1000-browser-qa-v1'
+ });
+}
+Object.assign(evidence.physical_iphone_safari,{
+ device_type:'physical',
+ device_model:'iPhone 16 (synthetic fixture)',
+ ios_version:'18.1 (synthetic fixture)',
+ safari_version:'18.1 (synthetic fixture)',
+ screen_evidence_url:'https://fixture.invalid/evidence/physical-iphone-screen'
+});
 const evidencePath=path.join(draft,'CEFR-1000-INDEPENDENT-RELEASE-EVIDENCE.json');
 const writeEvidence=()=>fs.writeFileSync(evidencePath,JSON.stringify(evidence));
 writeEvidence();
@@ -132,6 +147,39 @@ try{
  assert.equal(baseline.status,0,'Synthetic complete schema fixture should pass schema validation');
  assert.equal(baseline.report.release,'EVIDENCE_SCHEMA_CHECK_PASSED_NOT_DEPLOYMENT_AUTHORIZATION');
  console.log('PASS: complete synthetic fixture satisfies evidence schema only (not deployment authorization)');
+
+ const desktop=evidence.desktop_browser_regression;
+ const originalDesktopCommit=desktop.tested_commit_sha;
+ desktop.tested_commit_sha='f'.repeat(40);
+ writeEvidence();
+ const staleDesktopCommit=runGate();
+ assert.equal(staleDesktopCommit.status,1,'Desktop QA against another commit must be rejected');
+ assert.ok(staleDesktopCommit.report.blockers.some(x=>x.includes('desktop_browser_regression evidence must be bound to production commit')));
+ desktop.tested_commit_sha=originalDesktopCommit;
+ writeEvidence();
+ console.log('PASS: browser regression evidence bound to the wrong commit is rejected');
+
+ const mobile=evidence.mobile_browser_regression;
+ const originalMobileManifest=mobile.tested_manifest_sha256;
+ mobile.tested_manifest_sha256='0'.repeat(64);
+ writeEvidence();
+ const staleMobileManifest=runGate();
+ assert.equal(staleMobileManifest.status,1,'Mobile QA against another approved manifest must be rejected');
+ assert.ok(staleMobileManifest.report.blockers.some(x=>x.includes('mobile_browser_regression evidence must be bound to exact approved manifest SHA-256')));
+ mobile.tested_manifest_sha256=originalMobileManifest;
+ writeEvidence();
+ console.log('PASS: mobile regression evidence bound to another manifest is rejected');
+
+ const iphone=evidence.physical_iphone_safari;
+ const originalDeviceType=iphone.device_type;
+ iphone.device_type='simulator';
+ writeEvidence();
+ const simulatedIphone=runGate();
+ assert.equal(simulatedIphone.status,1,'An iPhone simulator must not satisfy physical-device QA');
+ assert.ok(simulatedIphone.report.blockers.some(x=>x.includes('physical_iphone_safari must identify a physical iPhone device')));
+ iphone.device_type=originalDeviceType;
+ writeEvidence();
+ console.log('PASS: simulated iPhone evidence cannot satisfy physical iPhone Safari QA');
 
  const pages=evidence.github_pages_limits;
  pages.published_site_size_bytes=1_000_000_001;
