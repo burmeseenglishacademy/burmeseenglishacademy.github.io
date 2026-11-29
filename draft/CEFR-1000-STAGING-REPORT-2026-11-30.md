@@ -257,3 +257,32 @@ The sixth-note and register commits, followed by this report update, match the s
 The frozen shortlist/task inventory remains unchanged: A1/A2/B1/B2/C1 each 200 written, 200 unique, 200 pending tasks, 0 independently checked and 0 approved. All 1,000 remain on editorial hold. Final George/Emma listening, browser/mobile regression, physical iPhone Safari, measured hosting, final production-asset/privacy evidence and confirmed deployment remain unverified.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Exact-head verification after sixth C1 research — 2026-11-30
+
+This section records actual completed GitHub Actions runs on staging head `4ed26271f13828bff676135988224b111e208e12` (after the sixth C1 note, evidence-register index and report update):
+
+- [Five-level structural QA run 46302517071](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302517071): **7/7 jobs successful**. The five parallel Python A1/A2/B1/B2/C1 logs each report `provisional_written: 200`, `review_tasks: 200`, `independently_verified: 0`, `release: BLOCKED`, and `STRUCTURAL_ONLY_NOT_APPROVAL`. Intake/adversarial refusal and release-denial jobs also succeeded.
+- [Staging structural QA run 46302517066](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302517066): **14/14 jobs successful**. All five Node cross-level jobs and five Python level-integrity jobs succeeded; the C1 Node log reports 200/200/0 and confirms a canonical task-ID swap was rejected. Corrupted provisional data, audio adversarial and unverified-release denial jobs passed.
+- [Independent evidence gate run 46302517079](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302517079): controlled-denial job **success**. The actual log asserted 200 written and 0 independently verified for each of A1/A2/B1/B2/C1, zero unverified approval claims, and `BLOCKED`.
+- [Go-live documentary QC run 46302517072](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302517072): job conclusion **success**, **78/79 steps succeeded**, and the conditional “Explicitly enforce ALL evidence if release candidate manually checked” step was **skipped** because no independently approved release candidate exists. The evidence-note validator accepted **62 author-side notes / 341 canonical task IDs**, including the new sixth C1 note, with dates, source URLs, provenance SHAs and explicit non-independent scope. The report-only launch audit logged source-reviewed **0/1,000**, George/Emma both-voice listening **0/1,000**, and actual production confirmed `False`. It explicitly blocked the missing approved 1,000-entry manifest, 0/1,000 independent review packets, incomplete per-level signoffs, absent real George/Emma listening receipts, absent matched desktop/mobile regression, absent physical iPhone Safari/British-audio evidence, absent measured Pages-limit evidence, absent final 54-lesson/IELTS/production-audio/privacy preservation evidence and absent formal release approval. The protected-production-assets step passed. Synthetic adversarial checks passed, including author self-review, changed-example receipts, CEFR/source conflicts, wrong-commit deployment evidence, changed 54-lesson hash, mismatched privacy/browser/mobile evidence, simulator-as-physical-iPhone evidence, Pages thresholds and mismatched George/Emma audio. These are fail-closed test results, not real human/device/audio/hosting evidence.
+
+The frozen shortlist and task JSON were re-read after these runs. Exact inventory and flags:
+
+| CEFR level | Written | Unique | Editorial hold | Pending tasks | English / Myanmar / example / level / pronunciation reviewed | Release-approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 / 0 / 0 / 0 / 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 / 0 / 0 / 0 / 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 / 0 / 0 / 0 / 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 / 0 / 0 / 0 / 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 / 0 / 0 / 0 / 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0 / 0 / 0 / 0 / 0** | **0** |
+
+All 1,000 review tasks remain pending, with no reviewer assignment, signed timestamp or task approval. The release-evidence register remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`; its 32 author-side notes are not approval receipts. Independent word-review receipts: 0; audio listening receipts: 0; browser checks: 0; physical iPhone Safari: null; measured hosting: null; preservation attestation: null; production deployment confirmation: null.
+
+The branch at this exact-head check was `4ed26271f13828bff676135988224b111e208e12`; production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554` (staging 2,806 commits ahead). No merge, production edit, publication or deployment occurred.
+
+This report append itself matches the staging-report path filters and will trigger another staging-only verification set. Its actual run conclusions must be checked separately; the four runs above are not represented as runs on the next report commit.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
