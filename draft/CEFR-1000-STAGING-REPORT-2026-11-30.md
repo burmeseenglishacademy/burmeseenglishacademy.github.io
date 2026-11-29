@@ -300,3 +300,48 @@ The preceding report commit `64aff207a9a50d17aa3dbd057f5d1061bbaf920e` was check
 The four runs above were triggered by and verified against `64aff207a9a50d17aa3dbd057f5d1061bbaf920e`, not against the next report append. Inventory, pending-review state and release-evidence register remain exactly as recorded in the preceding section. This final report append also matches the staging report path filters; the next exact-head run set must be inspected separately.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Seventh C1 ten-word source triage and CI traceability update — 2026-11-30
+
+Author-side research note added: draft/CEFR-1000-EVIDENCE-2026-11-30-C1-SEVENTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md (commit 975d096c5c81c2838cbf098e587cf4cc4af9fe31; note blob 903f6c8d70661756211c5f65e47be3c0502e4636). It covers CEFR1000-C1-0971, 0972, 0974-0976 and 0978-0982 with original source-batch indices, source URLs, 2026-11-30 observation date, exact POS/sense findings, fluent-Myanmar proposals and original example-grammar proposals. The release-evidence register now indexes this note (update commit 89a9abe0829e4a8112b808195df02238353b8f28; notes array 33). The shortlist and independent-review-task files were not modified.
+
+Key publisher findings from the seventh batch:
+- Exact Cambridge C1 headword/POS evidence surfaced for arbitrariness (noun), coalesce (verb) and culpability (noun).
+- Cambridge B1 exact-headword evidence surfaced for circumvent (verb) and elucidate (verb); these materially challenge C1 placement.
+- Oxford topic C2 evidence challenges assiduous and conjecture; circumvent has a Cambridge B1 versus Oxford topic C2 conflict.
+- Dissonance is especially nuanced: the live Oxford entry shows OPAL written words C1 and the selected formal “lack of agreement” sense at C2 in Opinion and argument. A stale indexed A2 snippet was not reproduced on the live page. Human reconciliation is required.
+- C1 tags for assiduously, disparagement and disproportionately belong to different POS/headwords and were not transferred to the selected entries.
+- No named-entity issue surfaced; no WordNet synset was used as CEFR proof. Suggested Myanmar and examples remain author proposals only.
+
+### Workflow safeguard improvement
+
+The pre-update five-level run logs showed Node 20 deprecation warnings from actions/checkout@v4 and actions/setup-node@v4. The staging-only workflows were updated:
+- .github/workflows/cefr-1000-five-level-structural-qa.yml: checkout/setup-node/setup-python upgraded to v7; npm/package-manager caching disabled for the read-only Node test; each checkout now logs the exact git SHA and asserts the event is the staging branch. Commit 6384bedbeab72464953b3caa17a6d916c320d201.
+- .github/workflows/cefr-1000-structural-qa.yml: all six checkout jobs now log the exact SHA and fail if the event ref is not cefr-5000-bilingual-qa-staging. Commit 5fb619a1c9b54e431fa3f2899e20022017a7d674.
+- .github/workflows/cefr-1000-go-live-qc-gate.yml: documentary gate logs the exact SHA and asserts the staging branch before running any checks. Commit 640519a22cc76ab67177c456f2ba1b232610e81f.
+
+### Actual pre-update Actions evidence checked
+
+These runs were inspected through job conclusions and decoded logs. They are the pre-workflow-update baseline, not proof that the new trace steps have already passed:
+- [Five-level structural QA run 46303053759](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053759): 7/7 jobs successful. A1/A2/B1/B2/C1 each logged 200 provisional entries, 200 review tasks, 0 independently verified, release BLOCKED, scope STRUCTURAL_ONLY_NOT_APPROVAL.
+- [Staging structural QA run 46303053745](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053745): 14/14 jobs successful. Five Python level-integrity jobs, five Node cross-level jobs, mutation tests, audio adversarial checks and release denial all succeeded. C1 logged 200/200/0 and rejected a canonical task-ID swap.
+- [Independent evidence gate run 46303053733](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053733): controlled-denial job successful.
+- [Go-live documentary QC run 46303053849](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053849): job conclusion success; 78/79 steps succeeded and one conditional full-evidence enforcement step was skipped because no independently approved release candidate exists. Actual log: source-reviewed 0/1,000; George/Emma both-voice listening 0/1,000; production confirmed false. Synthetic Pages thresholds and adversarial forgeries were checked, and the protected-production-assets check passed. These are test-logic results, not real hosting, listening, device or preservation evidence.
+
+### Frozen inventory recheck
+
+| Level | Written | Unique | Editorial hold | Pending tasks | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+The release-evidence status remains BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH. Independent word-review receipts remain 0; real George/Emma listening receipts 0; browser/mobile checks 0; physical iPhone Safari evidence null; measured Pages hosting evidence null; final 54-lesson/IELTS/production-audio/privacy preservation attestation null; production deployment confirmation null.
+
+Before this update, staging head was 1456fd529a89edc8847aa70431a1127eedcb6394 and production main was dca0db7aa30118ecc18350db8dc406e6cac91554. The branch was 2,808 commits ahead of main. This run changed only the staging branch. The new workflow changes trigger fresh Actions runs; those post-update exact-head runs must be inspected separately and must not be inferred from the pre-update runs above.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
