@@ -98,3 +98,14 @@ A repository-metadata snapshot returned `size=126189` KiB (about 123.2 MiB) for 
 At this refresh, production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. The shortlist/task/evidence-register blobs remain unchanged. The report refresh itself is covered by the new staging-report path trigger; no merge, publication or deployment occurred.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Exact-head verification of the report refresh — 2026-11-30
+
+The report refresh commit `6b586af8080c8d4fe5e0584fbb964dcb0a603666` was checked before this final report append:
+
+- [Go-live documentary QC run 46284950262](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46284950262), exact head `6b586af8080c8d4fe5e0584fbb964dcb0a603666`: **success**, 78/79 steps successful; the only skipped step was the conditional full-evidence enforcement step, skipped because no approved release candidate exists. Its log again accepted **59 author-side notes / 316 canonical task IDs** and explicitly recorded source-reviewed **0/1,000**, both-voice listening **0/1,000**, production confirmed `False`, and the release blockers listed above. The production-protection step passed.
+- [Independent evidence gate run 46284950302](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46284950302), exact same head: controlled-denial job concluded **success**. Its actual log asserts `written={A1:200,A2:200,B1:200,B2:200,C1:200}`, `independently_verified={A1:0,A2:0,B1:0,B2:0,C1:0}` and zero unverified approval claims.
+- [Parallel structural QA run 46284663908](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46284663908) on the report-creation commit `03ae9d28300cdeb67582866883f12f07f4666fb0`: **14/14 jobs successful**. The inventory itself was unchanged after the exact-head five-level structural run 46284405231 on the research-note commit.
+
+This final report append is another staging-only documentation change. Because the go-live path filter now includes dated staging reports, this commit should trigger another report-only go-live run and controlled-denial evidence run; their actual conclusions must be checked rather than assumed. No merge, production edit, publication or deployment is authorized by successful CI.
