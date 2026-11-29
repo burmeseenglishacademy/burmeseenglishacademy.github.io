@@ -9,7 +9,11 @@ on:
       - .github/workflows/cefr-1000-go-live-qc-gate.yml
       - tools/check_cefr_1000_provisional_inventory.py
       - draft/CEFR-1000-PROVISIONAL-SHORTLIST.json
+      - draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json
+      - draft/CEFR-1000-APPROVED-RELEASE-MANIFEST.json
+      - draft/CEFR-1000-INDEPENDENT-RELEASE-EVIDENCE.json
       - 'draft/CEFR-1000-EVIDENCE-*.md'
+      - 'draft/CEFR-1000-STAGING-REPORT-*.md'
       - tools/validate_cefr1000_evidence_notes.py
       - tests/test_cefr1000_evidence_notes.py
       - draft/CEFR-1000-C1-SIX-TRIBUTE-CONSISTENTLY-CAMBRIDGE-SENSE-2026-11-03.json
