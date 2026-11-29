@@ -80,3 +80,21 @@ The latest completed go-live documentary QC available at this report snapshot is
 All five levels remain 200 written / 200 unique / 200 pending tasks / **0 independently checked or approved**. The new C1 evidence note is author-side research only. Human-independent English, Myanmar, example and exact-sense CEFR signoff, final George/Emma audio and real listening, browser/mobile regression, physical iPhone Safari QA, measured hosting limits, preservation/privacy evidence and confirmed production deployment remain mandatory.
 
 **STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** Production `main` remains at `dca0db7aa30118ecc18350db8dc406e6cac91554`; no production files were changed by the research-note commit.
+
+
+## Post-report exact-head refresh — 2026-11-30
+
+The report file was created at `03ae9d28300cdeb67582866883f12f07f4666fb0`. The go-live workflow was then hardened in commit `7e4ba4ec5f84d50afd450292e5ddaf423e372295`: its push path filter now includes the independent-review task JSON, approved-release manifest, independent release-evidence file and dated staging reports, in addition to the existing provisional shortlist and author evidence notes. Changes to these gate inputs and reports will now trigger documentary go-live QC on the staging branch.
+
+For workflow commit `7e4ba4ec5f84d50afd450292e5ddaf423e372295`:
+
+- [Go-live documentary QC run 46284710129](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46284710129) concluded **success**. The job had 79 steps: 78 succeeded and the conditional “Explicitly enforce ALL evidence if release candidate manually checked” step was **skipped**, because there is no independently approved release candidate. The evidence-note validator accepted **59 author-side notes / 316 canonical task IDs**, with dates, source URLs, provenance SHAs and explicit non-independent scope.
+- The actual report-only launch audit logged source-reviewed **0/1,000**, both-voice George/Emma listening **0/1,000**, and actual production confirmed `False`. It explicitly blocked the missing approved manifest, 0/1,000 independent word-review packets, incomplete per-level signoffs, absent real audio listening receipts, absent matched desktop/mobile Chromium and WebKit regression, absent physical iPhone Safari/British-audio evidence, absent measured Pages-limit evidence, absent final 54-lesson/IELTS/audio/privacy preservation evidence and absent formal release approval.
+- The production-protection step passed and logged `PASS: protected production assets untouched by staging migration`. This is a preservation guard check, not a substitute for final content-hash and privacy attestations.
+- The synthetic adversarial checks passed, including wrong-commit deployment evidence, wrong-manifest browser evidence, simulated-device-as-physical-iPhone evidence, Pages threshold failures, author self-review, stale content-hash receipts, source-level conflicts and mismatched George/Emma audio. No real review, listening or device evidence was created.
+
+A repository-metadata snapshot returned `size=126189` KiB (about 123.2 MiB) for the source repository. This is a partial repository-size observation only; it is **not** a measured published Pages site, Pages artifact, monthly bandwidth or build-rate result. The release register's hosting evidence remains null, and the go-live audit correctly continues to report no actual measured Pages-limit evidence.
+
+At this refresh, production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. The shortlist/task/evidence-register blobs remain unchanged. The report refresh itself is covered by the new staging-report path trigger; no merge, publication or deployment occurred.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
