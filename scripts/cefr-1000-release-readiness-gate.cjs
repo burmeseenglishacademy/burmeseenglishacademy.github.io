@@ -143,6 +143,27 @@ if(exists(manifestPath)&&exists(evidencePath)){
    const g=ev[gate];
    check(!!g&&g.passed===true&&typeof g.evidence_url==='string'&&/^https:\/\//.test(g.evidence_url)&&typeof g.checked_at==='string'&&!!g.checked_at&&typeof g.reviewer_id==='string'&&!!g.reviewer_id,'missing externally evidenced '+gate);
   }
+  // Preservation receipts and the live deployment must be bound to the exact
+  // production commit. A generic passed flag or unrelated URL cannot prove this.
+  for(const gate of ['protected_54_lessons','protected_ielts_bank','protected_production_audio']){
+   const g=ev[gate]||{};
+   check(g.checked_commit_sha===ev.production_commit_sha,gate+' preservation evidence must be bound to production commit');
+   check(typeof g.baseline_sha256==='string'&&/^[a-f0-9]{64}$/.test(g.baseline_sha256)&&
+     typeof g.current_sha256==='string'&&/^[a-f0-9]{64}$/.test(g.current_sha256),
+     gate+' preservation evidence must include baseline and current SHA-256');
+   check(g.baseline_sha256===g.current_sha256,gate+' baseline/current SHA-256 must match');
+  }
+  const privacy=ev.privacy||{};
+  check(privacy.checked_commit_sha===ev.production_commit_sha,'privacy evidence must be bound to production commit');
+  check(typeof privacy.policy_version==='string'&&!!privacy.policy_version.trim(),'privacy evidence missing policy version');
+  check(typeof privacy.audit_scope==='string'&&!!privacy.audit_scope.trim(),'privacy evidence missing audit scope');
+  const deployment=ev.production_deployment||{};
+  check(deployment.commit_sha===ev.production_commit_sha,'production deployment commit does not match verified production commit');
+  check(typeof deployment.deployment_id==='string'&&!!deployment.deployment_id.trim(),'production deployment missing deployment ID');
+  check(typeof deployment.live_url==='string'&&/^https:\/\//.test(deployment.live_url),'production deployment must include the verified live URL');
+  check(typeof deployment.deployed_at==='string'&&!Number.isNaN(Date.parse(deployment.deployed_at)),'production deployment missing valid deployed_at timestamp');
+  check(typeof deployment.verified_live_at==='string'&&!Number.isNaN(Date.parse(deployment.verified_live_at))&&
+    Date.parse(deployment.verified_live_at)>=Date.parse(deployment.deployed_at||''),'production live verification must occur at or after deployment');
   // Browser QA must be bound to the exact release candidate, not a previous build
   // or an unrelated vocabulary manifest. This includes the real-device review.
   const approvedManifestSha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,manifestPath))).digest('hex');
