@@ -295,3 +295,25 @@ Editorial findings: the current chair definition omits the back, and `ကုလ�
 The note is author-side evidence research only. All nine entries remain on editorial hold and their review tasks remain pending. No shortlist or review-task JSON field, level, reviewer identity, signature, review flag, approval, audio status or release status was changed. The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the review-task blob remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
 
 The note was committed as `3f4829433c74fc461d017a40bf28c6dacfa2a9d4`. Its post-commit structural, independent-evidence and go-live documentary workflow runs are to be checked before reporting verification. Research evidence and successful CI, if any, do not constitute independent review or release approval.
+
+
+## Additional A1 exact-sense research — tasks 0103–0112 (2026-11-29)
+
+A new dated source-research note was added on the staging branch:
+
+- [A1 with-to-where exact-sense and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-29-A1-WITH-TO-WHERE-EXACT-SENSE-AND-MYANMAR-TRIAGE.md). It covers canonical tasks CEFR1000-A1-0103 through CEFR1000-A1-0112: `with`, `for`, `of`, `at`, `as`, `by`, `about`, `after`, `before` and `where`. The note records 2026-11-29 source observations, Cambridge exact-sense CEFR labels, source URLs, original source indices 103–112, frozen shortlist/task/source blob provenance, example alignment and Myanmar naturalness triage.
+
+The selected Cambridge senses support A1 for nine candidates: `with` (company/accompaniment), `for` (intended recipient/use), `of` (possession/relationship), `at` (place/time), `as` (role/job), `about` (subject), `after` (following a time/event), `before` (earlier time) and `where` (place/position question). A material mismatch is recorded for `by`: the current A1 example “I go to work by bus” selects the method-of-transport sense, which Cambridge labels A2. The current definition also combines passive-agent and method uses. Independent reviewers must resolve the level/sense/example conflict; no frozen shortlist level was changed. The note also flags `where`'s current “question word” POS label for taxonomy review because Cambridge classifies the selected interrogative use as an adverb, distinct from its A2 conjunction use.
+
+The note is author-side research only. All ten entries remain on editorial hold and their independent-review tasks remain pending. No shortlist or review-task JSON field, level, reviewer identity, signature, review flag, approval, audio status or release status was changed. The frozen shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the review-task blob remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`; the original A1 starter blob remains `ff1e93f60828ef2f94c9146522ce94075183b0ae`.
+
+### Parent-head CI verification and new-note runs
+
+On parent report head `bd67575f589f297591c86cf6f88885e29c99b5c1`:
+- [Structural QA run 46260623864](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46260623864): **14/14 jobs successful**. Actual A1 Python output reported `errors: []` and `independent_approval_inferred: false`; A1 Node output reported 200 provisional entries, 200 review tasks, 0 independently verified and release `BLOCKED`. All five level-specific Python and Node jobs completed successfully.
+- [Independent evidence gate run 46260623850](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46260623850): controlled denial successful. Its log asserted written counts `{A1:200,A2:200,B1:200,B2:200,C1:200}`, independently verified counts all zero, claimed unverified approvals all zero, and a blocked release.
+- [Go-live documentary QC run 46260597293](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46260597293): overall success; protected production assets untouched. The explicit full-evidence enforcement step was skipped because no approved release candidate exists. Success means the gate correctly denied/withheld release, not that launch requirements passed.
+
+The new research note commit is `fbb6b2be0a32495829957599f5eef69cb8f161e2`. Its exact-head structural, independent-evidence and go-live documentary runs are `46269026912`, `46269026911` and `46269026930`; they were still in progress when this report update was prepared and must be checked separately. The current release counts remain 200 written per level, 0 independently verified per level, and all 1,000 on editorial hold. Real George/Emma listening signoffs remain 0/1,000; final approved-manifest browser/mobile evidence, physical iPhone Safari review, measured hosting evidence, preservation/privacy receipts and confirmed production deployment remain absent.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
