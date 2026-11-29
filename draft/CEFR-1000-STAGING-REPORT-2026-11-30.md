@@ -470,3 +470,21 @@ After commit `7d1a79f3cb029f3190ac27098dfb6ed0872c0a46`, the GitHub combined-sta
 Before this report append, staging was 2,821 commits ahead of production main `dca0db7aa30118ecc18350db8dc406e6cac91554`. This run changes only the staging branch and author-side research/evidence documentation. The provisional shortlist, independent-review tasks and production files remain untouched.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Additional actual GitHub Actions baseline log audit — 2026-11-30
+
+Fetched the job lists, step summaries and decoded logs for the previously cited branch runs rather than relying only on their green badges:
+
+- [Run 46303053759](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053759): **7/7 jobs successful**. All five level jobs (A1, A2, B1, B2, C1) logged 200 provisional entries, 200 review tasks, 0 independently verified and `release: BLOCKED`. The job logs show the staging branch was checked out. This older run used `actions/checkout@v4` and `actions/setup-node@v4`; it is not evidence that the current v7 workflow revision ran.
+- [Run 46303053745](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053745): **14/14 jobs successful**. The C1 Node cross-level job logged 200 provisional / 200 tasks / 0 independently verified and rejected a canonical task-ID swap. The C1 structural job succeeded. The audio/release adversarial job rejected wrong-commit deployment evidence, missing live URL, changed 54-lesson hash, wrong-manifest browser evidence, simulator-as-physical-iPhone evidence, Pages-limit violations, author self-review, pending/conflicting CEFR receipts and mismatched George/Emma audio. These were synthetic negative tests; the log explicitly states no real review or audio evidence was created.
+- [Run 46303053733](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053733): controlled-denial job concluded **success**. Its artifact metadata identifies branch `cefr-5000-bilingual-qa-staging` and head SHA `1456fd529a89edc8847aa70431a1127eedcb6394`.
+- [Run 46303053849](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46303053849): documentary go-live job concluded **success**, with **78/79 steps successful** and only the conditional full-evidence enforcement step skipped because no approved release candidate exists. Artifact metadata identifies the same branch and head SHA `1456fd529a89edc8847aa70431a1127eedcb6394`. The decoded log reports source-reviewed **0/1,000**, both-voice listening **0/1,000**, actual production confirmed `False`; the production-protection step logged `PASS: protected production assets untouched by staging migration`. That guard pass is not a substitute for final preservation hashes or privacy attestations.
+
+The above runs are historical baseline evidence on SHA `1456fd529a89edc8847aa70431a1127eedcb6394`, before this run's research, evidence-index and report commits. They are not represented as exact-head checks for the current report commit. No failures were present in the inspected jobs, so no rerun was needed.
+
+Static inspection of the current workflow sources confirms the five-level workflow still defines a non-fail-fast A1/A2/B1/B2/C1 matrix and now uses `actions/checkout@v7`, `actions/setup-node@v7` and `actions/setup-python@v7`; the independent evidence gate uses checkout/setup-node v7. This is workflow-source verification, not a claim that these current revisions have completed on the latest commit.
+
+After the report commit immediately preceding this section, the combined-status endpoint returned no statuses and the connector's commit-workflow-runs endpoint returned no PR-triggered runs for SHA `7eadcc1d3c078f0c86849266d7191cceb594eff6`. Therefore exact-head Actions conclusions for that SHA remain unverified. The dated report append below is intended to trigger the configured staging workflows; their results must be inspected separately.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
