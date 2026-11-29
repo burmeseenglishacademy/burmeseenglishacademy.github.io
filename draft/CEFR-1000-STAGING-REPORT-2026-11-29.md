@@ -6,7 +6,7 @@
 
 Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
 Working branch: `cefr-5000-bilingual-qa-staging`  
-Branch head immediately before this report refresh: `a83143ebcbed9a70545527ad5f154ccfd66d463b` (the A1 tasks 0064–0073 evidence note had just been added on this staging branch).
+Evidence-note commit documented in this report: `a83143ebcbed9a70545527ad5f154ccfd66d463b` (A1 tasks 0084–0093 exact-sense research).
 
 The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
 - Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
