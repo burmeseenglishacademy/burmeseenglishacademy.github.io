@@ -1354,3 +1354,25 @@ The shortlist and independent-review task JSON were re-fetched and parsed after 
 Release blockers remain 0/1,000 independent English/Myanmar/example/source-backed CEFR signoffs; 0/3,992 real George/Emma listening signoffs; no final approved-manifest browser/mobile regression; no physical iPhone Safari evidence; no final Pages artifact/hosting measurement; no final release-bound preservation receipt; and no confirmed production deployment.
 
 **Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, public deployment or change to `main` was made.
+
+
+## B2 note CI and documentary gate completed — 2026-11-29
+
+The new B2 note commit `8436b74b5b03ac250aa61cf99e7f9e2653ddfc87` was subsequently checked by actual GitHub Actions runs:
+
+- Structural run [`46211051500`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46211051500) completed **14/14 jobs successfully** on the B2 note commit. Python A1–C1 structural jobs each logged `errors: []` and `independent_approval_inferred: false`. Node A1–C1 jobs each logged 200 provisional entries, 200 review tasks, 0 independently verified, `release: BLOCKED`, and `STRUCTURAL_ONLY_NOT_APPROVAL`; canonical task-ID swaps were rejected. The 20 corrupted-data negative cases were rejected, and the audio/Pages adversarial tests passed.
+- Documentary gate [`46211051421`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46211051421) completed **1/1 job successfully**. Actual 865-line log confirms the read-only evidence-note validator passed: **40 author-side evidence notes and 157 canonical task IDs referenced**, with dates, source URLs, provenance SHAs and non-independent scope present. It explicitly says no shortlist, task, reviewer, approval or release fields changed.
+- The documentary run's actual release report still says source-reviewed 0/1,000, both-voice listening 0/1,000, and actual production confirmed false. It blocks the missing independently approved 1,000-entry manifest, 0 independent review packets, missing per-level signoffs, missing real George/Emma listening receipts, missing final approved-manifest desktop/mobile regression evidence, missing physical iPhone Safari/British audio evidence, missing measured GitHub Pages hosting limits, missing final protected-asset preservation evidence and missing formal release approval. The workflow uploaded its blocker report artifact (ID `15289508843`, 1,524 bytes). The same log confirms protected production assets were untouched.
+- After the report update, structural run [`46211088588`](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46211088588) completed **14/14 jobs successfully** on report commit `31e13fdb70f99e3a9021fe29720de0b4f78be1a8`. Its B2 Python job `141184729361` logged `errors: []` and `independent_approval_inferred: false`; B2 Node job `141184729328` logged 200 provisional entries, 200 tasks, 0 independently verified, release BLOCKED, and rejected a canonical task-ID swap. All five level-specific Python and five Node jobs, corrupted-data rejection, audio/Pages negative tests and release-denial jobs concluded success.
+
+These successes mean the source-note provenance and fail-closed tests passed; they do not mean the B2 entries passed independent editorial review or that any release gate was cleared. The B2 note remains author-side research and all nine words remain held.
+
+## Current B2 batch and project status
+
+The B2 source triage identified seven clear publisher/level challenges (`advertising`, `anniversary`, `attractive`, `broad`, `height`, `retail`, `reform`), one definition/example sense mismatch (`portion`), and one aligned B2 evidence lead (`expansion`). No provisional entry was edited or approved.
+
+The frozen shortlist/task inventory remains unchanged: shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`. A1, A2, B1, B2 and C1 each remain 200 written, 200 unique, 200 pending review tasks, 200 editorial holds and 0 independent approvals (1,000 total).
+
+Previously generated George/Emma technical candidate audio remains 3,992 recordings, but actual listening signoff remains 0/3,992. No final approved-manifest browser/mobile regression, physical iPhone Safari evidence, measured final Pages artifact/hosting clearance, final release-bound preservation receipt or production deployment confirmation exists.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.** No merge, deployment, or change to `main` or protected production assets was made.
