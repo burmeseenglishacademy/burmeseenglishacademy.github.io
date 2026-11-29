@@ -286,3 +286,17 @@ The branch at this exact-head check was `4ed26271f13828bff676135988224b111e208e1
 This report append itself matches the staging-report path filters and will trigger another staging-only verification set. Its actual run conclusions must be checked separately; the four runs above are not represented as runs on the next report commit.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+## Final exact-head CI check after the report append — 2026-11-30
+
+The preceding report commit `64aff207a9a50d17aa3dbd057f5d1061bbaf920e` was checked against its actual Actions runs and decoded job logs:
+
+- [Five-level structural QA run 46302787965](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302787965): **7/7 jobs successful**. A1/A2/B1/B2/C1 each logged 200 provisional entries, 200 review tasks, 0 independently verified and `release: BLOCKED`.
+- [Staging structural QA run 46302787883](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302787883): **14/14 jobs successful**. Five level-specific integrity checks and five cross-level checks passed; C1 reported 200/200/0 and rejected a canonical task-ID swap. Corrupted-data, audio adversarial and release-denial jobs passed.
+- [Independent evidence gate run 46302787855](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302787855): controlled-denial job successful; actual log confirms 1,000 provisional entries and 0 independently approved.
+- [Go-live documentary QC run 46302787905](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46302787905): **78/79 steps successful**; the conditional full-evidence enforcement step was skipped because no independently approved release candidate exists. The validator accepted 62 author-side notes / 341 canonical task IDs. Actual launch log again reported source-reviewed 0/1,000, both-voice George/Emma listening 0/1,000 and production confirmed false. Missing independent manifest/reviews, real audio listening, matched desktop/mobile regression, physical iPhone Safari, measured Pages limits, final production-preservation/privacy evidence and formal release approval remain blockers. The protected-production-assets check passed.
+
+The four runs above were triggered by and verified against `64aff207a9a50d17aa3dbd057f5d1061bbaf920e`, not against the next report append. Inventory, pending-review state and release-evidence register remain exactly as recorded in the preceding section. This final report append also matches the staging report path filters; the next exact-head run set must be inspected separately.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
