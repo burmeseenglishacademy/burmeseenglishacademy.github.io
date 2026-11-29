@@ -6,7 +6,7 @@
 
 Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`  
 Working branch: `cefr-5000-bilingual-qa-staging`  
-Branch head immediately before this report refresh: `d1639729d836e356d4150bd6973d8151e6421d51` (this report refresh will become the next branch head).
+Branch head immediately before this report refresh: `8f54c057174104298cb1ab8842674c3c0a027bfb` (this report refresh will become the next branch head).
 
 The provisional shortlist and independent-review tasks were fetched and parsed from this branch. Their original blob SHAs remain:
 - Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
@@ -116,3 +116,14 @@ A fifth dated research note was added without changing the frozen shortlist or i
 Key findings: company, change and order have Cambridge A2 support for the selected senses. Case has Cambridge B1 situation-sense evidence versus Oxford 3000 A2 list evidence; believe has Cambridge A2 versus Oxford 3000 A1. The current senses for system (Cambridge B1), support (Cambridge B1), power-control noun (Cambridge B2) and job-paid-employment noun (Cambridge A1) are level-placement challenges. Enough is a determiner in the current example; Oxford 3000 lists the determiner at A1, while Cambridge Grammar confirms the POS but does not provide a CEFR label in the cited page. Job's distinct task/piece-of-work noun is A2, but that is not the sense used by the current definition/example. These are author-side research findings, not independent reviews or approvals; no level changes or quota replacements were made.
 
 The note is joined to the unchanged frozen JSON files by task ID, headword, POS, source index and source blob SHA. It proposes editorial dispositions only and does not alter the provisional entries. The previous exact-head verification before adding this note found 14/14 structural QA jobs successful in run [46234308255](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46234308255) and the one-job controlled independent-evidence denial successful in run [46234308242](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46234308242), both on head `caaf19f95f7a6df36a5afa239bd60e1b77ce9f2b`. The note/report commit requires its own post-commit workflow verification.
+
+
+## Additional A1 function-word and pronoun exact-sense audit — 2026-11-29
+
+A sixth dated A1 evidence note was added without changing the frozen shortlist or review tasks:
+
+- [A1 prepositions, negation, choice, pronouns and core verb exact-sense audit](CEFR-1000-EVIDENCE-2026-11-29-A1-PREPOSITIONS-NEGATION-CHOICE-AND-PRONOUNS.md). It covers canonical tasks CEFR1000-A1-0032 through 0041 (excluding no tasks in this ten-entry run; headwords: `in`, `on`, `have`, `not`, `but`, `or`, `all`, `me`, `one`, `like`). The note records exact POS/sense, Cambridge Learner's Dictionary CEFR labels, Oxford 3000 A1 word/POS cross-check, source URLs, observation date, grammar/example alignment, Myanmar rendering and editorial recommendations.
+
+Key findings: Cambridge labels the selected exact senses A1 for all ten. Oxford's official A1 list also contains all ten selected word/POS forms, but its list is broad and is not sense-by-sense approval. Two important shortlist mismatches were found: `have` is defined as own/possess but the current example “I have two sisters” expresses a family relationship rather than literal possession; `all` is defined as “the whole number or amount” (Cambridge A2 whole-amount sense) while “All students are here” selects the Cambridge A1 every-member/group sense. The note proposes an object-possession example for `have` and a narrower A1 group definition for `all`. It also records minor learner-definition simplification for `me` and `like`, while retaining the other entries provisionally.
+
+The new note is author-side research only. All ten entries remain on editorial hold and their independent-review tasks remain pending. No source URLs, observation dates, reviewer identities, signatures, review statuses, levels, shortlist wording or approval fields were added to either frozen JSON file. These ten author-researched entries do not count as independently checked words.
