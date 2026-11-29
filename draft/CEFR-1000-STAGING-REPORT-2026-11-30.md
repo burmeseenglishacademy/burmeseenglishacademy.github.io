@@ -131,3 +131,44 @@ The final report commit `baac882058b5c1ef53d2cc26d0e734939fb866c5` was verified 
 - [Go-live documentary QC run 46285340696](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46285340696): **success**, 78/79 steps successful; only the conditional full-evidence enforcement step was skipped because no approved release candidate exists. The validator accepted 59 author-side notes / 316 canonical task IDs. The actual report-only gate continued to show 0/1,000 source-reviewed, 0/1,000 both-voice listening and production confirmed `False`; all missing manifest, independent review, audio, browser/mobile, physical iPhone, hosting, preservation/privacy and formal-approval blockers remain. The protected-production-assets check passed.
 
 The branch remains staging-only. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; shortlist, review-task and release-evidence blobs remain unchanged. This report append will itself trigger the dated-report workflows; no release action is taken.
+
+
+## C1 fourth ten-word source research and exact-head verification — 2026-11-30
+
+Added the author-side research packet [C1 fourth ten-word exact-sense and CEFR triage](CEFR-1000-EVIDENCE-2026-11-30-C1-FOURTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md) at commit `83d288a888747dad7147ca3e2892fb40af05c90f`, then indexed its dated provenance summary in `draft/CEFR-1000-RELEASE-EVIDENCE.json` at commit `f1e5395329aa6ecdebf834592161c4eab0e4888e`. The research covers C1 task IDs `CEFR1000-C1-0883`–`CEFR1000-C1-0892` and records exact dictionary sense, POS, Oxford 5000 word/POS position, Cambridge sense-level labels where visible, Myanmar gloss issues, example grammar and source-access limitations.
+
+Key findings (all ten remain held):
+- Cambridge C1 exact-sense leads: `abandon` in its STOP sense (not its separate B2 LEAVE sense), `inclusion`, and `isolation` only in its loneliness/social-isolation sense.
+- Oxford 5000 C1 word/POS signals: `aesthetic`, `algorithm`, `complexity`, `dignity`, `ideology`, `inclusion`, `isolation`.
+- Discrepancies needing independent adjudication: `complexity` (Cambridge C2 / Oxford C1), `dignity` (Cambridge C2 / Oxford C1), `accommodate` (Oxford B2), and `deliberately` (Cambridge B2). `abandon` and `deliberately` were absent from the inspected Oxford 5000 PDF; absence is not a level.
+- Bilingual/example issues: narrow `accommodate` to the hall-capacity sense; clarify the algorithm gloss as instructions/rules rather than merely a method; make the noun gloss for `inclusion` more direct; separate loneliness from physical/social separation for `isolation`; refine the collocation in the `complexity` example. No shortlist text or level was edited.
+- Oxford 5000 was opened directly on 2026-11-30. Cambridge entries were retrieved as search-indexed publisher extracts; direct page opens returned HTTP 403. The packet preserves URLs and observation date and does not treat those extracts as independent human review.
+
+### Frozen shortlist and task inventory audit
+
+The current shortlist and separate review-task files were re-read and parsed. Counts below are exact for the frozen shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+| Level | Written | Unique headwords | Unique headword/POS | Review tasks | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+There are no cross-level duplicate headwords in the frozen 1,000-entry shortlist. This is a structural inventory result only; it does not establish sense suitability, CEFR correctness or human approval. All 1,000 remain on editorial hold.
+
+### Actual Actions verification
+
+The actual workflow job conclusions and logs were inspected, not inferred from workflow names:
+
+- On research-note commit `83d288a888747dad7147ca3e2892fb40af05c90f`, [parallel structural QA run 46291002146](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291002146) completed **14/14 jobs successfully**; [independent-evidence controlled-denial run 46291002161](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291002161) completed **1/1 job successfully** and logged written `{A1:200,A2:200,B1:200,B2:200,C1:200}`, independently verified `{A1:0,A2:0,B1:0,B2:0,C1:0}`, and zero unverified approval claims. [Go-live documentary QC run 46291002183](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291002183) completed successfully with the conditional full-evidence enforcement step skipped because there is no approved release candidate.
+- On evidence-index commit `f1e5395329aa6ecdebf834592161c4eab0e4888e`, [parallel structural QA run 46291022278](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291022278) completed **14/14 jobs successfully**, and the additional [legacy structural QA run 46291022350](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291022350) completed **11/11 jobs successfully**. C1 Python logged `errors: []` and `independent_approval_inferred: false`; C1 Node logged 200 provisional / 200 review tasks / 0 independently verified / `BLOCKED` and rejected a canonical task-ID swap.
+- [Go-live documentary QC run 46291022249](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46291022249) completed with overall **success** and **78/79 steps successful**; the one skipped step was the conditional full-evidence enforcement step. The provenance validator accepted **60 author-side evidence notes and 324 canonical task IDs**. Its actual report-only gate logged source-reviewed **0/1,000**, both-voice listening **0/1,000**, and production confirmed `False`. It explicitly blocked on the missing independently approved 1,000-entry manifest, 0 independent word-review packets, missing stage signoffs, absent real George/Emma listening receipts, missing matched desktop/mobile Chromium and WebKit regression, missing physical iPhone Safari/British-audio evidence, missing measured Pages limits, missing 54-lesson/IELTS/audio/privacy preservation evidence and missing formal release approval. The protected-production-assets check passed.
+
+The same go-live log tests the **policy thresholds** for the 1 GB published-site/repository recommendation, 10 GB Pages artifact, 600-second deployment, 100 GB monthly bandwidth soft limit and native 10-builds/hour limit (with the custom Actions exception scoped). These are passing safeguard tests, **not actual measurements** of the production site or a completed hosting gate. The release-evidence register still has zero independent-review receipts, zero audio-listening receipts, zero browser-check receipts, and null physical-iPhone, measured-hosting, preservation and deployment confirmations.
+
+The staging branch head at the end of this verification was `f1e5395329aa6ecdebf834592161c4eab0e4888e`. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, production edit, publication or deployment occurred.
+
+**Decision: STAGING ONLY — DO NOT PUBLISH.** The next report append will trigger the staging workflows again; their actual run conclusions must be checked before recording final exact-head CI status.
