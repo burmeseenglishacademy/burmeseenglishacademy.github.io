@@ -5,6 +5,8 @@ on:
     paths:
       - 'draft/CEFR-1000-PROVISIONAL-SHORTLIST.json'
       - 'draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json'
+      - 'draft/CEFR-1000-EVIDENCE-*.md'
+      - 'draft/CEFR-1000-STAGING-REPORT-*.md'
       - 'scripts/cefr-1000-level-structural-qa.cjs'
       - 'scripts/cefr1000_provisional_intake_guard.py'
       - 'scripts/test_cefr1000_provisional_intake_guard.py'
