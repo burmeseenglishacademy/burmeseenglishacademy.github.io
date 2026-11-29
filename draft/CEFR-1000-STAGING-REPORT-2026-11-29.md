@@ -341,3 +341,20 @@ The report update commit `1824327e65b7f58d1add64ce7c737bdcba2f216f` passed:
 - [Independent evidence gate run 46269313259](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46269313259): controlled-denial job successful. Its log asserts all five levels have 200 written and 0 independently verified, with 0 unverified approval claims.
 
 At this check, staging branch head was `1824327e65b7f58d1add64ce7c737bdcba2f216f`; production `main` remained `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, publication, main-branch modification or deployment occurred.
+
+
+## Additional A1 be/do-form, cardinal-numeral and Myanmar audit — 2026-11-29
+
+A further source-research note was added on the staging branch:
+
+- [A1 be/do forms and cardinal numerals — exact-sense, morphology and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-29-A1-BE-DO-AND-NUMERALS-EXACT-SENSE-AND-MORPHOLOGY-AUDIT.md). It covers tasks CEFR1000-A1-0119 through CEFR1000-A1-0128: `is`, `are`, `do`, `does`, `did`, `four`, `five`, `six`, `seven` and `eight`. The note records Cambridge exact-form/lemma evidence, source URLs, 2026-11-29 observation date, source indices 120–129, original starter/shortlist/task provenance, example grammar and Myanmar classifier/translation observations.
+
+The five be/do forms have important evidence distinctions. Cambridge labels the relevant basic `be` descriptive, existence and position senses A1 and confirms `is` and `are` as paradigm forms; it does not display standalone CEFR labels on the inflected-form pages. Cambridge labels `do` main-verb action/job and auxiliary question/negative senses A1; `does` is the third-person singular present form and `did` the past form, with Cambridge Grammar confirming their question/negative constructions. The note explicitly avoids inventing separate CEFR labels for `is`, `are`, `does` or `did`.
+
+Cambridge Learner's Dictionary explicitly labels the selected cardinal-number senses of `four` through `eight` A1. The note also flags a material lexical deduplication question: `be/is/are` and `do/does/did` are inflectional families. The release policy must decide whether quota entries are unique dictionary lemmas or intentionally separate learner grammar forms; the note does not change the quota, frozen inventory or choose replacements. Burmese triage calls out context-sensitive `ဖြစ်တယ်/ရှိတယ်`, natural classifiers (`အုပ်`, `ယောက်`, `ရက်`, `နာရီ`) and the aspect nuance in translating “Did you eat breakfast?”.
+
+This is author-side source research only. All ten tasks remain pending independent review; no reviewer identity, signature, review field, approval flag, level or release state was changed. The frozen shortlist and review-task blobs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `77abf35146825f05e3e58cfdd7a73b3c7302c967`. The evidence-note commit is `a48a43aaf36a0b0ce69fb59bd38d719aaabd80db`. Exact-head CI for this note and the following report refresh must be verified separately.
+
+The per-level inventory remains 200 written entries / 200 pending tasks / **0 independently approved**. All 1,000 remain on editorial hold. Audio/listening, final-manifest browser/mobile, physical iPhone Safari, measured hosting, final preservation/privacy and production deployment gates remain blocked.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
