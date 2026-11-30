@@ -1463,3 +1463,57 @@ No shortlist or task record changed. All English, Myanmar, example, exact-sense 
 The existing five-level workflow remains configured with parallel A1/A2/B1/B2/C1 jobs and staging-only path filters. Its previous successful runs are historical evidence for their exact checked-out commits only. The new research note, evidence-register, blocker-register and this report update do not inherit those prior pass results. Exact-head run IDs, job conclusions and decoded logs for the final report commit must be retrieved before claiming CI success; no CI pass is inferred here.
 
 Production main, the separate IELTS bank, 54 lessons, established George/Emma production audio and privacy assets were not edited. No merge, main edit, publication or deployment occurred. The current status remains **`BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY**.
+
+
+---
+
+## 2026-11-30 B1 and B2 final-ten exact-sense source cross-check
+
+Added two author-side source research packets on the staging branch:
+
+- [B1 silver–leadership packet](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/blob/cefr-5000-bilingual-qa-staging/draft/CEFR-1000-EVIDENCE-2026-11-30-B1-SILVER-TO-LEADERSHIP-EXACT-SENSE-AND-MYANMAR-TRIAGE.md), commit `a797ab6e72ba01a9be7da03f12e3bf91efdb310f`.
+- [B2 household–mystery packet](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/blob/cefr-5000-bilingual-qa-staging/draft/CEFR-1000-EVIDENCE-2026-11-30-B2-HOUSEHOLD-TO-MYSTERY-EXACT-SENSE-AND-MYANMAR-TRIAGE.md), commit `5cfdea9b3759831bee9c226e65a8d9ed6d4c9d18`.
+
+Indexed both packets in `draft/CEFR-1000-RELEASE-EVIDENCE.json` (commit `c0a4c716876f6d61c201f850655ddb9fd5e1b0b7`; notes array 47) and appended the cross-level blocker register (commit `fc1e23ce17c13c95e52929d69f6c6b154613fae5`). The research used official Cambridge University Press dictionary page extracts observed 2026-11-30, Oxford Learner's Dictionaries entry/CEFR explanatory pages, and the original frozen task/source provenance. It is author-side evidence collection, not independent review.
+
+### Findings worth escalating to independent reviewers
+
+- **B1:** Cambridge challenges the provisional B1 placements of silver (A2 metal noun), spread (B2 wider-area verb), adult (A1 noun), artist (A2 visual-art noun), apparently (B2 adverb) and leadership (C1 noun). Cambridge supports B1 for handle, produce and prison. The earlier edition publisher discrepancy remains unresolved.
+- **B2:** Cambridge supports B2 for household, occur, anxiety, discovery and innocent. It challenges alongside (C1), charity (B1), formal (C1 for the official/procedural sense) and mystery (B1). The selected mathematical-rule sense of formula remains **without an explicit CEFR level** in the retrieved sources; do not transfer the Cambridge C1 marker for the separate method sense or Oxford's Maths/Scientific-research topic tags.
+- Myanmar and original-example triage is recorded in both packets. Notable issues: apparently blends reported information and inference; discovery's frozen definition describes the act while its example leans toward the result; the formal/alongside/charity/mystery/leadership level conflicts need exact-sense human adjudication. No entry was silently retiered or rewritten.
+- No per-lemma WordNet 3.1 audit or comprehensive named-entity audit was performed. The starter lacks WordNet synset/version provenance; WordNet is not CEFR evidence.
+
+### Re-fetched manifest and task integrity
+
+The frozen shortlist and review-task blobs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `77abf35146825f05e3e58cfdd7a73b3c7302c967`. Re-parsing both after the research/register updates confirmed:
+
+| Level | Written | Unique headword/POS | Editorial holds | Pending tasks | Independently approved | Any review flag true |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+All shortlist English, Myanmar, example, CEFR and pronunciation review flags remain false. All 20 new tasks remain pending and held. No reviewer identity, signature, independent receipt, approval, final manifest, audio record or production field was added.
+
+### Fail-closed release evidence
+
+The release-evidence register still has 0 independent word-review receipts, 0 audio-listening receipts and 0 automated-browser-check receipts. The physical iPhone Safari, hosting-limits, protected-production-assets and production-deployment confirmation fields remain null; the approved release manifest path exists only as a target and its SHA-256 is null. Consequently:
+- no completed British George/Emma headword-plus-example audio set for this 1,000-word manifest is evidenced, and no real listening signoff exists;
+- matched desktop/mobile regression is not evidenced;
+- physical iPhone Safari review is not evidenced;
+- actual GitHub Pages storage/bandwidth/build-frequency measurement is absent (previous synthetic guard checks are not measurements);
+- preservation/privacy attestation for the 54 lessons, separate IELTS 1,000-word bank and established production audio is absent;
+- no approved manifest or confirmed production deployment exists.
+
+### Exact-head CI status and production boundary
+
+The branch was `f2625a3264b45f40ae72271a72019392da3a3671` at the start of this run. Four commits were added after that base: the two research packets, the evidence-register update and the blocker-register update. The branch comparison showed it ahead by four commits and not behind; no production/main change is included.
+
+For the preceding head `f2625a3264b45f40ae72271a72019392da3a3671`, the combined commit-status endpoint returned no status records, and the available commit-workflow lookup returned no runs because it exposes pull-request-triggered runs only. No push-run ID, job conclusions or decoded job logs for the new commits were available through the connected GitHub actions in this run. Therefore **CI for the new research/register commits is NOT VERIFIED**; no workflow pass is inferred. The previously documented successful run IDs remain historical evidence for their exact earlier checkout only.
+
+Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. The shortlist, tasks, IELTS bank, 54 lessons, established George/Emma production audio, privacy assets and production configuration were not changed. No merge, main edit, publication or deployment occurred.
+
+**Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
