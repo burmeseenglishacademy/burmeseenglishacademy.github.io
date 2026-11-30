@@ -1,0 +1,71 @@
+# CEFR-1000 staging report — 2026-12-01
+
+**Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
+**Branch:** `cefr-5000-bilingual-qa-staging`  
+**Code/evidence validation commit:** `8cb72620fb89836b0d29900717ea9dccecf835ef`  
+**Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
+
+## Exact inventory and review counts
+
+| CEFR level | First-pass written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16 populated Cambridge source URL/date fields are explicitly classified as author-side research leads only, not direct publisher verification or independent signoff.
+
+## Source-supported research added
+
+- The 16-record Cambridge register remains a search-indexed author-side evidence set: 13 explicit Cambridge CEFR labels, 11 matching the provisional level, 2 mismatches, and 3 records without an explicit Cambridge CEFR label. Direct page access limitations and observation dates remain recorded.
+- Added `draft/CEFR-1000-EVIDENCE-2026-12-01-CROSS-PUBLISHER-LEVEL-CONFLICTS.md` and Oxford secondary observations for six high-risk headwords:
+  - **impact:** Cambridge B2 exact effect sense and Oxford B2 noun list challenge provisional B1.
+  - **analysis:** Cambridge B2 exact process sense conflicts with Oxford B1 noun-list evidence.
+  - **sustainable:** Cambridge C1 environmental sense conflicts with Oxford B2 adjective list.
+  - **alacrity:** Oxford 3000 A2 is a strong challenge to provisional C1.
+  - **obfuscate:** Oxford supports the formal deliberate-obscuring verb sense, but the consulted entry supplies no CEFR band; C1 remains unsupported.
+  - **affable:** Oxford's Personal qualities topic page displays C2 beside the exact adjective; an earlier author-side dismissal of that tag was corrected. Human adjudication is still required.
+- These are dated publisher search-result observations, not direct page inspection or independent approval. No shortlist CEFR level was changed and no review task was approved.
+
+## CI evidence
+
+All listed runs completed successfully. Run links expose the job conclusions and logs.
+
+| Workflow | Run / result | Validated commit |
+|---|---|---|
+| Five-level structural QA (A1–C1, parallel jobs) | [46475163373 — 9/9 jobs passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46475163373) | `8cb72620` |
+| Staging structural QA and adversarial regressions | [46475163375 — 11/11 jobs passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46475163375) | `8cb72620` |
+| Go-live documentary QC (report-only; no deployment) | [46475163380 — 1/1 job passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46475163380) | `8cb72620` |
+| Independent evidence gate | [46474907701 — 1/1 job passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474907701) | `d199ea0c` |
+| Staging structural checks | [46474907809 — 8/8 jobs passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474907809) | `d199ea0c` |
+| Staging structural QA | [46474907936 — 14/14 jobs passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474907936) | `d199ea0c` |
+| Review-selection structural QA | [46474084102 — all jobs passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474084102) | `ff2017bd` |
+| Source-scope guard | [46474084145 — 1/1 job passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474084145) | `ff2017bd` |
+| Provisional and release-gate regressions | [46473625591 — 5/5 jobs passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625591) | `6cfdfe97` |
+| Release-gate adversarial regression | [46473625380 — 5/5 jobs passed](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625380) | `6cfdfe97` |
+
+The latest go-live QC log reports: provisional written counts 200 per level; independent English, Myanmar, examples, exact-sense/CEFR and fully checked counts all 0 per level; both-voice listening 0 per level; actual production confirmation `False`. It records these explicit blockers:
+- no separately independently approved 1,000-entry release manifest;
+- 0 of 1,000 independent word-review packets recorded;
+- the release candidate has not been formally approved.
+
+The go-live workflow is a documentary gate only. Its success means the blockers were truthfully detected and recorded, not that release is ready. The CI also reports that protected production assets were untouched by the staging migration.
+
+## Remaining mandatory release gates
+
+1. Genuine independent human review of all 1,000 entries: English definition, fluent Myanmar meaning, original-example grammar and source-backed exact-sense CEFR decision, with reviewer identity and evidence.
+2. Full British George and Emma audio for every headword and example, followed by real listening and per-item signoff. The final shortlist currently has **0 generated audio and 0 listening signoffs**; existing production audio was not changed.
+3. Browser and mobile regression on the actual release candidate.
+4. Real physical iPhone Safari review evidence; no such evidence is recorded.
+5. Actual GitHub Pages artifact-size, bandwidth and deployment measurements against the configured limits. The limits and custom-Actions exception are covered by regression tests, but actual release measurements are not supplied.
+6. A confirmed production deployment of the approved commit, with independently verifiable live-site evidence.
+7. Final production-preservation evidence for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets.
+
+## Change boundary
+
+This work stayed on `cefr-5000-bilingual-qa-staging`. It changed only staging draft/evidence, validation scripts and tests. It did not merge, publish, alter `main`, change the 54 lessons, modify the separate IELTS bank, replace production George/Emma audio, change privacy assets, or deploy the CEFR-1000 project.
+
+**Release decision:** remain on staging. Do not publish or merge until every independent review, audio/listening, browser/mobile, physical iPhone Safari, hosting, production-preservation and live-deployment gate is genuinely evidenced.
