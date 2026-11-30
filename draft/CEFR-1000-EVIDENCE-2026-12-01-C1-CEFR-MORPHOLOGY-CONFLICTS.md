@@ -3,7 +3,7 @@
 **Scope:** user-approved CEFR-1000 only; this is author-side research, not independent review, CEFR certification or release approval.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Frozen shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
-**Updated review-task blob:** `36891d35c33d800561fc2b09b30d0e38c7175f96`  
+**Updated review-task blob:** `f8bb730fedb04b0611b312a1815fff224cda8bd1`  
 **Observed:** 2026-12-01 (Asia/Singapore)
 
 ## Method and limits
