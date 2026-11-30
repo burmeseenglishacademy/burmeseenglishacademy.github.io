@@ -83,4 +83,4 @@ All ten tasks remain `PENDING_INDEPENDENT_REVIEW`; all ten shortlist entries rem
 
 No George/Emma audio was generated or listened to for this packet. No desktop/mobile or physical iPhone test was performed. No hosting-limit measurement, preservation attestation, approved manifest, production confirmation, merge, publication, or deployment is claimed.
 
-**Result:** ten additional A2 exact-sense research rows documented; zero independently reviewed and zero approved. The full 1,000-word project remains staging-only.
+**Result:** ten A2 exact-sense cross-check rows documented; zero independently reviewed and zero approved. The evidence-note validator's unique-task count remains 424 because these ten task IDs were already referenced in earlier author-side notes. This packet adds a further source/bilingual/example comparison, not ten newly covered independent reviews. The full 1,000-word project remains staging-only.

@@ -1538,3 +1538,53 @@ The new research notes and report match the first three workflows' path filters,
 **Execution evidence remains unavailable:** for head `aa1d73926da2cdc5c1e92bc8f4a029b9d80dd197`, the combined status query returned an empty status list and the connected commit-workflow lookup returned no pull-request-triggered runs. That lookup does not expose push-triggered run listings. No run ID, job conclusion or decoded log is therefore asserted for the eligible push workflows. The configured matrix is not a passing test result; the report remains **CI NOT VERIFIED** until exact-head run/job/log evidence is obtained.
 
 This inspection did not modify any workflow file, production setting or branch protection rule. The five-level tests remain read-only structural checks; the go-live workflow is documentary QC only and has no deployment job.
+
+
+---
+
+## 2026-11-30 A2 must–enough supplementary source cross-check and exact-head CI verification
+
+Added the supplementary author-side packet [A2 must–enough exact-sense and Myanmar triage](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/blob/cefr-5000-bilingual-qa-staging/draft/CEFR-1000-EVIDENCE-2026-11-30-A2-MUST-TO-ENOUGH-EXACT-SENSE-AND-MYANMAR-TRIAGE.md) and indexed it in `draft/CEFR-1000-RELEASE-EVIDENCE.json`. The source/evidence commit under test is `ac4d75326962001a8d66a61b48ce07c03f0eea23`; it remains on `cefr-5000-bilingual-qa-staging`.
+
+The packet cross-checks held tasks `CEFR1000-A2-0209`–`CEFR1000-A2-0218`: **must, show, company, group, public, system, case, person, change, enough**. It records the frozen starter indices, shortlist/task blob SHAs, publisher URLs, observation date, English and Myanmar sense/register notes, original-example grammar, and historical WordNet/named-entity limitations. Cambridge and Oxford evidence was search-indexed; direct dictionary/list opens returned HTTP 403, so no full-page retrieval is claimed.
+
+### Material A2 findings for independent adjudication
+
+- Cambridge's selected **show** make-seen verb, **group** set noun, and **person** human-being noun are A1, challenging the provisional A2 placements. Oxford's indexed word/POS list also reports show verb A1.
+- Cambridge labels the selected **system** connected-equipment sense B1 and **case** situation/example sense B1. Oxford's indexed list reports case noun A2, while Cambridge's separate container/suitcase sense is A2; the levels must not be transferred across senses.
+- **Enough** is Cambridge A2 for the necessary-amount determiner sense, while Oxford's indexed word/POS list reports determiner A1; Cambridge's separate excess/wanted-more sense is B2.
+- **Must** (necessary modal), **company** (business organisation), and **change** (make/become different verb) have Cambridge A2 evidence. **Public** has an Oxford A2 noun list placement, but no explicit Cambridge CEFR marker was visible in the captured noun extract.
+- Myanmar triage distinguishes `ကုမ္ပဏီ` from broader `လုပ်ငန်း`, `အုပ်စု` from purposeful `အဖွဲ့`, and public-access `အများပြည်သူ` from collective `ပြည်သူလူထု`; it also notes the context-dependent rendering of must and the formal/conversational contrast for enough. All ten frozen examples were grammatically acceptable; the note flags sense focus and naturalness improvements without rewriting the shortlist.
+- No per-lemma WordNet 3.1 or comprehensive named-entity audit was performed. The starter has no WordNet synset/version/derivation provenance; WordNet is not CEFR evidence.
+
+**Coverage caveat:** this is a supplementary cross-check, not ten newly covered tasks. The go-live validator now finds 82 author-side evidence-note files and 424 unique canonical task IDs, unchanged from the previous 81-note/424-ID result. The ten A2 task IDs were already referenced in earlier author-side notes; this packet adds further publisher/bilingual/example comparison only. Author-side note counts never count as independent review.
+
+### Exact frozen inventory and independent-review counts
+
+| Level | Written | Unique | Editorial hold | Pending independent tasks | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+The frozen shortlist and task inventories remain 1,000 entries/tasks with 200 per level and no duplicate headwords within each level. All 1,000 remain on editorial hold; no review/approval flag was changed. The release-evidence register contains 48 author-side note index entries, but **0** independent word-review receipts, **0** audio-listening receipts, and **0** automated-browser receipts. Physical iPhone, hosting, protected-production attestation and production-deployment fields remain null; approved-manifest SHA-256 remains null.
+
+### Exact-head GitHub Actions results and decoded logs
+
+All four workflows below checked out exact source/evidence commit `ac4d75326962001a8d66a61b48ce07c03f0eea23`:
+
+- [Run 46443869469 — CEFR-1000 staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46443869469): **14/14 jobs successful**. Five level-specific structural-integrity jobs, five Node cross-level jobs, corrupted-provisional-data rejection, audio-evidence adversarial checks, approved-manifest release denial and release-veto regression all concluded success. The five Node logs each report `provisional_written: 200`, `review_tasks: 200`, `independently_verified: 0`, `release: BLOCKED`, and `scope: STRUCTURAL_ONLY_NOT_APPROVAL`; each also rejects a swapped canonical task-ID mutation. The five Python level logs show `errors: []` and `independent_approval_inferred: false`.
+- [Run 46443869501 — parallel five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46443869501): **7/7 jobs successful**, including separate A1/A2/B1/B2/C1 jobs, provisional-intake adversarial refusal and release-denial regression.
+- [Run 46443869470 — independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46443869470): **1/1 job successful** because the Node release gate correctly returned a controlled denial. Its log asserts exactly 200 written and 0 independently verified for every level, zero unverified approval claims, and at least 1,009 per-task/external blockers. This is a successful *blocked-release test*, not approval.
+- [Run 46443869498 — go-live evidence QC, staging only / NO deployment](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46443869498): **1/1 job successful**, with 81 successful steps, one conditional release-candidate enforcement step skipped, and no failed steps. The evidence-note validator reports 82 author-side notes, 424 unique task IDs, and required dates, URLs, provenance SHAs and non-independent scope. The release audit reports source-reviewed **0/1,000**, both-voice listening **0/1,000**, and actual production confirmation **False**. The production-asset diff guard passed.
+
+The documentary launch gate still records these blockers: no separately approved 1,000-entry release manifest; 0/1,000 independent word-review packets; missing independent stage signoffs for all 200 entries in each level; no real George/Emma headword-and-example listening receipts; missing matched desktop/mobile Chromium and WebKit regression; no physical iPhone Safari/British-audio evidence; no measured GitHub Pages hosting-limit evidence; no final preservation/privacy evidence for the 54 lessons, separate IELTS 1,000-word bank and established production audio; and no formal release-candidate approval. A successful CI result here means the denial and adversarial safeguards behaved as designed, not that the content or launch gates passed.
+
+### Production boundary
+
+Production `main` remained `dca0db7aa30118ecc18350db8dc406e6cac91554` during this verification. No merge, main edit, publication or deployment occurred. The 54 lessons, separate IELTS vocabulary bank, established George/Emma production audio and privacy assets remain outside this staging work. No physical-device test or real audio listening is claimed.
+
+**Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
