@@ -12,6 +12,7 @@
 - Original starter file `draft/A2-C1-EDITORIAL-STARTER.json`, blob `b04dd85db5cfae131c25aa4c73109778991b6fdc`.
 - Source indices in the starter, in task order: 123, 124, 160, 184, 185, 188, 190, 191, 192, 193.
 - Tasks: `CEFR1000-A2-0209` must; `0210` show; `0211` company; `0212` group; `0213` public; `0214` system; `0215` case; `0216` person; `0217` change; `0218` enough.
+- Canonical task IDs for the complete ten-word packet: `CEFR1000-A2-0209`, `CEFR1000-A2-0210`, `CEFR1000-A2-0211`, `CEFR1000-A2-0212`, `CEFR1000-A2-0213`, `CEFR1000-A2-0214`, `CEFR1000-A2-0215`, `CEFR1000-A2-0216`, `CEFR1000-A2-0217`, `CEFR1000-A2-0218`.
 
 The shortlist and task files were read as frozen inputs. No shortlist entry, task, source receipt, review status, reviewer identity, approval flag, audio asset, or release field was changed.
 
