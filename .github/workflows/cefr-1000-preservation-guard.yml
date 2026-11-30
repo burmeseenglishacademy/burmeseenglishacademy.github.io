@@ -5,6 +5,7 @@ on:
     branches: [cefr-5000-bilingual-qa-staging]
     paths:
       - tools/verify_cefr_protected_baseline.py
+      - 'cefr-audio/**'
       - .github/workflows/cefr-1000-preservation-guard.yml
   workflow_dispatch:
 permissions:
