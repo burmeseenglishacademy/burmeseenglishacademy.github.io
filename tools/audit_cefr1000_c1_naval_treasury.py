@@ -217,7 +217,7 @@ def audit(root: Path = ROOT) -> list[str]:
         if not isinstance(wn, dict) or wn.get("wordnet_version") is not None or wn.get("wordnet_synset_id") is not None or wn.get("wordnet_derived_cefr") is not False:
             errors.append(f"{task_id}: WordNet must not supply a CEFR label")
         if word == "treasury":
-            if "REQUIRED_FOR_THIS_ROW" not in str(wn.get("named_entity_sense_review", "")):
+            if not isinstance(wn, dict) or "REQUIRED_FOR_THIS_ROW" not in str(wn.get("named_entity_sense_review", "")):
                 errors.append("treasury: named-entity/lexical-unit review must remain explicitly required")
             risks = row.get("cross_level_and_lexical_risks")
             if not isinstance(risks, list) or not any("capitalization" in str(r).lower() for r in risks):
