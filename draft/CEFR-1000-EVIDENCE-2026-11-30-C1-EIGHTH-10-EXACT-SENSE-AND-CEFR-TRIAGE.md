@@ -106,3 +106,15 @@ These are suggested editorial improvements for a future human reviewer. They hav
 - Source URLs above were observed on 2026-11-30. Cambridge direct page access failures and Oxford direct/search-indexed distinctions are preserved explicitly for reviewer follow-up.
 
 **Disposition:** ten author-side evidence packets only; all ten remain editorial holds and pending independent review. No reviewer identity, review status, source receipt, approval, shortlist text, task JSON, audio or production field was changed.
+
+
+## Supplemental secondary CEFR-profile cross-checks — 2026-11-30
+
+These additional source pages were observed on **2026-11-30**. They are secondary classification leads only; none constitutes independent review or a publisher-level approval.
+
+| Task / target sense | Additional signal | Provenance and limitation | Required treatment |
+|---|---|---|---|
+| **0991 obfuscate** — verb, make an issue/information less clear, usually deliberately | ExamEnglishforFREE places *obfuscate* in a page explicitly titled **C2 vocabulary for secrets and lies** and defines it as making something deliberately unclear. | https://www.englishpracticeonline.com/c2-vocabulary-secrets-and-lies/ . This is a curated C2 topic lesson, not a publisher word-level profile; no underlying lemma-level CEFR dataset is disclosed. The earlier Cambridge translated-entry view recorded **B1** for the target verb. | Substantial pedagogical C2-vs-Cambridge-B1 disagreement, but the C2 page is weaker than a transparent publisher/profile dataset. Keep the general figurative verb sense distinct from technical code/privacy senses and require independent reconciliation. |
+| **0992 perpetuate** — verb, cause a situation/belief/practice to continue | VocaFlare assigns **C1** to the matching verb sense “to cause something to continue”. | https://vocaflare.com/en/english/meaning/perpetuate . The page states that levels come from CEFR-J Vocabulary Profile v1.5 (Yukio Tono, Tokyo University of Foreign Studies) and Octanove Vocabulary Profile C1/C2; VocaFlare writes its own meanings and examples. The page does not disclose which profile dataset supplied this individual lemma's label. The earlier Cambridge translated-entry view recorded **B1** for the target verb. A Cambridge C1 marker also surfaced for **perpetuation**, the related noun, at https://dictionary.cambridge.org/dictionary/english-chinese-traditional/perpetuation . | Secondary C1 profile lead conflicts with the prior Cambridge B1 lead. The noun's C1 label must not be transferred to the verb. Require a reviewer to inspect the original profile dataset and reconcile exact sense/POS before retaining C1. |
+
+VocaFlare's own attribution is more transparent than an unsourced vocabulary list, but it is still an aggregator and does not identify the underlying dataset for each individual label. No level was changed, no review receipt or reviewer identity was created, and no provisional shortlist/task field was edited.
