@@ -1019,3 +1019,27 @@ All shortlist review flags remain false. Final George/Emma audio listening recei
 The production `main` ref was re-read as `dca0db7aa30118ecc18350db8dc406e6cac91554` and is unchanged. No merge, publication or deployment occurred. These Actions results validate the research-note commit above; they do not automatically validate a later report/documentation commit.
 
 **Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**
+
+
+---
+
+## Exact-head Actions follow-up for report commit 8975782f — 2026-11-30
+
+The report/CI documentation commit `8975782f090761dbda105388ef4b4a010a4fa316` was checked by four staging-only Actions runs. Each run's `head_sha` was exactly this commit:
+
+| Workflow / run | Actual conclusion | Decoded job/log evidence |
+|---|---|---|
+| [Five-level structural QA — 46360025351](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025351) | **7/7 jobs success** | A1, A2, B1, B2 and C1 each logged 200 provisional entries, 200 review tasks, 0 independently verified and `release=BLOCKED`. The intake suites and release-veto tests completed successfully. |
+| [Staging structural and cross-level QA — 46360025775](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025775) | **14/14 jobs success** | All five structural and five cross-level jobs succeeded; corruption, audio/reviewer adversarial and release-denial jobs succeeded. Logs reject self-review, self-listening, AI identities, stale example signoff, mismatched CEFR evidence, generic list references, wrong spoken text/voice and invalid audio signatures. |
+| [Independent evidence gate — 46360025363](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025363) | **1/1 job success** | Explicitly asserts authenticated evidence is missing; all five independent counts remain zero. This is a successful denial check. |
+| [Go-live documentary QC — 46360025337](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025337) | **1/1 job success; 79/80 steps success; 1 conditional step skipped** | 0/1,000 source-reviewed, 0/1,000 George/Emma both-voice listening, actual production false. Missing independent manifest/reviews, browser/mobile, physical iPhone Safari, measured hosting, final preservation/privacy attestation and release candidate. The conditional full-evidence step was skipped because no approved release candidate exists. Protected-asset diff passed; this is not human preservation signoff. |
+
+The go-live workflow's Pages-limit assertions are synthetic guard tests, not measurements of the live site. No real audio listening, browser/mobile regression, physical iPhone Safari test or deployment was performed.
+
+### Additional source-note safeguard queued in this documentation update
+
+A machine-readable four-entry C1 source packet and read-only audit are being added alongside this report. The audit binds each task/headword/POS to the frozen shortlist and source batch blob SHAs, checks the exact Oxford topic C2 conflict vs unsubstantiated C1 cases, separates secondary list claims from publisher evidence, rejects derivative POS transfer (`adulatory` → `adulation`), and requires every row to remain held with all review/approval flags false. A dedicated workflow step and synthetic mutation tests are included. The new audit has not yet been run on this commit; its result will be taken from the next exact-head Actions logs.
+
+Per-level state remains 200 written / 200 pending / 0 independently approved / 200 editorial holds. George/Emma listening 0/1,000; browser/mobile receipts 0; physical iPhone evidence absent; measured Pages evidence absent; production confirmation false. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`.
+
+**Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**

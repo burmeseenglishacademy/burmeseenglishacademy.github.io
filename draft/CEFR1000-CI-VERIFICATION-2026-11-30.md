@@ -80,3 +80,15 @@ The automated checks prove structural consistency and that false evidence is rej
 The go-live run's synthetic Pages-limit tests are not live measurements. The protected production file diff was clean, but no human preservation attestation was supplied. No independent review, real audio listening, browser/mobile regression, physical iPhone Safari test or deployment was created by these runs.
 
 The report update that follows is a new commit and is **not** covered by these exact-head run IDs. Recheck its own Actions before making any current-head CI claim.
+
+
+## Exact-head verification for report commit 8975782f — 2026-11-30
+
+All four runs below checked out exact head `8975782f090761dbda105388ef4b4a010a4fa316` on the staging branch:
+
+- [46360025351](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025351): 7/7 jobs successful; five per-level logs each show 200 written, 200 tasks, 0 independently verified and BLOCKED.
+- [46360025775](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025775): 14/14 jobs successful; five structural and five cross-level jobs plus adversarial, corruption and release-denial jobs all successful.
+- [46360025363](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025363): 1/1 independent evidence gate successful as a controlled denial; no approvals inferred.
+- [46360025337](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025337): go-live documentary job successful, 79/80 steps successful, one conditional full-evidence step skipped. Logs report 0/1,000 source-reviewed, 0/1,000 both-voice listened, production false and all real-world QA/hosting/preservation blockers. Automated protected-asset diff passed only.
+
+The next commit adds a read-only source-packet audit for four C1 entries and a dedicated mutation suite. Its exact-head Actions outcome is not yet available and must not be inferred from the runs above.

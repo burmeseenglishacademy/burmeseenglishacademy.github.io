@@ -49,3 +49,15 @@ These are editorial suggestions for a future human reviewer, not reviewed correc
 - The frozen shortlist and independent-review task files remain unchanged.
 - No audio, listening, browser, mobile, physical iPhone, hosting, preservation or deployment evidence is created by this note.
 - Release remains **BLOCKED — STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY**.
+
+
+## Lower-confidence secondary level leads — 2026-11-30
+
+These additional pages were observed as secondary list claims, not publisher CEFR decisions:
+
+- **abstruse** — Wordabulary includes the adjective in a C1 list: https://wordabulary.com/vocabulary/c1. The page does not establish a publisher word-list label or exact-sense CEFR method.
+- **acrimonious** — A user-generated LinkedIn C1/C2 list places it at C2: https://www.linkedin.com/posts/pranshu-s-b2aaa42bb_heres-a-list-of-adjectives-from-cefr-levels-activity-7302968933924438018-p1XG. This is a weak secondary lead, not publisher evidence.
+- **adulation** — Dictionaryism labels the noun C1: https://dictionaryism.com/word/adulation. No Oxford/Cambridge core-list label for the exact noun was visible; do not transfer the related adjective's label.
+- **affable** — Virtuous English Academy includes the adjective in a C1 list: https://virtuousenglishacademy.com/vocabulary/c1/character-and-temperament. This secondary label conflicts with Oxford Topic Dictionaries' C2 tag for the exact adjective.
+
+These secondary sources are retained for discrepancy analysis only. They do not override the Oxford publisher topic-level signals, do not establish the exact CEFR level independently, and do not clear any editorial hold.

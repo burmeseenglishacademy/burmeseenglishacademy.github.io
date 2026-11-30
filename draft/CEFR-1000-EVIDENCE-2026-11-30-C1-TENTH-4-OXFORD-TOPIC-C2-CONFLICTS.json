@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_APPROVAL",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-11-30",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "77abf35146825f05e3e58cfdd7a73b3c7302c967",
+  "source_batch_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+  "source_batch_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+  "note_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-C1-TENTH-4-OXFORD-TOPIC-C2-CONFLICTS.md",
+  "methodology_sources": [
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-11-30",
+      "scope": "Oxford 3000/5000 CEFR alignment explanation"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/index.html",
+      "observed_on": "2026-11-30",
+      "scope": "Oxford word-list taxonomy explanation"
+    }
+  ],
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0996",
+      "level": "C1",
+      "headword": "abstruse",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+      "source_index": 25,
+      "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+      "english_definition": "Difficult to understand because the ideas are unusually complex.",
+      "burmese_meaning": "အယူအဆများ အလွန်ရှုပ်ထွေး၍ နားလည်ရခက်သော",
+      "example_sentence": "The lecturer explained the abstruse theory with a simple diagram.",
+      "cefr_disposition": "UNSUBSTANTIATED_C1",
+      "source_evidence": [
+        {
+          "publisher": "Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/abstruse",
+          "exact_headword": "abstruse",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The adjective entry gives the sense difficult to understand; no CEFR word-list marker was visible in the inspected excerpt."
+        },
+        {
+          "publisher": "Wordabulary",
+          "source_role": "SECONDARY_CURATED_LEVEL_LIST",
+          "url": "https://wordabulary.com/vocabulary/c1",
+          "exact_headword": "abstruse",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C1",
+          "cefr_scope": "SECONDARY_LIST_LABEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": false,
+          "sense_or_level_note": "A secondary C1 list includes abstruse; no publisher per-lemma CEFR methodology was established."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "အကြောင်းအရာ သို့မဟုတ် အယူအဆများ ရှုပ်ထွေးလွန်း၍ နားလည်ရခက်သော",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Original example is grammatical and illustrates an abstruse theory; definition could avoid treating complexity as the only cause of difficulty.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0997",
+      "level": "C1",
+      "headword": "acrimonious",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+      "source_index": 26,
+      "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+      "english_definition": "Marked by bitter anger in speech or disagreement.",
+      "burmese_meaning": "အငြင်းပွားရာတွင် ခါးသီးသော ဒေါသစကားများ ပါဝင်သော",
+      "example_sentence": "The meeting ended after an acrimonious argument about funding.",
+      "cefr_disposition": "CONFLICT_C1_VS_C2",
+      "source_evidence": [
+        {
+          "publisher": "Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/acrimonious",
+          "exact_headword": "acrimonious",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The adjective entry describes an argument as angry and full of strong bitter feelings and words."
+        },
+        {
+          "publisher": "Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/acrimonious",
+          "exact_headword": "acrimonious",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The entry gives the matching anger, argument and bad-feeling sense; no CEFR marker was visible in the inspected excerpt."
+        },
+        {
+          "publisher": "Oxford Topic Dictionaries — Feelings",
+          "source_role": "OXFORD_TOPIC_CEFR",
+          "url": "https://www.oxfordlearnersdictionaries.com/topic/feelings",
+          "exact_headword": "acrimonious",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C2",
+          "cefr_scope": "TOPIC_DICTIONARY_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The exact adjective is listed at C2 in the Feelings topic list."
+        },
+        {
+          "publisher": "LinkedIn user post",
+          "source_role": "SECONDARY_CURATED_LEVEL_LIST",
+          "url": "https://www.linkedin.com/posts/pranshu-s-b2aaa42bb_heres-a-list-of-adjectives-from-cefr-levels-activity-7302968933924438018-p1XG",
+          "exact_headword": "acrimonious",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C2",
+          "cefr_scope": "SECONDARY_LIST_LABEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": false,
+          "sense_or_level_note": "A user-generated C1/C2 list places acrimonious in C2; no publisher methodology is supplied."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "အငြင်းပွားမှု သို့မဟုတ် ဆွေးနွေးမှုတွင် ဒေါသနှင့် ခါးသီးသောစကားများ ပြည့်နှက်နေသော",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical; acrimonious modifies argument, not meeting.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0998",
+      "level": "C1",
+      "headword": "adulation",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+      "source_index": 27,
+      "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+      "english_definition": "Excessive praise or admiration directed towards someone.",
+      "burmese_meaning": "တစ်စုံတစ်ဦးကို အလွန်အကျွံ ချီးမွမ်းလေးစားခြင်း",
+      "example_sentence": "The singer found the constant adulation difficult to handle.",
+      "cefr_disposition": "UNSUBSTANTIATED_C1",
+      "source_evidence": [
+        {
+          "publisher": "Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/adulation",
+          "exact_headword": "adulation",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The uncountable noun entry gives the sense of great praise, especially praise beyond what is necessary."
+        },
+        {
+          "publisher": "Dictionaryism",
+          "source_role": "SECONDARY_CURATED_LEVEL_LIST",
+          "url": "https://dictionaryism.com/word/adulation",
+          "exact_headword": "adulation",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C1",
+          "cefr_scope": "SECONDARY_LIST_LABEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": false,
+          "sense_or_level_note": "A secondary dictionary-style page labels the noun C1; this is not an Oxford/Cambridge word-list label."
+        }
+      ],
+      "related_form_evidence": {
+        "headword": "adulatory",
+        "part_of_speech": "adjective",
+        "oxford_5000_word_list_level": "C1",
+        "oxford_topic_dictionary_level": "C2",
+        "source_urls": [
+          "https://www.oxfordlearnersdictionaries.com/definition/english/adulatory"
+        ],
+        "transfer_allowed": false,
+        "reason": "Different headword and part of speech; the adjective's C1 core-list label cannot be transferred to the noun adulation."
+      },
+      "editorial_notes": {
+        "myanmar_candidate": "တစ်စုံတစ်ဦးကို အလွန်အကျွံ ချီးမွမ်းလေးစားခြင်း",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Constant adulation is a natural uncountable-noun construction.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0999",
+      "level": "C1",
+      "headword": "affable",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+      "source_index": 28,
+      "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+      "english_definition": "Friendly and easy to speak to.",
+      "burmese_meaning": "ဖော်ရွေပြီး စကားပြောဆက်ဆံရလွယ်ကူသော",
+      "example_sentence": "Despite his senior position, the director remained affable with new staff.",
+      "cefr_disposition": "CONFLICT_C1_VS_C2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/affable",
+          "exact_headword": "affable",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The entry defines affable as friendly and easy to talk to; no CEFR marker was visible in the inspected excerpt."
+        },
+        {
+          "publisher": "Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/affable",
+          "exact_headword": "affable",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The entry gives the same friendly/easy-to-talk-to sense."
+        },
+        {
+          "publisher": "Oxford Topic Dictionaries — Personal qualities",
+          "source_role": "OXFORD_TOPIC_CEFR",
+          "url": "https://www.oxfordlearnersdictionaries.com/topic/personal-qualities",
+          "exact_headword": "affable",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C2",
+          "cefr_scope": "TOPIC_DICTIONARY_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The exact adjective is listed at C2 in the Personal qualities topic list."
+        },
+        {
+          "publisher": "Virtuous English Academy",
+          "source_role": "SECONDARY_CURATED_LEVEL_LIST",
+          "url": "https://virtuousenglishacademy.com/vocabulary/c1/character-and-temperament",
+          "exact_headword": "affable",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C1",
+          "cefr_scope": "SECONDARY_LIST_LABEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "SEARCH_INDEXED_PAGE_TEXT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": false,
+          "sense_or_level_note": "A secondary C1 vocabulary page includes affable; it does not override the Oxford topic C2 signal."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "ဖော်ရွေပြီး အလွယ်တကူ ရင်းရင်းနှီးနှီး စကားပြောဆိုနိုင်သော",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical; with new staff is a natural complement in this context.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      }
+    }
+  ]
+}
