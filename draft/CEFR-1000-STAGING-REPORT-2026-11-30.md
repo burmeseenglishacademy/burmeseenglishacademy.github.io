@@ -1043,3 +1043,43 @@ A machine-readable four-entry C1 source packet and read-only audit are being add
 Per-level state remains 200 written / 200 pending / 0 independently approved / 200 editorial holds. George/Emma listening 0/1,000; browser/mobile receipts 0; physical iPhone evidence absent; measured Pages evidence absent; production confirmation false. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`.
 
 **Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**
+
+
+---
+
+## C1 source-packet audit repair and exact-head re-verification — 2026-11-30
+
+### Failure found and repaired
+
+The first commit adding the new machine-readable C1 packet/audit (`9ba9a09c7401c89cf719d49eff03917f4d37c6cf`) exposed a genuine implementation defect in the new audit: its Git-blob SHA helper encoded the header separator as the two characters `\\0` rather than the required NUL byte, and packet rows initially omitted their explicit held/unapproved flags. Consequently, the go-live documentary run [46360860617](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360860617) failed, and five per-level adversarial regression jobs in [46360860550](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360860550) failed at the new `test_current_packet_passes` case. This was a defect in the newly added audit, not evidence of a content or independent-review failure.
+
+Repaired in commit `a29cec64a096cdeaf7c53856620691c52bb3168b`: corrected the Git blob header separator, added explicit `editorial_hold=true`, `independent_review_pending=true`, `independent_approval=false` on each research row, and made publisher exact-word C1 labels detectable by the audit. No shortlist/task/review flags were changed.
+
+### Exact-head Actions after repair
+
+All runs below checked out exact commit `a29cec64a096cdeaf7c53856620691c52bb3168b` on the staging branch:
+
+| Run | Actual result | Evidence |
+|---|---|---|
+| [Staging structural/cross-level QA — 46361030888](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46361030888) | **14/14 jobs successful** | Five structural and five cross-level jobs, adversarial audio/reviewer checks, corrupted-data rejection, approved-manifest denial and unverified-release assertion all passed. Per-level logs report 200 written, 200 review tasks, 0 independently verified and BLOCKED. |
+| [Provisional per-level QA — 46361030984](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46361030984) | **11/11 jobs successful** | A1–C1 provisional structural checks and adversarial regressions all passed; each level remains pending, with no independent approval. |
+| [Go-live documentary QC — 46361030983](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46361030983) | **1/1 job successful; 80/81 steps successful; 1 conditional step skipped** | New step #6, “Audit C1 tenth four exact-sense and Oxford topic CEFR conflicts,” passed. It bound four records to exact held shortlist/tasks and source-batch blob SHAs, found two Oxford C2 conflicts and two unsubstantiated C1 placements, and retained 0 approvals. Its dedicated mutation suite passed all 10 tests. Go-live still reports 0/1,000 source-reviewed, 0/1,000 both-voice listened, production false and all real-world QA/hosting/preservation blockers. The conditional full-evidence step was skipped because no approved release candidate exists. |
+
+The initial failing runs are retained as honest history; they are superseded by the repaired exact-head results above, not erased. The new source audit is documentary/structural only and does not validate the truth of publisher pages or provide a human review.
+
+### Release status unchanged
+
+| Level | Written | Pending tasks | Independently checked/approved | Editorial hold |
+|---|---:|---:|---:|---:|
+| A1 | 200 | 200 | 0 | 200 |
+| A2 | 200 | 200 | 0 | 200 |
+| B1 | 200 | 200 | 0 | 200 |
+| B2 | 200 | 200 | 0 | 200 |
+| C1 | 200 | 200 | 0 | 200 |
+| **Total** | **1,000** | **1,000** | **0** | **1,000** |
+
+George/Emma listening: 0/1,000. Browser/mobile receipts: 0. Physical iPhone Safari evidence: none. Measured GitHub Pages limits: none. Human production-asset/privacy preservation attestation: none. Production deployment: not confirmed. Automated protected-asset diff passed, but does not replace human attestation.
+
+Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, publish or deployment occurred.
+
+**Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**

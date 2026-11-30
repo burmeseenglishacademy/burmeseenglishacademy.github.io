@@ -92,3 +92,16 @@ All four runs below checked out exact head `8975782f090761dbda105388ef4b4a010a4f
 - [46360025337](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360025337): go-live documentary job successful, 79/80 steps successful, one conditional full-evidence step skipped. Logs report 0/1,000 source-reviewed, 0/1,000 both-voice listened, production false and all real-world QA/hosting/preservation blockers. Automated protected-asset diff passed only.
 
 The next commit adds a read-only source-packet audit for four C1 entries and a dedicated mutation suite. Its exact-head Actions outcome is not yet available and must not be inferred from the runs above.
+
+
+## C1 source-packet audit repair — exact-head run results
+
+The first source-packet audit commit `9ba9a09c7401c89cf719d49eff03917f4d37c6cf` failed: [go-live run 46360860617](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360860617) and five adversarial per-level jobs in [run 46360860550](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46360860550) exposed an incorrect Git blob-header separator and missing per-row hold flags in the new audit packet. Both defects were repaired in `a29cec64a096cdeaf7c53856620691c52bb3168b`.
+
+Exact-head runs on the repaired commit:
+
+- [46361030888](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46361030888): 14/14 jobs successful; all five level and cross-level checks, adversarial tests and release denial passed.
+- [46361030984](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46361030984): 11/11 jobs successful; per-level provisional and adversarial QA passed.
+- [46361030983](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46361030983): 1/1 go-live job successful; 80/81 steps successful, one conditional full-evidence step skipped. New source-packet audit step passed and its 10 mutation tests passed. It reports two Oxford C2 conflicts, two unsubstantiated C1 placements, and 0 independent approvals.
+
+Go-live remains blocked: source-reviewed 0/1,000, George/Emma listening 0/1,000, no browser/mobile or physical iPhone Safari evidence, no measured hosting evidence, no human preservation/privacy attestation, no confirmed production deployment. The successful job is a report-only check, not release approval.
