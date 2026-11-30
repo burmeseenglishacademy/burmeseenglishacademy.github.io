@@ -71,6 +71,7 @@ if(exists(manifestPath)&&exists(evidencePath)){
    check(!!original&&original.level===e.level&&original.part_of_speech===e.part_of_speech,'approved entry does not match original shortlist identity '+e.task_id);
    check(!!t&&!!original&&t.source_path===original.source_path&&t.source_index===original.source_index&&t.source_blob_sha===original.source_blob_sha,'original task provenance mismatch '+e.task_id);
    check(!!original&&original.editorial_hold===true&&original.release_approved===false,'source shortlist editorial hold unexpectedly changed '+e.task_id);
+   check(e.editorial_hold===false&&e.release_approved===true,'approved manifest entry must explicitly lift its hold and carry release approval '+e.task_id);
    for(const field of ['part_of_speech','english_definition','myanmar_meaning','example_sentence','exact_sense','reviewer_id','reviewer_signed_at','source_observed_on','source_url','source_excerpt_reference','source_cefr_level','source_cefr_evidence_excerpt','source_cefr_url','source_cefr_excerpt_reference','source_cefr_observed_on']){
     check(typeof e[field]==='string'&&e[field].trim().length>0,'missing '+field+' for '+e.task_id);
    }
