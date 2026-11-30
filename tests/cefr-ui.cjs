@@ -7,9 +7,15 @@ const path=require('node:path');
 const root=path.join(__dirname,'..');
 const handlers={};
 const played=[];
+class FakeAudio{
+ constructor(src){this.src=src;this.handlers={};this.currentTime=0;this.paused=false;played.push(this)}
+ addEventListener(name,fn){this.handlers[name]=fn}
+ play(){this.paused=false;this.didPlay=true;return Promise.resolve()}
+ pause(){this.paused=true}
+}
 const els={app:{innerHTML:''},cefrVocabularyPage:{}};
 const ctx={
- window:{playSpeech:t=>played.push(t)},
+ window:{Audio:FakeAudio},
  document:{
   addEventListener:(type,cb)=>handlers[type]=cb,
   getElementById:id=>els[id]||null,
@@ -36,11 +42,11 @@ for(const [level,count] of Object.entries(targets)){
 ctx.window.CEFR_VOCAB_BANK={release_status:'VERIFIED_FOR_RELEASE',entries:rows};
 const paths={};
 for(const row of rows){
- const a={bm_george:'audio/bm_george/'+'a'.repeat(24)+'.mp3',bf_emma:'audio/bf_emma/'+'b'.repeat(24)+'.mp3'};
+ const a={bm_george:'cefr-audio/bm_george/'+'a'.repeat(24)+'.mp3',bf_emma:'cefr-audio/bf_emma/'+'b'.repeat(24)+'.mp3'};
  paths[row.word]=a;
  paths[row.example_sentence]=a;
 }
-ctx.window.BEA_AUDIO_MANIFEST={clips:paths};
+ctx.window.CEFR_AUDIO_MANIFEST={release_status:'VERIFIED_FOR_RELEASE',voices:{bm_george:{locale:'en-GB'},bf_emma:{locale:'en-GB'}},clips:paths};
 assert.equal(api.ready(),true);
 const originalRows=ctx.window.CEFR_VOCAB_BANK.entries;
 ctx.window.CEFR_VOCAB_BANK.entries=originalRows.slice(0,-1);
@@ -56,8 +62,14 @@ handle({cefrLevel:'A2'});
 html=api.render();
 assert.match(html,/word0201/);
 assert.doesNotMatch(html,/word0001/);
+handle({cefrVoice:'bf_emma'});
 handle({cefrSpeak:'200',part:'example'});
-assert.equal(played.at(-1),'The word0201 helps us learn.');
+assert.equal(played.at(-1).src,paths[rows[200].example_sentence].bf_emma);
+assert.equal(played.at(-1).didPlay,true);
+handle({cefrVoice:'bm_george'});
+handle({cefrSpeak:'200',part:'word'});
+assert.equal(played.at(-1).src,paths[rows[200].word].bm_george);
+assert.equal(typeof ctx.window.playSpeech,'undefined','CEFR must not fall back to browser TTS');
 rows[200].english_definition='<script>alert(1)</script>';
 html=api.render();
 assert.ok(!html.includes('<script>alert(1)</script>'));
@@ -70,10 +82,10 @@ assert.equal(api.ready(),false,'Unreviewed translation must block publication');
 rows[800].reviewed_burmese=true;
 delete paths[rows[800].example_sentence];
 assert.equal(api.ready(),false,'Missing British voice must block publication');
-paths[rows[800].example_sentence]={bm_george:'audio/bm_george/'+'a'.repeat(24)+'.mp3',bf_emma:'audio/bf_emma/'+'b'.repeat(24)+'.mp3'};
+paths[rows[800].example_sentence]={bm_george:'cefr-audio/bm_george/'+'a'.repeat(24)+'.mp3',bf_emma:'cefr-audio/bf_emma/'+'b'.repeat(24)+'.mp3'};
 rows[1].word=rows[0].word;
 assert.equal(api.ready(),false,'Duplicate vocabulary must block all publication');
-console.log('PASS UI gated: 1000 entries, 5 levels, view/search, audio routing, HTML escaping, rejected empty/unreviewed/duplicate values and missing audio');
+console.log('PASS UI gated: 1000 entries, 5 levels, view/search, separate prerecorded George/Emma audio routing, HTML escaping, rejected empty/unreviewed/duplicate values and missing audio');
 const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
 assert.ok(index.includes('cefr-vocabulary-data.js'));
 assert.ok(index.includes('cefr-vocabulary.js'));
