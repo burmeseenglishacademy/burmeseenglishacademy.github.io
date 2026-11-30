@@ -17,6 +17,7 @@ DRAFT = ROOT / "draft"
 TASKS_PATH = DRAFT / "CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 SHORTLIST_PATH = DRAFT / "CEFR-1000-PROVISIONAL-SHORTLIST.json"
 A1_YES_NO_PACKET_PATH = DRAFT / "CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json"
+SOURCE_REGISTER_PATH = DRAFT / "CEFR-1000-SOURCE-EVIDENCE-REGISTER.json"
 NOTE_GLOB = "CEFR-1000-EVIDENCE-*.md"
 TASK_ID_RE = re.compile(r"\bCEFR1000-(A1|A2|B1|B2|C1)-(\d{4})\b")
 URL_RE = re.compile(r"https?://[^\s<>()\]]+", re.IGNORECASE)
@@ -182,6 +183,135 @@ def specific_packet_cambridge_url(value: str) -> bool:
     return parsed.hostname == "dictionary.cambridge.org" and len([p for p in parsed.path.split("/") if p]) >= 3
 
 
+
+def validate_source_register(register: dict, shortlist: dict, task_by_id: dict) -> list[str]:
+    """Validate author-side Cambridge search leads without upgrading them to receipts."""
+    errors: list[str] = []
+    expected_status = "AUTHOR_SIDE_SEARCH_INDEXED_PUBLISHER_LEADS_ONLY_NOT_INDEPENDENT_REVIEW"
+    if register.get("scope") != "CEFR-1000 ONLY":
+        errors.append("source register: scope must be CEFR-1000 ONLY")
+    if register.get("status") != expected_status:
+        errors.append("source register: must remain explicitly author-side and non-independent")
+    observed = register.get("observed_on")
+    try:
+        date.fromisoformat(observed)
+    except (TypeError, ValueError):
+        errors.append("source register: invalid observation date")
+    access = register.get("source_access_policy", {})
+    if access.get("observation_type") != "SEARCH_INDEXED_PUBLISHER_EXTRACT":
+        errors.append("source register: Cambridge evidence must remain labelled search-indexed")
+    if access.get("direct_page_inspection") is not False:
+        errors.append("source register: direct publisher-page inspection must not be claimed")
+    if "403" not in str(access.get("direct_open_attempts", "")):
+        errors.append("source register: representative Cambridge HTTP 403 limitation must be retained")
+
+    records = register.get("records")
+    if not isinstance(records, list) or len(records) != 16:
+        errors.append("source register: exactly 16 source-lead records required")
+        records = records if isinstance(records, list) else []
+    seen: set[str] = set()
+    counts: dict[str, int] = {level: 0 for level in ("A1", "A2", "B1", "B2", "C1")}
+    explicit = matching = mismatches = unlabelled = 0
+    shortlist_by_key = {
+        (str(row.get("level", "")), str(row.get("word", "")).strip().casefold(),
+         str(row.get("part_of_speech", "")).strip().casefold()): row
+        for row in shortlist.get("entries", []) if isinstance(row, dict)
+    }
+    for record in records:
+        if not isinstance(record, dict):
+            errors.append("source register: malformed record")
+            continue
+        task_id = record.get("task_id")
+        if not isinstance(task_id, str) or task_id in seen:
+            errors.append(f"source register: missing or duplicate task ID {task_id!r}")
+            continue
+        seen.add(task_id)
+        task = task_by_id.get(task_id)
+        level = record.get("shortlist_level")
+        word = str(record.get("headword", "")).strip()
+        pos = str(record.get("part_of_speech", "")).strip()
+        if not task or task.get("level") != level or task.get("headword") != word or task.get("part_of_speech") != pos:
+            errors.append(f"source register: task/headword/POS mismatch for {task_id}")
+            continue
+        counts[level] += 1
+        frozen = shortlist_by_key.get((level, word.casefold(), pos.casefold()))
+        if not frozen:
+            errors.append(f"source register: frozen shortlist row missing for {task_id}")
+        else:
+            if frozen.get("editorial_hold") is not True or frozen.get("release_approved") is not False:
+                errors.append(f"source register: author-side lead cannot lift editorial hold for {task_id}")
+            for flag in ("reviewed_english", "reviewed_burmese", "reviewed_example", "reviewed_level", "reviewed_pronunciation"):
+                if frozen.get(flag) is not False:
+                    errors.append(f"source register: {flag} must remain false for {task_id}")
+
+        url = record.get("source_url")
+        try:
+            from urllib.parse import urlparse
+            parsed = urlparse(url or "")
+            last_segment = parsed.path.rstrip("/").split("/")[-1]
+            if parsed.scheme != "https" or parsed.hostname != "dictionary.cambridge.org" or last_segment.casefold() != word.casefold():
+                errors.append(f"source register: URL must be the Cambridge publisher entry for {word} ({task_id})")
+        except Exception:
+            errors.append(f"source register: malformed Cambridge URL for {task_id}")
+        if not isinstance(record.get("source_name"), str) or not record.get("source_name", "").strip():
+            errors.append(f"source register: source name missing for {task_id}")
+        if not valid_source_date(record.get("source_observed_on"), observed):
+            errors.append(f"source register: invalid/mismatched observation date for {task_id}")
+        if not isinstance(record.get("exact_sense_summary"), str) or len(record.get("exact_sense_summary", "").strip()) < 10:
+            errors.append(f"source register: exact-sense summary missing for {task_id}")
+        if record.get("source_observation_type") != "SEARCH_INDEXED_PUBLISHER_EXTRACT" or record.get("direct_page_inspection") is not False:
+            errors.append(f"source register: search-index access limitation missing for {task_id}")
+        if record.get("independent_review_status") != "NOT_REVIEWED" or record.get("independent_approval") is not False:
+            errors.append(f"source register: author-side source lead cannot claim independent approval for {task_id}")
+        if "search-indexed" not in str(record.get("provenance", "")).lower():
+            errors.append(f"source register: provenance must say search-indexed for {task_id}")
+        if not isinstance(record.get("editorial_observations"), list) or not record.get("editorial_observations"):
+            errors.append(f"source register: editorial observations missing for {task_id}")
+
+        urls = task.get("source_evidence_urls")
+        if not isinstance(urls, list) or url not in urls or task.get("source_observed_on") != observed:
+            errors.append(f"source register: review-task source lead/date does not match for {task_id}")
+        if task.get("review_status") != "PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False:
+            errors.append(f"source register: task must remain pending for {task_id}")
+        if task.get("reviewer_identity") or task.get("reviewer_signed_at"):
+            errors.append(f"source register: no reviewer identity/signature may be invented for {task_id}")
+
+        cefr = record.get("source_cefr_label")
+        if cefr is None:
+            unlabelled += 1
+        elif cefr in ("A1", "A2", "B1", "B2", "C1"):
+            explicit += 1
+            if cefr == level:
+                matching += 1
+            else:
+                mismatches += 1
+        else:
+            errors.append(f"source register: invalid CEFR label for {task_id}")
+
+    summary = register.get("summary", {})
+    if summary.get("records") != len(records):
+        errors.append("source register: summary record count mismatch")
+    if summary.get("records_by_shortlist_level") != counts:
+        errors.append("source register: per-level source-lead counts mismatch")
+    if summary.get("records_with_explicit_cefr_label") != explicit:
+        errors.append("source register: explicit CEFR-label lead count mismatch")
+    if summary.get("explicit_label_matches") != matching or summary.get("explicit_label_mismatches") != mismatches:
+        errors.append("source register: CEFR match/mismatch summary is inconsistent")
+    if summary.get("sense_sources_without_explicit_cefr_label") != unlabelled:
+        errors.append("source register: unlabelled sense-source count mismatch")
+    if summary.get("independently_approved") != 0:
+        errors.append("source register: independent approvals must remain zero")
+    if seen != {record.get("task_id") for record in records if isinstance(record, dict)}:
+        errors.append("source register: duplicate/invalid task record coverage")
+    return errors
+
+
+def valid_source_date(value, expected):
+    try:
+        return date.fromisoformat(value) == date.fromisoformat(expected)
+    except (TypeError, ValueError):
+        return False
+
 def validate_note_text(text: str, task_by_id: dict, label: str = "<note>") -> list[str]:
     errors: list[str] = []
 
@@ -239,6 +369,8 @@ def main() -> int:
             referenced.update(TASK_ID_RE.findall(content))
 
         errors.extend(validate_a1_yes_no_packet(packet_data, shortlist_data, task_by_id))
+        source_register = json.loads(SOURCE_REGISTER_PATH.read_text(encoding="utf-8"))
+        errors.extend(validate_source_register(source_register, shortlist_data, task_by_id))
 
         if errors:
             for error in errors:
