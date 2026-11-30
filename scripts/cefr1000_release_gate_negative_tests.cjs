@@ -154,7 +154,7 @@ writeEvidence();
 
 function runGate({testMode=true}={}){
  const result=spawnSync(process.execPath,[gatePath],{
-  cwd:repoRoot,encoding:'utf8',
+  cwd:repoRoot,encoding:'utf8',maxBuffer:32*1024*1024,
   env:{...process.env,CEFR1000_GATE_ROOT:tempRoot,CEFR1000_TEST_MODE:testMode?'1':'0'}
  });
  assert.equal(result.stderr,'','Release gate emitted unexpected stderr');
@@ -335,6 +335,14 @@ try{
  assert.ok(selfListener.report.blockers.some(x=>x.includes('listener is not independent of author')));
  console.log('PASS: author self-listening cannot satisfy the real listening gate');
  evidence.audio.george_headword[0].listener_id=originalListener;
+ const originalListenUrl=evidence.audio.george_headword[0].listening_evidence_url;
+ evidence.audio.george_headword[0].listening_evidence_url=evidence.audio.george_headword[0].generator_provenance_url;
+ writeEvidence();
+ const reusedGenerationUrl=runGate();
+ assert.equal(reusedGenerationUrl.status,1,'Generation provenance cannot double as listening evidence');
+ assert.ok(reusedGenerationUrl.report.blockers.some(x=>x.includes('listening evidence must be separate from generation provenance')));
+ console.log('PASS: generation provenance cannot masquerade as listening evidence');
+ evidence.audio.george_headword[0].listening_evidence_url=originalListenUrl;
  writeEvidence();
 
  const originalAiReviewer=firstManifestEntry.independent_review_signoffs.english.reviewer_id;
@@ -344,6 +352,11 @@ try{
  assert.equal(aiReviewer.status,1,'AI reviewer identities must be rejected in production mode');
  assert.ok(aiReviewer.report.blockers.some(x=>x.includes('non-automated human identity')));
  console.log('PASS: AI/assistant reviewer identities are rejected in production mode');
+ firstManifestEntry.independent_review_signoffs.english.reviewer_id='AI Reviewer';
+ writeManifest();
+ const spacedAiReviewer=runGate({testMode:false});
+ assert.equal(spacedAiReviewer.status,1,'AI reviewer identities with spaces must be rejected');
+ assert.ok(spacedAiReviewer.report.blockers.some(x=>x.includes('non-automated human identity')));
  firstManifestEntry.independent_review_signoffs.english.reviewer_id=originalAiReviewer;
  writeManifest();
  writeManifest();

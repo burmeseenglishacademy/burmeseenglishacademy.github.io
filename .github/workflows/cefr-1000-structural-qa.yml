@@ -185,6 +185,8 @@ jobs:
           package-manager-cache: false
       - name: Require explicit fail-closed staging result
         shell: bash
+        env:
+          CEFR1000_TEST_MODE: '0'
         run: |
           set +e
           node scripts/cefr-1000-release-readiness-gate.cjs > node-release-check.json 2> node-release-check.stderr

@@ -708,3 +708,16 @@ The staging patch now:
 - Adds negative tests for production-mode fixture rejection, AI reviewer identities and author self-listening.
 
 This rejects obvious synthetic evidence but does not authenticate a real person's identity or an external URL. Human credentials, actual audio listening, physical-device testing and production measurements still require manual evidence. No reviewer/audio receipts were created and no release was approved.
+
+
+## CI repair — release-gate authenticity test harness
+
+The first authenticity-hardening run exposed a test-harness issue, not a release-gate acceptance: [run 46327945287](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327945287), job “Adversarial release audio evidence checks” (job 141550956457), failed after the production-mode negative test generated a blocker JSON larger than Node's default 1 MiB \`spawnSync\` buffer. The log ended with an unterminated JSON parse at byte 1,114,112. The release gate itself did not approve or deploy anything.
+
+Repair on staging:
+- Increased the negative-test subprocess \`maxBuffer\` to 32 MiB so the complete fail-closed blocker report is parsed rather than truncated.
+- Corrected the whitespace token boundary in the human-identity regular expression.
+- Added a test that generation provenance cannot double as listening evidence, and a spaced “AI Reviewer” identity is rejected.
+- Explicitly sets \`CEFR1000_TEST_MODE: '0'\` on the real structural workflow's release-denial step. Only the isolated negative-test child process receives test mode.
+
+The failed run remains recorded; the repair commit's new exact-head jobs must pass before the harness is considered repaired.

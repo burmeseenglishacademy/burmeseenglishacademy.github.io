@@ -33,7 +33,7 @@ const isHumanIdentity=value=>{
  if(typeof value!=='string'||!value.trim())return false;
  if(fixtureMode)return true;
  const id=value.trim();
- return id.length>=3&&!/(^|[-_.:\\s])(?:gpt|chatgpt|openai|ai|bot|fixture|test|mock|synthetic|unknown|automation|system|assistant)(?=$|[-_.:\\s])/i.test(id);
+ return id.length>=3&&!/(^|[-_.:\s])(?:gpt|chatgpt|openai|ai|bot|fixture|test|mock|synthetic|unknown|automation|system|assistant)(?=$|[-_.:\s])/i.test(id);
 };
 const manifestPath='draft/CEFR-1000-APPROVED-RELEASE-MANIFEST.json';
 const evidencePath='draft/CEFR-1000-INDEPENDENT-RELEASE-EVIDENCE.json';
