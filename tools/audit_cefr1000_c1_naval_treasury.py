@@ -25,11 +25,11 @@ EXPECTED = {
         "sources": {
             "https://dictionary.cambridge.org/dictionary/english/naval": (
                 "Cambridge University Press & Assessment", "PUBLISHER_DICTIONARY_ENTRY",
-                "C2", "EXACT_SENSE_WORD_LEVEL", "naval"),
-            "https://www.oxfordlearnersdictionaries.com/definition/english/naval": (
+                "C2", "EXACT_SENSE_WORD_LEVEL", "naval", [], "turn561360search3", "turn292587view0"),
+            "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/naval": (
                 "Oxford University Press — Oxford Learner's Dictionaries",
                 "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG", "C1",
-                "TOPIC_TAG_ON_EXACT_WORD_ENTRY", "naval"),
+                "TOPIC_TAG_ON_EXACT_WORD_ENTRY", "naval", [], "turn561360search6", "turn292587view1"),
         },
     },
     "CEFR1000-C1-0822": {
@@ -38,11 +38,12 @@ EXPECTED = {
         "sources": {
             "https://dictionary.cambridge.org/dictionary/english/treasury": (
                 "Cambridge University Press & Assessment", "PUBLISHER_DICTIONARY_ENTRY",
-                None, "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL", "the Treasury"),
+                None, "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL", "the Treasury",
+                ["treasury (American Dictionary)"], "turn561360search0", "turn292587view2"),
             "https://www.oxfordlearnersdictionaries.com/definition/english/treasury": (
                 "Oxford University Press — Oxford Learner's Dictionaries",
                 "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG", "C2",
-                "TOPIC_TAG_ON_EXACT_WORD_ENTRY", "the Treasury"),
+                "TOPIC_TAG_ON_EXACT_WORD_ENTRY", "the Treasury", [], "turn561360search7", "turn292587view3"),
         },
     },
 }
@@ -190,18 +191,22 @@ def audit(root: Path = ROOT) -> list[str]:
             if expected_source is None:
                 errors.append(f"{task_id}: unexpected publisher URL")
                 continue
-            publisher, role, label, scope, surface = expected_source
+            publisher, role, label, scope, surface, additional_surfaces, search_ref, open_ref = expected_source
             parsed = urlparse(url)
             if parsed.scheme != "https" or parsed.hostname not in {
-                "dictionary.cambridge.org", "www.oxfordlearnersdictionaries.com"
+                "dictionary.cambridge.org", "www.oxfordlearnersdictionaries.com", "www.oxfordlearnersdictionaries.co.uk"
             }:
                 errors.append(f"{task_id}: publisher host is not allowlisted")
             if source.get("publisher") != publisher or source.get("source_role") != role:
                 errors.append(f"{task_id}: publisher/source-role mismatch")
             if source.get("exact_headword") != word or source.get("exact_part_of_speech") != pos:
                 errors.append(f"{task_id}: source exact headword/POS mismatch")
-            if source.get("surface_form") != surface:
+            if source.get("surface_form") != surface or source.get("additional_surface_forms") != additional_surfaces:
                 errors.append(f"{task_id}: source surface form mismatch")
+            if source.get("source_search_result_ref") != search_ref:
+                errors.append(f"{task_id}: source search-result provenance reference mismatch")
+            if source.get("direct_open_attempt_ref") != open_ref or source.get("direct_open_status") != "HTTP_403_FORBIDDEN":
+                errors.append(f"{task_id}: direct-open attempt/result provenance mismatch")
             if source.get("cefr_label") != label or source.get("cefr_scope") != scope:
                 errors.append(f"{task_id}: source CEFR label/scope mismatch")
             if source.get("observed_on") != observed or source.get("retrieval_method") != "WEB_SEARCH_RESULT_EXTRACT":
@@ -233,6 +238,8 @@ def audit(root: Path = ROOT) -> list[str]:
         errors.append("human-readable note must disclose search-extract limitation")
     if "not independent signoff" not in note_text.lower():
         errors.append("human-readable note must explicitly deny independent signoff")
+    if "HTTP 403" not in note_text:
+        errors.append("human-readable note must disclose direct publisher page HTTP 403 attempts")
     if "STAGING ONLY" not in note_text:
         errors.append("human-readable note must retain staging-only disposition")
     return errors
