@@ -891,3 +891,20 @@ The shortlist and task blobs remain unchanged. Per-level counts remain 200 writt
 The release-evidence register remains BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH. There are still 0 independent review receipts and 0 real final-manifest George/Emma listening receipts. Matched desktop/mobile regression, physical iPhone Safari review, measured Pages-limit evidence, final protected-asset/privacy attestations and confirmed production deployment remain absent. This source note does not satisfy any release gate.
 
 **Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** Production main and all protected production assets remain untouched.
+
+
+---
+
+## Exact-head evidence retrieval after the fifteenth C1 triage — 2026-11-30
+
+The new source note was committed as `d598a1af35c1d63392cfb0b6fdc068965ab01637`; the staging-report refresh containing its summary was committed as `67e498aa1507a071476aa98e67472a1d7b0a50ed`. The working branch head was re-fetched and confirmed at `67e498aa1507a071476aa98e67472a1d7b0a50ed`.
+
+- Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`.
+- GitHub compare reports staging branch `ahead`, 2,844 commits ahead and 0 behind main. No merge or main update was performed.
+- The provisional shortlist, independent-review task file and release-evidence register were re-fetched. Their blob SHAs remain respectively `475e68ae17ab97bd937e73e5ce4794e0dcd76551`, `77abf35146825f05e3e58cfdd7a73b3c7302c967` and `f30312537c17b84336bf0a06dabe4fdf68ad7586`.
+- Exact per-level counts remain 200 written, 200 unique, 200 editorial holds, 200 pending review tasks, 0 independently checked and 0 approved for each of A1, A2, B1, B2 and C1.
+- Release register remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`; independent review receipts 0, audio listening receipts 0, browser checks 0, physical iPhone Safari evidence null, hosting evidence null and production deployment confirmation null.
+
+**Actions evidence limitation:** the combined commit-status endpoint returned an empty status list for both the new research-note commit and report commit. The available workflow-run retrieval endpoint is explicitly limited to pull-request-triggered runs and returned an empty list for the report commit; it does not expose push-triggered workflow runs. A search for the exact report commit also returned no indexed Actions run. Consequently, no new run ID, job conclusion or decoded job log could be verified for this exact head in this run. Earlier Actions run IDs documented above remain evidence only for their own recorded commits; they are not carried forward as proof for `67e498aa1507a071476aa98e67472a1d7b0a50ed`. This is an observability limitation, not a claim that the workflows passed or failed. No new exact-head CI success is claimed.
+
+**Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** The fifteenth C1 note is author-side research only and does not alter any release gate or production asset.
