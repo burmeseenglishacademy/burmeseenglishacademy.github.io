@@ -619,3 +619,58 @@ The five level logs independently report:
 At that verification, staging head was `8d7fda604eb7a0f65eb839c75c598977245e8c76`; production main remained `dca0db7aa30118ecc18350db8dc406e6cac91554` (staging 2,829 ahead, 0 behind). The report-only commit that follows will trigger the configured checks again and must be checked separately.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+---
+
+## 2026-11-30 run 8 — C1 exact-sense research and exact-head CI baseline
+
+**Research note:** [C1 eleventh ten-word exact-sense/CEFR and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-30-C1-ELEVENTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md).
+
+Seven new author-side source analyses were added for \`ethics\`, \`insight\`, \`chronic\`, \`productive\`, \`unity\`, \`transaction\` and adjective \`veteran\`. Three records (\`disability\`, \`manufacturer\`, \`slavery\`) were checked against earlier author-side notes and are explicitly not counted as new independent evidence. Main findings: Cambridge C1/Oxford B2 word-list conflict for \`insight\`; Cambridge C2/Oxford A2 word-list challenge for \`chronic\` (Oxford Health problems C1 is a topic tag only); convergent Cambridge/Oxford C1 leads for \`transaction\`; Oxford C1 word/POS lead for \`productive\`; and no exact C1 adjective badge confirmed for \`veteran\`. All ten remain held. The source records contain no WordNet synset or named-entity provenance fields, so historical WordNet lineage cannot be confirmed or excluded from these records alone.
+
+### Frozen inventory and independent-review counts
+
+The shortlist and task JSON blobs remain unchanged: shortlist \`475e68ae17ab97bd937e73e5ce4794e0dcd76551\`; review tasks \`77abf35146825f05e3e58cfdd7a73b3c7302c967\`. Counts were re-read from both JSON files before this report update.
+
+| Level | Written | Unique headwords | Editorial hold | Pending independent tasks | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+No cross-level duplicate headwords were found in the frozen shortlist. All 1,000 remain provisional and on editorial hold. No review-task, reviewer, approval, audio or release flags were changed.
+
+### Actual GitHub Actions runs on the parent staging SHA
+
+The following push-triggered workflows were completed on exact parent SHA \`f3ebb3a1af432c9c0c1f7ad4b7e7a1e00b796ba5\` before this research/report commit. Their job conclusions and logs were inspected:
+
+- [Staging structural QA — run 46323348848](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323348848): **14/14 jobs successful**. Five parallel Python level-specific integrity jobs each reported \`errors: []\` and \`independent_approval_inferred: false\`; five Node cross-level jobs each reported 200 provisional entries, 200 review tasks, 0 independently verified and \`release: BLOCKED\`. Corrupted-data, audio-adversarial and release-denial jobs also succeeded.
+- [Five-level structural QA — run 46323348844](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323348844): **7/7 jobs successful**, including separate A1, A2, B1, B2 and C1 structural jobs, provisional-intake refusal tests and staging release-veto checks.
+- [Independent evidence gate — run 46323348836](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323348836): **1/1 job successful**; the successful result is a controlled denial because authenticated independent evidence is absent.
+- [Go-live documentary QC — run 46323348843](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46323348843): **1/1 job successful; 79/80 steps successful; one conditional full-evidence step skipped** because no approved release candidate exists. The decoded log states source-reviewed 0/1,000, both-voice listening 0/1,000 and actual production confirmed false. It explicitly blocks missing real George/Emma listening receipts, matched desktop/mobile Chromium and WebKit regression, physical iPhone Safari and British-audio test evidence, and actual measured GitHub Pages hosting evidence. The production-preservation guard passed. Synthetic threshold checks passed for 1 GB site size, 100 GB bandwidth, 600-second deployment and 10 native builds/hour; these are not actual published-site measurements.
+
+The five Node level logs report:
+
+| Level | Provisional written | Review tasks | Independently verified | Release |
+|---|---:|---:|---:|---|
+| A1 | 200 | 200 | 0 | BLOCKED |
+| A2 | 200 | 200 | 0 | BLOCKED |
+| B1 | 200 | 200 | 0 | BLOCKED |
+| B2 | 200 | 200 | 0 | BLOCKED |
+| C1 | 200 | 200 | 0 | BLOCKED |
+
+The go-live log additionally blocks final 54-lesson, separate IELTS 1,000-word bank, established production George/Emma audio and privacy preservation evidence, plus confirmed production deployment. The synthetic protected-assets comparison passed; it is not a substitute for final human preservation attestation.
+
+The relevant workflows' push path filters include \`draft/CEFR-1000-EVIDENCE-*.md\` and \`draft/CEFR-1000-STAGING-REPORT-*.md\`; this research note and report update therefore trigger fresh staging checks. The parent-SHA results above must not be mislabelled as runs on the new report commit; check the new exact-head runs separately.
+
+### Production and release decision
+
+Production \`main\` remained \`dca0db7aa30118ecc18350db8dc406e6cac91554\`; before this update, staging was 2,830 commits ahead and 0 behind. No merge, main modification, publication or deployment was performed.
+
+**Still blocked:** independent English/Myanmar/example/exact-sense CEFR signoffs 0/1,000; final George/Emma audio/listening receipts 0/1,000; matched browser/mobile regression 0; physical iPhone Safari evidence absent; actual GitHub Pages measurements absent; final protected-production asset attestations incomplete; production deployment unconfirmed.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
