@@ -185,16 +185,22 @@ def validate(data,root=None,verify_audio=False):
     if counts!=collections.Counter(TARGETS):fail(f'Level quota mismatch: {counts}')
     if verify_audio and root is None:return errors+['Audio verification requested without a root directory']
     if not verify_audio:return errors
-    manifest_path=root/'audio-manifest.js'
+    manifest_path=root/'cefr-audio-manifest.js'
     if not manifest_path.is_file():return errors+['Audio manifest absent']
     s=manifest_path.read_text('utf8');start=s.index('{');end=s.rfind('}')
-    m=json.loads(s[start:end+1]);clips=m.get('clips',{})
+    m=json.loads(s[start:end+1])
+    if m.get('release_status')!='VERIFIED_FOR_RELEASE':fail('CEFR audio manifest is not VERIFIED_FOR_RELEASE')
+    voice_meta=m.get('voices',{})
+    for voice in ('bm_george','bf_emma'):
+        if not isinstance(voice_meta.get(voice),dict) or voice_meta[voice].get('locale')!='en-GB':
+            fail(f'Missing British en-GB voice metadata: {voice}')
+    clips=m.get('clips',{})
     audio_recordings=[]
     for text in texts:
         md5=hashlib.sha256(text.encode('utf8')).hexdigest()[:24]
         voices=clips.get(text,{})
         for voice in ('bm_george','bf_emma'):
-            target=f'audio/{voice}/{md5}.mp3'
+            target=f'cefr-audio/{voice}/{md5}.mp3'
             if voices.get(voice)!=target:fail(f'Missing or wrong {voice}: {text[:32]}')
             else:
                 p=root/target
