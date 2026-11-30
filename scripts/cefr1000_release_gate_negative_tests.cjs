@@ -152,10 +152,10 @@ const evidencePath=path.join(draft,'CEFR-1000-INDEPENDENT-RELEASE-EVIDENCE.json'
 const writeEvidence=()=>fs.writeFileSync(evidencePath,JSON.stringify(evidence));
 writeEvidence();
 
-function runGate(){
+function runGate({testMode=true}={}){
  const result=spawnSync(process.execPath,[gatePath],{
   cwd:repoRoot,encoding:'utf8',
-  env:{...process.env,CEFR1000_GATE_ROOT:tempRoot}
+  env:{...process.env,CEFR1000_GATE_ROOT:tempRoot,CEFR1000_TEST_MODE:testMode?'1':'0'}
  });
  assert.equal(result.stderr,'','Release gate emitted unexpected stderr');
  const report=JSON.parse(result.stdout);
@@ -166,6 +166,13 @@ try{
  assert.equal(baseline.status,0,'Synthetic complete schema fixture should pass schema validation');
  assert.equal(baseline.report.release,'EVIDENCE_SCHEMA_CHECK_PASSED_NOT_DEPLOYMENT_AUTHORIZATION');
  console.log('PASS: complete synthetic fixture satisfies evidence schema only (not deployment authorization)');
+
+ const productionMode=runGate({testMode:false});
+ assert.equal(productionMode.status,1,'Production mode must reject the synthetic fixture');
+ assert.ok(productionMode.report.blockers.some(x=>x.includes('non-automated human identity')),'Synthetic reviewer/listener identities must not pass production mode');
+ assert.ok(productionMode.report.blockers.some(x=>x.includes('placeholder HTTPS')),'Fixture URLs must not pass production mode');
+ assert.ok(productionMode.report.blockers.some(x=>x.includes('human listening signoff')),'Synthetic listening receipts must not pass production mode');
+ console.log('PASS: production mode rejects fixture URLs, automated identities and synthetic listening receipts');
 
  const deployment=evidence.production_deployment;
  const originalDeploymentCommit=deployment.commit_sha;
@@ -319,6 +326,26 @@ try{
  assert.ok(selfMyanmar.report.blockers.some(x=>x.includes('independent myanmar reviewer must be identified and differ from author')));
  console.log('PASS: author self-review is rejected for a review dimension');
  myanmarSignoff.reviewer_id=originalMyanmarReviewer;
+
+ const originalListener=evidence.audio.george_headword[0].listener_id;
+ evidence.audio.george_headword[0].listener_id=firstManifestEntry.author_id;
+ writeEvidence();
+ const selfListener=runGate();
+ assert.equal(selfListener.status,1,'An author cannot provide their own listening receipt');
+ assert.ok(selfListener.report.blockers.some(x=>x.includes('listener is not independent of author')));
+ console.log('PASS: author self-listening cannot satisfy the real listening gate');
+ evidence.audio.george_headword[0].listener_id=originalListener;
+ writeEvidence();
+
+ const originalAiReviewer=firstManifestEntry.independent_review_signoffs.english.reviewer_id;
+ firstManifestEntry.independent_review_signoffs.english.reviewer_id='ChatGPT';
+ writeManifest();
+ const aiReviewer=runGate({testMode:false});
+ assert.equal(aiReviewer.status,1,'AI reviewer identities must be rejected in production mode');
+ assert.ok(aiReviewer.report.blockers.some(x=>x.includes('non-automated human identity')));
+ console.log('PASS: AI/assistant reviewer identities are rejected in production mode');
+ firstManifestEntry.independent_review_signoffs.english.reviewer_id=originalAiReviewer;
+ writeManifest();
  writeManifest();
 
  const exampleSignoff=firstManifestEntry.independent_review_signoffs.example;

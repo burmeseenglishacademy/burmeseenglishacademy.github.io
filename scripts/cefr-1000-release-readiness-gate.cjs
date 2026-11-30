@@ -9,6 +9,32 @@ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const levels=['A1','A2','B1','B2','C1'];
 const errors=[];
 const check=(condition,message)=>{if(!condition)errors.push(message)};
+// Synthetic URLs/identities are allowed only inside the isolated negative-test fixture.
+// The actual release workflow never sets CEFR1000_TEST_MODE.
+const fixtureMode=process.env.CEFR1000_TEST_MODE==='1';
+const isRealEvidenceUrl=value=>{
+ if(typeof value!=='string')return false;
+ try{
+  const u=new URL(value);
+  if(u.protocol!=='https:'||!u.hostname)return false;
+  if(fixtureMode)return true;
+  const host=u.hostname.toLowerCase();
+  if(host==='localhost'||host.endsWith('.localhost')||host.endsWith('.invalid')||
+     host.endsWith('.example')||host.endsWith('.test')||
+     host==='example.com'||host.endsWith('.example.com')||
+     host==='example.org'||host.endsWith('.example.org')||
+     host==='example.net'||host.endsWith('.example.net'))return false;
+  const marker=(host+u.pathname+u.search).toLowerCase();
+  if(/(^|[/.?&=_-])(?:fixture|mock|synthetic|placeholder|test-only)(?=$|[/.?&=_-])/i.test(marker))return false;
+  return true;
+ }catch{return false;}
+};
+const isHumanIdentity=value=>{
+ if(typeof value!=='string'||!value.trim())return false;
+ if(fixtureMode)return true;
+ const id=value.trim();
+ return id.length>=3&&!/(^|[-_.:\\s])(?:gpt|chatgpt|openai|ai|bot|fixture|test|mock|synthetic|unknown|automation|system|assistant)(?=$|[-_.:\\s])/i.test(id);
+};
 const manifestPath='draft/CEFR-1000-APPROVED-RELEASE-MANIFEST.json';
 const evidencePath='draft/CEFR-1000-INDEPENDENT-RELEASE-EVIDENCE.json';
 const shortlist=read('draft/CEFR-1000-PROVISIONAL-SHORTLIST.json');
@@ -48,9 +74,9 @@ if(exists(manifestPath)&&exists(evidencePath)){
    for(const field of ['part_of_speech','english_definition','myanmar_meaning','example_sentence','exact_sense','reviewer_id','reviewer_signed_at','source_observed_on','source_url','source_excerpt_reference','source_cefr_level','source_cefr_evidence_excerpt','source_cefr_url','source_cefr_excerpt_reference','source_cefr_observed_on']){
     check(typeof e[field]==='string'&&e[field].trim().length>0,'missing '+field+' for '+e.task_id);
    }
-   check(typeof e.source_url==='string'&&/^https:\/\//.test(e.source_url),'non-HTTPS CEFR source '+e.task_id);
+   check(isRealEvidenceUrl(e.source_url),'missing or placeholder HTTPS exact-sense source URL '+e.task_id);
    check(e.source_cefr_level===e.level,'source-backed CEFR label does not match approved level '+e.task_id);
-   check(typeof e.source_cefr_url==='string'&&/^https:\/\//.test(e.source_cefr_url),'non-HTTPS CEFR label source '+e.task_id);
+   check(isRealEvidenceUrl(e.source_cefr_url),'missing or placeholder HTTPS CEFR label source URL '+e.task_id);
    const cefrExcerpt=typeof e.source_cefr_evidence_excerpt==='string'?e.source_cefr_evidence_excerpt:'';
    check(cefrExcerpt.toLocaleLowerCase().includes(String(e.headword).toLocaleLowerCase())&&new RegExp('(^|[^A-Z0-9])'+e.level+'([^A-Z0-9]|$)','i').test(cefrExcerpt),'CEFR evidence excerpt must identify the headword and exact approved level '+e.task_id);
    check(typeof e.source_cefr_observed_on==='string'&&!Number.isNaN(Date.parse(e.source_cefr_observed_on)),'invalid CEFR source observation date '+e.task_id);
@@ -74,9 +100,9 @@ if(exists(manifestPath)&&exists(evidencePath)){
    for(const [dimension,payload] of Object.entries(reviewPayloads)){
     const signoff=e.independent_review_signoffs&&e.independent_review_signoffs[dimension];
     check(!!signoff&&signoff.decision==='APPROVED','missing independent '+dimension+' approval '+e.task_id);
-    check(!!signoff&&typeof signoff.reviewer_id==='string'&&!!signoff.reviewer_id.trim()&&signoff.reviewer_id!==e.author_id,'independent '+dimension+' reviewer must be identified and differ from author '+e.task_id);
+    check(!!signoff&&isHumanIdentity(signoff.reviewer_id)&&signoff.reviewer_id!==e.author_id,'independent '+dimension+' reviewer must be a non-automated human identity different from author '+e.task_id);
     for(const urlField of ['reviewer_profile_url','qualification_evidence_url','evidence_url']){
-     check(!!signoff&&typeof signoff[urlField]==='string'&&signoff[urlField].startsWith('https://'),'missing traceable '+dimension+' '+urlField+' '+e.task_id);
+     check(!!signoff&&isRealEvidenceUrl(signoff[urlField]),'missing or placeholder external '+dimension+' '+urlField+' '+e.task_id);
     }
     check(!!signoff&&typeof signoff.signed_at==='string'&&!Number.isNaN(Date.parse(signoff.signed_at)),'invalid independent '+dimension+' signoff date '+e.task_id);
     const expectedReviewHash=crypto.createHash('sha256').update(payload).digest('hex');
@@ -134,14 +160,15 @@ if(exists(manifestPath)&&exists(evidencePath)){
       check(supportedFormats.has(format)&&format===extension&&hasAudioSignature(bytes,format),'unrecognised audio format/signature '+kind+' '+r.task_id);
      }
     }else check(false,'missing audio checksum '+kind+' '+r.task_id);
-    check(r.listened===true&&typeof r.listener_id==='string'&&!!r.listener_id.trim()&&typeof r.listened_at==='string'&&!Number.isNaN(Date.parse(r.listened_at))&&typeof r.listening_evidence_url==='string'&&/^https:\/\//.test(r.listening_evidence_url),'traceable listening signoff missing '+kind+' '+r.task_id);
-    check(typeof r.generator_provenance_url==='string'&&/^https:\/\//.test(r.generator_provenance_url)&&r.voice_id===(kind.startsWith('george')?'George':'Emma')&&r.locale==='en-GB','British voice and generation provenance missing '+kind+' '+r.task_id);
+    check(r.listened===true&&isHumanIdentity(r.listener_id)&&!!approved&&r.listener_id!==approved.author_id&&typeof r.listened_at==='string'&&!Number.isNaN(Date.parse(r.listened_at))&&isRealEvidenceUrl(r.listening_evidence_url),'traceable human listening signoff missing or listener is not independent of author '+kind+' '+r.task_id);
+    check(isRealEvidenceUrl(r.generator_provenance_url)&&r.voice_id===(kind.startsWith('george')?'George':'Emma')&&r.locale==='en-GB','British voice and non-placeholder generation provenance missing '+kind+' '+r.task_id);
+    check(r.listening_evidence_url!==r.generator_provenance_url,'listening evidence must be separate from generation provenance '+kind+' '+r.task_id);
    }
    check(ids.size===manifestIds.size&&[...manifestIds].every(id=>ids.has(id)),kind+' audio must cover each approved task exactly once');
   }
   for(const gate of ['desktop_browser_regression','mobile_browser_regression','physical_iphone_safari','github_pages_limits','protected_54_lessons','protected_ielts_bank','protected_production_audio','privacy','production_deployment']){
    const g=ev[gate];
-   check(!!g&&g.passed===true&&typeof g.evidence_url==='string'&&/^https:\/\//.test(g.evidence_url)&&typeof g.checked_at==='string'&&!!g.checked_at&&typeof g.reviewer_id==='string'&&!!g.reviewer_id,'missing externally evidenced '+gate);
+   check(!!g&&g.passed===true&&isRealEvidenceUrl(g.evidence_url)&&typeof g.checked_at==='string'&&!!g.checked_at&&isHumanIdentity(g.reviewer_id),'missing externally evidenced human-reviewed '+gate);
   }
   // Preservation receipts and the live deployment must be bound to the exact
   // production commit. A generic passed flag or unrelated URL cannot prove this.
@@ -160,7 +187,7 @@ if(exists(manifestPath)&&exists(evidencePath)){
   const deployment=ev.production_deployment||{};
   check(deployment.commit_sha===ev.production_commit_sha,'production deployment commit does not match verified production commit');
   check(typeof deployment.deployment_id==='string'&&!!deployment.deployment_id.trim(),'production deployment missing deployment ID');
-  check(typeof deployment.live_url==='string'&&/^https:\/\//.test(deployment.live_url),'production deployment must include the verified live URL');
+  check(isRealEvidenceUrl(deployment.live_url),'production deployment must include a non-placeholder verified live URL');
   check(typeof deployment.deployed_at==='string'&&!Number.isNaN(Date.parse(deployment.deployed_at)),'production deployment missing valid deployed_at timestamp');
   check(typeof deployment.verified_live_at==='string'&&!Number.isNaN(Date.parse(deployment.verified_live_at))&&
     Date.parse(deployment.verified_live_at)>=Date.parse(deployment.deployed_at||''),'production live verification must occur at or after deployment');
@@ -180,7 +207,7 @@ if(exists(manifestPath)&&exists(evidencePath)){
     'physical_iphone_safari missing iOS version');
   check(typeof iphone.safari_version==='string'&&!!iphone.safari_version.trim(),
     'physical_iphone_safari missing Safari version');
-  check(typeof iphone.screen_evidence_url==='string'&&/^https:\/\//.test(iphone.screen_evidence_url),
+  check(isRealEvidenceUrl(iphone.screen_evidence_url),
     'physical_iphone_safari missing screen evidence URL');
   // A generic "Pages passed" boolean is insufficient. Require measured evidence
   // against GitHub's published limits, bound to the exact deployment commit.

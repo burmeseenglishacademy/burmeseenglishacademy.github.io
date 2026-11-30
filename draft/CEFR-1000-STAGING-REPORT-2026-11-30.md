@@ -674,3 +674,37 @@ Production \`main\` remained \`dca0db7aa30118ecc18350db8dc406e6cac91554\`; befor
 **Still blocked:** independent English/Myanmar/example/exact-sense CEFR signoffs 0/1,000; final George/Emma audio/listening receipts 0/1,000; matched browser/mobile regression 0; physical iPhone Safari evidence absent; actual GitHub Pages measurements absent; final protected-production asset attestations incomplete; production deployment unconfirmed.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+---
+
+## Exact-head verification — research/report commit 87c44a1da96b8f22499038e1317401cbaa99684e
+
+Actual push-triggered runs for the research/report commit completed successfully:
+
+- [Five-level Python structural QA run 46327335516](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335516): **7/7 jobs successful**. A1, A2, B1, B2 and C1 each logged 200 provisional, 200 review tasks, 0 independently verified, \`release: BLOCKED\`.
+- [Five-level provisional/adversarial QA run 46327335474](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335474): **11/11 jobs successful**.
+- [Cross-level structural and release-adversarial QA run 46327335475](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335475): **14/14 jobs successful**. Five Node level logs each confirm 200 provisional, 200 review tasks and 0 independently verified.
+- [Independent evidence gate run 46327335495](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335495): **1/1 job successful**, correctly asserting no authenticated independent evidence.
+- [Go-live documentary QC run 46327335401](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335401): **1/1 job successful; 79/80 steps successful; one conditional full-evidence step skipped** because no approved candidate exists. The log reports 67 author-side notes, 355 canonical task IDs, source-reviewed 0/1,000, both-voice listening 0/1,000, actual production confirmed false, no verified physical iPhone Safari/British-audio test, no actual measured Pages evidence, and protected production assets untouched. Synthetic Pages threshold checks passed only.
+
+### Release-gate audit and staging hardening
+
+The release gate previously checked HTTPS syntax and non-empty IDs but did not reject fixture URLs or obvious AI/bot identities, and it did not ensure the audio listener differed from the original author. The following staging commit adds those fail-closed checks and negative tests for fixture evidence, AI reviewer identities and author self-listening. The synthetic fixture is allowed only in the negative-test child process; the real release workflow does not set the test-mode environment variable. This hardening rejects obvious forgeries but cannot authenticate a human or verify external URL contents.
+
+The exact per-level state remains 200 written, 200 unique, 200 held, 200 pending and 0 independently checked/approved for each level. No shortlist/task/reviewer/audio/release fields changed. Production \`main\` remains \`dca0db7aa30118ecc18350db8dc406e6cac91554\`. This commit remains staging-only and its new exact-head workflows must be inspected separately.
+
+
+## Release-gate authenticity hardening — 2026-11-30
+
+A code audit found that the previous readiness script required HTTPS syntax and non-empty reviewer/listener IDs but did not reject reserved fixture domains or obvious AI/bot identities. It also did not require the audio listener to differ from the original author. This was a schema-level gap: synthetic-looking receipts could satisfy URL/identity syntax if copied into a release packet.
+
+The staging patch now:
+- Rejects reserved \`.invalid\`, \`.example\`, \`.test\`, localhost and example domains, plus fixture/mock/synthetic/placeholder/test-only URL markers.
+- Rejects obvious AI, bot, fixture, test, mock, synthetic, unknown, automation, system and assistant identities for reviewers and listeners.
+- Requires the audio listener to differ from the original author and the listening evidence URL to be separate from generation provenance.
+- Applies the stronger URL check to source URLs, reviewer evidence, audio provenance/listening, gate evidence, physical iPhone screen evidence and the production live URL.
+- Isolates synthetic fixtures behind \`CEFR1000_TEST_MODE=1\` inside the negative-test child process; the real release workflow does not set this variable.
+- Adds negative tests for production-mode fixture rejection, AI reviewer identities and author self-listening.
+
+This rejects obvious synthetic evidence but does not authenticate a real person's identity or an external URL. Human credentials, actual audio listening, physical-device testing and production measurements still require manual evidence. No reviewer/audio receipts were created and no release was approved.
