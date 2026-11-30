@@ -833,3 +833,38 @@ Immediately before this documentation-only update, branch head was \`1b3069fb66e
 **Still blocked:** independent English/Myanmar/example/exact-sense CEFR signoffs 0/1,000; real George/Emma listening receipts 0/1,000; matched browser/mobile regression absent; physical iPhone Safari evidence absent; actual Pages hosting measurements absent; final 54-lesson, separate IELTS bank, established production audio and privacy attestations incomplete; production deployment unconfirmed.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+---
+
+## C1 fourteenth batch and exact-head CI refresh — 2026-11-30
+
+Added [C1 fourteenth ten-word exact-sense, CEFR-conflict and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-30-C1-FOURTEENTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md) for frozen tasks CEFR1000-C1-0923 through CEFR1000-C1-0932: trace, bias, classification, ambivalence, anachronism, antipathy, arbitrate, belligerent, benevolent and brevity.
+
+The note joins the exact task IDs to source paths, indices and source blob SHAs. It records publisher URLs and 2026-11-30 observations; separates exact-sense definitions from CEFR evidence; distinguishes Oxford topic tags from CEFR levels; flags the three publisher conflicts (trace, bias, classification), two weaker translation-page C1 leads (ambivalence, anachronism), and five C1 placements without a substantiated exact English CEFR label. It also triages Myanmar wording, example grammar/sense fit, and missing WordNet/named-entity provenance. No shortlist or review-task content was changed. The author-side evidence-note register now has 40 notes; none is an independent approval receipt.
+
+### Frozen inventory
+
+The source shortlist and task JSON remain pinned to blobs 475e68ae17ab97bd937e73e5ce4794e0dcd76551 and 77abf35146825f05e3e58cfdd7a73b3c7302c967. The ten newly triaged tasks remain pending. Inventory remains exactly 200 written / 200 unique / 200 pending / 0 independently checked and 0 approved at each of A1, A2, B1, B2 and C1 (1,000 total). All English, Myanmar, example, level and pronunciation review flags remain false.
+
+### Historical CI failure inspection and repair disposition
+
+Actual job logs were inspected for the three latest earlier negative-test failures:
+
+- [Run 46329679111](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46329679111), SHA e01715be2eececa0aba975acd497ba6472604041, failed only because the test expected obsolete live-URL blocker wording. The release gate correctly emitted the newer verified-live-URL wording. Test-only repair: 397063a292f5116f711b62d1a2b028c8869209c1.
+- [Run 46336286278](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336286278), SHA 397063a292f5116f711b62d1a2b028c8869209c1, failed on a stale assertion for the Myanmar reviewer-identity blocker. The gate correctly required a non-automated human identity different from the author.
+- [Run 46336445968](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336445968), SHA f908e276f70d7267e0847f60eeef54d488d190fd, repeated the same Myanmar wording assertion. Although the failed job was named “Adversarial release audio evidence checks”, its actual log shows the failing assertion at scripts/cefr1000_release_gate_negative_tests.cjs:326 in the Myanmar self-review fixture; it was not an audio-asset failure. Test-only repair: 1b3069fb66e870fe742e0b88c58c13ecf1985201. The release gate was not weakened.
+
+### Latest completed CI on the preceding exact head
+
+For staging commit 5089f4e08863e65ccf6aa808a2b60881614eb008:
+
+- [Five-level structural QA run 46336907340](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336907340): **7/7 jobs successful**. The A1, A2, B1, B2 and C1 job logs each report 200 provisional entries, 200 matching review tasks, 0 independently verified and release BLOCKED. Provisional-intake adversarial tests and explicit release-veto regression also passed.
+- [Independent evidence gate run 46336907359](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336907359): **1/1 job successful** by verifying controlled denial, not by approving any word.
+- [Go-live documentary QC run 46336907336](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336907336): **1/1 job successful; 79/80 steps successful; one conditional full-evidence enforcement step skipped** because no manually approved release candidate exists. Its log reports source-reviewed 0/1,000, both-voice listening 0/1,000 and production confirmed false. It blocks the missing approved manifest/reviews, real George/Emma listening, matched desktop/mobile regression, physical iPhone Safari, measured Pages limits, final 54-lesson/IELTS/audio/privacy preservation evidence and formal release-candidate approval. The automated protected-production-assets comparison passed; that is not a human preservation signoff.
+
+The workflow also passed synthetic negative tests for Pages size/bandwidth/build/deployment limits, but measured production hosting evidence remains null. The release-evidence register still has no independent review receipts, audio listening receipts, browser checks, physical iPhone Safari check, hosting check, production preservation attestation or production deployment confirmation.
+
+The current update is a documentation/research-only commit on cefr-5000-bilingual-qa-staging. Final post-update run IDs and decoded job summaries will be recorded separately in draft/CEFR1000-CI-VERIFICATION-2026-11-30.md after the workflows complete.
+
+**Decision: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** Production main was verified at dca0db7aa30118ecc18350db8dc406e6cac91554 before this staging-only commit and was not modified.
