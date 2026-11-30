@@ -1423,3 +1423,43 @@ The current report append creates another staging commit. Its push-triggered run
 Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No shortlist/task/reviewer/approval/audio/manifest/production field was changed. No branch protection setting was changed. No merge, main edit, publication or deployment occurred.
 
 **Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
+
+
+---
+
+## A2 world/life/through/while/part/better/team/someone exact-sense crosswalk — 2026-11-30
+
+Added author-side research packet `draft/CEFR-1000-EVIDENCE-2026-11-30-A2-WORLD-LIFE-THROUGH-WHILE-PART-BETTER-TEAM-SOMEONE-EXACT-SENSE-TRIAGE.md` in commit `6ab42cf525ced2042a32cba1ba87b9f59d81e34e`; indexed its provenance in `draft/CEFR-1000-RELEASE-EVIDENCE.json` in commit `22218d8452c107bf3fed7616aefd51c42999ece4`; and appended the A2 blocker register in commit `b3a01141e2894d6e93c7a3050d7eba3c4d08b1d4`. The author-side notes array now contains **45** notes. All independent-review, audio-listening, automated-browser, physical-iPhone, hosting, protected-production and production-deployment receipt arrays remain empty.
+
+The packet covers held tasks `CEFR1000-A2-0201`–`CEFR1000-A2-0208`: **world, life, through, while, part, better, team, someone**. Original starter provenance: `draft/A2-C1-EDITORIAL-STARTER.json`, blob `b04dd85db5cfae131c25aa4c73109778991b6fdc`, indices 7, 8, 80, 81, 84, 86, 88, 89. Frozen shortlist/task blobs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` / `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+Cambridge publisher-indexed exact-sense evidence observed 2026-11-30: world Earth sense A1 (a distinct personal-world sense A2); life time/experience/state-alive sense A1; through traversal sense A2 (other senses B1); while time conjunction A2 (comparison B1, although B2, noun “a while” B1); part whole-component sense A1; better comparative adjective A1 (the separate “had better” construction A2); team sports group A2 / work group B1; someone indefinite pronoun A2. Cambridge direct page opens returned HTTP 403, so its indexed publisher extracts are evidence leads rather than full direct page retrieval.
+
+The Oxford 3000 by CEFR level PDF was opened directly on 2026-11-30. It lists better adjective A1 (PDF line 80), life noun A1 (444), part noun A1 (583), someone pronoun A1 (723), team noun A1 (775), through preposition/adverb A1 (805), world noun A1 (903), and while conjunction A2 (1780). The Oxford list is word/POS-level and not a sense-by-sense CEFR judgement.
+
+**Material findings:** world, life, part and better are strong A1 challenges to their provisional A2 placement. Through and someone show Cambridge A2 versus Oxford A1 word/POS-level disagreement. Team is materially underspecified: Cambridge has A2 for a sports team and B1 for a work team, while the frozen definition blends them and the frozen example (“Our team meets every Monday morning”) reads as a work group. A sports-aligned A2 example (“Our team plays football every Saturday”) is recorded as an unapproved proposal only. While is the clearest A2 alignment across Cambridge and Oxford. No entry was automatically retiered.
+
+Myanmar/editorial triage: world `ကမ္ဘာကြီး` is suitable; life `ဘဝ` is natural but the definition needs a clearer boundary; through `တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်း၍` is understandable, though a clause-specific `...ကို ဖြတ်၍` can sound more natural; while `...နေစဉ်` is more idiomatic in a clause; part `အစိတ်အပိုင်း`, better `ပိုကောင်းသော`, team `အသင်း၊ အဖွဲ့`, and someone `တစ်စုံတစ်ယောက်` are broadly accurate. The frozen examples are grammatical; the team example is a sense/level mismatch, not a grammar error. The full packet records exact source URLs, date, source access limitations, example grammar and provenance.
+
+No selected entry is a named entity. The starter has no WordNet synset/version/provenance field, so historical WordNet lineage cannot be established or excluded; no per-lemma WordNet 3.1 audit was performed and WordNet is not CEFR evidence. No comprehensive named-entity audit is claimed.
+
+### Exact inventory after this packet
+
+The shortlist and independent-review tasks were re-fetched and fully parsed before the updates. The eight research entries still match their canonical tasks and source indices. The full inventory remains:
+
+| Level | Written | Unique headwords | Editorial holds | Pending tasks | Independently approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+No shortlist or task record changed. All English, Myanmar, example, exact-sense CEFR and pronunciation review flags remain false. No reviewer identity, signature or approval was added. The release-evidence notes array is 45; independent and external-QC receipt arrays remain empty.
+
+### CI and production boundary
+
+The existing five-level workflow remains configured with parallel A1/A2/B1/B2/C1 jobs and staging-only path filters. Its previous successful runs are historical evidence for their exact checked-out commits only. The new research note, evidence-register, blocker-register and this report update do not inherit those prior pass results. Exact-head run IDs, job conclusions and decoded logs for the final report commit must be retrieved before claiming CI success; no CI pass is inferred here.
+
+Production main, the separate IELTS bank, 54 lessons, established George/Emma production audio and privacy assets were not edited. No merge, main edit, publication or deployment occurred. The current status remains **`BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY**.
