@@ -928,3 +928,25 @@ The frozen shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551 was parsed ag
 This is a mechanical deduplication check only. A word/POS/definition key is not a human-adjudicated lexical sense ID and does not prove that the chosen sense is semantically correct or appropriately assigned to its CEFR level. Independent exact-sense review remains 0/1,000.
 
 The same audit re-confirmed that all 1,000 editorial holds are true; reviewed_english, reviewed_burmese, reviewed_example, reviewed_level, reviewed_pronunciation and release_approved are each false for all 1,000 entries. All 1,000 review tasks remain pending, with 0 reviewer identities, 0 source evidence URL receipts and 0 approvals. No shortlist or task JSON was modified.
+
+
+---
+
+## Supplemental secondary CEFR-profile conflict checks — 2026-11-30
+
+Two existing C1 research packets were extended with additional, explicitly lower-confidence CEFR-profile leads. This work remains author-side research; it does not create independent review, a CEFR decision, a source receipt or approval.
+
+- [C1 eighth ten-word triage](CEFR-1000-EVIDENCE-2026-11-30-C1-EIGHTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), final note commit `d2a98861a58baad21bb0f45c6c93143cfe115553`, now records secondary cross-checks for tasks `CEFR1000-C1-0991` and `CEFR1000-C1-0992`.
+- [C1 final-eight triage](CEFR-1000-EVIDENCE-2026-11-30-C1-NINTH-8-EXACT-SENSE-AND-CEFR-TRIAGE.md), final note commit `a069009af63ce12ae2243b90f559f5069e7c8fc6`, now records secondary cross-checks for tasks `CEFR1000-C1-0993` and `CEFR1000-C1-1000`.
+
+Key source-provenance findings:
+
+- VocaFlare labels the selected verbs **relinquish** and **perpetuate** C1 and attributes its levels to CEFR-J Vocabulary Profile v1.5 and the Octanove C1/C2 profile. The page does not identify which source profile supplied each individual lemma. This is a useful secondary C1 lead, not a publisher approval. For `perpetuate`, it conflicts with the earlier Cambridge B1 translated-entry lead; Cambridge's C1 tag on the related noun `perpetuation` must not be transferred to the verb.
+- ExamEnglishforFREE places **obfuscate** in a C2 topic lesson, while the earlier Cambridge translated-entry view supplied a B1 lead. The C2 page is a curated topic lesson with no disclosed per-lemma profile, so the disagreement remains unresolved.
+- Try English Test labels **alacrity** C2 in a mixed C1/C2 deck, but Oxford OALD explicitly identifies the exact noun as **Oxford 3000 A2**. The Oxford word-list signal is the stronger publisher evidence; the lower-transparency C2 deck does not justify C1 placement. The original source batch already quarantines alacrity.
+
+These observations strengthen the requirement to distinguish publisher word-list levels, translated-page CEFR tags, derived-form/POS labels and unsourced curated lists. No level was changed. The frozen shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the independent-review task blob remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`. All 1,000 editorial holds remain true, all 1,000 tasks remain pending and independently approved remains 0/1,000. No independent receipt, reviewer identity, audio-listening receipt, browser check, physical iPhone evidence, hosting attestation or production confirmation was created.
+
+The working branch head before this report append was `d2a98861a58baad21bb0f45c6c93143cfe115553`. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no merge, publication, deployment or production asset change occurred. Exact-head Actions evidence for the report commit will be checked separately; prior run results are not carried forward as proof for this update.
+
+**Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
