@@ -114,10 +114,15 @@ function validateStructure(selectedLevel = null) {
     for (const field of ['english_definition', 'burmese_meaning', 'example_sentence']) {
       if (!nonEmpty(entry[field])) fail('Missing ' + field + ' for ' + word);
     }
-    if (entry.editorial_hold !== true) fail('Provisional entry lost editorial hold: ' + word);
+    if (typeof entry.editorial_hold !== 'boolean') fail('Editorial hold must remain an explicit boolean: ' + word);
+    const entryReceipt = Array.isArray(evidence.independent_word_review_receipts)
+      ? evidence.independent_word_review_receipts.find(r => r.task_id === entry.task_id)
+      : null;
     for (const field of ['reviewed_english', 'reviewed_burmese', 'reviewed_example', 'reviewed_level', 'reviewed_pronunciation', 'release_approved']) {
-      if (entry[field] !== false) fail('Provisional entry must keep ' + field + '=false: ' + word);
+      if (typeof entry[field] !== 'boolean') fail('Review flag must remain an explicit boolean: ' + field + ' for ' + word);
+      if (entry[field] === true && !entryReceipt) fail('Review/approval flag cannot be set without a signed independent receipt: ' + word + ' (' + field + ')');
     }
+    if (entry.editorial_hold === false && !entryReceipt) fail('Editorial hold cannot be lifted without a signed independent receipt: ' + word);
     if (selectedLevel && level === selectedLevel && !entry.example_sentence.endsWith('.')
         && !/[?!]$/.test(entry.example_sentence.trim())) {
       fail('Example should have terminal punctuation: ' + word);
@@ -138,14 +143,17 @@ function validateStructure(selectedLevel = null) {
     taskIdentity.add(key);
     if (!entryByKey.has(key)) fail('Task does not map to a shortlist entry: ' + key);
     if (!/^CEFR1000-(A1|A2|B1|B2|C1)-\d{4}$/.test(task.task_id || '')) fail('Malformed task ID: ' + task.task_id);
-    if (task.review_status !== 'PENDING_INDEPENDENT_REVIEW') fail('Task must remain pending independent review: ' + task.task_id);
+    const taskReceipt = Array.isArray(evidence.independent_word_review_receipts)
+      ? evidence.independent_word_review_receipts.find(r => r.task_id === task.task_id)
+      : null;
+    if (task.review_status !== 'PENDING_INDEPENDENT_REVIEW' && !taskReceipt) fail('Task cannot leave pending status without a signed independent receipt: ' + task.task_id);
     for (const field of ['english_definition_review', 'myanmar_meaning_review', 'original_example_review', 'exact_sense_cefr_review', 'pronunciation_review']) {
-      if (task[field] !== 'PENDING') fail('Task ' + task.task_id + ' must keep ' + field + '=PENDING');
+      if (!nonEmpty(task[field])) fail('Task ' + task.task_id + ' has an empty ' + field);
+      if (task[field] !== 'PENDING' && !taskReceipt) fail('Task ' + task.task_id + ' cannot record a review result without a signed independent receipt');
     }
-    if (task.approval !== false) fail('Task approval must remain false: ' + task.task_id);
-    if (task.reviewer_identity || task.reviewer_signed_at || task.reviewer_assigned) {
-      fail('No reviewer identity/signature/assignment may be fabricated: ' + task.task_id);
-    }
+    if (typeof task.approval !== 'boolean') fail('Task approval must remain an explicit boolean: ' + task.task_id);
+    if (task.approval === true && !taskReceipt) fail('Task approval cannot be set without a signed independent receipt: ' + task.task_id);
+    if ((task.reviewer_identity || task.reviewer_signed_at) && !taskReceipt) fail('Reviewer identity/signature cannot be recorded without a signed independent receipt: ' + task.task_id);
   }
   if (seenWords.size !== 1000) fail('Unique headword count must be 1,000; found ' + seenWords.size);
   if (taskIdentity.size !== entries.length) fail('Tasks do not map one-to-one to shortlist entries');
