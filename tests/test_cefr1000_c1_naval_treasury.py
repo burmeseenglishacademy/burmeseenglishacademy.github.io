@@ -37,6 +37,11 @@ class NavalTreasuryPacketTests(unittest.TestCase):
     def test_current_packet_passes_as_author_side_research_only(self):
         self.assertEqual(audit(self.root), [])
 
+    def test_note_must_explicitly_deny_independent_signoff(self):
+        path = self.root / FILES[1]
+        path.write_text(path.read_text(encoding="utf-8").replace("This is not independent signoff.", ""), encoding="utf-8")
+        self.assertTrue(any("explicitly deny independent signoff" in e for e in audit(self.root)))
+
     def test_naval_cefr_conflict_cannot_be_erased(self):
         data = self.packet()
         source = next(s for s in data["entries"][0]["source_evidence"] if "cambridge.org" in s["url"])
