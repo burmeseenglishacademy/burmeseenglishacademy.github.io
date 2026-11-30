@@ -11,9 +11,17 @@
   return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  }
  function validDate(value){
-  return typeof value==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+'T00:00:00Z'));
+  if(typeof value!=='string'||!/^([0-9]{4})-([0-9]{2})-([0-9]{2})$/.test(value))return false;
+  const time=Date.parse(value+'T00:00:00Z');
+  return !Number.isNaN(time)&&new Date(time).toISOString().slice(0,10)===value;
  }
- function validUrl(value){return typeof value==='string'&&/^https:\\/\\//.test(value)}
+ function validUrl(value){return typeof value==='string'&&value.startsWith('https://')}
+ function hasMyanmar(value){
+  return Array.from(String(value||'')).some(ch=>{
+   const cp=ch.codePointAt(0);
+   return (cp>=0x1000&&cp<=0x109F)||(cp>=0xAA60&&cp<=0xAA7F);
+  });
+ }
  function ready(){
   const data=root.CEFR_VOCAB_BANK,manifest=root.CEFR_AUDIO_MANIFEST;
   if(!data||data.release_status!=='VERIFIED_FOR_RELEASE'||!Array.isArray(data.entries)||data.entries.length!==1000)return false;
@@ -27,20 +35,20 @@
    if(row.editorial_hold!==false||row.release_approved!==true)return false;
    if(!['reviewed_english','reviewed_burmese','reviewed_example','reviewed_level','reviewed_pronunciation'].every(flag=>row[flag]===true))return false;
    if(!['source_english','source_burmese','source_level'].every(field=>validUrl(row[field])))return false;
-   if(!validDate(row.source_observed_on))return false;
+   if(!validDate(row.source_observed_on)||!hasMyanmar(row.burmese_meaning))return false;
    if(!Array.isArray(row.source_evidence)||!row.source_evidence.some(e=>e&&e.cefr_label===row.level&&validUrl(e.source_url)&&validDate(e.observed_on)&&typeof e.exact_sense==='string'&&e.exact_sense.trim()))return false;
    const review=row.independent_review;
    if(!review||review.status!=='APPROVED'||typeof review.reviewer_identity!=='string'||!review.reviewer_identity.trim()||!validDate(review.signed_at)||review.independence_declaration!==true||review.conflict_of_interest!==false)return false;
-   if(!/[\\u1000-\\u109F\\uAA60-\\uAA7F]/.test(row.burmese_meaning))return false;
    for(const text of [row.display_word||row.word,row.example_sentence]){
     const voices=manifest.clips[text],signoffs=manifest.listening_signoffs[text];
     if(!voices||!signoffs||!['bm_george','bf_emma'].every(v=>{
      const prefix='cefr-audio/'+v+'/';
      const path=voices[v],signoff=signoffs[v];
-     return typeof path==='string'&&path.startsWith(prefix)&&/^[a-f0-9]{24}\\.mp3$/.test(path.slice(prefix.length))&&
-      signoff&&signoff.result==='PASS'&&signoff.method==='human_playback'&&
-      typeof signoff.listener_identity==='string'&&signoff.listener_identity.trim()&&
-      validDate(signoff.listened_at)&&validUrl(signoff.evidence_url);
+     if(typeof path!=='string'||!path.startsWith(prefix)||!signoff)return false;
+     const filename=path.slice(prefix.length);
+     return /^[0-9a-f]{24}[.]mp3$/.test(filename)&&signoff.result==='PASS'&&
+      signoff.method==='human_playback'&&typeof signoff.listener_identity==='string'&&
+      signoff.listener_identity.trim()&&validDate(signoff.listened_at)&&validUrl(signoff.evidence_url);
     }))return false;
    }
    levels[row.level]++;
