@@ -1,0 +1,800 @@
+{
+  "schema": 1,
+  "project": "Burmese English Academy",
+  "scope": "USER_APPROVED_1000_TOTAL_A1_A2_B1_B2_C1_STAGING_ONLY",
+  "observed_on": "2026-11-30",
+  "status": "A1_TEN_FUNCTION_WORDS_CAMBRIDGE_EXACT_SENSE_AND_MYANMAR_TRIAGE_AUTHOR_SIDE_ONLY_HUMAN_REVIEW_REQUIRED",
+  "frozen_shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "frozen_review_tasks_blob_sha": "77abf35146825f05e3e58cfdd7a73b3c7302c967",
+  "source_starter_path": "draft/A1-EDITORIAL-STARTER.json",
+  "source_starter_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+  "prior_oxford_a1_second_twelve_packet_path": "draft/CEFR-1000-OXFORD-A1-SECOND-TWELVE-2026-10-28.json",
+  "prior_oxford_a1_second_twelve_packet_blob_sha": "58f3e5f786c86f16979c562249c1688c63f5f2e1",
+  "count": 10,
+  "level": "A1",
+  "task_ids": [
+    "CEFR1000-A1-0007",
+    "CEFR1000-A1-0008",
+    "CEFR1000-A1-0009",
+    "CEFR1000-A1-0010",
+    "CEFR1000-A1-0011",
+    "CEFR1000-A1-0012",
+    "CEFR1000-A1-0013",
+    "CEFR1000-A1-0014",
+    "CEFR1000-A1-0005",
+    "CEFR1000-A1-0006"
+  ],
+  "written_by_level": {
+    "A1": 200,
+    "A2": 200,
+    "B1": 200,
+    "B2": 200,
+    "C1": 200
+  },
+  "independently_approved_by_level": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 0,
+    "B2": 0,
+    "C1": 0
+  },
+  "source_access_limitations": "Observed 2026-11-30. Oxford University Press Oxford 3000 by CEFR level PDF opened directly and its A1 word/POS lines were inspected. Cambridge Dictionary publisher search results exposed selected A1 exact-sense labels, but all ten corresponding direct Cambridge page opens returned HTTP 403; this is search-indexed publisher evidence only, not full direct page retrieval or independent verification. British Council Personal Pronouns search result was visible, but direct open timed out; supplementary grammar context only. No Myanmar dictionary source or independent fluent-Myanmar review was obtained.",
+  "supporting_grammar_sources": [
+    {
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/determiners-the-my-some-this",
+      "observed_on": "2026-11-30",
+      "access": "SEARCH_INDEXED_CONTENT_DIRECT_OPEN_HTTP_403",
+      "scope": "Determiner categories and article/demonstrative/possessive classification; no CEFR label inferred."
+    },
+    {
+      "publisher": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+      "observed_on": "2026-11-30",
+      "access": "SEARCH_INDEXED_CONTENT_DIRECT_OPEN_TIMEOUT",
+      "scope": "Beginner subject/object pronoun table and examples; not a publisher CEFR word/sense label."
+    }
+  ],
+  "cross_level_priorities": [
+    "you: retain A1 addressee sense; do not import A2 generic-you.",
+    "we: retain A1 speaker-plus-other sense; do not import B1 generic-we.",
+    "your: retain A1 addressee possessive determiner; do not import B1 generic-people use.",
+    "this: keep A1 determiner separate from A2 pronoun and C1 adverb senses.",
+    "that: keep A1 not-near determiner separate from A1 pronoun and A2 conjunction senses.",
+    "it: keep A1 referential pronoun separate from A2 time/weather/distance dummy-subject and IT abbreviation uses.",
+    "he/she: keep selected person-subject senses separate from old-fashioned ship/country/vehicle uses."
+  ],
+  "release_effect": "Research-only. Frozen shortlist and review-task JSON are unchanged. All ten records remain on editorial hold. No independent approval, audio listening, browser/mobile test, physical iPhone test, hosting check, protected-production attestation or deployment is created by this packet.",
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0007",
+      "word": "the",
+      "level": "A1",
+      "part_of_speech": "article",
+      "shortlist_snapshot": {
+        "english_definition": "Used to refer to a particular person or thing.",
+        "burmese_meaning": "အတိအကျသတ်မှတ်ထားသော အရာကို ညွှန်းသည့်စကား",
+        "example_sentence": "The book is on the table."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 6,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 3,
+        "web_extraction_line": 789,
+        "source_excerpt": "the definite article",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/the",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "determiner",
+        "selected_sense": "ALREADY_KNOWN_PARTICULAR",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Used before nouns to refer to particular people or things already talked about or already known.",
+        "other_level_or_pos_uses": [
+          "B1 body-part possessive use is a separate sense."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "Used before a noun to refer to a person or thing already mentioned, already known, or clear from the situation.",
+        "finding": "The frozen definition is directionally correct but omits the shared/previously-mentioned/contextually clear condition.",
+        "original_example_assessment": "Grammatical, but the example lacks an antecedent. Candidate: 'I bought a book. The book is on the table.'"
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "သိပြီးသား၊ အရင်က ဖော်ပြထားပြီးသား သို့မဟုတ် အခြေအနေအရ အတိအကျသိနိုင်သော လူ/အရာကို ရည်ညွှန်းသည့် definite article ဖြစ်သည်။ မြန်မာဘာသာတွင် သီးခြား article စကားလုံးတစ်လုံးအဖြစ် မပြန်လေ့ရှိပါ။",
+        "finding": "လက်ရှိ gloss သည် အဓိပ္ပါယ်ကို ဖမ်းမိသော်လည်း လူကိုပါ ထည့်ပြီး context ကို ပိုရှင်းစေသင့်သည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "B1 body-part possessive use is a separate sense."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0008",
+      "word": "this",
+      "level": "A1",
+      "part_of_speech": "determiner",
+      "shortlist_snapshot": {
+        "english_definition": "Used to point to a person or thing near the speaker.",
+        "burmese_meaning": "ဒီ၊ ဤ",
+        "example_sentence": "This bag is mine."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 7,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 3,
+        "web_extraction_line": 802,
+        "source_excerpt": "this det./pron.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/this",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "determiner",
+        "selected_sense": "NEAR",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Used before a noun to refer to a person or thing near the speaker or being pointed to.",
+        "other_level_or_pos_uses": [
+          "A2 pronoun; C1 adverb of degree are separate POS/senses."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "Used before a noun to point to a person or thing near the speaker.",
+        "finding": "The frozen definition matches the selected A1 determiner sense; keep it separate from A2 pronoun and C1 adverb uses.",
+        "original_example_assessment": "'This bag is mine.' is grammatical and demonstrates the near determiner."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "ဒီ (နေ့စဉ်စကားပြော) / ဤ (စာရေးပုံစံ) — ပြောသူအနီးရှိ လူ သို့မဟုတ် အရာကို ညွှန်းသည်။",
+        "finding": "ဒီနှင့် ဤသည် register ကွာခြားသည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "A2 pronoun; C1 adverb of degree are separate POS/senses."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0009",
+      "word": "that",
+      "level": "A1",
+      "part_of_speech": "determiner",
+      "shortlist_snapshot": {
+        "english_definition": "Used to point to a person or thing farther away.",
+        "burmese_meaning": "ဟို၊ အဲဒီ",
+        "example_sentence": "That house is big."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 8,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 3,
+        "web_extraction_line": 788,
+        "source_excerpt": "that det., pron., conj.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/that",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "determiner",
+        "selected_sense": "NOT_NEAR",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Used before a noun to refer to a person or thing that is not near the speaker.",
+        "other_level_or_pos_uses": [
+          "A1 pronoun and A2 conjunction are separate POS/senses."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "Used before a noun to point to a person or thing that is not near the speaker.",
+        "finding": "The frozen definition matches the selected A1 not-near determiner sense; Cambridge also labels separate A1 pronoun and A2 conjunction senses.",
+        "original_example_assessment": "'That house is big.' is grammatical; distance should be clear from context or an illustration."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "အဲဒီ / ဟို — ပြောသူနှင့် မနီးသော လူ သို့မဟုတ် အရာကို ညွှန်းသည်။",
+        "finding": "အဲဒီနှင့် ဟိုသည် အကွာအဝေး/context အလိုက် ကွာနိုင်သည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "A1 pronoun and A2 conjunction are separate POS/senses."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0010",
+      "word": "he",
+      "level": "A1",
+      "part_of_speech": "pronoun",
+      "shortlist_snapshot": {
+        "english_definition": "A male person who has already been mentioned.",
+        "burmese_meaning": "သူ (အမျိုးသား)",
+        "example_sentence": "He is my brother."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 9,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 2,
+        "web_extraction_line": 360,
+        "source_excerpt": "he pron.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/he",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "pronoun",
+        "selected_sense": "MALE_PERSON_SUBJECT",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Used as the subject of a verb for a male person already talked about.",
+        "other_level_or_pos_uses": [
+          "Old-fashioned ship/country/vehicle uses are not the selected learner sense."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "A subject pronoun used for a male person who has already been mentioned.",
+        "finding": "The frozen definition identifies the referent but omits that he is the subject form.",
+        "original_example_assessment": "'He is my brother.' is grammatical and matches the A1 subject-pronoun sense."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "အရင်က ဖော်ပြထားသော အမျိုးသားကို ဝါကျ၏ subject အဖြစ် ရည်ညွှန်းသည့် pronoun ဖြစ်သည်။",
+        "finding": "မြန်မာ 'သူ' သည် gender-neutral ဖြစ်သဖြင့် '(အမျိုးသား)' သည် ရှင်းလင်းချက်သာဖြစ်သည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "Old-fashioned ship/country/vehicle uses are not the selected learner sense."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0011",
+      "word": "she",
+      "level": "A1",
+      "part_of_speech": "pronoun",
+      "shortlist_snapshot": {
+        "english_definition": "A female person who has already been mentioned.",
+        "burmese_meaning": "သူ (အမျိုးသမီး)",
+        "example_sentence": "She is my sister."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 10,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 3,
+        "web_extraction_line": 694,
+        "source_excerpt": "she pron.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/she",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "pronoun",
+        "selected_sense": "FEMALE_PERSON_SUBJECT",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Used as the subject of a verb for a female person already talked about.",
+        "other_level_or_pos_uses": [
+          "Old-fashioned ship/country/vehicle uses are not the selected learner sense."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "A subject pronoun used for a female person who has already been mentioned.",
+        "finding": "The frozen definition identifies the referent but omits that she is the subject form.",
+        "original_example_assessment": "'She is my sister.' is grammatical and matches the A1 subject-pronoun sense."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "အရင်က ဖော်ပြထားသော အမျိုးသမီးကို ဝါကျ၏ subject အဖြစ် ရည်ညွှန်းသည့် pronoun ဖြစ်သည်။",
+        "finding": "မြန်မာ 'သူ' သည် gender-neutral ဖြစ်သည်။ sister ကို အစ်မ/ညီမ ခွဲရန် context လိုသည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "Old-fashioned ship/country/vehicle uses are not the selected learner sense."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0012",
+      "word": "it",
+      "level": "A1",
+      "part_of_speech": "pronoun",
+      "shortlist_snapshot": {
+        "english_definition": "A thing or animal already mentioned.",
+        "burmese_meaning": "အဲဒါ၊ ၎င်း",
+        "example_sentence": "It is a small cat."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 11,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 2,
+        "web_extraction_line": 410,
+        "source_excerpt": "it pron.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge English Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/it",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "pronoun",
+        "selected_sense": "THING_ANIMAL_SITUATION_IDEA",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Used as subject or object for a thing, animal, situation or idea already mentioned.",
+        "other_level_or_pos_uses": [
+          "A2 time/date/weather/distance dummy-subject; A2 IT abbreviation."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "A subject or object pronoun used for a thing, animal, situation or idea already mentioned.",
+        "finding": "The frozen definition is narrower than the Cambridge A1 sense because it omits situations/ideas and the object role.",
+        "original_example_assessment": "'It is a small cat.' is grammatical but lacks an explicit antecedent. Candidate: 'I have a cat. It is small.'"
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "အရင်က ဖော်ပြထားသော အရာ၊ တိရစ္ဆာန်၊ အခြေအနေ သို့မဟုတ် အယူအဆကို ရည်ညွှန်းသည့် subject/object pronoun ဖြစ်သည်။",
+        "finding": "အရာဝတ္ထုအတွက် 'အဲဒါ/အဲဒီအရာ' သို့မဟုတ် formal '၎င်း' သုံးနိုင်သည်။ တိရစ္ဆာန်အတွက် အသုံးအနှုန်းသည် context အလိုက် ပြောင်းနိုင်သည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "A2 time/date/weather/distance dummy-subject; A2 IT abbreviation."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0013",
+      "word": "my",
+      "level": "A1",
+      "part_of_speech": "determiner",
+      "shortlist_snapshot": {
+        "english_definition": "Belonging to the person speaking.",
+        "burmese_meaning": "ကျွန်တော့်၊ ကျွန်မရဲ့",
+        "example_sentence": "My name is May."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 12,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 2,
+        "web_extraction_line": 512,
+        "source_excerpt": "my det.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge English Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/my",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "determiner",
+        "selected_sense": "SPEAKER_POSSESSION",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Of or belonging to the speaker or writer; used before a noun.",
+        "other_level_or_pos_uses": [
+          "Do not confuse the determiner my with possessive pronoun mine."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "Used before a noun to show that it belongs to or is connected with the speaker or writer.",
+        "finding": "The frozen definition is accurate but should state that my is a possessive determiner, not the pronoun mine.",
+        "original_example_assessment": "'My name is May.' is grammatical; my correctly modifies name."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "ကျွန်တော့် / ကျွန်မရဲ့ — ပြောသူနှင့် သက်ဆိုင်မှု သို့မဟုတ် ပိုင်ဆိုင်မှုကို နာမ်ရှေ့တွင် ဖော်ပြသည်။",
+        "finding": "ပုံစံနှစ်ခု၏ register/ဖွဲ့စည်းပုံ မတူပါ။ 'My name is May' ကို 'ကျွန်မနာမည် May ပါ' ဟု သဘာဝကျစွာ ပြန်နိုင်သည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "Do not confuse the determiner my with possessive pronoun mine."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0014",
+      "word": "your",
+      "level": "A1",
+      "part_of_speech": "determiner",
+      "shortlist_snapshot": {
+        "english_definition": "Belonging to the person being spoken to.",
+        "burmese_meaning": "သင့်၊ မင်းရဲ့",
+        "example_sentence": "What is your name?"
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 13,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 3,
+        "web_extraction_line": 916,
+        "source_excerpt": "your det.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/your",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "determiner",
+        "selected_sense": "ADDRESSEE_POSSESSION",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "Belonging or relating to the person or people being spoken to.",
+        "other_level_or_pos_uses": [
+          "B1 generic people-in-general use is a separate sense."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "Used before a noun to show that it belongs to or is connected with the person or people being spoken to.",
+        "finding": "The frozen definition matches the A1 addressee sense; keep the B1 generic use separate.",
+        "original_example_assessment": "'What is your name?' is grammatical; your correctly modifies name."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "သင့် / မင်းရဲ့ — ပြောနေသူ သို့မဟုတ် ပြောနေသူများနှင့် သက်ဆိုင်မှုကို နာမ်ရှေ့တွင် ဖော်ပြသည်။",
+        "finding": "သင့်သည် ပိုယဉ်ကျေး/စာရေးပုံစံ၊ မင်းရဲ့သည် ရင်းနှီးသောပုံစံဖြစ်သည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "B1 generic people-in-general use is a separate sense."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0005",
+      "word": "you",
+      "level": "A1",
+      "part_of_speech": "pronoun",
+      "shortlist_snapshot": {
+        "english_definition": "The person or people someone is speaking to.",
+        "burmese_meaning": "သင်၊ မင်း၊ ရှင်",
+        "example_sentence": "You are my friend."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 4,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 3,
+        "web_extraction_line": 914,
+        "source_excerpt": "you pron.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/you",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "pronoun",
+        "selected_sense": "PERSON_OR_PEOPLE_ADDRESSED",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "The person or people being spoken to; the same form is used as subject and object.",
+        "other_level_or_pos_uses": [
+          "A2 generic-you use; singular/plural is context-dependent."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "The person or people being spoken to; used as the subject or object of a verb.",
+        "finding": "The frozen definition matches the A1 addressee sense. Singular/plural is not marked; subject/object forms are identical.",
+        "original_example_assessment": "'You are my friend.' is grammatical; the example uses singular you, while plural you is also possible."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "သင် / မင်း / ရှင် — ပြောသူက တိုက်ရိုက်ပြောနေသော တစ်ဦး သို့မဟုတ် အများကို ရည်ညွှန်းသည်။",
+        "finding": "ဤပုံစံများသည် register/ဆက်ဆံရေးအလိုက် ကွာခြားသည်။ မြန်မာစကားတွင် pronoun ကို context အရ ချန်လှပ်နိုင်သည်။",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "A2 generic-you use; singular/plural is context-dependent."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    },
+    {
+      "task_id": "CEFR1000-A1-0006",
+      "word": "we",
+      "level": "A1",
+      "part_of_speech": "pronoun",
+      "shortlist_snapshot": {
+        "english_definition": "The speaker and one or more other people.",
+        "burmese_meaning": "ကျွန်ုပ်တို့၊ ကျွန်တော်တို့",
+        "example_sentence": "We go to school."
+      },
+      "shortlist_provenance": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 5,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "source_starter_row_matches_frozen_shortlist": true,
+      "oxford_word_pos_source": {
+        "publisher": "Oxford University Press",
+        "title": "The Oxford 3000 by CEFR level",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "observed_on": "2026-11-30",
+        "pdf_page": 3,
+        "web_extraction_line": 873,
+        "source_excerpt": "we pron.",
+        "source_cefr_level": "A1",
+        "evidence_scope": "DIRECT_PUBLISHER_WORD_POS_LIST_ONLY_NOT_EXACT_SENSE",
+        "access": "DIRECT_PDF_OPENED_WEB_TEXT_AVAILABLE"
+      },
+      "cambridge_exact_sense_source": {
+        "publisher": "Cambridge University Press & Assessment",
+        "dictionary": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/we",
+        "observed_on": "2026-11-30",
+        "part_of_speech": "pronoun",
+        "selected_sense": "SPEAKER_PLUS_OTHER",
+        "cefr_label": "A1",
+        "source_sense_paraphrase": "The speaker and one or more other people.",
+        "other_level_or_pos_uses": [
+          "B1 generic-we use is separate; inclusive/exclusive meaning is context-dependent."
+        ],
+        "evidence_scope": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_RESEARCH_LEAD_NOT_DIRECT_PAGE_VERIFICATION",
+        "access": "SEARCH_RESULT_VISIBLE_DIRECT_OPEN_HTTP_403",
+        "independent_verification": false
+      },
+      "english_editorial_triage": {
+        "candidate_definition_unapproved": "The speaker and at least one other person; used as the subject of a verb.",
+        "finding": "The frozen definition matches the A1 first-person plural sense. English does not mark whether the listener is included.",
+        "original_example_assessment": "'We go to school.' is grammatical simple present for a habitual action; listener inclusion is contextual."
+      },
+      "burmese_editorial_triage": {
+        "candidate_gloss_unapproved": "ကျွန်တော်တို့ / ကျွန်မတို့ / ကျွန်ုပ်တို့ — ပြောသူနှင့် အခြားသူ အနည်းဆုံးတစ်ဦးကို အတူရည်ညွှန်းသည်။",
+        "finding": "ပုံစံသည် ပြောသူ၏ gender/register အလိုက် ကွာခြားသည်။ English we ၏ inclusive/exclusive သည် context ဖြင့် ဆုံးဖြတ်သည်.",
+        "fluent_myanmar_independent_review_required": true
+      },
+      "cross_level_and_pos_risk": [
+        "B1 generic-we use is separate; inclusive/exclusive meaning is context-dependent."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "NOT_PERFORMED_PROJECT_WIDE; selected senses are ordinary function-word/pronoun/determiner senses, not named-entity senses."
+      },
+      "reviewer_task": "An independent human reviewer must open the actual publisher source material, verify the exact sense/POS and CEFR placement, review the English definition, fluent Myanmar gloss, original example grammar and British usage, and record a genuine signed content-bound receipt. Author-side research is not independent verification.",
+      "editorial_hold": true,
+      "independently_reviewed": false,
+      "release_approved": false,
+      "george_headword_listening_signoffs": 0,
+      "emma_headword_listening_signoffs": 0,
+      "george_example_listening_signoffs": 0,
+      "emma_example_listening_signoffs": 0,
+      "physical_iphone_safari_signoffs": 0
+    }
+  ]
+}
