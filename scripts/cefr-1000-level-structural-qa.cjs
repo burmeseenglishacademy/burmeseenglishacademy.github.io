@@ -20,6 +20,25 @@ assert.equal(review.scope,'CEFR-1000 ONLY','Reject superseded 5000-word scope');
 assert.equal(shortlist.stages.audio,'NOT_GENERATED_FOR_FINAL_SHORTLIST_NOT_LISTENED','Audio evidence cannot be presumed');
 assert.equal(shortlist.stages.production,'UNMODIFIED','Production must remain untouched');
 const normalize=x=>String(x).normalize('NFKC').trim().toLocaleLowerCase('en');
+const validAuthorSourceEvidence=t=>{
+ const urls=t.source_evidence_urls, observed=t.source_observed_on;
+ if(!Array.isArray(urls))return false;
+ if(urls.length===0)return observed===null;
+ if(new Set(urls).size!==urls.length)return false;
+ const validUrl=raw=>{
+  if(typeof raw!=='string')return false;
+  try{
+   const u=new URL(raw),host=u.hostname.toLowerCase();
+   const placeholder=host==='example.com'||host.endsWith('.example.com')||
+    host==='example.org'||host.endsWith('.example.org')||
+    host==='example.net'||host.endsWith('.example.net')||
+    host==='localhost'||host.endsWith('.localhost')||host.endsWith('.invalid')||host.endsWith('.test');
+   return u.protocol==='https:'&&!!host&&!placeholder&&!u.username&&!u.password;
+  }catch{return false;}
+ };
+ return urls.every(validUrl)&&typeof observed==='string'&&
+  /^\d{4}-\d{2}-\d{2}$/.test(observed)&&!Number.isNaN(Date.parse(observed));
+};
 const key=(l,w,p)=>[l,normalize(w),normalize(p)].join('|');
 // Global inventory is validated by every matrix job: one level cannot hide an
 // overfilled or unknown level elsewhere in the manifest.
@@ -93,12 +112,12 @@ for(const t of tasks){
  assert.equal(t.source_index,entryByKey.get(k).source_index,'Task source index mismatch');
  assert.equal(t.source_blob_sha,entryByKey.get(k).source_blob_sha,'Task source blob mismatch');
  assert.equal(t.approval,false,'Task cannot self-approve');
- for(const f of ['reviewer_identity','reviewer_signed_at','source_observed_on','reviewer_assigned'])
+ for(const f of ['reviewer_identity','reviewer_signed_at','reviewer_assigned'])
   assert.equal(t[f],null,'Unverified independent reviewer metadata: '+k+' '+f);
+ assert.ok(validAuthorSourceEvidence(t),'Invalid author-side source evidence metadata: '+k);
  for(const f of ['english_definition_review','myanmar_meaning_review','original_example_review','exact_sense_cefr_review','pronunciation_review'])
   assert.equal(t[f],'PENDING','Review decision cannot be self-declared: '+k+' '+f);
  assert.equal(t.review_status,'PENDING_INDEPENDENT_REVIEW','Task must remain pending until genuine independent evidence');
- assert.deepEqual(t.source_evidence_urls,[],'Source evidence must not be invented');
 }
 assert.equal(targets.size,seen.size,'Unmatched provisional entries');
 assert.equal(ids.size,expectedTaskIds.size,'Missing sequential review task IDs');

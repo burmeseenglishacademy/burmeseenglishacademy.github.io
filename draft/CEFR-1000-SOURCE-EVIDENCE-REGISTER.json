@@ -357,7 +357,24 @@
         "type": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_LEAD",
         "observed_on": "2026-10-28",
         "note": "The same noun-effect sense was already identified as B2 against the provisional B1 assignment; this register consolidates, not independently re-verifies, that lead."
-      }
+      },
+      "additional_source_observations": [
+        {
+          "publisher": "Oxford University Press",
+          "source_name": "Oxford 3000/5000 word-list page",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-01",
+          "headword": "impact",
+          "part_of_speech": "noun",
+          "cefr_label": "B2",
+          "source_excerpt": "impact noun — B2",
+          "evidence_scope": "WORD_POS_LEVEL_NOT_EXACT_SENSE",
+          "access": "SEARCH_RESULT_VISIBLE_DIRECT_PAGE_NOT_OPENED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "Oxford independently lists the noun at B2; together with Cambridge Learner's Dictionary B2 for the effect noun sense, this strongly challenges the provisional B1 assignment."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-B1-0424",
@@ -373,7 +390,7 @@
       "exact_sense_summary": "The noun sense meaning the process of analysing something.",
       "source_cefr_label": "B2",
       "alternate_senses": [],
-      "evidence_status": "EXPLICIT_CEFR_MISMATCH",
+      "evidence_status": "PUBLISHER_CONFLICT_CAMBRIDGE_B2_EXACT_SENSE_VS_OXFORD_B1_HEADWORD_POS",
       "editorial_observations": [
         "The shortlist definition and example match the Cambridge B2 process-of-analysis sense.",
         "The current B1 assignment is not supported by this source; a human must decide whether to move it with a balancing replacement or select a B1 alternative.",
@@ -391,7 +408,24 @@
         "type": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_LEAD",
         "observed_on": "2026-10-28",
         "note": "The same process-of-analysis noun sense was already identified as B2 against the provisional B1 assignment; this register consolidates, not independently re-verifies, that lead."
-      }
+      },
+      "additional_source_observations": [
+        {
+          "publisher": "Oxford University Press",
+          "source_name": "Oxford 3000/5000 word-list page",
+          "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-01",
+          "headword": "analysis",
+          "part_of_speech": "noun",
+          "cefr_label": "B1",
+          "source_excerpt": "analysis noun — B1",
+          "evidence_scope": "WORD_POS_LEVEL_NOT_EXACT_SENSE",
+          "access": "SEARCH_RESULT_VISIBLE_DIRECT_PAGE_NOT_OPENED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "Oxford lists the noun at B1, while Cambridge Learner's Dictionary labels the process-of-analysing noun sense B2. The exact sense/POS must be independently adjudicated; neither publisher lead should be silently discarded."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-B2-0620",
@@ -504,7 +538,24 @@
         "observed_on": "2026-11-30",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
         "note": "Oxford B2 word/POS and environment-topic lead conflicts with Cambridge C1 exact-sense search lead; the environmental and general continuity senses must be separated."
-      }
+      },
+      "additional_source_observations": [
+        {
+          "publisher": "Oxford University Press",
+          "source_name": "The Oxford 5000 PDF",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-01",
+          "headword": "sustainable",
+          "part_of_speech": "adjective",
+          "cefr_label": "B2",
+          "source_excerpt": "sustainable adj. — B2",
+          "evidence_scope": "WORD_POS_LEVEL_NOT_EXACT_SENSE",
+          "access": "SEARCH_RESULT_VISIBLE_DIRECT_PAGE_NOT_OPENED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "Oxford 5000 lists the adjective at B2; Cambridge labels both the general continuation and specialised environmental adjective senses C1. Preserve as a publisher conflict, especially because the packaging example selects the environmental sense."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-C1-0991",
@@ -539,7 +590,24 @@
         "observed_on": "2026-11-30",
         "url": "https://dictionary.cambridge.org/us/dictionary/english-russian/obfuscate",
         "note": "A B1 marker surfaced on a translated-entry view, while the English entry showed no CEFR label. A curated C2 topic deck is not per-headword CEFR evidence. This is an unresolved conflict, not a confirmed B1 or C1 assignment."
-      }
+      },
+      "additional_source_observations": [
+        {
+          "publisher": "Oxford University Press",
+          "source_name": "Oxford Advanced Learner's Dictionary entry",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/obfuscate",
+          "observed_on": "2026-12-01",
+          "headword": "obfuscate",
+          "part_of_speech": "verb",
+          "cefr_label": null,
+          "source_excerpt": "to make something less clear and more difficult to understand, usually deliberately",
+          "evidence_scope": "EXACT_SENSE_AND_REGISTER_NO_CEFR_LABEL",
+          "access": "SEARCH_RESULT_VISIBLE_DIRECT_PAGE_NOT_OPENED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "Oxford supports the deliberately obscure verb sense and formal register but the consulted entry exposes no CEFR band. It does not substantiate C1; do not infer a level from formality."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-C1-0999",
@@ -555,7 +623,7 @@
       "exact_sense_summary": "An adjective meaning friendly and easy to talk to.",
       "source_cefr_label": null,
       "alternate_senses": [],
-      "evidence_status": "C1_UNSUBSTANTIATED_TOPIC_AND_DERIVATIVE_LABELS_NOT_TRANSFERABLE",
+      "evidence_status": "C1_CHALLENGED_BY_OXFORD_PERSONAL_QUALITIES_C2_TOPIC_TAG",
       "editorial_observations": [
         "The cited page supports the adjective meaning but does not display an explicit CEFR band in the consulted entry.",
         "C1 is not substantiated by this page; formal/advanced impression must not substitute for a CEFR source.",
@@ -568,13 +636,30 @@
       "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
       "direct_page_inspection": false,
       "secondary_source_context": {
-        "source": "Oxford Learner's Dictionaries topic and related-form observations",
-        "level": "C2 topic / C1 related forms",
-        "type": "TOPIC_AND_DERIVATIVE_LEADS_NOT_TARGET_HEADWORD_CEFR",
-        "observed_on": "2026-11-30",
-        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/affable",
-        "note": "The C2 Personal qualities topic tag is not a headword CEFR level; C1 labels for affably/affability cannot transfer to the adjective affable."
-      }
+        "source": "Oxford Learner's Dictionaries Personal qualities topic dictionary",
+        "level": "C2",
+        "type": "PUBLISHER_TOPIC_DICTIONARY_HEADWORD_POS_CEFR_TAG_REQUIRES_HUMAN_ADJUDICATION",
+        "observed_on": "2026-12-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/topic/personal-qualities",
+        "note": "The topic page displays affable adjective with a C2 marker. This is a publisher CEFR-tagged topic-list lead for the exact headword/POS and directly challenges C1. The prior interpretation that this was only a non-headword topic label is withdrawn; a human reviewer must adjudicate the topic-list label's relation to the core Oxford 3000/5000 lists."
+      },
+      "additional_source_observations": [
+        {
+          "publisher": "Oxford University Press",
+          "source_name": "Oxford Learner's Dictionaries Personal qualities topic dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/topic/personal-qualities",
+          "observed_on": "2026-12-01",
+          "headword": "affable",
+          "part_of_speech": "adjective",
+          "cefr_label": "C2",
+          "source_excerpt": "affable adjective — C2",
+          "evidence_scope": "TOPIC_DICTIONARY_HEADWORD_POS_CEFR_TAG_NOT_OXFORD_3000_5000_CORE_LIST",
+          "access": "SEARCH_RESULT_VISIBLE_DIRECT_PAGE_NOT_OPENED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "The Oxford topic page shows the exact headword/POS with C2. Cambridge supports the meaning but shows no CEFR label in the consulted entry. Treat C2 as a strong publisher challenge to provisional C1, not as independent approval."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-C1-1000",
@@ -609,7 +694,24 @@
         "observed_on": "2026-11-30",
         "url": "https://www.oxfordlearnersdictionaries.com/definition/english/alacrity",
         "note": "Oxford explicitly identifies the exact noun as Oxford 3000 A2, a strong challenge to provisional C1. Cambridge English-entry result has no visible CEFR marker."
-      }
+      },
+      "additional_source_observations": [
+        {
+          "publisher": "Oxford University Press",
+          "source_name": "Oxford Advanced Learner's Dictionary entry",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/alacrity",
+          "observed_on": "2026-12-01",
+          "headword": "alacrity",
+          "part_of_speech": "noun",
+          "cefr_label": "A2",
+          "source_excerpt": "From the Word list: Oxford 3000 A2",
+          "evidence_scope": "EXACT_HEADWORD_POS_WORDLIST_BAND_LEAD",
+          "access": "SEARCH_RESULT_VISIBLE_DIRECT_PAGE_NOT_OPENED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "The entry identifies the exact noun as Oxford 3000 A2. Its definition is great happiness or enthusiasm; the C1 shortlist definition's added cheerful nuance and speed/eagerness blend need editorial review. Cambridge's entry supplies a formal sense but no visible CEFR label."
+        }
+      ]
     }
   ],
   "source_access_policy": {

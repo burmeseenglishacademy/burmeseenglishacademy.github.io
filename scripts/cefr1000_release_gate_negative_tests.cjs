@@ -42,6 +42,7 @@ const manifest={
   });
   return {
    headword:source.word,level:source.level,task_id:task.task_id,part_of_speech:source.part_of_speech,
+   editorial_hold:false,release_approved:true,
    english_definition:source.english_definition,myanmar_meaning:source.burmese_meaning,
    example_sentence:source.example_sentence,exact_sense:'Synthetic fixture sense for '+source.word,
    reviewer_id:'fixture-independent-reviewer',author_id:authorId,

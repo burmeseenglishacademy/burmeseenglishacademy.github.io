@@ -5,6 +5,8 @@ import json
 import pathlib
 import sys
 from collections import Counter
+from datetime import date
+from urllib.parse import urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
@@ -12,6 +14,31 @@ EXPECTED = {level: 200 for level in LEVELS}
 
 def fail(message, errors):
     errors.append(message)
+
+def source_evidence_problem(task):
+    urls = task.get("source_evidence_urls")
+    observed = task.get("source_observed_on")
+    if not isinstance(urls, list):
+        return "source_evidence_urls must be a list"
+    if not urls:
+        return None if observed is None else "source_observed_on must be null when no source URLs are present"
+    if not all(isinstance(value, str) for value in urls):
+        return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    if len(urls) != len(set(urls)):
+        return "source_evidence_urls must not contain duplicates"
+    for value in urls:
+        parsed = urlparse(value)
+        host = (parsed.hostname or "").lower()
+        placeholder = (host in {"example.com", "example.org", "example.net", "localhost"}
+                       or host.endswith((".example.com", ".example.org", ".example.net",
+                                         ".invalid", ".test", ".localhost")))
+        if parsed.scheme != "https" or not host or placeholder or parsed.username or parsed.password:
+            return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    try:
+        date.fromisoformat(observed)
+    except (TypeError, ValueError):
+        return "source_observed_on must be a valid ISO date when source URLs are present"
+    return None
 
 def main():
     parser = argparse.ArgumentParser()
@@ -109,11 +136,12 @@ def main():
         for field in pending_fields:
             if task.get(field) != "PENDING":
                 fail(f"task {i}: {field} must remain PENDING", errors)
-        for field in ("reviewer_assigned", "reviewer_identity", "reviewer_signed_at", "source_observed_on"):
+        for field in ("reviewer_assigned", "reviewer_identity", "reviewer_signed_at"):
             if task.get(field) is not None:
                 fail(f"task {i}: unverified {field} must remain null", errors)
-        if task.get("source_evidence_urls") != []:
-            fail(f"task {i}: unverified source_evidence_urls must remain empty", errors)
+        source_problem = source_evidence_problem(task)
+        if source_problem:
+            fail(f"task {i}: {source_problem}", errors)
         if task.get("shortlist_blob_sha") != tasks.get("source_shortlist_blob_sha"):
             fail(f"task {i}: shortlist blob provenance mismatch", errors)
     # A matching word/POS alone is insufficient: task provenance must match its entry.

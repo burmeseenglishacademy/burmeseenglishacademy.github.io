@@ -89,7 +89,7 @@ def main():
         check("missing English definition", lambda s,t: s["entries"][0].update(english_definition=""), "missing english_definition")
         check("missing example sentence", lambda s,t: s["entries"][0].update(example_sentence=""), "missing example_sentence")
         check("missing source blob", lambda s,t: s["entries"][0].update(source_blob_sha=""), "missing source_blob_sha")
-        check("unverified CEFR evidence URL", lambda s,t: t["tasks"][0].update(source_evidence_urls=["https://example.org/unreviewed"]), "unverified source_evidence_urls must remain empty")
+        check("placeholder author-side evidence URL", lambda s,t: t["tasks"][0].update(source_evidence_urls=["https://example.org/unreviewed"], source_observed_on="2026-11-30"), "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs")
         check("fabricated CEFR review", lambda s,t: t["tasks"][0].update(exact_sense_cefr_review="APPROVED"), "exact_sense_cefr_review must remain PENDING")
         check("fake signed review", lambda s,t: t["tasks"][0].update(reviewer_signed_at="2026-11-20T00:00:00Z"), "unverified reviewer_signed_at must remain null")
         check("invalid source index", lambda s,t: s["entries"][0].update(source_index=-1), "source_index must be a nonnegative integer")

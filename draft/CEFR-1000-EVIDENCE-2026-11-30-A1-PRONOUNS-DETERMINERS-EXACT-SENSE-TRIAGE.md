@@ -2,11 +2,11 @@
 
 **Observed:** 2026-11-30  
 **Scope:** Author-side research only for the user-approved 1,000-total A1–C1 project.  
-**Not independent signoff:** This note is not an independent review, approval, listening receipt, device test, hosting measurement or deployment confirmation. No shortlist or review-task field was changed.
+**Not independent signoff:** This note is not an independent review, approval, listening receipt, device test, hosting measurement or deployment confirmation. Only the review-task document's administrative notice was clarified; no shortlist entry or review-task row, review decision, reviewer identity or signoff was changed.
 
 **Task IDs:** CEFR1000-A1-0005, CEFR1000-A1-0006, CEFR1000-A1-0007, CEFR1000-A1-0008, CEFR1000-A1-0009, CEFR1000-A1-0010, CEFR1000-A1-0011, CEFR1000-A1-0012, CEFR1000-A1-0013, CEFR1000-A1-0014.
 
-**Frozen provenance:** shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; independent-review-task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`; A1 starter blob `ff1e93f60828ef2f94c9146522ce94075183b0ae`. The prior Oxford A1 second-twelve packet is `draft/CEFR-1000-OXFORD-A1-SECOND-TWELVE-2026-10-28.json`, blob `58f3e5f786c86f16979c562249c1688c63f5f2e1`. The source-bound machine-readable packet is `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINERS-EXACT-SENSE-TRIAGE.json`, blob `3403cf27213c13cdf2382cfcb793a8dc77f17d99`.
+**Frozen provenance:** shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; independent-review-task blob `872affdc7277da668f3d1cc880b08a6c1446294f`; A1 starter blob `ff1e93f60828ef2f94c9146522ce94075183b0ae`. The prior Oxford A1 second-twelve packet is `draft/CEFR-1000-OXFORD-A1-SECOND-TWELVE-2026-10-28.json`, blob `58f3e5f786c86f16979c562249c1688c63f5f2e1`. The source-bound machine-readable packet is `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINERS-EXACT-SENSE-TRIAGE.json`, blob `0e8911b043bcaef9ec496de4536715afe9a24a0f`.
 
 ## Publisher evidence and exact sense
 
@@ -41,6 +41,24 @@ Cambridge Dictionary publisher search results observed on 2026-11-30 show an **A
 | we | Speaker and one or more other people | B1 generic-we is a different use; English does not mark inclusive/exclusive we morphologically |
 
 **Access limitation:** the Cambridge publisher search-result extracts exposed the A1 labels and sense text, but all ten corresponding direct Cambridge page opens returned HTTP 403. These are publisher-indexed research leads, not direct full-page verification. The Cambridge determiner grammar page was also search-indexed with direct open blocked. The British Council Personal Pronouns page was visible in search results, but direct open timed out. Its beginner pronoun table is supplementary grammar context only, not a CEFR word/sense label. Source URLs and per-record access states are retained in the JSON packet.
+
+## Retained publisher source URLs
+
+The machine-readable packet retains per-record source URLs, observation dates, sense identifiers, access states and the author-side/non-independent boundary. For direct navigation, the publisher sources used for the ten records are:
+
+- Oxford University Press, *Oxford 3000 by CEFR level* (word/POS list; not exact-sense approval): https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf
+- Cambridge, **the**: https://dictionary.cambridge.org/dictionary/learner-english/the
+- Cambridge, **this**: https://dictionary.cambridge.org/dictionary/learner-english/this
+- Cambridge, **that**: https://dictionary.cambridge.org/us/dictionary/learner-english/that
+- Cambridge, **he**: https://dictionary.cambridge.org/dictionary/learner-english/he
+- Cambridge, **she**: https://dictionary.cambridge.org/dictionary/learner-english/she
+- Cambridge, **it**: https://dictionary.cambridge.org/dictionary/english/it
+- Cambridge, **my**: https://dictionary.cambridge.org/dictionary/english/my
+- Cambridge, **your**: https://dictionary.cambridge.org/dictionary/learner-english/your
+- Cambridge, **you**: https://dictionary.cambridge.org/dictionary/learner-english/you
+- Cambridge, **we**: https://dictionary.cambridge.org/us/dictionary/learner-english/we
+
+**Access/provenance:** Oxford word/POS observations and Cambridge exact-sense CEFR labels were visible in publisher search extracts on 2026-11-30. Direct Cambridge page opens returned HTTP 403. No direct full-page inspection or independent source verification is claimed. The Oxford list confirms word/POS bands only; Cambridge search snippets are exact-sense research leads. All ten records remain pending fluent Myanmar, English, example and independent CEFR review.
 
 ## English, Myanmar and example triage
 

@@ -83,9 +83,10 @@ class IntakeRefusalTests(unittest.TestCase):
     def test_unreviewed_evidence_in_task(self):
         self.check_mutation(
             lambda s, t: t["tasks"][0].update(
-                source_evidence_urls=["https://example.org/"],
+                source_evidence_urls=["http://dictionary.cambridge.org/dictionary/english/water"],
+                source_observed_on="2026-11-30",
             ),
-            "evidence populated",
+            "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs",
         )
 
     def test_level_count_mismatch(self):

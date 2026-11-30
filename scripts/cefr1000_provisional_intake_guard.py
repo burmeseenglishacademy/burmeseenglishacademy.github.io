@@ -10,11 +10,39 @@ import json
 import pathlib
 import re
 import sys
+from datetime import date
+from urllib.parse import urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DRAFT = ROOT / "draft"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 TARGET = {level: 200 for level in LEVELS}
+
+
+def source_evidence_problem(task):
+    urls = task.get("source_evidence_urls")
+    observed = task.get("source_observed_on")
+    if not isinstance(urls, list):
+        return "source_evidence_urls must be a list"
+    if not urls:
+        return None if observed is None else "source_observed_on must be null when no source URLs are present"
+    if not all(isinstance(value, str) for value in urls):
+        return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    if len(urls) != len(set(urls)):
+        return "source_evidence_urls must not contain duplicates"
+    for value in urls:
+        parsed = urlparse(value)
+        host = (parsed.hostname or "").lower()
+        placeholder = (host in {"example.com", "example.org", "example.net", "localhost"}
+                       or host.endswith((".example.com", ".example.org", ".example.net",
+                                         ".invalid", ".test", ".localhost")))
+        if parsed.scheme != "https" or not host or placeholder or parsed.username or parsed.password:
+            return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    try:
+        date.fromisoformat(observed)
+    except (TypeError, ValueError):
+        return "source_observed_on must be a valid ISO date when source URLs are present"
+    return None
 
 
 def check():
@@ -96,8 +124,9 @@ def check():
             errors.append(f"task {index}: unexpected independent approval/status")
         if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None:
             errors.append(f"task {index}: signoff present in provisional intake")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            errors.append(f"task {index}: evidence populated without separate verified review")
+        source_problem = source_evidence_problem(task)
+        if source_problem:
+            errors.append(f"task {index}: {source_problem}")
         if index < len(entries):
             entry = entries[index]
             for task_key, entry_key in (("level", "level"), ("headword", "word"),

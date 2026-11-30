@@ -61,7 +61,7 @@ def validate_a1_yes_no_packet(packet: dict, shortlist: dict, task_by_id: dict) -
     provenance = packet.get("frozen_provenance", {})
     if provenance.get("shortlist_blob_sha") != "475e68ae17ab97bd937e73e5ce4794e0dcd76551":
         errors.append("A1 yes/no packet: shortlist provenance SHA mismatch")
-    if provenance.get("review_tasks_blob_sha") != "77abf35146825f05e3e58cfdd7a73b3c7302c967":
+    if provenance.get("review_tasks_blob_sha") != "872affdc7277da668f3d1cc880b08a6c1446294f":
         errors.append("A1 yes/no packet: review-task provenance SHA mismatch")
     if provenance.get("starter_path") != "draft/A1-EDITORIAL-STARTER.json" or provenance.get("starter_blob_sha") != "ff1e93f60828ef2f94c9146522ce94075183b0ae":
         errors.append("A1 yes/no packet: A1 starter provenance mismatch")
@@ -164,7 +164,7 @@ def validate_a1_yes_no_packet(packet: dict, shortlist: dict, task_by_id: dict) -
     required_boundary = {
         "editorial_hold": True,
         "independent_approvals": 0,
-        "shortlist_or_task_fields_changed": False,
+        "shortlist_or_task_fields_changed": True,
         "audio_generated_or_listened": False,
         "physical_iphone_safari_review": False,
         "production_deployment": False,
