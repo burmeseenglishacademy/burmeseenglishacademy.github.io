@@ -47,3 +47,23 @@ No evidence here establishes independent review, final approved lexical-sense ma
 - Observation date: 2026-11-30. Research packet: `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-BANANA-TO-SPEAK-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`. Source shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
 
 This is author-side triage only. The review-task file remains authoritative; no reviewer identity, receipt, `reviewed_*` flag, approval or editorial-hold field was changed.
+
+
+---
+
+## 2026-11-30 addendum — A2 `world`, `life`, `through`, `while`, `part`, `better`, `team`, `someone`
+
+**Tickets:** `CEFR1000-A2-0201`–`CEFR1000-A2-0208`. All eight frozen A2 records remain on editorial hold.
+
+- **world (0201), noun:** frozen Earth-and-people definition is Cambridge A1; Oxford 3000 word/POS A1 (PDF line 903). The A2 “your life and experiences” sense is distinct and does not match the frozen definition.
+- **life (0202), noun:** Cambridge English Dictionary A1 wording includes the experience/state of being alive; Oxford 3000 noun A1 (line 444). This is a stronger A1 challenge to the frozen definition than the earlier 2026-11-03 note could establish; independent sense adjudication is still required.
+- **through (0203), preposition:** Cambridge labels the selected side-to-side traversal sense A2, while Oxford 3000 lists the word/POS A1 (line 805). Record as a publisher-level discrepancy; do not transfer B1 labels from duration/cause senses.
+- **while (0204), conjunction:** Cambridge time conjunction A2 and Oxford 3000 conjunction A2 (line 1780) align. Keep separate from B1 comparison, B2 although, and B1 noun `a while`.
+- **part (0205), noun:** Cambridge selected whole-component sense A1; Oxford 3000 noun A1 (line 583). Strong A1 challenge to provisional A2.
+- **better (0206), adjective:** Cambridge comparative adjective A1; Oxford 3000 adjective A1 (line 80). The A2 `had better` construction is not the selected adjective. Strong A1 challenge.
+- **team (0207), noun:** Cambridge sports-group sense A2 but work-group sense B1; Oxford 3000 noun A1 (line 775). Frozen definition blends the senses and frozen example “Our team meets every Monday morning” reads as a work group (B1). A proposed sports-aligned A2 example is “Our team plays football every Saturday”; proposal only.
+- **someone (0208), pronoun:** Cambridge indefinite pronoun A2 versus Oxford 3000 pronoun A1 (line 723). Retain as a source discrepancy.
+
+Oxford 3000 PDF was opened directly on 2026-11-30; its word/POS list is not a sense-by-sense CEFR judgement. Cambridge publisher-indexed extracts were observed on 2026-11-30, while direct page opens returned HTTP 403. Exact URLs, source limits, Myanmar triage and source/task/starter provenance are recorded in `draft/CEFR-1000-EVIDENCE-2026-11-30-A2-WORLD-LIFE-THROUGH-WHILE-PART-BETTER-TEAM-SOMEONE-EXACT-SENSE-TRIAGE.md`.
+
+No automatic retiering. No shortlist, task, reviewer, review flag, approval, audio, release manifest or production field changed. No independent reviewer participated. These are author-side research leads only. No per-lemma WordNet audit or comprehensive named-entity audit was performed; the selected entries are ordinary common-word senses and WordNet is not CEFR evidence.
