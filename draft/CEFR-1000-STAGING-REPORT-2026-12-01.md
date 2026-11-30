@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Code/evidence validation commit:** `8cb72620fb89836b0d29900717ea9dccecf835ef`  
+**Latest code/evidence validation commit:** `f016cf584af043fd0c2dc28ea8d40551fcf3a7bd` (11/11 staging structural jobs and 1/1 documentary go-live job succeeded; see run IDs below).  
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -108,3 +108,69 @@ The following existing Actions runs were independently re-opened during this aud
 These three runs validate commit `8cb72620fb89836b0d29900717ea9dccecf835ef`, not the later evidence-only commits that added the eight dated source leads and updated this report. The connected run lookup for the latest evidence commit did not return a PR-triggered run, and no current push-run ID/job log could be retrieved in this audit. Therefore **do not treat the older green runs as CI validation of the new evidence/task/report commits**. Re-run or retrieve the branch's Actions workflows and inspect their job conclusions/logs before relying on the latest commit. No failure was hidden or reclassified as a pass.
 
 The inspected logs also show GitHub's Node.js 20 deprecation warning for actions/checkout@v4 and actions/setup-python@v5 while the runner forces Node.js 24. This is not a failed job in the cited runs, but should be addressed in a future workflow-maintenance pass.
+
+
+## Latest source research, provenance repairs and CI evidence — 2026-12-01
+
+### New exact-sense and lexical-unit research
+
+Added two held C1 records in:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-NAVAL-TREASURY-EXACT-SENSE-NAMED-ENTITY-TRIAGE.md`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-NAVAL-TREASURY-EXACT-SENSE-NAMED-ENTITY-TRIAGE.json`
+
+Both are author-side search-result observations dated 2026-12-01. Direct publisher pages were not opened in this pass; the packet explicitly records that limitation and does not claim independent verification.
+
+| Task | Provisional C1 item | Publisher observation | Required adjudication |
+|---|---|---|---|
+| CEFR1000-C1-0814 | **naval** — adjective, navy-related | Cambridge exact adjective entry: C2; Oxford exact entry: War and conflict C1 | Genuine C1/C2 publisher conflict for the same adjective sense; no automatic retiering |
+| CEFR1000-C1-0822 | **treasury** — noun, government finance department | Cambridge confirms the government-department sense but no visible CEFR label; Oxford's **“the Treasury”** government-department sense carries Money C2 | C1 challenged, but first resolve whether the intended lexical unit is a named, capitalised institution or a generic lower-case noun; do not conflate the separate storehouse sense |
+
+English/example triage: the frozen **naval** definition and “The port hosts an annual naval exercise” example match the adjective sense and are grammatical. **Treasury**'s definition matches a government department, but “The treasury released…” may not match the publisher surface form **“the Treasury”**; capitalisation, article, country scope and example must be decided by an independent reviewer.
+
+Myanmar triage (unapproved only): **naval** — “ရေတပ်ဆိုင်ရာ”; **treasury** — “အစိုးရဘဏ္ဍာရေးဌာန”. Neither is an independent fluent-Myanmar signoff. The packet records no WordNet version/synset and prohibits WordNet-derived CEFR inference; the historical WordNet and project-wide named-entity audits remain open.
+
+The earlier ten-task C1 Cambridge packet also remains held: its publisher observations challenge provisional C1 for **racism** (B2), **signature** (B1), and **diverse** (B2), while **abortion** has matching C1 evidence. Other C1 entries retain their own exact-sense limitations. These are source leads, not decisions.
+
+### Provenance and fail-closed audit repairs
+
+The review-task blob remains `b1272a7a74b885547d7feb7b10574ed3cce7bf0a`; the 1,000-entry shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. The A1 pronoun/determiner packet, C1 tenth-four Oxford packet and C1 Cambridge 0801–0810 packet were rebound to the current review-task blob after the review-task metadata refresh. The C1 Cambridge Markdown note was updated to match that provenance.
+
+Added `tools/audit_cefr1000_c1_naval_treasury.py` and `tests/test_cefr1000_c1_naval_treasury.py`. The auditor binds both rows to frozen shortlist/task identities and source blobs, exact headword/POS/surface forms, dated publisher URLs and CEFR scopes; rejects invented direct-page access, WordNet-derived CEFR and approval; and requires the treasury named-entity/capitalisation review to remain open. Adversarial tests cover false CEFR alignment, source-form substitution, false direct-page claims, forged approval, wrong headword, missing named-entity risk, stale task provenance and the Git blob NUL separator.
+
+The go-live workflow now runs this report-only audit and its test file. It does not approve or deploy anything.
+
+Earlier failures were not hidden:
+- `46498297973` / `46498297644` exposed a stale C1 Cambridge packet task-blob pin. The packet and note were rebound; subsequent run `46498888553` passed the documentary gate.
+- `46499193862` and `46499193897` exposed the new note's missing literal “not independent signoff” disclaimer. The note and validator were corrected; later run `46499764145` passed.
+- `46499387892` exposed an incorrect Git blob SHA header in the new naval/treasury auditor. The NUL separator was fixed and a regression test added; the latest structural and go-live runs below passed.
+
+### Exact-head CI evidence
+
+The following two runs checked commit `f016cf584af043fd0c2dc28ea8d40551fcf3a7bd` and their actual job conclusions/logs were inspected:
+
+- [46500180553 — CEFR-1000 staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46500180553): **11/11 jobs succeeded**. All five A1/A2/B1/B2/C1 structural lanes passed; all five adversarial regression lanes passed. The inspected A1 adversarial job completed **306 tests — OK**. Structural success means inventory/provenance/hold checks only, not independent approval.
+- [46500180524 — CEFR 1000 go-live evidence QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46500180524): **1/1 job succeeded** as a documentary blocker gate. The new naval/treasury audit step passed, as did the protected-production-assets SHA comparison against `main`. The log still reports 200 written per level, 0 independent English/Myanmar/example/CEFR checks per level, both-voice listening 0, production confirmation false, and blocks the missing approved manifest, real listening, physical iPhone Safari, actual hosting measurement and formal release approval. The success is not launch approval.
+
+The run also confirmed that Pages policy guards cover 1 GB artifact size, 100 GB bandwidth, 600-second deployment and the native 10-builds/hour limit, with the custom Actions exception scoped. These are policy/guard checks only; an actual release build size/bandwidth measurement is still missing.
+
+### Current exact inventory and release evidence
+
+| CEFR | First-pass written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+The CEFR-only audio manifest still has an empty `clips` object and the `cefr-audio/` directory contains **0 files**. The current provisional texts comprise 1,000 unique headwords plus 996 unique example strings = 1,996 distinct texts; two voices require **3,992** assets. Generated CEFR audio remains 0; actual listening signoffs remain 0. The protected production audio manifest and production audio files were not changed.
+
+The release evidence ledger remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`. It contains 0 independent word receipts, 0 audio-listening receipts, 0 release browser/mobile receipts, no physical iPhone Safari evidence, no actual release hosting measurement and no production deployment confirmation. The separate independently approved 1,000-entry release manifest does not yet exist.
+
+### Branch and production boundary
+
+All changes were made only on `cefr-5000-bilingual-qa-staging`; the branch name was retained. The branch was unprotected when checked (`protected=false`), and `main` was not written to. The automated read-only preservation check passed, but final human production-preservation signoff remains unrecorded. No merge, publication or deployment occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets remain protected.
+
+**Disposition remains STAGING ONLY.** Independent human review, complete George/Emma audio generation and real listening, browser/mobile release regression, physical iPhone Safari evidence, actual hosting measurement, final production-preservation signoff, an approved manifest and confirmed live deployment are all still mandatory.
