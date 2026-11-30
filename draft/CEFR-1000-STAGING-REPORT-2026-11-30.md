@@ -1083,3 +1083,54 @@ George/Emma listening: 0/1,000. Browser/mobile receipts: 0. Physical iPhone Safa
 Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, publish or deployment occurred.
 
 **Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**
+
+
+---
+
+## C1 Cambridge exact-sense and level-conflict batch — 2026-11-30
+
+Ten held C1 entries (tasks CEFR1000-C1-0801 through CEFR1000-C1-0810) now have a source-indexed author-side research packet and read-only audit. Research packet: [CEFR-1000-EVIDENCE-2026-11-30-C1-CAMBRIDGE-0801-0810-LEVEL-CONFLICTS.json](CEFR-1000-EVIDENCE-2026-11-30-C1-CAMBRIDGE-0801-0810-LEVEL-CONFLICTS.json); human-readable note: [CEFR-1000-EVIDENCE-2026-11-30-C1-CAMBRIDGE-0801-0810-LEVEL-CONFLICTS.md](CEFR-1000-EVIDENCE-2026-11-30-C1-CAMBRIDGE-0801-0810-LEVEL-CONFLICTS.md).
+
+### Publisher evidence summary
+
+| Task | Headword / POS | Cambridge exact-sense level | Research disposition |
+|---|---|---:|---|
+| C1-0801 | tribute / noun | C2 | Direct C1–C2 conflict |
+| C1-0802 | trigger / verb | No word-level label visible | C1 unsubstantiated |
+| C1-0803 | racism / noun | B2 | Direct C1–B2 conflict |
+| C1-0804 | signature / noun | B1 | Direct C1–B1 conflict |
+| C1-0805 | abortion / noun | C1 | Exact-sense C1 support found |
+| C1-0806 | consistently / adverb | C2 | Direct C1–C2 conflict |
+| C1-0807 | conversion / noun | C2 | Direct C1–C2 conflict |
+| C1-0808 | copyright / noun | No word-level label visible | C1 unsubstantiated |
+| C1-0809 | diverse / adjective | B2 | Direct C1–B2 conflict |
+| C1-0810 | exclusively / adverb | C1 | Exact-sense C1 support found |
+
+The Cambridge labels match the held senses for the entries marked with explicit levels. This yields **2/10 exact-sense C1 labels, 6 conflicted C1 headwords (3 C2, 2 B2, 1 B1), and 2 unlabelled exact senses**. Dictionary inclusion without an exact word-level label was not converted into a CEFR claim. The Cambridge Learner's Dictionary's overall B1–B2 coverage is not a per-lemma level.
+
+The note also records Burmese gloss refinements for tribute, trigger, racism, signature, abortion, consistently, conversion, copyright, diverse and exclusively; it flags that the racism definition may be narrower than the publisher entry and that abortion has a separate specialised unintentional medical sense. Example grammar/collocation notes are included for all ten. These are editorial suggestions only.
+
+### Audit and protection
+
+- Added read-only audit: tools/audit_cefr1000_c1_cambridge_0801_0810.py.
+- Added 13 adversarial tests: tests/test_cefr1000_c1_cambridge_0801_0810.py.
+- Added the packet, audit and tests to the staging-only go-live QC workflow and added an explicit report-only audit/test step.
+- The packet binds all ten rows to the frozen shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551, review-task blob 77abf35146825f05e3e58cfdd7a73b3c7302c967, and source batch blob b04dd85db5cfae131c25aa4c73109778991b6fdc.
+- No shortlist entry, review task, reviewer identity, review flag, approval flag, audio field, release manifest or production asset was changed.
+
+The new workflow commit is 64a6503226257efe826a541c3f650e668db0ef3b. Its exact-head Actions result is not yet recorded here; no CI success is inferred from earlier commits.
+
+### Release state unchanged
+
+| Level | First-pass written | Review tasks pending | Independently checked/approved | Editorial holds |
+|---|---:|---:|---:|---:|
+| A1 | 200 | 200 | 0 | 200 |
+| A2 | 200 | 200 | 0 | 200 |
+| B1 | 200 | 200 | 0 | 200 |
+| B2 | 200 | 200 | 0 | 200 |
+| C1 | 200 | 200 | 0 | 200 |
+| **Total** | **1,000** | **1,000** | **0** | **1,000** |
+
+George/Emma final listening remains 0/1,000. Browser/mobile receipts remain 0; physical iPhone Safari evidence is absent; measured Pages hosting evidence is absent; human preservation/privacy attestation is absent; production deployment is not confirmed. Production main remains dca0db7aa30118ecc18350db8dc406e6cac91554. No merge, publication or deployment occurred.
+
+**Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**
