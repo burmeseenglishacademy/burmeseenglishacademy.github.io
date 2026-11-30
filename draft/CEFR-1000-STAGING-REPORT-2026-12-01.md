@@ -30,6 +30,25 @@ All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`;
   - **affable:** Oxford's Personal qualities topic page displays C2 beside the exact adjective; an earlier author-side dismissal of that tag was corrected. Human adjudication is still required.
 - These are dated publisher search-result observations, not direct page inspection or independent approval. No shortlist CEFR level was changed and no review task was approved.
 
+## Second publisher exact-sense research batch — 2026-12-01
+
+Added `draft/CEFR-1000-EVIDENCE-2026-12-01-SECONDARY-EXACT-SENSE-TRIAGE.md` and recorded dated publisher URLs in eight matching C1 review tasks. The updated review-task blob is `b1272a7a74b885547d7feb7b10574ed3cce7bf0a`; the 1,000-entry shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
+
+| Task | Headword / exact POS sense | New author-side source finding | Status |
+|---|---|---|---|
+| CEFR1000-C1-0840 | integrity — noun, honesty | Cambridge C2 vs Oxford Personal qualities C1 | Hold; cross-publisher tension |
+| CEFR1000-C1-0842 | legitimate — adjective, lawful/reasonable | Cambridge C2 vs Oxford Permission/Law C1 | Hold; cross-publisher tension |
+| CEFR1000-C1-0813 | municipal — adjective, town/city government | Cambridge C1 + Oxford Buildings C1 | Hold; C1 alignment lead |
+| CEFR1000-C1-0827 | burden — noun, difficult responsibility | Cambridge C1 + Oxford Difficulty/failure C1 | Hold; C1 alignment lead |
+| CEFR1000-C1-0802 | trigger — verb, cause an event/reaction | Oxford exact verb sense B2; Cambridge US extract says Intermediate but gives no CEFR band | Hold; C1 challenged |
+| CEFR1000-C1-0801 | tribute — noun, respectful act/statement | Cambridge C2; Oxford exact sense but no observed band | Hold; C1 challenged |
+| CEFR1000-C1-0924 | bias — noun, unfair preference | Cambridge C2; Oxford noun extract unbanded; Oxford C1 tag belongs to the separate verb | Hold; C1 challenged and POS risk |
+| CEFR1000-C1-0824 | warrant — noun, legal document | Oxford Law and justice C1; Cambridge confirms sense without observed band | Hold; single-publisher C1 lead |
+
+**Evidence limitation:** publisher results were search-indexed extracts observed on 2026-12-01. Direct Cambridge/Oxford page opens returned HTTP 403 in this run. These are not direct page inspections, independent receipts or reviewer signoffs. The report note records exact URLs, selected sense/POS, example-grammar observations and unapproved Myanmar wording directions. No shortlist level or bilingual field was changed.
+
+The task update changed only `source_evidence_urls` and `source_observed_on` for these eight tasks. All 1,000 review tasks remain pending, all approval fields remain false, and the per-level counts remain 200 written / 0 independently checked. The historical WordNet/synset audit and named-entity/homonym screening remain open.
+
 ## CI evidence
 
 All listed runs completed successfully. Run links expose the job conclusions and logs.
