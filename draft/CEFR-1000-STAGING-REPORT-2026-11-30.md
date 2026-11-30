@@ -1661,8 +1661,10 @@ At this snapshot, these five protected file blob SHAs matched `main` exactly:
 | `audio-manifest.js` | `dcad03fd7b8feeba7dc4c4a1cbd27ceaa56c7154` |
 | `audio-player.js` | `3123b76765f33e14d991f89dc7354c11e5098e45` |
 | `audio-integration.js` | `ac7c805f6839e9509e4c92d215d4890a2b158d06` |
+| `privacy.html` | `42790fdcc3deb352a584a29080098a1aaa1c5597` |
+| `terms.html` | `b6c086748ebf7af20853855b86df7df03b80fc31` |
 
-This is a limited core-file hash comparison. Full 54-lesson/IELTS/audio-tree/privacy preservation still needs the actual preservation workflow log and independent signoff.
+These seven protected file blob SHAs matched `main` in a follow-up comparison on 2026-11-30. This is still a limited file-by-file check: the full 54-lesson/IELTS/audio-tree inventory and its preservation workflow log plus independent signoff remain outstanding.
 
 ### Exact-head CI status and remaining blockers
 
