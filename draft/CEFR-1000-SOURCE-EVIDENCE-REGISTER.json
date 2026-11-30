@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "scope": "CEFR-1000 ONLY",
-  "status": "SOURCE_EVIDENCE_COLLECTION_ONLY_NOT_INDEPENDENT_REVIEW",
+  "status": "AUTHOR_SIDE_SEARCH_INDEXED_PUBLISHER_LEADS_ONLY_NOT_INDEPENDENT_REVIEW",
   "observed_on": "2026-11-30",
   "summary": {
     "records": 16,
@@ -16,7 +16,9 @@
     "explicit_label_matches": 11,
     "explicit_label_mismatches": 2,
     "sense_sources_without_explicit_cefr_label": 3,
-    "independently_approved": 0
+    "independently_approved": 0,
+    "publisher_search_indexed_leads": 16,
+    "direct_publisher_page_inspections": 0
   },
   "provenance_audit": {
     "reviewed_source_paths": [
@@ -57,9 +59,10 @@
       }
     ],
     "wordnet_status": "UNRESOLVED_NOT_DECLARED_IN_THE_SELECTED_SOURCE_FILES",
-    "wordnet_note": "The inspected shortlist and its seven source files contain no WordNet provenance declaration or WordNet citation. This is not proof that no historical WordNet influence exists; historical provenance remains unresolved until source-level records are recovered.",
-    "named_entity_screen": "A lightweight headword scan found no capitalised headwords or obvious proper-name entries. The lowercase apple entry is explicitly the common fruit sense, but homonym/entity screening is not a substitute for a full human audit.",
-    "source_fields_note": "All 1,000 shortlisted entries still have empty source_english, source_burmese and source_level fields. The 16 Cambridge URLs below are a small evidence sample only."
+    "wordnet_note": "The inspected shortlist and its seven source files contain no WordNet provenance declaration or WordNet citation. This is not proof that no historical WordNet influence exists; historical provenance remains unresolved until source-level records are recovered. This 16-word sample does not close the full historical WordNet audit.",
+    "named_entity_screen": "A lightweight scan found no capitalised headwords and no obvious proper-name headword in this 16-word sample; the common-noun apple fruit sense elsewhere remains a homonym/entity collision to keep explicit. This is not a full 1,000-headword named-entity audit.",
+    "source_fields_note": "All 1,000 shortlisted entries still have empty source_english, source_burmese and source_level fields. Sixteen Cambridge URLs were attached to task records as author-side research leads only. They are not eligible independent source receipts because the pages were not directly inspected and no reviewer signed them.",
+    "source_access_policy": "Cambridge search-indexed publisher extracts only; direct page opens for actually and sustainable returned HTTP 403 on 2026-11-30. No direct page inspection is claimed for any of the 16 records."
   },
   "records": [
     {
@@ -87,9 +90,11 @@
         "The Burmese meaning ရေ is concise and sense-aligned at first pass; independent native review remains pending.",
         "The example is grammatical and natural; this is an editorial observation, not signoff."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-A1-0024",
@@ -116,9 +121,11 @@
         "My family lives here is grammatical; singular agreement is natural in British English for this collective-noun reading.",
         "The Burmese meaning မိသားစု is concise; independent native review remains pending."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-A2-0233",
@@ -150,9 +157,11 @@
         "The Burmese alternatives တကယ်တော့၊ အမှန်တကယ် are plausible first-pass equivalents; native review remains pending.",
         "The sentence is grammatical; the risk is sense-to-level alignment, not syntax."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-A2-0298",
@@ -175,9 +184,11 @@
         "The Burmese meaning ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော is plausible for this sense; native review remains pending.",
         "The example is grammatical and natural; no review flag is changed."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-B1-0401",
@@ -202,16 +213,25 @@
           "sense": "The phrase in someone's direction meaning towards that person."
         }
       ],
-      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "evidence_status": "PUBLISHER_CONFLICT_CAMBRIDGE_B1_VS_OXFORD_A2",
       "editorial_observations": [
         "The singular noun and driver example align with the B1 way/position sense.",
         "Do not conflate this entry with the separate A2 plural-instructions sense.",
         "The Burmese meaning ဦးတည်ရာ၊ ဦးတည်ချက် is sense-aligned at first pass; independent native review remains pending.",
         "The example is grammatical."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Oxford 3000 by CEFR level",
+        "level": "A2",
+        "type": "WORD_POS_LIST_LEAD_NOT_EXACT_SENSE",
+        "observed_on": "2026-10-28",
+        "note": "Oxford word/POS lead challenges the Cambridge B1 exact-sense search lead; reconcile the specific singular route/way sense. Do not average labels."
+      }
     },
     {
       "task_id": "CEFR1000-B1-0407",
@@ -233,9 +253,18 @@
         "The Burmese meaning ကြိုးစားအားထုတ်မှု is plausible and compact; native review remains pending.",
         "The example is grammatical and uses the noun naturally."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Oxford 3000 by CEFR level",
+        "level": "B1",
+        "type": "WORD_POS_LIST_LEAD_NOT_EXACT_SENSE",
+        "observed_on": "2026-10-28",
+        "note": "Convergent B1 word/POS lead; still not independent exact-sense signoff."
+      }
     },
     {
       "task_id": "CEFR1000-B1-0466",
@@ -263,9 +292,11 @@
         "The Burmese meaning တာဝန်ရှိသော၊ တာဝန်ယူရသော is plausible for the duty sense; native review remains pending.",
         "The example is grammatical."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-B1-0409",
@@ -297,9 +328,18 @@
         "The Burmese meaning သက်ရောက်မှု is plausible for this sense; native review remains pending.",
         "Do not silently move it to B2: the 200-per-level quota requires a human balancing decision or a B1 replacement."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Earlier Cambridge B1 twelve-word sense triage",
+        "level": "B2",
+        "type": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_LEAD",
+        "observed_on": "2026-10-28",
+        "note": "The same noun-effect sense was already identified as B2 against the provisional B1 assignment; this register consolidates, not independently re-verifies, that lead."
+      }
     },
     {
       "task_id": "CEFR1000-B1-0424",
@@ -322,9 +362,18 @@
         "The Burmese meaning အသေးစိတ် ခွဲခြမ်းစိတ်ဖြာလေ့လာမှု is semantically plausible at first pass; native review remains pending.",
         "The example is grammatical."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Earlier Cambridge B1 twelve-word sense triage",
+        "level": "B2",
+        "type": "PUBLISHER_SEARCH_INDEXED_EXACT_SENSE_LEAD",
+        "observed_on": "2026-10-28",
+        "note": "The same process-of-analysis noun sense was already identified as B2 against the provisional B1 assignment; this register consolidates, not independently re-verifies, that lead."
+      }
     },
     {
       "task_id": "CEFR1000-B2-0620",
@@ -346,9 +395,11 @@
         "The Burmese wording အရေးပါသော အတိုင်းအတာဖြင့် may sound overly literal; consider a native-reviewed alternative such as သိသိသာသာ၊ အတိုင်းအတာကြီးမားစွာ, but do not treat this suggestion as approval.",
         "The example is grammatical."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-B2-0740",
@@ -370,9 +421,11 @@
         "The Burmese meaning အလွန်အရေးကြီးသော is a concise first-pass equivalent; native review remains pending.",
         "The example is grammatical and natural."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-C1-0838",
@@ -394,9 +447,11 @@
         "The Burmese wording နောက်ပိုင်းတွင်၊ ထို့နောက် is plausible; native review remains pending.",
         "The example is grammatical."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
     },
     {
       "task_id": "CEFR1000-C1-0916",
@@ -412,16 +467,26 @@
       "exact_sense_summary": "The adjective sense meaning able to continue over time; a separate C1 specialised environmental sense describes causing little or no environmental damage while continuing long term.",
       "source_cefr_label": "C1",
       "alternate_senses": [],
-      "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_ENVIRONMENTAL_SENSE_NOTE",
+      "evidence_status": "PUBLISHER_CONFLICT_CAMBRIDGE_C1_VS_OXFORD_B2",
       "editorial_observations": [
         "The packaging-strategy example selects the specialised environmental sense, which Cambridge labels C1 environment.",
         "The current English definition blends resource exhaustion and serious harm; align it more tightly to the selected environmental sense before approval.",
         "The Burmese meaning is long and resource-focused; a native reviewer should check whether ပတ်ဝန်းကျင်ကို ထိခိုက်မှုနည်းစေပြီး ရေရှည်တည်တံ့နိုင်သော better captures this specific sense.",
         "The example is grammatical."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Oxford 5000 by CEFR level",
+        "level": "B2",
+        "type": "WORD_POS_LIST_LEAD_NOT_EXACT_SENSE",
+        "observed_on": "2026-11-30",
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "note": "Oxford B2 word/POS and environment-topic lead conflicts with Cambridge C1 exact-sense search lead; the environmental and general continuity senses must be separated."
+      }
     },
     {
       "task_id": "CEFR1000-C1-0991",
@@ -437,16 +502,26 @@
       "exact_sense_summary": "A formal verb meaning to make something less clear and harder to understand, especially intentionally.",
       "source_cefr_label": null,
       "alternate_senses": [],
-      "evidence_status": "SENSE_SUPPORTED_CEFR_UNSUBSTANTIATED",
+      "evidence_status": "UNRESOLVED_CAMBRIDGE_TRANSLATED_B1_LEAD_ENGLISH_PAGE_UNLABELLED",
       "editorial_observations": [
         "The cited page supports the verb sense and formal register but does not display an explicit CEFR band in the consulted entry.",
         "Formal register alone does not prove C1; the current C1 assignment remains unsupported by this source.",
         "The current definition is narrower than the source because it limits the object to information; the example is grammatical but technical jargon may obscure unintentionally, whereas the target sense emphasises intention.",
         "A reviewer may consider a clearer example such as The company used technical jargon to obfuscate the reasons for the delay; this is a proposal only."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Cambridge translated-entry result",
+        "level": "B1",
+        "type": "TRANSLATED_ENTRY_INDEXED_LEAD_NOT_ENGLISH_EXACT_SENSE",
+        "observed_on": "2026-11-30",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english-russian/obfuscate",
+        "note": "A B1 marker surfaced on a translated-entry view, while the English entry showed no CEFR label. A curated C2 topic deck is not per-headword CEFR evidence. This is an unresolved conflict, not a confirmed B1 or C1 assignment."
+      }
     },
     {
       "task_id": "CEFR1000-C1-0999",
@@ -462,16 +537,26 @@
       "exact_sense_summary": "An adjective meaning friendly and easy to talk to.",
       "source_cefr_label": null,
       "alternate_senses": [],
-      "evidence_status": "SENSE_SUPPORTED_CEFR_UNSUBSTANTIATED",
+      "evidence_status": "C1_UNSUBSTANTIATED_TOPIC_AND_DERIVATIVE_LABELS_NOT_TRANSFERABLE",
       "editorial_observations": [
         "The cited page supports the adjective meaning but does not display an explicit CEFR band in the consulted entry.",
         "C1 is not substantiated by this page; formal/advanced impression must not substitute for a CEFR source.",
         "The Burmese meaning ဖော်ရွေပြီး စကားပြောဆက်ဆံရလွယ်ကူသော is semantically plausible; native review remains pending.",
         "The example is understandable; affable towards new staff may be more idiomatic than affable with new staff, subject to human review."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Oxford Learner's Dictionaries topic and related-form observations",
+        "level": "C2 topic / C1 related forms",
+        "type": "TOPIC_AND_DERIVATIVE_LEADS_NOT_TARGET_HEADWORD_CEFR",
+        "observed_on": "2026-11-30",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/affable",
+        "note": "The C2 Personal qualities topic tag is not a headword CEFR level; C1 labels for affably/affability cannot transfer to the adjective affable."
+      }
     },
     {
       "task_id": "CEFR1000-C1-1000",
@@ -487,16 +572,44 @@
       "exact_sense_summary": "A formal noun meaning speed and eagerness in doing something.",
       "source_cefr_label": null,
       "alternate_senses": [],
-      "evidence_status": "SENSE_SUPPORTED_CEFR_UNSUBSTANTIATED",
+      "evidence_status": "C1_CHALLENGED_BY_OXFORD_3000_A2",
       "editorial_observations": [
         "The cited page supports the noun sense and formal register but does not display an explicit CEFR band in the consulted entry.",
         "Formal register alone does not prove C1; the current C1 assignment remains unsupported by this source.",
         "The shortlist adds cheerful to the definition, which is not part of the cited core sense; consider removing that nuance.",
         "The example uses responded with alacrity naturally; the Burmese translation should be checked after removing the unsupported cheerful nuance."
       ],
-      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
       "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false,
+      "secondary_source_context": {
+        "source": "Oxford Learner's Dictionaries Oxford 3000",
+        "level": "A2",
+        "type": "WORD_LIST_ENTRY_LEAD",
+        "observed_on": "2026-11-30",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/alacrity",
+        "note": "Oxford explicitly identifies the exact noun as Oxford 3000 A2, a strong challenge to provisional C1. Cambridge English-entry result has no visible CEFR marker."
+      }
     }
-  ]
+  ],
+  "source_access_policy": {
+    "publisher": "Cambridge University Press / Cambridge Dictionary",
+    "observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+    "direct_page_inspection": false,
+    "direct_open_attempts": [
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/english/actually",
+        "observed_on": "2026-11-30",
+        "result": "HTTP 403 Forbidden"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/english/sustainable",
+        "observed_on": "2026-11-30",
+        "result": "HTTP 403 Forbidden"
+      }
+    ],
+    "interpretation": "The CEFR labels and sense summaries in this register are publisher-owned search-indexed leads, not direct page inspection, not a human review receipt and not independent approval. They must be reopened and verified by an independent human reviewer before any release use."
+  }
 }
