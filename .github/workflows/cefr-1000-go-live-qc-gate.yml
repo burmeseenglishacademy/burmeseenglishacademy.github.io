@@ -16,6 +16,9 @@ on:
       - draft/CEFR-1000-EVIDENCE-2026-11-30-C1-TENTH-4-OXFORD-TOPIC-C2-CONFLICTS.json
       - tools/audit_cefr1000_c1_tenth_four_oxford_topic_conflicts.py
       - tests/test_cefr1000_c1_tenth_four_oxford_topic_conflicts.py
+      - draft/CEFR-1000-EVIDENCE-2026-11-30-C1-CAMBRIDGE-0801-0810-LEVEL-CONFLICTS.json
+      - tools/audit_cefr1000_c1_cambridge_0801_0810.py
+      - tests/test_cefr1000_c1_cambridge_0801_0810.py
       - 'draft/CEFR-1000-STAGING-REPORT-*.md'
       - tools/validate_cefr1000_evidence_notes.py
       - tests/test_cefr1000_evidence_notes.py
@@ -344,6 +347,10 @@ jobs:
         run: |
           python3 tools/audit_cefr1000_c1_tenth_four_oxford_topic_conflicts.py
           python3 -m unittest discover -s tests -p 'test_cefr1000_c1_tenth_four_oxford_topic_conflicts.py' -v
+      - name: Audit ten C1 Cambridge exact-sense CEFR conflicts and bilingual example triage (report only)
+        run: |
+          python3 tools/audit_cefr1000_c1_cambridge_0801_0810.py
+          python3 -m unittest discover -s tests -p 'test_cefr1000_c1_cambridge_0801_0810.py' -v
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
