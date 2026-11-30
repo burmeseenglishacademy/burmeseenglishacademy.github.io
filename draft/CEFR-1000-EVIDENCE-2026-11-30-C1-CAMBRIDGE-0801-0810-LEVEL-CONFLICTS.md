@@ -7,7 +7,7 @@
 - Repository: burmeseenglishacademy/burmeseenglishacademy.github.io
 - Branch: cefr-5000-bilingual-qa-staging
 - Frozen shortlist blob: 475e68ae17ab97bd937e73e5ce4794e0dcd76551
-- Independent-review task blob: 872affdc7277da668f3d1cc880b08a6c1446294f
+- Independent-review task blob: b1272a7a74b885547d7feb7b10574ed3cce7bf0a
 - Source batch: draft/A2-C1-EDITORIAL-STARTER.json
 - Source batch blob: b04dd85db5cfae131c25aa4c73109778991b6fdc
 - Observed: **2026-11-30 (Asia/Singapore)**
