@@ -7,7 +7,7 @@
 - Repository: `burmeseenglishacademy/burmeseenglishacademy.github.io`
 - Branch: `cefr-5000-bilingual-qa-staging`
 - Shortlist blob at inspection: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
-- Independent-review task blob at inspection: `77abf35146825f05e3e58cfdd7a73b3c7302c967`
+- Independent-review task blob at inspection: `872affdc7277da668f3d1cc880b08a6c1446294f`
 - Observed: **2026-11-30 (Asia/Singapore)**
 - Method: queried publisher-specific dictionary and topic pages; retained exact URL, visible POS, sense and any CEFR marker. Search-indexed page text was available. Direct page-open attempts for several Cambridge/Oxford dictionary entries returned HTTP 403, so this is not represented as a full direct-page review. No Myanmar source was found or used.
 

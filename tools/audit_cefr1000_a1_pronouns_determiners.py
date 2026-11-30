@@ -25,7 +25,7 @@ SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "872affdc7277da668f3d1cc880b08a6c1446294f"
 STARTER_SHA = "ff1e93f60828ef2f94c9146522ce94075183b0ae"
 OXFORD_PACKET_SHA = "58f3e5f786c86f16979c562249c1688c63f5f2e1"
-PACKET_SHA = "0e8911b043bcaef9ec496de4536715afe9a24a0f"
+PACKET_SHA = "cae03a5aec623b3ad18a5b9fe19e4ea7e0933e2f"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 WORDS = ("the", "this", "that", "he", "she", "it", "my", "your", "you", "we")
 

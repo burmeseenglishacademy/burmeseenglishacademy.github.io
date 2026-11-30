@@ -3,6 +3,8 @@
 import json
 import pathlib
 import sys
+from datetime import date
+from urllib.parse import urlparse
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -10,6 +12,32 @@ LEVELS = ("A1", "A2", "B1", "B2", "C1")
 PENDING = ("english_definition_review", "myanmar_meaning_review",
            "original_example_review", "exact_sense_cefr_review", "pronunciation_review")
 PROVENANCE = ("source_path", "source_index", "source_blob_sha")
+
+def source_evidence_problem(task):
+    urls = task.get("source_evidence_urls")
+    observed = task.get("source_observed_on")
+    if not isinstance(urls, list):
+        return "source_evidence_urls must be a list"
+    if not urls:
+        return None if observed is None else "source_observed_on must be null when no source URLs are present"
+    if not all(isinstance(value, str) for value in urls):
+        return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    if len(urls) != len(set(urls)):
+        return "source_evidence_urls must not contain duplicates"
+    for value in urls:
+        parsed = urlparse(value)
+        host = (parsed.hostname or "").lower()
+        placeholder = (host in {"example.com", "example.org", "example.net", "localhost"}
+                       or host.endswith((".example.com", ".example.org", ".example.net",
+                                         ".invalid", ".test", ".localhost")))
+        if parsed.scheme != "https" or not host or placeholder or parsed.username or parsed.password:
+            return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    try:
+        date.fromisoformat(observed)
+    except (TypeError, ValueError):
+        return "source_observed_on must be a valid ISO date when source URLs are present"
+    return None
+
 
 def audit(shortlist, intake, shortlist_sha):
     errors = []
@@ -29,6 +57,9 @@ def audit(shortlist, intake, shortlist_sha):
         errors.append("intake declared counts mismatch")
     if intake.get("independently_approved_by_level") != dict.fromkeys(LEVELS, 0):
         errors.append("intake claims independent approval")
+    notice = str(intake.get("notice", ""))
+    if "author-side research leads" not in notice or "do not constitute direct publisher-page verification" not in notice:
+        errors.append("intake notice does not distinguish source leads from independent verification")
     counts, ids = Counter(), set()
     for i, (entry, task) in enumerate(zip(entries, tasks)):
         if not isinstance(entry, dict) or not isinstance(task, dict):
@@ -65,11 +96,12 @@ def audit(shortlist, intake, shortlist_sha):
         for field in PENDING:
             if task.get(field) != "PENDING":
                 errors.append(f"record {i}: {field} is not pending")
-        for field in ("reviewer_assigned", "reviewer_identity", "reviewer_signed_at", "source_observed_on"):
+        for field in ("reviewer_assigned", "reviewer_identity", "reviewer_signed_at"):
             if task.get(field) is not None:
                 errors.append(f"record {i}: {field} unexpectedly populated")
-        if task.get("source_evidence_urls") != []:
-            errors.append(f"record {i}: source evidence must remain empty until genuine review")
+        source_problem = source_evidence_problem(task)
+        if source_problem:
+            errors.append(f"record {i}: {source_problem}")
     if dict(counts) != expected_counts:
         errors.append(f"actual task counts differ: {dict(counts)}")
     return errors

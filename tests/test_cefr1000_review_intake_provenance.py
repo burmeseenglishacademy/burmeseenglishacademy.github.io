@@ -7,6 +7,8 @@ import hashlib
 import json
 from pathlib import Path
 import unittest
+from datetime import date
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
@@ -16,6 +18,32 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 
 def git_blob_sha(payload):
     return hashlib.sha1(b"blob " + str(len(payload)).encode("ascii") + b"\0" + payload).hexdigest()
+
+
+def source_evidence_problem(task):
+    urls = task.get("source_evidence_urls")
+    observed = task.get("source_observed_on")
+    if not isinstance(urls, list):
+        return "source_evidence_urls must be a list"
+    if not urls:
+        return None if observed is None else "source_observed_on must be null when no source URLs are present"
+    if not all(isinstance(value, str) for value in urls):
+        return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    if len(urls) != len(set(urls)):
+        return "source_evidence_urls must not contain duplicates"
+    for value in urls:
+        parsed = urlparse(value)
+        host = (parsed.hostname or "").lower()
+        placeholder = (host in {"example.com", "example.org", "example.net", "localhost"}
+                       or host.endswith((".example.com", ".example.org", ".example.net",
+                                         ".invalid", ".test", ".localhost")))
+        if parsed.scheme != "https" or not host or placeholder or parsed.username or parsed.password:
+            return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    try:
+        date.fromisoformat(observed)
+    except (TypeError, ValueError):
+        return "source_observed_on must be a valid ISO date when source URLs are present"
+    return None
 
 
 def audit(shortlist, intake, actual_blob_sha):
@@ -30,6 +58,9 @@ def audit(shortlist, intake, actual_blob_sha):
     if any(x.get("independently_approved_by_level") != dict.fromkeys(LEVELS, 0)
            for x in (shortlist, intake)):
         errors.append("provisional independent approval counts must remain zero")
+    notice = str(intake.get("notice", ""))
+    if "author-side research leads" not in notice or "do not constitute direct publisher-page verification" not in notice:
+        errors.append("intake notice does not distinguish source leads from independent verification")
     if any(x.get("counts_by_level") != dict.fromkeys(LEVELS, 200)
            for x in (shortlist, intake)):
         errors.append("declared 200-per-level counts mismatch")
@@ -61,8 +92,9 @@ def audit(shortlist, intake, actual_blob_sha):
                       "pronunciation_review"):
             if task.get(field) != "PENDING":
                 errors.append(f"row {i}: {field} must be pending")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            errors.append(f"row {i}: unexpected evidence claims in administrative intake")
+        source_problem = source_evidence_problem(task)
+        if source_problem:
+            errors.append(f"row {i}: {source_problem}")
     return errors
 
 
@@ -94,6 +126,19 @@ class ReviewIntakeProvenanceTests(unittest.TestCase):
         data = copy.deepcopy(self.intake)
         data["tasks"][0]["reviewer_identity"] = "fabricated"
         self.assertTrue(any("unsupported approval" in e for e in audit(self.shortlist, data, self.sha)))
+
+    def test_placeholder_source_lead_fails(self):
+        data = copy.deepcopy(self.intake)
+        task = next(t for t in data["tasks"] if t["source_evidence_urls"])
+        task["source_evidence_urls"] = ["https://example.org/unverified"]
+        task["source_observed_on"] = "2026-11-30"
+        self.assertTrue(any("non-placeholder HTTPS URLs" in e for e in audit(self.shortlist, data, self.sha)))
+
+    def test_unpaired_source_observation_date_fails(self):
+        data = copy.deepcopy(self.intake)
+        task = next(t for t in data["tasks"] if not t["source_evidence_urls"])
+        task["source_observed_on"] = "2026-11-30"
+        self.assertTrue(any("source_observed_on must be null" in e for e in audit(self.shortlist, data, self.sha)))
 
     def test_incomplete_task_list_fails(self):
         data = copy.deepcopy(self.intake)

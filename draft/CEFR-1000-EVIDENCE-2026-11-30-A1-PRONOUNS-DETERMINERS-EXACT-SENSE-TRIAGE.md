@@ -6,7 +6,7 @@
 
 **Task IDs:** CEFR1000-A1-0005, CEFR1000-A1-0006, CEFR1000-A1-0007, CEFR1000-A1-0008, CEFR1000-A1-0009, CEFR1000-A1-0010, CEFR1000-A1-0011, CEFR1000-A1-0012, CEFR1000-A1-0013, CEFR1000-A1-0014.
 
-**Frozen provenance:** shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; independent-review-task blob `872affdc7277da668f3d1cc880b08a6c1446294f`; A1 starter blob `ff1e93f60828ef2f94c9146522ce94075183b0ae`. The prior Oxford A1 second-twelve packet is `draft/CEFR-1000-OXFORD-A1-SECOND-TWELVE-2026-10-28.json`, blob `58f3e5f786c86f16979c562249c1688c63f5f2e1`. The source-bound machine-readable packet is `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINERS-EXACT-SENSE-TRIAGE.json`, blob `0e8911b043bcaef9ec496de4536715afe9a24a0f`.
+**Frozen provenance:** shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; independent-review-task blob `872affdc7277da668f3d1cc880b08a6c1446294f`; A1 starter blob `ff1e93f60828ef2f94c9146522ce94075183b0ae`. The prior Oxford A1 second-twelve packet is `draft/CEFR-1000-OXFORD-A1-SECOND-TWELVE-2026-10-28.json`, blob `58f3e5f786c86f16979c562249c1688c63f5f2e1`. The source-bound machine-readable packet is `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINERS-EXACT-SENSE-TRIAGE.json`, blob `cae03a5aec623b3ad18a5b9fe19e4ea7e0933e2f`.
 
 ## Publisher evidence and exact sense
 

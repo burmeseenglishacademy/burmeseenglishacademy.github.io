@@ -7,6 +7,8 @@ import pathlib
 import re
 import subprocess
 import sys
+from datetime import date
+from urllib.parse import urlparse
 
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 REVIEW_FIELDS = ("english_definition_review", "myanmar_meaning_review",
@@ -14,6 +16,32 @@ REVIEW_FIELDS = ("english_definition_review", "myanmar_meaning_review",
                  "pronunciation_review")
 ENTRY_FLAGS = ("reviewed_english", "reviewed_burmese", "reviewed_example",
                "reviewed_level", "reviewed_pronunciation", "release_approved")
+
+def source_evidence_problem(task):
+    urls = task.get("source_evidence_urls")
+    observed = task.get("source_observed_on")
+    if not isinstance(urls, list):
+        return "source_evidence_urls must be a list"
+    if not urls:
+        return None if observed is None else "source_observed_on must be null when no source URLs are present"
+    if not all(isinstance(value, str) for value in urls):
+        return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    if len(urls) != len(set(urls)):
+        return "source_evidence_urls must not contain duplicates"
+    for value in urls:
+        parsed = urlparse(value)
+        host = (parsed.hostname or "").lower()
+        placeholder = (host in {"example.com", "example.org", "example.net", "localhost"}
+                       or host.endswith((".example.com", ".example.org", ".example.net",
+                                         ".invalid", ".test", ".localhost")))
+        if parsed.scheme != "https" or not host or placeholder or parsed.username or parsed.password:
+            return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    try:
+        date.fromisoformat(observed)
+    except (TypeError, ValueError):
+        return "source_observed_on must be a valid ISO date when source URLs are present"
+    return None
+
 
 def check(root):
     errors = []
@@ -36,6 +64,7 @@ def check(root):
     blob = subprocess.run(["git", "hash-object", str(shortlist_path)], cwd=root,
                           capture_output=True, text=True, check=True).stdout.strip()
     require(review.get("source_shortlist_blob_sha") == blob, "shortlist blob provenance mismatch")
+    require("author-side research leads" in str(review.get("notice", "")) and "do not constitute direct publisher-page verification" in str(review.get("notice", "")), "intake notice must distinguish author-side source leads from independent verification")
     seen = set()
     for i, (e, t) in enumerate(zip(entries, tasks), 1):
         label = f"entry {i}"
@@ -58,8 +87,8 @@ def check(root):
         require(t.get("reviewer_identity") is None and t.get("reviewer_signed_at") is None
                 and t.get("reviewer_assigned") is None,
                 f"{label}: intake cannot impersonate an independent reviewer")
-        require(t.get("source_evidence_urls") == [] and t.get("source_observed_on") is None,
-                f"{label}: intake cannot impersonate evidence collection")
+        source_problem = source_evidence_problem(t)
+        require(source_problem is None, f"{label}: {source_problem}")
         require(all(isinstance(e.get(f), str) and e[f].strip() for f in
                     ("english_definition", "burmese_meaning", "example_sentence")),
                 f"{label}: missing first-pass bilingual/example text")
