@@ -48,6 +48,10 @@ for(const row of rows){
 }
 ctx.window.CEFR_AUDIO_MANIFEST={release_status:'VERIFIED_FOR_RELEASE',voices:{bm_george:{locale:'en-GB'},bf_emma:{locale:'en-GB'}},clips:paths};
 assert.equal(api.ready(),true);
+ctx.window.CEFR_AUDIO_MANIFEST.voices.bf_emma.locale='en-US';
+assert.equal(api.ready(),false,'Non-British Emma locale must block publication');
+ctx.window.CEFR_AUDIO_MANIFEST.voices.bf_emma.locale='en-GB';
+assert.equal(api.ready(),true);
 const originalRows=ctx.window.CEFR_VOCAB_BANK.entries;
 ctx.window.CEFR_VOCAB_BANK.entries=originalRows.slice(0,-1);
 assert.equal(api.ready(),false,'Missing 1000th entry must block publication');
