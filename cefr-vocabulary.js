@@ -1,6 +1,6 @@
 /* BEA CEFR Word Bank — pure client-side rendering; no API, tracking or storage.
- * This module is intentionally not linked from the production site until all
- * 1000 independently approved entries and British recordings pass the release QC gate.
+ * Loaded for staging QA, but the route remains fail-closed until all 1,000
+ * independently approved entries and prerecorded British clips pass the release gates.
  */
 (function(root){
  'use strict';
