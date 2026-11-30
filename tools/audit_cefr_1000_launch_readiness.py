@@ -154,7 +154,7 @@ def publisher_exact_sense_receipt(record, word, stage, expected_level=None):
     return True
 
 
-def independent_word_stage(record, word, stage, expected_level=None):
+def independent_word_stage(record, word, stage, expected_level=None, author_id=None):
     """Check declared independent-human receipt structure, NOT human identity.
 
     Publisher word/POS-level evidence alone cannot sign off an exact sense.
@@ -172,6 +172,17 @@ def independent_word_stage(record, word, stage, expected_level=None):
     reviewer = record["reviewer_id"].casefold()
     if re.search(r"(?:^|[^a-z])(?:ai|gpt|chatgpt|llm|bot|automation|automated|agent)(?:[^a-z]|$)", reviewer):
         return False
+    # The reviewer must be a different identified person from the content author.
+    if author_id is not None and (not isinstance(author_id, str) or not author_id.strip()
+                                  or reviewer == author_id.strip().casefold()):
+        return False
+    if stage == "myanmar_meaning":
+        # A Myanmar-language review needs an explicit fluent/native/professional
+        # qualification and a traceable language-qualification reference.
+        if record.get("myanmar_proficiency") not in ("FLUENT", "NATIVE", "PROFESSIONAL"):
+            return False
+        if not specific_url(record.get("myanmar_language_evidence_url")):
+            return False
     if stage in ("english_sense", "sense_specific_cefr"):
         return publisher_exact_sense_receipt(record, word, stage, expected_level)
     return True
@@ -247,6 +258,12 @@ def audit(ledger=None, after_deployment=False):
     d = ledger if ledger is not None else read_json(LEDGER)
     issues = []
     report = {"scope_targets": TARGETS, "provisional_selected": 1000,
+              "provisional_written_by_level": {k: 0 for k in TARGETS},
+              "provisional_independently_approved_by_level": {k: 0 for k in TARGETS},
+              "independent_english_checked_by_level": {k: 0 for k in TARGETS},
+              "independent_myanmar_checked_by_level": {k: 0 for k in TARGETS},
+              "independent_example_checked_by_level": {k: 0 for k in TARGETS},
+              "independent_cefr_checked_by_level": {k: 0 for k in TARGETS},
               "independent_stage_complete": {k: 0 for k in TARGETS},
               "both_voice_listening_complete_words": {k: 0 for k in TARGETS},
               "approved_manifest_present": False,
@@ -338,6 +355,21 @@ def audit(ledger=None, after_deployment=False):
               "oxford_c1_five_retained_resolved": 0,
               "validated_audio_voice_text_pairs": 0,
               "check_type": "DOCUMENTARY_EVIDENCE_INTEGRITY_NOT_REAL_WORLD_CONFIRMATION"}
+    # Report written first-pass text and independently checked stages separately.
+    # Research notes never increment independent counts.
+    try:
+        provisional = read_json(ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json")
+        provisional_entries = provisional.get("entries", [])
+        for level in TARGETS:
+            report["provisional_written_by_level"][level] = sum(
+                1 for e in provisional_entries
+                if isinstance(e, dict) and e.get("level") == level
+                and all(isinstance(e.get(k), str) and e[k].strip()
+                        for k in ("english_definition", "burmese_meaning", "example_sentence")))
+            report["provisional_independently_approved_by_level"][level] = int(
+                provisional.get("independently_approved_by_level", {}).get(level, 0))
+    except (OSError, ValueError, TypeError):
+        issues.append("Cannot read frozen provisional shortlist for exact per-level written counts")
     if d.get("scope_targets") != TARGETS:
         issues.append("Wrong 200-per-level approved scope")
     if d.get("status") not in ("BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH",
@@ -405,11 +437,24 @@ def audit(ledger=None, after_deployment=False):
             continue
         checks = r.get("checks", {})
         good = True
+        author_id = r.get("author_id")
+        if not isinstance(author_id, str) or not author_id.strip():
+            good = False
+            issues.append(f"{word}: missing identified content author; reviewer independence cannot be established")
+        stage_report = {
+            "english_sense": "independent_english_checked_by_level",
+            "myanmar_meaning": "independent_myanmar_checked_by_level",
+            "original_example": "independent_example_checked_by_level",
+            "sense_specific_cefr": "independent_cefr_checked_by_level",
+        }
         for stage in STAGES:
             c = checks.get(stage, {}) if isinstance(checks, dict) else {}
-            if not independent_word_stage(c, word, stage, expected_level=level):
+            valid_stage = independent_word_stage(c, word, stage, expected_level=level, author_id=author_id)
+            if valid_stage and level in TARGETS:
+                report[stage_report[stage]][level] += 1
+            else:
                 good = False
-                issues.append(f"{word}: {stage} lacks independent human attestation or word-linked source evidence")
+                issues.append(f"{word}: {stage} lacks independent human attestation, author separation, Myanmar fluency or exact-sense publisher evidence")
         if good and level in TARGETS:
             report["independent_stage_complete"][level] += 1
     if len(receipt_index) and set(receipt_index) != expected_keys:
@@ -2469,8 +2514,25 @@ def audit(ledger=None, after_deployment=False):
         r = audio_seen.get(key)
         if not real_observation(r, ("reviewer_id", "notes", "recording_sha256")) or not SHA256.fullmatch(str((r or {}).get("recording_sha256", ""))):
             continue
-        # Counting as listened requires matching the actual immutable MP3 bytes.
+        # Require separate generation provenance and actual human listening,
+        # bound to the exact British production voice and independent listener.
         text, voice = key
+        expected_voice_id = voice
+        author_id = r.get("author_id")
+        listener_id = r.get("listener_id")
+        if (not isinstance(author_id, str) or not author_id.strip()
+                or not isinstance(listener_id, str) or not listener_id.strip()
+                or listener_id.casefold() == author_id.strip().casefold()
+                or listener_id.casefold() != str(r.get("reviewer_id", "")).casefold()
+                or r.get("listener_role") != "INDEPENDENT_HUMAN_LISTENER"
+                or r.get("listened") is not True
+                or r.get("voice_id") != expected_voice_id
+                or r.get("locale") != "en-GB"
+                or not specific_url(r.get("generator_provenance_url"))
+                or not specific_url(r.get("listening_evidence_url"))
+                or r.get("generator_provenance_url") == r.get("listening_evidence_url")):
+            issues.append("Missing independent human listening or British voice generation provenance: " + text[:30] + "/" + voice)
+            continue
         file = ROOT / "audio" / voice / (hashlib.sha256(text.encode("utf8")).hexdigest()[:24] + ".mp3")
         if not file.is_file() or hashlib.sha256(file.read_bytes()).hexdigest() != r["recording_sha256"]:
             issues.append("Audio listening fingerprint mismatch: " + text[:30] + "/" + voice)
@@ -2494,7 +2556,20 @@ def audit(ledger=None, after_deployment=False):
     for b in browsers:
         if not isinstance(b, dict):
             continue
-        if real_observation(b, ("reviewer_id", "notes", "run_url")) and specific_url(b.get("run_url")) and b.get("approved_dataset_sha256") == d.get("approved_dataset_sha256"):
+        run_path_ok = False
+        try:
+            run_url = urlparse(b.get("run_url", ""))
+            run_path_ok = (run_url.hostname == "github.com"
+                           and re.fullmatch(r"/[^/]+/[^/]+/actions/runs/[0-9]+", run_url.path) is not None)
+        except ValueError:
+            run_path_ok = False
+        if (real_observation(b, ("reviewer_id", "notes", "run_url"))
+                and specific_url(b.get("run_url"))
+                and run_path_ok
+                and b.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
+                and re.fullmatch(r"[a-f0-9]{40}", str(b.get("tested_commit_sha", ""))) is not None
+                and b.get("workflow_run_conclusion") == "success"
+                and b.get("logs_inspected") is True):
             have.add(b.get("browser"))
     report["browser_evidence_complete"] = set(BROWSERS).issubset(have)
     if not report["browser_evidence_complete"]:
@@ -2503,7 +2578,9 @@ def audit(ledger=None, after_deployment=False):
     report["physical_iphone_safari_verified"] = (
         real_observation(ios, ("reviewer_id", "notes", "model", "ios_version", "safari_version", "evidence_url"))
         and ios.get("physical_device") is True and ios.get("both_voices_listened") is True
-        and specific_url(ios.get("evidence_url")) and ios.get("approved_dataset_sha256") == d.get("approved_dataset_sha256"))
+        and specific_url(ios.get("evidence_url")) and ios.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
+        and re.fullmatch(r"[a-f0-9]{40}", str(ios.get("tested_commit_sha", ""))) is not None
+        and ios.get("browser") == "Safari")
     if not report["physical_iphone_safari_verified"]:
         issues.append("No verified physical iPhone Safari and British audio test evidence")
     hosting = d.get("hosting_limits_check")
@@ -2515,7 +2592,15 @@ def audit(ledger=None, after_deployment=False):
     report["production_assets_preserved"] = (
         real_observation(preservation, ("reviewer_id", "notes", "run_url"))
         and specific_url(preservation.get("run_url"))
-        and preservation.get("protected_assets_unchanged") is True)
+        and preservation.get("protected_assets_unchanged") is True
+        and preservation.get("lessons_count") == 54
+        and preservation.get("ielts_entries_count") == 1000
+        and preservation.get("george_audio_files_count") == 2326
+        and preservation.get("emma_audio_files_count") == 2326
+        and preservation.get("privacy_review_pass") is True
+        and preservation.get("baseline_sha256") == preservation.get("current_sha256")
+        and SHA256.fullmatch(str(preservation.get("baseline_sha256", ""))) is not None
+        and preservation.get("checked_commit_sha") == d.get("production_commit_sha"))
     if not report["production_assets_preserved"]:
         issues.append("No final evidence of preserved 54 lessons, IELTS, audio and privacy")
     if d.get("status") != "INDEPENDENT_QC_COMPLETE_RELEASE_CANDIDATE":
@@ -2526,7 +2611,13 @@ def audit(ledger=None, after_deployment=False):
             real_observation(deployment, ("reviewer_id", "notes", "production_url", "live_commit"))
             and deployment.get("production_url") == "https://burmeseenglishacademy.github.io/"
             and bool(COMMIT.fullmatch(str(deployment.get("live_commit", ""))))
-            and deployment.get("approved_dataset_sha256") == d.get("approved_dataset_sha256"))
+            and deployment.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
+            and deployment.get("http_status") == 200
+            and isinstance(deployment.get("deployment_id"), str) and bool(deployment.get("deployment_id").strip())
+            and isinstance(deployment.get("deployed_at"), str) and not __import__("datetime").datetime.fromisoformat(deployment["deployed_at"].replace("Z", "+00:00")) is None
+            and isinstance(deployment.get("verified_live_at"), str)
+            and deployment.get("reviewer_id") != deployment.get("author_id")
+            and bool(COMMIT.fullmatch(str(deployment.get("live_commit", "")))))
         if not report["live_site_confirmed"]:
             issues.append("Live GitHub Pages deployment has not been independently confirmed")
     report["issues_count"] = len(issues)
@@ -2700,9 +2791,14 @@ def main():
         print("PASS: false ready flag cannot override missing independent, listening, iPhone or hosting evidence")
     pathlib.Path(args.report).write_text(json.dumps({"report": report, "blockers": issues[:100]},
                                            ensure_ascii=False, indent=2) + "\n", encoding="utf8")
-    print("CEFR 1000: source-reviewed", sum(report["independent_stage_complete"].values()),
-          "/1000; both-voice listening", sum(report["both_voice_listening_complete_words"].values()),
-          "/1000; actual production confirmed", report["live_site_confirmed"])
+    print("CEFR 1000: provisional written", report["provisional_written_by_level"],
+          "; independent English", report["independent_english_checked_by_level"],
+          "; Myanmar", report["independent_myanmar_checked_by_level"],
+          "; examples", report["independent_example_checked_by_level"],
+          "; exact-sense CEFR", report["independent_cefr_checked_by_level"],
+          "; fully checked", report["independent_stage_complete"],
+          "; both-voice listening", report["both_voice_listening_complete_words"],
+          "; actual production confirmed", report["live_site_confirmed"])
     for issue in issues[:25]:
         print("BLOCK:", issue)
     if args.report_only:
