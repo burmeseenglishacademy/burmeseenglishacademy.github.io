@@ -54,6 +54,13 @@ The latest go-live QC log reports: provisional written counts 200 per level; ind
 
 The go-live workflow is a documentary gate only. Its success means the blockers were truthfully detected and recorded, not that release is ready. The CI also reports that protected production assets were untouched by the staging migration.
 
+### Superseded failing runs and repairs
+
+Earlier failures were retained in Actions history and were not treated as passes:
+
+- Runs [46473625488](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625488), [46473625491](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625491), [46473625271](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625271), [46473625420](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625420), [46473625226](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625226) and [46473625395](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46473625395) exposed inconsistent treatment of author-side source leads, stale task-blob pins and an incomplete synthetic release-gate fixture. The source-lead validators, packet provenance and fixture were corrected in the subsequent staging commits.
+- Runs [46474907805](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474907805), [46474907838](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474907838) and [46474907692](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46474907692) exposed one remaining test expectation mismatch: the audit correctly rejected a swapped task ID with a `task level/headword binding` error, but the test did not accept that diagnostic. The test assertion was corrected in commit `8cb72620fb89836b0d29900717ea9dccecf835ef`; the corresponding latest five-level, staging and go-live runs above then passed.
+
 ## Remaining mandatory release gates
 
 1. Genuine independent human review of all 1,000 entries: English definition, fluent Myanmar meaning, original-example grammar and source-backed exact-sense CEFR decision, with reviewer identity and evidence.
