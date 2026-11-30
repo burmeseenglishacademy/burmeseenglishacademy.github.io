@@ -6,25 +6,25 @@
  'use strict';
  const GOALS={A1:200,A2:200,B1:200,B2:200,C1:200};
  const order=Object.keys(GOALS),size=24;
- let level='A1',query='',page=0;
+ let level='A1',query='',page=0,voice='bm_george',activeAudio=null,audioStatus='';
  function safe(value){
   return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  }
  function ready(){
-  const data=root.CEFR_VOCAB_BANK;
+  const data=root.CEFR_VOCAB_BANK,manifest=root.CEFR_AUDIO_MANIFEST;
   if(!data||data.release_status!=='VERIFIED_FOR_RELEASE'||!Array.isArray(data.entries)||data.entries.length!==1000)return false;
+  if(!manifest||manifest.release_status!=='VERIFIED_FOR_RELEASE'||!manifest.clips)return false;
   const levels={A1:0,A2:0,B1:0,B2:0,C1:0},seen=new Set();
   for(const row of data.entries){
    if(!row||!Object.hasOwn(levels,row.level)||!row.word||!row.english_definition||!row.burmese_meaning||!row.example_sentence||!row.part_of_speech)return false;
    if(!['reviewed_english','reviewed_burmese','reviewed_example','reviewed_level','reviewed_pronunciation'].every(flag=>row[flag]===true))return false;
    if(!['source_english','source_burmese','source_level'].every(field=>typeof row[field]==='string'&&row[field].startsWith('https://')))return false;
    if(!/[\u1000-\u109F\uAA60-\uAA7F]/.test(row.burmese_meaning))return false;
-   const clips=root.BEA_AUDIO_MANIFEST?.clips;
-   if(!clips)return false;
+   const clips=manifest.clips;
    for(const text of [row.display_word||row.word,row.example_sentence]){
     const voices=clips[text];
     if(!voices||!['bm_george','bf_emma'].every(v=>{
-     const prefix='audio/'+v+'/';
+     const prefix='cefr-audio/'+v+'/';
      return typeof voices[v]==='string'&&voices[v].startsWith(prefix)&&/^[a-f0-9]{24}\.mp3$/.test(voices[v].slice(prefix.length));
     }))return false;
    }
@@ -58,8 +58,13 @@
   const cards=items.slice(page*size,(page+1)*size);
   return `<div class="page" id="cefrVocabularyPage"><div class="eyebrow">ENGLISH + မြန်မာ · A1–C1</div>
    <h1>1,000 English words. Five steps forward.</h1>
-   <p>English definitions, Burmese meanings and original example sentences. Choose George or Emma from <strong>Voices</strong> to hear prerecorded British audio.</p>
-   <p class="mm" lang="my">အဆင့်အလိုက် ဝေါဟာရများကို ရှာဖွေဖတ်ရှုပြီး George သို့မဟုတ် Emma အသံကို ရွေးချယ်နားထောင်နိုင်ပါတယ်။</p>
+   <p>English definitions, Burmese meanings and original example sentences. Choose a recorded British voice for the headword or example.</p>
+   <p class="mm" lang="my">အဆင့်အလိုက် ဝေါဟာရများကို ရှာဖွေဖတ်ရှုပြီး George သို့မဟုတ် Emma အသံဖြင့် နားထောင်နိုင်ပါတယ်။</p>
+   <div class="toolbar-actions" role="group" aria-label="Choose recorded British voice">
+    <button class="btn ${voice==='bm_george'?'primary':'outline'}" type="button" data-cefr-voice="bm_george" aria-pressed="${voice==='bm_george'?'true':'false'}">George</button>
+    <button class="btn ${voice==='bf_emma'?'primary':'outline'}" type="button" data-cefr-voice="bf_emma" aria-pressed="${voice==='bf_emma'?'true':'false'}">Emma</button>
+   </div>
+   <p class="note-small" id="cefrAudioStatus" aria-live="polite">${safe(audioStatus)}</p>
    <div class="toolbar-actions" role="group" aria-label="Choose vocabulary level">
    ${order.map(l=>`<button class="btn ${l===level?'primary':'outline'}" type="button" data-cefr-level="${l}" aria-pressed="${l===level?'true':'false'}">${l} · ${GOALS[l].toLocaleString()}</button>`).join('')}</div>
    <div class="word-bank-controls" style="margin:18px 0"><div class="word-bank-search-field">
@@ -79,15 +84,29 @@
   const app=document.getElementById('app');if(!app)return;
   app.innerHTML=render();
  }
+ function stopAudio(){if(activeAudio){try{activeAudio.pause();activeAudio.currentTime=0}catch(e){}activeAudio=null}}
+ function playCefrAudio(text){
+  const src=root.CEFR_AUDIO_MANIFEST?.clips?.[text]?.[voice];
+  if(!src||typeof root.Audio!=='function'){audioStatus='Recorded audio is not available yet.';mount();return}
+  stopAudio();
+  const audio=new root.Audio(src);activeAudio=audio;
+  audio.addEventListener('ended',()=>{if(activeAudio===audio)activeAudio=null});
+  audio.addEventListener('error',()=>{if(activeAudio===audio)activeAudio=null;audioStatus='Unable to play this recorded clip.';mount()},{once:true});
+  audioStatus='Playing '+(voice==='bm_george'?'George':'Emma')+' · British English';
+  mount();
+  const result=audio.play();
+  if(result&&typeof result.catch==='function')result.catch(()=>{audioStatus='Playback was blocked by the browser. Tap the audio button again.';mount()});
+ }
  function click(ev){
-  const target=ev.target?.closest?.('[data-cefr-level],[data-cefr-page],[data-cefr-speak]');
+  const target=ev.target?.closest?.('[data-cefr-level],[data-cefr-page],[data-cefr-speak],[data-cefr-voice]');
   if(!target||!document.getElementById('cefrVocabularyPage'))return;
+  if(target.dataset.cefrVoice){voice=target.dataset.cefrVoice;stopAudio();audioStatus='Selected '+(voice==='bm_george'?'George':'Emma')+' · British English';mount();return;}
   if(target.dataset.cefrLevel){level=target.dataset.cefrLevel;query='';page=0;mount();return;}
   if(target.dataset.cefrPage){page=Math.max(0,page+(target.dataset.cefrPage==='next'?1:-1));mount();return;}
   if(target.dataset.cefrSpeak){
    const i=Number(target.dataset.cefrSpeak),word=root.CEFR_VOCAB_BANK.entries[i];
-   if(!word||!root.playSpeech)return;
-   root.playSpeech(target.dataset.part==='example'?word.example_sentence:(word.display_word||word.word));
+   if(!word)return;
+   playCefrAudio(target.dataset.part==='example'?word.example_sentence:(word.display_word||word.word));
   }
  }
  function input(ev){
