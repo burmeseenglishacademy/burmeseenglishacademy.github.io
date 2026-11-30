@@ -1134,3 +1134,54 @@ The workflow wiring commit is 64a6503226257efe826a541c3f650e668db0ef3b. The audi
 George/Emma final listening remains 0/1,000. Browser/mobile receipts remain 0; physical iPhone Safari evidence is absent; measured Pages hosting evidence is absent; human preservation/privacy attestation is absent; production deployment is not confirmed. Production main remains dca0db7aa30118ecc18350db8dc406e6cac91554. No merge, publication or deployment occurred.
 
 **Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**
+
+
+---
+
+## A1 phone-to-shoe publisher crosswalk and exact-head verification — 2026-11-30
+
+Added author-side research note [CEFR-1000-EVIDENCE-2026-11-30-A1-PHONE-TO-SHOE-EXACT-SENSE-AND-MYANMAR-TRIAGE.md](CEFR-1000-EVIDENCE-2026-11-30-A1-PHONE-TO-SHOE-EXACT-SENSE-AND-MYANMAR-TRIAGE.md) in commit `2a9a012c7289e9a9ab7e0b00467972faea575fda`. It covers the previously unreferenced held tasks A1-0156–A1-0163: **phone, computer, picture, bag, money, key, shirt, shoe**.
+
+### Evidence and editorial findings
+
+- Cambridge-owned dictionary extracts retrieved on 2026-11-30 provide A1 labels for the selected ordinary noun senses. The note retains each page URL and distinguishes the selected sense from polysemous alternatives.
+- The Oxford 3000 by CEFR level PDF was opened directly on 2026-11-30. All eight headword/POS entries occur in its A1 section: bag (line 58), computer (167), key (423), money (496), phone (597), picture (602), shirt (696), shoe (697). This is word/POS list evidence, not a separate exact-sense CEFR judgment.
+- Important cross-level safeguards recorded: Cambridge labels the selected picture representation noun A1 but its film sense B1 and screen/figurative senses B2; it labels the lock sense of key A1 but the keyboard-part noun and “important” adjective B2. Oxford's combined `key n., adj.` A1 list entry must not be used to claim that the adjective is A1.
+- The note checks Myanmar gloss scope (`picture` is broader than `ဓာတ်ပုံ`; `key` is `သော့`, not figurative `သော့ချက်`; `shirt` is more precise as `ရှပ်အင်္ကျီ` than generic `အင်္ကျီ`) and countability/collocation. It records original-example grammar and a more natural singular-shoe example suggestion without changing the frozen shortlist.
+- This is author-side source triage only. No shortlist field, task receipt, review flag, reviewer identity, approval, audio, release manifest or production asset was changed. All eight remain held and independently unapproved.
+
+### Exact-head Actions evidence for research commit `2a9a012c7289e9a9ab7e0b00467972faea575fda`
+
+All listed runs checked out the exact research-note commit on `cefr-5000-bilingual-qa-staging`:
+
+| Workflow / run | Actual conclusion | Decoded job/log evidence |
+|---|---|---|
+| [Five-level structural QA — 46365237505](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46365237505) | **7/7 jobs successful** | A1, A2, B1, B2 and C1 job logs each report 200 provisional entries, 200 review tasks, 0 independently verified, `release=BLOCKED`. Intake and release-veto jobs also succeeded. |
+| [Staging structural QA — 46365237485](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46365237485) | **14/14 jobs successful** | Five per-level integrity checks, five Node cross-level/task-ID checks, corrupted-data rejection, adversarial audio checks and release-denial checks all completed successfully. |
+| [Independent evidence gate — 46365237514](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46365237514) | **1/1 job successful** | Actual Node release gate returned controlled denial; log asserts 200 written per level and 0 independently verified per level. |
+| [Go-live documentary QC — 46365237532](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46365237532) | **1/1 job successful; 81/82 steps successful; 1 conditional step skipped** | Evidence-note validator accepted **74 author-side notes / 405 canonical task IDs**, with observation dates, source URLs, provenance SHAs and explicit non-independent scope. The full-evidence step was skipped because no approved release candidate exists. The report-only gate logged 0/1,000 source-reviewed, 0/1,000 both-voice listening and actual production false. |
+
+The go-live log's Pages size/bandwidth/deployment-time/build-frequency assertions are **synthetic guard checks**, not measured live-site hosting evidence. The protected-production diff passed, but that is not a human preservation attestation.
+
+### Current exact inventory and external blockers
+
+| Level | Written | Unique headwords | Editorial holds | Pending tasks | Independently checked / approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | **0** |
+| A2 | 200 | 200 | 200 | 200 | **0** |
+| B1 | 200 | 200 | 200 | 200 | **0** |
+| B2 | 200 | 200 | 200 | 200 | **0** |
+| C1 | 200 | 200 | 200 | 200 | **0** |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+- Independent English, Myanmar, original-example and exact-sense CEFR approvals: **0/1,000**.
+- Final George/Emma audio listening receipts: **0/1,000**; no real two-voice listening signoff.
+- Matched desktop/mobile browser regression receipts: **0**.
+- Physical iPhone Safari evidence: **absent**.
+- Measured GitHub Pages hosting evidence: **absent**.
+- Human preservation/privacy attestation for the 54 lessons, separate IELTS 1,000-word bank and established George/Emma production audio: **absent**. The automated protected-asset diff alone does not satisfy this gate.
+- Confirmed production deployment: **false / not evidenced**.
+
+Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, publish, main-branch change or deployment occurred.
+
+**Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**
