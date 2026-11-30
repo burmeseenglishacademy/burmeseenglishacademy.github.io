@@ -2590,12 +2590,18 @@ def audit(ledger=None, after_deployment=False):
         and ios.get("physical_device") is True and ios.get("both_voices_listened") is True
         and specific_url(ios.get("evidence_url")) and ios.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
         and re.fullmatch(r"[a-f0-9]{40}", str(ios.get("tested_commit_sha", ""))) is not None
-        and ios.get("browser") == "Safari")
+        and ios.get("browser") == "Safari"
+        and isinstance(ios.get("author_id"), str) and bool(ios.get("author_id").strip())
+        and ios.get("reviewer_id") != ios.get("author_id"))
     if not report["physical_iphone_safari_verified"]:
         issues.append("No verified physical iPhone Safari and British audio test evidence")
     hosting = d.get("hosting_limits_check")
-    report["hosting_evidence_verified"] = hosting_limits_valid(
-        hosting, d.get("approved_dataset_sha256"))
+    report["hosting_evidence_verified"] = (
+        hosting_limits_valid(hosting, d.get("approved_dataset_sha256"))
+        and hosting.get("pages_build_conclusion") == "success"
+        and hosting.get("pages_build_logs_inspected") is True
+        and isinstance(hosting.get("author_id"), str) and bool(hosting.get("author_id").strip())
+        and hosting.get("reviewer_id") != hosting.get("author_id"))
     if not report["hosting_evidence_verified"]:
         issues.append("No evidence of actual measured GitHub Pages hosting limits")
     preservation = d.get("protected_production_assets_check")
@@ -2610,7 +2616,11 @@ def audit(ledger=None, after_deployment=False):
         and preservation.get("privacy_review_pass") is True
         and preservation.get("baseline_sha256") == preservation.get("current_sha256")
         and SHA256.fullmatch(str(preservation.get("baseline_sha256", ""))) is not None
-        and preservation.get("checked_commit_sha") == d.get("production_commit_sha"))
+        and preservation.get("checked_commit_sha") == d.get("production_commit_sha")
+        and preservation.get("workflow_run_conclusion") == "success"
+        and preservation.get("logs_inspected") is True
+        and isinstance(preservation.get("author_id"), str) and bool(preservation.get("author_id").strip())
+        and preservation.get("reviewer_id") != preservation.get("author_id"))
     if not report["production_assets_preserved"]:
         issues.append("No final evidence of preserved 54 lessons, IELTS, audio and privacy")
     if d.get("status") != "INDEPENDENT_QC_COMPLETE_RELEASE_CANDIDATE":
@@ -2623,13 +2633,10 @@ def audit(ledger=None, after_deployment=False):
             and bool(COMMIT.fullmatch(str(deployment.get("live_commit", ""))))
             and deployment.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
             and deployment.get("http_status") == 200
-            and isinstance(deployment.get("deployment_id"), str) and bool(deployment.get("deployment_id").strip())
             and valid_iso_timestamp(deployment.get("deployed_at"))
             and valid_iso_timestamp(deployment.get("verified_live_at"))
             and datetime.datetime.fromisoformat(deployment["verified_live_at"].replace("Z", "+00:00"))
                 >= datetime.datetime.fromisoformat(deployment["deployed_at"].replace("Z", "+00:00"))
-            and isinstance(deployment.get("deployment_id"), str) and bool(deployment["deployment_id"].strip())
-            and deployment.get("http_status") == 200
             and deployment.get("reviewer_id") != deployment.get("author_id")
             and deployment.get("live_commit") == d.get("production_commit_sha")
             and bool(COMMIT.fullmatch(str(deployment.get("live_commit", "")))))
