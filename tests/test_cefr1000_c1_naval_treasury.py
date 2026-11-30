@@ -50,6 +50,16 @@ class NavalTreasuryPacketTests(unittest.TestCase):
         path.write_text(path.read_text(encoding="utf-8").replace("This is not independent signoff.", ""), encoding="utf-8")
         self.assertTrue(any("explicitly deny independent signoff" in e for e in audit(self.root)))
 
+    def test_search_and_http_403_provenance_is_required(self):
+        data = self.packet()
+        for row in data["entries"]:
+            for source in row["source_evidence"]:
+                self.assertTrue(source.get("source_search_result_ref"))
+                self.assertTrue(source.get("direct_open_attempt_ref"))
+                self.assertEqual(source.get("direct_open_status"), "HTTP_403_FORBIDDEN")
+        treasury_cambridge = data["entries"][1]["source_evidence"][0]
+        self.assertIn("treasury (American Dictionary)", treasury_cambridge["additional_surface_forms"])
+
     def test_naval_cefr_conflict_cannot_be_erased(self):
         data = self.packet()
         source = next(s for s in data["entries"][0]["source_evidence"] if "cambridge.org" in s["url"])
