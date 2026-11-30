@@ -295,3 +295,68 @@ The CEFR-only audio manifest still has an empty `clips` object; no CEFR headword
 The staging branch head for the evidence packet validation was `0e390c8cc33016a5a0412f497c7a8805916c4bf1`; the observed `main` head remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. This report-only update triggers a fresh staging revalidation; its own run IDs are not yet available at the time of this report commit.
 
 **Disposition: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** No shortlist level, independent review flag, reviewer identity, approval flag, production asset or `main` content was changed.
+
+
+## C1 exact-sense CEFR and morphology research — 2026-12-01
+
+The following author-side research packet was added on `cefr-5000-bilingual-qa-staging`:
+
+- Packet: `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CEFR-MORPHOLOGY-CONFLICTS.json` (blob `12ca09b8df66bf2d2b50e3c219b78bca505c2f14`).
+- Research note: `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CEFR-MORPHOLOGY-CONFLICTS.md` (blob `d4758e419ebc8afd58134dd60244ea52f70480a4`).
+- Frozen shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
+- Updated review-task blob is `f8bb730fedb04b0611b312a1815fff224cda8bd1`; only author-side source URL/date fields for five existing C1 tasks were populated. Their review status, reviewer identity/signature and approval remain pending/unset/false.
+
+| Task | Exact target | Publisher evidence observed | Editorial disposition |
+|---|---|---|---|
+| CEFR1000-C1-0977 | conscientious — adjective | Cambridge C1; Oxford Personal qualities C1; Oxford definition confirms careful/correct conduct | C1 alignment lead; check whether the frozen definition combines effort and care too broadly |
+| CEFR1000-C1-0961 | scrutinize — verb | Cambridge English–Korean entry displays C1 for careful examination; Oxford confirms the same verb sense without a visible CEFR label | C1 alignment lead; British spelling variant is **scrutinise** |
+| CEFR1000-C1-0969 | ameliorate — verb | Oxford Change, cause and effect topic list directly inspected: C2, lines 198–200; Cambridge confirms the intended transitive sense without a visible band | C1 challenged by exact-verb C2 publisher evidence |
+| CEFR1000-C1-0962 | stringent — adjective | Oxford Permission and obligation list displays C2; Cambridge confirms the adjective sense without a visible band | C1 challenged; Cambridge C1 for **stringency** is a separate noun and must not be transferred |
+| CEFR1000-C1-0964 | ubiquitous — adjective | Cambridge and Oxford confirm the adjective sense but no explicit band was observed; Cambridge C1 belongs to **ubiquitously**, an adverb | No base-adjective CEFR label established; do not transfer the derived-adverb C1 tag |
+
+The packet contains **13 publisher source records**, **5 explicit CEFR labels for the exact target headword/POS**, **2 related-form C1 labels explicitly marked non-transferable**, and **2 direct publisher-page inspections**. The other publisher pages were search-indexed extracts whose direct-open attempts returned HTTP 403 or a fetch error. The Oxford C2 topic-list observations are useful publisher evidence but are not treated as universal lexical CEFR verdicts.
+
+English/example triage:
+- **conscientious:** the frozen example about an inspector recording defects is grammatical and fits the careful-work sense; the definition blends the Cambridge effort sense with Oxford's careful/correct sense.
+- **scrutinize:** the frozen safety-report example is grammatical and natural; the definition closely matches both publisher senses.
+- **ameliorate:** the frozen “ameliorate flooding” example is understandable, but “ameliorate the effects of seasonal flooding” is more idiomatic because the drainage system improves the effects rather than the act of flooding itself.
+- **stringent:** “stringent hygiene rules” is idiomatic; the definition is a learner-friendly simplification of strict/restrictive requirements.
+- **ubiquitous:** the frozen smartphone example is grammatical and natural.
+
+Unapproved Myanmar wording suggestions are in the note. None is fluent-Myanmar independent signoff. No shortlist definition, Myanmar meaning, example or level was changed. No CEFR decision was derived from WordNet; no WordNet version/synset was supplied. Historical WordNet and project-wide named-entity/homonym audits remain open.
+
+### C1 packet validation safeguards
+
+Added:
+- `tools/audit_cefr1000_c1_cefr_morphology_conflicts.py` (blob `7c48dd8fd528a2206157e4f9486169bcf685c842`).
+- `tests/test_cefr1000_c1_cefr_morphology_conflicts.py` (blob `eb324cab27b5931109bd69b8768990b61e9fd12a`; 20 adversarial test methods).
+- Integration in `.github/workflows/cefr1000-staging-structural.yml` (blob `b222d0a6ad0f921445b4cdec8c5f3b10608e5922`): the existing parallel A1/A2/B1/B2/C1 structural matrix is retained, and the new packet auditor plus 20-test suite now run in the provenance job. The new script/test paths were added to the workflow path filters.
+
+A read-only connector-side data audit on the branch verified the packet's task/shortlist blob pins, all five exact task identities and source indexes, 13 source records, 5 exact-target labels, 2 related-form labels, 2 direct inspections, dated task URLs, 200 entries per level and unchanged pending/hold states. This is not a substitute for Python CI execution.
+
+### CI freshness boundary
+
+The latest completed Actions runs that were retrievable in this audit are for the **previous code/evidence commit** `9607567fdf15cf9d82c3a8f8913f82e6f897e7b8`, not the new morphology packet or workflow commit:
+
+- [46520521721 — documentary go-live QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46520521721): 1/1 job, 86/86 steps succeeded. Logs report 200 written per level; independent English, Myanmar, examples, exact-sense CEFR and fully checked all 0 per level; both-voice listening 0; actual production confirmation false; protected production assets untouched.
+- [46520521750 — five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46520521750): 10/10 jobs succeeded; this run checked out the previous `9607567` commit.
+- [46520521730 — staging structural checks](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46520521730): 8/8 jobs succeeded; this run checked out the previous `9607567` commit.
+- [46520521691 — staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46520521691): 14/14 jobs succeeded; this run checked out the previous `9607567` commit.
+- [46520521710 — independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46520521710): 1/1 job succeeded by controlled denial; no independent approval evidence was accepted.
+
+The new workflow integration commit is `73e5dee830439460635445caa0d42d12a9ccf9cf`. The available commit-workflow-run query returned no run records for this commit (that endpoint is PR-run filtered), and its combined commit-status response contained no status contexts. Therefore **no run ID or successful CI conclusion is claimed for the new 20-test suite yet**. The workflow is committed and will run on matching staging pushes, but its actual execution remains unverified in this report.
+
+### Inventory and release state remain unchanged
+
+| CEFR | Written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+British George/Emma headword/example audio remains 0 generated and 0 real listening signoffs. Matched browser/mobile regression, physical iPhone Safari evidence, actual Pages hosting measurements, final human production-preservation signoff and confirmed production deployment remain missing. The 54 lessons, separate IELTS bank, established production audio and privacy assets remain protected; no merge, publication or deployment occurred.
+
+**Disposition: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
