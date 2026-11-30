@@ -1113,12 +1113,12 @@ The note also records Burmese gloss refinements for tribute, trigger, racism, si
 ### Audit and protection
 
 - Added read-only audit: tools/audit_cefr1000_c1_cambridge_0801_0810.py.
-- Added 13 adversarial tests: tests/test_cefr1000_c1_cambridge_0801_0810.py.
+- Added 14 adversarial tests: tests/test_cefr1000_c1_cambridge_0801_0810.py.
 - Added the packet, audit and tests to the staging-only go-live QC workflow and added an explicit report-only audit/test step.
 - The packet binds all ten rows to the frozen shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551, review-task blob 77abf35146825f05e3e58cfdd7a73b3c7302c967, and source batch blob b04dd85db5cfae131c25aa4c73109778991b6fdc.
 - No shortlist entry, review task, reviewer identity, review flag, approval flag, audio field, release manifest or production asset was changed.
 
-The new workflow commit is 64a6503226257efe826a541c3f650e668db0ef3b. Its exact-head Actions result is not yet recorded here; no CI success is inferred from earlier commits.
+The workflow wiring commit is 64a6503226257efe826a541c3f650e668db0ef3b. The audit was hardened to fail closed on malformed editorial-note objects in commit 6c82222e62f0cbcb7228e84be783608576d846a4; the corresponding adversarial test was added in commit 936c8e6e5a24a5bf0c453af45293a9f74fa72c8b. The current staging head before this report refresh is 936c8e6e5a24a5bf0c453af45293a9f74fa72c8b. Its exact-head Actions job conclusions/logs are not available through the push-run retrieval interface; combined commit status is empty and the PR-only run query returned no runs. No CI success is inferred from earlier commits.
 
 ### Release state unchanged
 
