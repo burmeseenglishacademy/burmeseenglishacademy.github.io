@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Latest code/evidence validation commit:** `f016cf584af043fd0c2dc28ea8d40551fcf3a7bd` (11/11 staging structural jobs and 1/1 documentary go-live job succeeded; see run IDs below).  
+**Latest code/evidence validation commit:** `8b2ef21c415c98bb8d1256b0a890f51c56d721d7` (verified by staging structural, five-level QA and documentary go-live runs 46503982141, 46503981958 and 46503981878; see the latest revalidation section below).  
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -16,7 +16,7 @@
 | C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
 | **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
 
-All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16 populated Cambridge source URL/date fields are explicitly classified as author-side research leads only, not direct publisher verification or independent signoff.
+All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16-record Cambridge source register and 24 review-task source URL/date fields (including eight later C1 cross-publisher leads) are explicitly author-side research only, not direct publisher verification or independent signoff.
 
 ## Source-supported research added
 
@@ -105,7 +105,7 @@ The following existing Actions runs were independently re-opened during this aud
 - [46475163375 — Staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46475163375): **11/11 jobs succeeded**. The logs show all 20 corruption/forgery cases rejected in the intake regression and the per-level structural/adversarial suites completed without test failures. The inspected tests include rejection of missing Myanmar fields, missing review flags, altered provenance, fabricated signoffs and attempts to pass a release without external evidence.
 - [46475163380 — Documentary launch gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46475163380): **1/1 job succeeded** as a report-only blocker check. Its log reports 214/214 synthetic source/bilingual/provenance/approval mutations rejected; 200 written per level; independent English, Myanmar, examples, exact-sense CEFR and fully checked all 0 per level; both-voice listening 0; actual production confirmation false. It explicitly blocks the missing independently approved manifest, real listening receipts, desktop/mobile regression, physical iPhone Safari evidence, measured Pages limits, production-preservation evidence and formal release approval. The log also confirms protected production assets were untouched.
 
-These three runs validate commit `8cb72620fb89836b0d29900717ea9dccecf835ef`, not the later evidence-only commits that added the eight dated source leads and updated this report. The connected run lookup for the latest evidence commit did not return a PR-triggered run, and no current push-run ID/job log could be retrieved in this audit. Therefore **do not treat the older green runs as CI validation of the new evidence/task/report commits**. Re-run or retrieve the branch's Actions workflows and inspect their job conclusions/logs before relying on the latest commit. No failure was hidden or reclassified as a pass.
+These three historical runs validate commit `8cb72620fb89836b0d29900717ea9dccecf835ef`, not the later evidence-only commits. At the time this earlier section was written, no newer push-run had been retrieved. That limitation was subsequently resolved; see the latest revalidation section below. Do not use these historical runs as evidence for newer commits.
 
 The inspected logs also show GitHub's Node.js 20 deprecation warning for actions/checkout@v4 and actions/setup-python@v5 while the runner forces Node.js 24. This is not a failed job in the cited runs, but should be addressed in a future workflow-maintenance pass.
 
@@ -174,3 +174,55 @@ The release evidence ledger remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLI
 All changes were made only on `cefr-5000-bilingual-qa-staging`; the branch name was retained. The branch was unprotected when checked (`protected=false`), and `main` was not written to. The automated read-only preservation check passed, but final human production-preservation signoff remains unrecorded. No merge, publication or deployment occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets remain protected.
 
 **Disposition remains STAGING ONLY.** Independent human review, complete George/Emma audio generation and real listening, browser/mobile release regression, physical iPhone Safari evidence, actual hosting measurement, final production-preservation signoff, an approved manifest and confirmed live deployment are all still mandatory.
+
+
+## Latest C1 four-word research and verified staging revalidation — 2026-12-01
+
+### Four additional exact-sense observations
+
+Added the author-side packet and readable note:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.md`
+- Read-only auditor: `tools/audit_cefr1000_c1_four_unlabelled.py`
+- Adversarial tests: `tests/test_cefr1000_c1_four_unlabelled.py`
+
+The four held C1 rows are **circumspect** (CEFR1000-C1-0933), **equanimity** (CEFR1000-C1-0984), **tenacious** (CEFR1000-C1-0963) and **ubiquitous** (CEFR1000-C1-0964). Cambridge and Oxford search-result extracts support the selected adjective/noun senses and the packet records eight publisher entry URLs, exact POS, observation date 2026-12-01, source-result references, direct-open attempts and provenance. All eight direct publisher page attempts returned HTTP 403; the Oxford CEFR methodology page attempt also returned HTTP 403. No explicit CEFR label was visible in these eight entry extracts. The C1 placements therefore remain **unsubstantiated by this batch**; no CEFR label was invented and no row was re-tiered.
+
+The note also records author-side Myanmar alternatives and grammar/collocation triage for each frozen original example. These are editorial suggestions, not fluent-Myanmar approval. A mechanical scan found each of the four headword spellings exactly once in the 1,000-entry shortlist; this is not semantic-sense adjudication. No WordNet version or synset was supplied; historical WordNet and project-wide named-entity audits remain open.
+
+The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the review-task blob remains `b1272a7a74b885547d7feb7b10574ed3cce7bf0a`. The review-task source URL/date fields were not changed; the eight publisher URLs and observation date are retained in the separate packet. All four shortlist rows remain held, all review dimensions remain pending, and approvals remain false.
+
+### Failure found and repaired
+
+The first implementation commit `53bff648be08986b0caec38bdf8419bdc125e4cb` exposed a defect in the new auditor's Git blob header: it used an escaped backslash-zero sequence rather than the required NUL byte. Actual Actions logs showed the resulting SHA mismatch; the documentary go-live gate and the new parallel structural provenance job correctly failed closed. The failure was not reclassified as success.
+
+Commit `8b2ef21c415c98bb8d1256b0a890f51c56d721d7` corrected the hash header to use `bytes([0])` and added a regression asserting the canonical Git blob SHA. The subsequent exact-head runs below passed.
+
+### Actual GitHub Actions results for commit `8b2ef21c415c98bb8d1256b0a890f51c56d721d7`
+
+- [46503982141 — CEFR-1000 staging structural checks](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46503982141): **8/8 jobs succeeded**. Five parallel level lanes each reported exactly 200 provisional entries and zero structural errors. The evidence/provenance job passed: **89 author-side evidence notes; 439 canonical task IDs referenced**; the four-word C1 audit passed; its adversarial suite ran **13 tests — OK**; the evidence-note suite ran **29 tests — OK**; the intake provenance suite ran **8 tests — OK**.
+- [46503981958 — CEFR-1000 staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46503981958): **11/11 jobs succeeded**. All five per-level provisional structural lanes, all five adversarial regression lanes and the corruption/release-refusal regression succeeded.
+- [46503981878 — CEFR 1000 go-live evidence QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46503981878): **1/1 job succeeded; 84/84 steps completed successfully**. The four-word C1 source-bound audit passed. The log explicitly reports zero independent English, Myanmar, example and exact-sense/CEFR checks per level; zero George/Emma listening receipts; missing matched desktop/mobile Chromium and WebKit release regression; no physical iPhone Safari evidence; no actual hosting measurements; and no final production-preservation signoff. It records `actual production confirmed False` and keeps the release blocked.
+- The documentary log also confirms the automated diff check found the protected production lesson/content, IELTS, audio integration and privacy paths unchanged relative to `main`. This is a successful automated preservation check for the staging change, not the missing final human preservation signoff.
+
+The staging structural workflow now also triggers on dated evidence Markdown/JSON and runs the read-only evidence-note validator plus the four-word packet audit. Its action references were upgraded from checkout v4 / setup-python v5 to checkout v7 / setup-python v7, with persisted checkout credentials disabled. The report update itself will trigger a further staging-only revalidation.
+
+### Current exact inventory and remaining launch gates
+
+| CEFR | First-pass written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+A machine scan confirms 1,000 distinct shortlist headword spellings and 1,000 matching review tasks; it does not certify semantic sense uniqueness. The 16-record source register has 13 explicit publisher CEFR labels (11 same-level, 2 mismatches) and 3 exact-sense sources without a visible CEFR label. The separate note inventory now validates 89 notes and 439 distinct canonical task IDs. Only 24 review-task rows currently have task-level source URL/date fields; all such evidence remains author-side and non-independent.
+
+The CEFR audio manifest still has an empty `clips` object and the `cefr-audio/` tree contains **0 files**. No British George/Emma headword/example audio was generated or actually listened to. The two voices remain defined as en-GB in the CEFR-only draft manifest; this is not an audio artifact or listening receipt. The UI structural test is not a substitute for real desktop/mobile browser regression.
+
+The Pages policy guard checks the documented 1 GB artifact, 100 GB bandwidth, 600-second deployment and native 10-builds/hour limits, with the custom Actions exception scoped. These are guard checks only: there is still no actual release artifact/bandwidth measurement. No matched browser/mobile regression, physical iPhone Safari review, final human production-preservation signoff, approved release manifest or confirmed production deployment exists.
+
+**Disposition: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** No changes were made to `main`. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets remain outside this staging work and were not modified. Human-independent signoff and every remaining release gate are still mandatory.

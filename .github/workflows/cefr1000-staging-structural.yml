@@ -28,8 +28,10 @@ jobs:
     name: Adversarial fail-closed tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s scripts -p 'test_cefr1000_staging_check.py' -v
@@ -41,8 +43,10 @@ jobs:
       matrix:
         level: [A1, A2, B1, B2, C1]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Verify provisional structure (not editorial approval)
@@ -52,10 +56,10 @@ jobs:
     name: Fail-closed provisional review provenance
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Check all 1000 entries and independent-review task alignment
@@ -73,10 +77,10 @@ jobs:
     name: Release preflight adversarial and default-deny checks
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Exercise release preflight adversarial tests (synthetic fixtures only)
