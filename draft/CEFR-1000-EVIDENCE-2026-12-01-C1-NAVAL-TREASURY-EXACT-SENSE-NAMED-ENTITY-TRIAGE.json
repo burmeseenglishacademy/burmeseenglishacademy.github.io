@@ -49,12 +49,16 @@
           "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
           "direct_page_opened": false,
           "publisher_source": true,
-          "sense_or_level_note": "The adjective sense means belonging to a country's navy or relating to military ships; Cambridge labels this entry C2."
+          "sense_or_level_note": "The adjective sense means belonging to a country's navy or relating to military ships; Cambridge labels this entry C2.",
+          "source_search_result_ref": "turn561360search3",
+          "direct_open_attempt_ref": "turn292587view0",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
         },
         {
           "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
           "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG",
-          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/naval",
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/naval",
           "exact_headword": "naval",
           "surface_form": "naval",
           "exact_part_of_speech": "adjective",
@@ -64,7 +68,11 @@
           "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
           "direct_page_opened": false,
           "publisher_source": true,
-          "sense_or_level_note": "The exact adjective sense is connected with a country's navy; the entry displays the War and conflict topic tag at C1."
+          "sense_or_level_note": "The exact adjective sense is connected with a country's navy; the entry displays the War and conflict topic tag at C1.",
+          "source_search_result_ref": "turn561360search6",
+          "direct_open_attempt_ref": "turn292587view1",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
         }
       ],
       "english_example_triage": "The frozen definition selects the same navy-related adjective sense. The original example 'The port hosts an annual naval exercise.' is grammatical and uses a natural adjective–noun collocation.",
@@ -111,7 +119,13 @@
           "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
           "direct_page_opened": false,
           "publisher_source": true,
-          "sense_or_level_note": "The result's first relevant noun sense is the government department responsible for public financial matters; no CEFR label was visible. The source form is 'the Treasury'."
+          "sense_or_level_note": "The UK/main entry uses 'the Treasury'; the same result also shows a lower-case American Dictionary 'treasury' noun sense for the government department. No CEFR label was visible in either relevant section.",
+          "source_search_result_ref": "turn561360search0",
+          "direct_open_attempt_ref": "turn292587view2",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": [
+            "treasury (American Dictionary)"
+          ]
         },
         {
           "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
@@ -126,7 +140,11 @@
           "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
           "direct_page_opened": false,
           "publisher_source": true,
-          "sense_or_level_note": "The first noun sense is the government department controlling public money and carries the Money topic tag C2. A separate sense is a place where valuable things are stored."
+          "sense_or_level_note": "The first noun sense is the government department controlling public money and carries the Money topic tag C2. A separate sense is a place where valuable things are stored.",
+          "source_search_result_ref": "turn561360search7",
+          "direct_open_attempt_ref": "turn292587view3",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
         }
       ],
       "english_example_triage": "The definition describes a government department, but both publisher entries surface the specific form 'the Treasury'. The example 'The treasury released a new budget statement.' is grammatically possible but lower-case spelling may not match the proper-name sense. A reviewer should decide between capitalized 'The Treasury...' for a specific government department and a different generic lowercase sense.",
