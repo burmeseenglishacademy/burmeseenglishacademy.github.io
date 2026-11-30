@@ -21,7 +21,7 @@ OBSERVED = "2026-12-01"
 #         direct-open status, direct page opened, line start, line end)
 EXPECTED = {
     "CEFR1000-C1-0977": {
-        "word": "conscientious", "pos": "adjective", "index": 416,
+        "word": "conscientious", "pos": "adjective", "index": 29,
         "urls": [
             "https://dictionary.cambridge.org/dictionary/english/conscientious",
             "https://www.oxfordlearnersdictionaries.com/definition/english/conscientious",
@@ -40,7 +40,7 @@ EXPECTED = {
         },
     },
     "CEFR1000-C1-0961": {
-        "word": "scrutinize", "pos": "verb", "index": 400,
+        "word": "scrutinize", "pos": "verb", "index": 45,
         "urls": [
             "https://dictionary.cambridge.org/us/dictionary/english-korean/scrutinize",
             "https://www.oxfordlearnersdictionaries.com/definition/english/scrutinize",
@@ -55,7 +55,7 @@ EXPECTED = {
         },
     },
     "CEFR1000-C1-0969": {
-        "word": "ameliorate", "pos": "verb", "index": 376,
+        "word": "ameliorate", "pos": "verb", "index": 21,
         "urls": [
             "https://dictionary.cambridge.org/us/dictionary/learner-english/ameliorate",
             "https://www.oxfordlearnersdictionaries.com/topic/change-cause-and-effect?sublist=cause_and_effect_t",
@@ -70,7 +70,7 @@ EXPECTED = {
         },
     },
     "CEFR1000-C1-0962": {
-        "word": "stringent", "pos": "adjective", "index": 377,
+        "word": "stringent", "pos": "adjective", "index": 46,
         "urls": [
             "https://dictionary.cambridge.org/dictionary/english/stringent",
             "https://www.oxfordlearnersdictionaries.com/topic/permission-and-obligation",
@@ -89,7 +89,7 @@ EXPECTED = {
         },
     },
     "CEFR1000-C1-0964": {
-        "word": "ubiquitous", "pos": "adjective", "index": 379,
+        "word": "ubiquitous", "pos": "adjective", "index": 48,
         "urls": [
             "https://dictionary.cambridge.org/us/dictionary/learner-english/ubiquitous",
             "https://www.oxfordlearnersdictionaries.com/definition/english/ubiquitous",
