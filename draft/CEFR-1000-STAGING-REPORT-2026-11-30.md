@@ -908,3 +908,23 @@ The new source note was committed as `d598a1af35c1d63392cfb0b6fdc068965ab01637`;
 **Actions evidence limitation:** the combined commit-status endpoint returned an empty status list for both the new research-note commit and report commit. The available workflow-run retrieval endpoint is explicitly limited to pull-request-triggered runs and returned an empty list for the report commit; it does not expose push-triggered workflow runs. A search for the exact report commit also returned no indexed Actions run. Consequently, no new run ID, job conclusion or decoded job log could be verified for this exact head in this run. Earlier Actions run IDs documented above remain evidence only for their own recorded commits; they are not carried forward as proof for `67e498aa1507a071476aa98e67472a1d7b0a50ed`. This is an observability limitation, not a claim that the workflows passed or failed. No new exact-head CI success is claimed.
 
 **Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** The fifteenth C1 note is author-side research only and does not alter any release gate or production asset.
+
+
+---
+
+## Mechanical headword/sense-key deduplication audit — 2026-11-30
+
+The frozen shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551 was parsed again. Each level contains exactly 200 entries, 200 distinct case-folded headwords and 200 distinct provisional `headword + part_of_speech + English-definition` keys. There are 0 repeated headwords within a level, 0 repeated provisional keys within a level and 0 headwords repeated across levels.
+
+| Level | Written | Unique headwords | Unique provisional word/POS/definition keys | Duplicate keys | Editorial holds |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 0 | 200 |
+| A2 | 200 | 200 | 200 | 0 | 200 |
+| B1 | 200 | 200 | 200 | 0 | 200 |
+| B2 | 200 | 200 | 200 | 0 | 200 |
+| C1 | 200 | 200 | 200 | 0 | 200 |
+| **Total** | **1,000** | **1,000** | **1,000** | **0** | **1,000** |
+
+This is a mechanical deduplication check only. A word/POS/definition key is not a human-adjudicated lexical sense ID and does not prove that the chosen sense is semantically correct or appropriately assigned to its CEFR level. Independent exact-sense review remains 0/1,000.
+
+The same audit re-confirmed that all 1,000 editorial holds are true; reviewed_english, reviewed_burmese, reviewed_example, reviewed_level, reviewed_pronunciation and release_approved are each false for all 1,000 entries. All 1,000 review tasks remain pending, with 0 reviewer identities, 0 source evidence URL receipts and 0 approvals. No shortlist or task JSON was modified.
