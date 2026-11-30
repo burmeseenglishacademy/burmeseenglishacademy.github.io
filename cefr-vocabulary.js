@@ -10,28 +10,43 @@
  function safe(value){
   return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  }
+ function validDate(value){
+  return typeof value==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+'T00:00:00Z'));
+ }
+ function validUrl(value){return typeof value==='string'&&/^https:\\/\\//.test(value)}
  function ready(){
   const data=root.CEFR_VOCAB_BANK,manifest=root.CEFR_AUDIO_MANIFEST;
   if(!data||data.release_status!=='VERIFIED_FOR_RELEASE'||!Array.isArray(data.entries)||data.entries.length!==1000)return false;
-  if(!manifest||manifest.release_status!=='VERIFIED_FOR_RELEASE'||!manifest.clips||!manifest.voices)return false;
+  if(!manifest||manifest.release_status!=='VERIFIED_FOR_RELEASE'||!manifest.clips||!manifest.listening_signoffs||!manifest.voices)return false;
+  const requiredGates=['independent_review','source_evidence','audio_generation','audio_listening','browser_regression','mobile_regression','physical_iphone_safari','hosting_limits','protected_assets','production_deployment'];
+  if(!data.release_gate||!requiredGates.every(g=>data.release_gate[g]===true))return false;
   if(!['bm_george','bf_emma'].every(v=>manifest.voices[v]?.locale==='en-GB'))return false;
   const levels={A1:0,A2:0,B1:0,B2:0,C1:0},seen=new Set();
   for(const row of data.entries){
    if(!row||!Object.hasOwn(levels,row.level)||!row.word||!row.english_definition||!row.burmese_meaning||!row.example_sentence||!row.part_of_speech)return false;
+   if(row.editorial_hold!==false||row.release_approved!==true)return false;
    if(!['reviewed_english','reviewed_burmese','reviewed_example','reviewed_level','reviewed_pronunciation'].every(flag=>row[flag]===true))return false;
-   if(!['source_english','source_burmese','source_level'].every(field=>typeof row[field]==='string'&&row[field].startsWith('https://')))return false;
-   if(!/[\u1000-\u109F\uAA60-\uAA7F]/.test(row.burmese_meaning))return false;
-   const clips=manifest.clips;
+   if(!['source_english','source_burmese','source_level'].every(field=>validUrl(row[field])))return false;
+   if(!validDate(row.source_observed_on))return false;
+   if(!Array.isArray(row.source_evidence)||!row.source_evidence.some(e=>e&&e.cefr_label===row.level&&validUrl(e.source_url)&&validDate(e.observed_on)&&typeof e.exact_sense==='string'&&e.exact_sense.trim()))return false;
+   const review=row.independent_review;
+   if(!review||review.status!=='APPROVED'||typeof review.reviewer_identity!=='string'||!review.reviewer_identity.trim()||!validDate(review.signed_at)||review.independence_declaration!==true||review.conflict_of_interest!==false)return false;
+   if(!/[\\u1000-\\u109F\\uAA60-\\uAA7F]/.test(row.burmese_meaning))return false;
    for(const text of [row.display_word||row.word,row.example_sentence]){
-    const voices=clips[text];
-    if(!voices||!['bm_george','bf_emma'].every(v=>{
+    const voices=manifest.clips[text],signoffs=manifest.listening_signoffs[text];
+    if(!voices||!signoffs||!['bm_george','bf_emma'].every(v=>{
      const prefix='cefr-audio/'+v+'/';
-     return typeof voices[v]==='string'&&voices[v].startsWith(prefix)&&/^[a-f0-9]{24}\.mp3$/.test(voices[v].slice(prefix.length));
+     const path=voices[v],signoff=signoffs[v];
+     return typeof path==='string'&&path.startsWith(prefix)&&/^[a-f0-9]{24}\\.mp3$/.test(path.slice(prefix.length))&&
+      signoff&&signoff.result==='PASS'&&signoff.method==='human_playback'&&
+      typeof signoff.listener_identity==='string'&&signoff.listener_identity.trim()&&
+      validDate(signoff.listened_at)&&validUrl(signoff.evidence_url);
     }))return false;
    }
    levels[row.level]++;
-   if(seen.has(row.word.toLowerCase()))return false;
-   seen.add(row.word.toLowerCase());
+   const key=row.word.normalize('NFKC').trim().toLowerCase();
+   if(seen.has(key))return false;
+   seen.add(key);
   }
   return order.every(x=>levels[x]===GOALS[x]);
  }
