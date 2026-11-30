@@ -112,5 +112,11 @@ class C1CambridgePacketTests(unittest.TestCase):
         note.write_text(note.read_text(encoding="utf-8").replace("https://dictionary.cambridge.org/us/dictionary/english/tribute", "https://example.com"), encoding="utf-8")
         self.assertTrue(any("source URL is absent" in e for e in audit(self.root)))
 
+    def test_malformed_editorial_notes_fail_closed(self):
+        data = self.packet()
+        data["entries"][0]["editorial_notes"] = None
+        self.save(data)
+        self.assertTrue(any("editorial notes must be an object" in e for e in audit(self.root)))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
