@@ -35,11 +35,12 @@ for(const [level,count] of Object.entries(targets)){
   const word='word'+String(++i).padStart(4,'0');
   rows.push({word,level,part_of_speech:'noun',english_definition:'A learning term',
     burmese_meaning:'သင်ယူခြင်း',example_sentence:'The '+word+' helps us learn.',
+    editorial_hold:false,release_approved:true,
     reviewed_english:true,reviewed_burmese:true,reviewed_example:true,reviewed_level:true,reviewed_pronunciation:true,
     source_english:'https://example.org/english',source_burmese:'https://example.org/burmese',source_level:'https://example.org/levels'});
  }
 }
-ctx.window.CEFR_VOCAB_BANK={release_status:'VERIFIED_FOR_RELEASE',entries:rows};
+ctx.window.CEFR_VOCAB_BANK={release_status:'VERIFIED_FOR_RELEASE',targets,entries:rows};
 const paths={};
 for(const row of rows){
  const a={bm_george:'cefr-audio/bm_george/'+'a'.repeat(24)+'.mp3',bf_emma:'cefr-audio/bf_emma/'+'b'.repeat(24)+'.mp3'};
@@ -47,6 +48,16 @@ for(const row of rows){
  paths[row.example_sentence]=a;
 }
 ctx.window.CEFR_AUDIO_MANIFEST={release_status:'VERIFIED_FOR_RELEASE',voices:{bm_george:{locale:'en-GB'},bf_emma:{locale:'en-GB'}},clips:paths};
+assert.equal(api.ready(),true);
+ctx.window.CEFR_VOCAB_BANK.targets.A1=199;
+assert.equal(api.ready(),false,'Wrong per-level target must block publication');
+ctx.window.CEFR_VOCAB_BANK.targets.A1=200;
+rows[10].editorial_hold=true;
+assert.equal(api.ready(),false,'An editorially held row must block publication');
+rows[10].editorial_hold=false;
+rows[10].release_approved=false;
+assert.equal(api.ready(),false,'A row without explicit release approval must block publication');
+rows[10].release_approved=true;
 assert.equal(api.ready(),true);
 ctx.window.CEFR_AUDIO_MANIFEST.voices.bf_emma.locale='en-US';
 assert.equal(api.ready(),false,'Non-British Emma locale must block publication');
