@@ -88,7 +88,9 @@ assert.equal(api.ready(),false,'Duplicate vocabulary must block all publication'
 console.log('PASS UI gated: 1000 entries, 5 levels, view/search, separate prerecorded George/Emma audio routing, HTML escaping, rejected empty/unreviewed/duplicate values and missing audio');
 const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
 assert.ok(index.includes('cefr-vocabulary-data.js'));
+assert.ok(index.includes('cefr-audio-manifest.js'));
 assert.ok(index.includes('cefr-vocabulary.js'));
+assert.ok(index.indexOf('cefr-audio-manifest.js')<index.indexOf('cefr-vocabulary.js'));
 assert.ok(index.indexOf('cefr-vocabulary.js')<index.indexOf('script.js'));
 const legacy=fs.readFileSync(path.join(root,'script.js'),'utf8');
 assert.ok(legacy.includes("top==='cefr-vocabulary'"));
