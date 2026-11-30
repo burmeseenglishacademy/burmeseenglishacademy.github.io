@@ -1364,3 +1364,14 @@ No shortlist or review-task fields were modified. All five editorial review flag
 Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. The staging branch comparison remains 2,877 commits ahead and 0 behind; this is not merge authorization. No merge, main edit, publication or deployment occurred. The exact-head Actions conclusions for the report commit must be fetched separately; no CI pass is inferred from historical runs.
 
 **Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
+
+
+---
+
+## Exact-head Actions visibility after A1 bird-to-chicken report — 2026-11-30
+
+For report commit `944ed7197201cc7e5ba7716b8fa24cc268398b6d`, the connected GitHub combined-status query returned **zero status records**, and the available commit-workflow-run lookup returned **zero PR-triggered runs**. The workflow-run lookup is explicitly PR-triggered-only; it does not enumerate the push-triggered runs configured for this branch. The GitHub Actions page could not be retrieved through the available web interface in this session. Therefore the actual push-run IDs, job conclusions and logs for this report commit are **not available here**, and no CI pass is claimed for it. This is an evidence-visibility limitation, not proof that the workflows failed or did not run.
+
+The relevant workflow definitions remain configured for pushes to `cefr-5000-bilingual-qa-staging` and include the A1–C1 structural matrix, controlled independent-evidence denial, and go-live evidence QC path filters. Configuration is not a completed run. Historical successful run IDs listed above remain tied to their exact historical commits only.
+
+No workflow was rerun, no branch protection setting was changed, and no production setting or branch was touched. The final report append itself will create another staging commit; until exact-head run IDs, job conclusions and decoded logs are available for that new commit, it must also be treated as **CI NOT VERIFIED**.
