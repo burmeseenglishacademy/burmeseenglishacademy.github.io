@@ -1,6 +1,7 @@
 """Adversarial tests for four C1 exact-sense leads without visible CEFR labels."""
 from pathlib import Path
 import json
+import hashlib
 import shutil
 import sys
 import tempfile
@@ -8,7 +9,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from audit_cefr1000_c1_four_unlabelled import audit
+from audit_cefr1000_c1_four_unlabelled import audit, git_blob_sha
 
 FILES = (
     "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.json",
@@ -33,6 +34,12 @@ class FourUnlabelledC1Tests(unittest.TestCase):
 
     def save(self, data):
         (self.root / FILES[0]).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def test_git_blob_sha_uses_nul_terminated_header(self):
+        path = self.root / "blob-test.bin"
+        path.write_bytes(b"abc")
+        expected = hashlib.sha1(b"blob 3" + bytes([0]) + b"abc").hexdigest()
+        self.assertEqual(git_blob_sha(path), expected)
 
     def test_current_packet_passes_as_author_side_research_only(self):
         self.assertEqual(audit(self.root), [])
