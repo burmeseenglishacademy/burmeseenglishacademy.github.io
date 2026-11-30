@@ -5,7 +5,7 @@
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Frozen shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Frozen review-task blob:** `b1272a7a74b885547d7feb7b10574ed3cce7bf0a`  
-**Method:** Publisher dictionary and topic-tag search-result extracts. The source pages were not directly opened in this research pass; these are dated author-side source observations, not direct-page verification, independent review, or approval. This is not independent signoff. URLs, exact POS/sense, source form, observation date and access method are preserved in the companion JSON packet.
+**Method:** Publisher dictionary and topic-tag search-result extracts. Direct page-open attempts for all four publisher URLs returned HTTP 403. These are dated author-side search-result observations, not direct-page verification, independent review, or approval. This is not independent signoff. URLs, exact POS/sense, source form, observation date and access method are preserved in the companion JSON packet.
 
 ## Findings
 
@@ -13,7 +13,7 @@
 
 - **Held sense:** connected with a country's navy.
 - **Cambridge:** the exact adjective entry labels the navy-related sense **C2**: https://dictionary.cambridge.org/dictionary/english/naval
-- **Oxford:** the exact adjective entry displays the **War and conflict C1** topic tag: https://www.oxfordlearnersdictionaries.com/definition/english/naval
+- **Oxford:** the exact adjective entry displays the **War and conflict C1** topic tag: https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/naval
 - **Disposition:** **C1/C2 publisher conflict** for the same adjective sense. The provisional C1 label is not resolved by selecting one publisher or averaging levels. A human reviewer must adjudicate the discrepancy.
 - **English/example:** the first-pass definition matches the observed sense. “The port hosts an annual naval exercise.” is grammatical; “naval exercise” is a natural adjective–noun combination.
 - **Myanmar direction (unapproved):** “ရေတပ်ဆိုင်ရာ” is concise and aligned; fluent review should check register and whether the military nuance is adequately conveyed.
