@@ -10,7 +10,7 @@
   "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
   "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
   "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
-  "review_tasks_blob_sha": "36891d35c33d800561fc2b09b30d0e38c7175f96",
+  "review_tasks_blob_sha": "f8bb730fedb04b0611b312a1815fff224cda8bd1",
   "note_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CEFR-MORPHOLOGY-CONFLICTS.md",
   "summary": {
     "entries": 5,
@@ -324,8 +324,11 @@
           "source_search_result_ref": "turn950751search6",
           "publisher_source": true,
           "sense_or_level_note": "Directly opened page identifies stringency as a noun and displays C1 at line 122; it is not evidence that the adjective stringent is C1.",
-          "line_range_start": 36,
-          "line_range_end": 61
+          "line_range_start": 51,
+          "line_range_end": 61,
+          "cefr_label_line_range_start": 122,
+          "cefr_label_line_range_end": 122,
+          "transferable_to_target": false
         }
       ],
       "english_example_triage": "The frozen definition is a useful simplification of strict/restrictive requirements. “Stringent hygiene rules” is grammatical and idiomatic. Independent review should ensure “demanding careful compliance” does not become the only meaning.",
@@ -414,7 +417,8 @@
           "direct_open_status": "FETCH_ERROR",
           "source_search_result_ref": "turn950751search1",
           "publisher_source": true,
-          "sense_or_level_note": "The indexed C1 tag belongs to the adverb ubiquitously, not the adjective ubiquitous; this is a negative control against morphology-based level transfer."
+          "sense_or_level_note": "The indexed C1 tag belongs to the adverb ubiquitously, not the adjective ubiquitous; this is a negative control against morphology-based level transfer.",
+          "transferable_to_target": false
         }
       ],
       "english_example_triage": "The frozen definition matches both Cambridge and Oxford. “Smartphones have become ubiquitous in large cities” is grammatical and natural, though it is a broad observation rather than a context-specific example.",
