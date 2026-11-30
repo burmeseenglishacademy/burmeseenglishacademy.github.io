@@ -14,6 +14,8 @@ import pathlib
 import re
 import sys
 import unicodedata
+from datetime import date
+from urllib.parse import urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
@@ -61,6 +63,32 @@ def key_for(word):
     return unicodedata.normalize("NFC", str(word)).strip().casefold()
 
 
+def source_evidence_problem(task):
+    urls = task.get("source_evidence_urls")
+    observed = task.get("source_observed_on")
+    if not isinstance(urls, list):
+        return "source_evidence_urls must be a list"
+    if not urls:
+        return None if observed is None else "source_observed_on must be null when no source URLs are present"
+    if not all(isinstance(value, str) for value in urls):
+        return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    if len(urls) != len(set(urls)):
+        return "source_evidence_urls must not contain duplicates"
+    for value in urls:
+        parsed = urlparse(value)
+        host = (parsed.hostname or "").lower()
+        placeholder = (host in {"example.com", "example.org", "example.net", "localhost"}
+                       or host.endswith((".example.com", ".example.org", ".example.net",
+                                         ".invalid", ".test", ".localhost")))
+        if parsed.scheme != "https" or not host or placeholder or parsed.username or parsed.password:
+            return "source_evidence_urls must contain only valid, non-placeholder HTTPS URLs"
+    try:
+        date.fromisoformat(observed)
+    except (TypeError, ValueError):
+        return "source_observed_on must be a valid ISO date when source URLs are present"
+    return None
+
+
 def validate(level="ALL", data=None, tasks=None, triage=None):
     issues = []
     data = read(DATASET) if data is None else data
@@ -90,6 +118,9 @@ def validate(level="ALL", data=None, tasks=None, triage=None):
         issues.append("Review tasks must remain pending and unpublished")
     if tasks.get("counts_by_level") != TARGETS:
         issues.append("Review-task quota must remain 200 per CEFR level")
+    notice = str(tasks.get("notice", ""))
+    if "author-side research leads" not in notice or "do not constitute direct publisher-page verification" not in notice:
+        issues.append("Review-task notice must distinguish author-side source leads from independent verification")
     try:
         expected_shortlist_sha = blob_sha(DATASET)
         if tasks.get("source_shortlist_blob_sha") != expected_shortlist_sha:
@@ -213,8 +244,9 @@ def validate(level="ALL", data=None, tasks=None, triage=None):
         for field in TASK_STAGES:
             if task.get(field) != "PENDING":
                 issues.append(f"Review task stage must remain pending: {word}/{field}")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            issues.append(f"Unverified task source evidence must remain empty/null: {word}")
+        source_problem = source_evidence_problem(task)
+        if source_problem:
+            issues.append(f"Review task source metadata invalid for {word}: {source_problem}")
 
     if task_counts != collections.Counter(TARGETS):
         issues.append(f"Review-task per-level quota mismatch: {dict(task_counts)}")
@@ -265,7 +297,8 @@ def run_self_tests():
     cases.append(("fake task approval", validate(tasks=mutated_tasks)[0]))
     mutated_tasks = copy.deepcopy(tasks)
     mutated_tasks["tasks"][0]["source_evidence_urls"] = ["https://example.org/unverified"]
-    cases.append(("unverified source URL in independent task metadata", validate(tasks=mutated_tasks)[0]))
+    mutated_tasks["tasks"][0]["source_observed_on"] = "2026-11-30"
+    cases.append(("placeholder author-side source URL in independent task metadata", validate(tasks=mutated_tasks)[0]))
     mutated_tasks = copy.deepcopy(tasks)
     mutated_tasks["tasks"][0]["source_observed_on"] = "2026-11-28"
     cases.append(("unverified source observation date in independent task metadata", validate(tasks=mutated_tasks)[0]))

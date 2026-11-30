@@ -169,7 +169,7 @@ class StagingGateAdversarialTests(unittest.TestCase):
         data["tasks"][0]["source_observed_on"] = "2026-11-18"
         p, output = self.run_gate(None, data, "--level", "B2")
         self.assertNotEqual(p.returncode, 0, output)
-        self.assertIn("unverified source_evidence_urls", output)
+        self.assertIn("source_evidence_urls must contain only valid, non-placeholder HTTPS URLs", output)
 
     def test_per_task_source_index_mismatch_rejected(self):
         data = json.loads(json.dumps(self.tasks))
