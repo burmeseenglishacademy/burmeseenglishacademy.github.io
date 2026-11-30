@@ -7,7 +7,7 @@
 - Frozen shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
 - Updated review-task blob after adding only source URLs/date for these three rows: `1fac127729a151e527369b4e012cb9d5270f4c4b`
 - Packet: `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SPY-SACRED-LEGENDARY-POS-SENSE-TRIAGE.json`
-- Publisher source records: 12; direct publisher page inspections: 2; independent approvals: 0.
+- Publisher source records: 13; direct publisher page inspections: 2; independent approvals: 0.
 
 ## 1. `spy` — noun, C1 provisional; serious exact-POS conflict
 
