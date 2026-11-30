@@ -29,7 +29,7 @@ TASK_REVIEW_FIELDS = ("english_definition_review", "myanmar_meaning_review",
 
 def git_blob_sha(path: Path) -> str:
     raw = path.read_bytes()
-    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
 
 def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -148,6 +148,8 @@ def audit(root: Path = ROOT) -> list[str]:
             if source.get("exact_headword") != word or source.get("exact_part_of_speech") != pos:
                 errors.append(f"{task_id}: source headword/POS does not match the reviewed task")
             role = source.get("source_role")
+            if source.get("publisher_source") is True and source.get("cefr_label") == "C1":
+                publisher_exact_level = True
             if role == "OXFORD_TOPIC_CEFR":
                 if source.get("publisher") != "Oxford Topic Dictionaries" and not str(source.get("publisher", "")).startswith("Oxford Topic Dictionaries"):
                     errors.append(f"{task_id}: topic-level CEFR source is not identified as Oxford Topic Dictionaries")
