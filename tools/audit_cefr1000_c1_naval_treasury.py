@@ -231,6 +231,8 @@ def audit(root: Path = ROOT) -> list[str]:
         errors.append("research packet does not cover the two expected C1 tasks exactly")
     if "not direct-page verification" not in note_text.lower() and "not direct page verification" not in note_text.lower():
         errors.append("human-readable note must disclose search-extract limitation")
+    if "not independent signoff" not in note_text.lower():
+        errors.append("human-readable note must explicitly deny independent signoff")
     if "STAGING ONLY" not in note_text:
         errors.append("human-readable note must retain staging-only disposition")
     return errors
