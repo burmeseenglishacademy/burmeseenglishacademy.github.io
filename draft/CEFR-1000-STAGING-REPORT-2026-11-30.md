@@ -1588,3 +1588,94 @@ The documentary launch gate still records these blockers: no separately approved
 Production `main` remained `dca0db7aa30118ecc18350db8dc406e6cac91554` during this verification. No merge, main edit, publication or deployment occurred. The 54 lessons, separate IELTS vocabulary bank, established George/Emma production audio and privacy assets remain outside this staging work. No physical-device test or real audio listening is claimed.
 
 **Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
+
+---
+
+## 2026-11-30 later run — A1 exact-sense packet, isolated prerecorded audio and stronger release gates
+
+**Code snapshot before this report update:** `305b60ba91fcf1f6b9ca3c72dd9c2ed9815e0d5d` on `cefr-5000-bilingual-qa-staging`.
+
+### A1 source and bilingual research
+
+Added the author-side source packet `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.md/.json` for tasks `CEFR1000-A1-0015`–`CEFR1000-A1-0034` (yes, no, please, hello, goodbye, thank, water, food, home, family, mother, father, school, teacher, student, book, read, in, on, have). It records Oxford 3000 headword/POS/A1 leads, Cambridge publisher search-index exact-sense leads and observation dates, frozen source provenance, Myanmar register notes, example grammar and cross-level sense boundaries. The Oxford PDF was opened directly; Cambridge entries were search-indexed and direct page access was not confirmed. The packet explicitly does not promote wordlist membership or a search extract into exact-sense approval.
+
+Material editorial challenges for independent review:
+- **home** is frozen as a noun, but “I go home after school” uses *home* adverbially.
+- **thank** is a valid A1 verb in Oxford 3000, but the frozen “I thank my teacher” example is stiff; the Cambridge A1 “thank you” phrase is not verb-level evidence.
+- **please** is A1 as a politeness marker, while the separate verb sense is A2; the current Myanmar gloss is formal/written.
+- **goodbye** has speaker/context-dependent Myanmar equivalents; “သွားတော့မယ်နော်” specifically suits the person leaving.
+- **teacher**'s frozen English definition is broader than the occupational dictionary sense; **book**'s definition can be more precise.
+- **student**'s Myanmar gloss is gendered although English *student* is gender-neutral.
+- The packet records A1/A2/B1 sense boundaries for water, family, home, book, read and have.
+  
+This remains author-side research. It does not change any frozen shortlist/task text, set review flags, add independent receipts or approve any word.
+
+### Exact current progress
+
+| Level | First-pass written | Independent English | Independent Myanmar | Independent examples | Exact-sense CEFR | Fully checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| A2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B1 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| C1 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** | **0** | **0** | **0** | **0** |
+
+All 1,000 remain on editorial hold; the approved manifest is absent.
+
+### Exact audio count correction and isolation
+
+A recount of the frozen provisional shortlist found 1,000 unique headwords and 996 unique example strings. Four examples are exact duplicates. Since identical text can reuse the same same-voice recording, the exact current requirement is **1,996 distinct texts × 2 voices = 3,992 distinct voice/text assets**, not 4,000 separate files. Recalculate from the final approved manifest if text changes.
+
+A material CEFR UI issue was fixed: the previous CEFR code checked the production `BEA_AUDIO_MANIFEST` but called browser text-to-speech, so it did not actually play the prerecorded George/Emma assets it described. CEFR now uses an isolated `cefr-audio-manifest.js` and reserved `cefr-audio/{bm_george,bf_emma}/` namespace. The UI includes George/Emma selection, checks both voices are `en-GB`, and plays the selected prerecorded file; it has no TTS fallback. The manifest remains `UNVERIFIED_DRAFT_DO_NOT_PUBLISH`, so the route stays fail-closed.
+
+- CEFR audio generated: **0 / 3,992**
+- Human listening receipts: **0 / 3,992**
+- Physical iPhone audio signoff: **0**
+- Production `audio/` directory and `audio-manifest.js`: unchanged
+
+The separate namespace avoids colliding with the protected production audio baseline. The production lessons, IELTS bank, audio manifest/player/integration and privacy assets were not changed.
+
+### Existing QC safeguards strengthened, without duplicate workflow sprawl
+
+The repository already had parallel structural, go-live, browser and preservation workflows. A duplicate new workflow/validator was removed; the existing workflows were extended instead:
+
+- `cefr-1000-five-level-structural-qa.yml` now includes the A1 20-record packet and its frozen-task/hold-integrity audit alongside the five-level matrix.
+- `cefr-1000-go-live-qc-gate.yml` triggers on the new A1 JSON packet, CEFR audio manifest, UI test and release-audit changes.
+- `cefr-browser-regression.yml` now triggers on the separate CEFR audio manifest and exercises the prerecorded George/Emma routing test.
+- `tools/validate_cefr1000_evidence_notes.py` and `tests/test_cefr1000_evidence_notes.py` validate the packet's exact 20 task IDs, Oxford/Cambridge provenance, dates, source-index mapping, thank-phrase boundary, cross-level flags and unchanged editorial holds.
+- `tools/audit_cefr_1000_launch_readiness.py` now reports written and independent English/Myanmar/example/CEFR counts per level. It requires author/reviewer separation, explicit fluent/native/professional Myanmar qualification evidence, British voice ID and `en-GB`, distinct generation/listening evidence URLs, an independent human listener, inspected successful Actions conclusions/logs, physical-device Safari evidence, hosting measurements, protected production counts/hashes and a separately confirmed live deployment.
+- `tools/validate_cefr_release.py` validates the separate CEFR audio manifest and `cefr-audio/` files rather than the protected production audio manifest/tree.
+- `draft/CEFR-1000-RELEASE-GATE-CONTRACT.md` documents the repository's existing release controls and the isolated CEFR audio boundary.
+
+The release workflows remain staging-only and have no deploy step.
+
+### Protected production file hashes
+
+At this snapshot, these five protected file blob SHAs matched `main` exactly:
+
+| File | Blob SHA |
+|---|---|
+| `content.js` | `d47c520e6c2829bb801e0826c18a7c943a5b78f5` |
+| `ielts-vocabulary-data.js` | `416326bd893547a2a2d70dc5d9c2840712e03aeb` |
+| `audio-manifest.js` | `dcad03fd7b8feeba7dc4c4a1cbd27ceaa56c7154` |
+| `audio-player.js` | `3123b76765f33e14d991f89dc7354c11e5098e45` |
+| `audio-integration.js` | `ac7c805f6839e9509e4c92d215d4890a2b158d06` |
+
+This is a limited core-file hash comparison. Full 54-lesson/IELTS/audio-tree/privacy preservation still needs the actual preservation workflow log and independent signoff.
+
+### Exact-head CI status and remaining blockers
+
+The existing five-level structural, go-live evidence and Chromium/WebKit browser workflows are configured to trigger for these changes. The connected repository integration did not expose push-triggered run IDs, job conclusions or decoded logs for snapshot `305b60ba91fcf1f6b9ca3c72dd9c2ed9815e0d5d`; the combined status query returned no status records and the available workflow-run lookup only exposed pull-request-triggered runs. **CI for this exact snapshot is NOT VERIFIED.** Earlier successful run IDs in this report apply only to their exact earlier commits and must not be carried forward as current results.
+
+Remaining blockers:
+1. No approved final 1,000-entry manifest.
+2. Independent English, fluent Myanmar, original-example and source-backed exact-sense CEFR review: **0/1,000**.
+3. British George/Emma CEFR audio generation: **0/3,992**; real listening: **0/3,992**.
+4. Latest exact-head structural/browser/go-live job conclusions and logs: not verified.
+5. Physical iPhone Safari review and real George/Emma playback: not recorded.
+6. Final GitHub Pages site/artifact size, build duration and bandwidth assessment: not measured.
+7. Full protected production asset/privacy attestation: not recorded (five core file hashes match, but full tree/run evidence is pending).
+8. Confirmed production deployment and independent live-site verification: not recorded.
+
+**Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.** No shortlist/task approval flags were changed; no human-independent signoff is claimed; no merge, production edit, publication or deployment occurred.
