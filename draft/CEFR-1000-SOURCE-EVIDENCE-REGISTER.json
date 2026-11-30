@@ -1,0 +1,502 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "status": "SOURCE_EVIDENCE_COLLECTION_ONLY_NOT_INDEPENDENT_REVIEW",
+  "observed_on": "2026-11-30",
+  "summary": {
+    "records": 16,
+    "records_by_shortlist_level": {
+      "A1": 2,
+      "A2": 2,
+      "B1": 5,
+      "B2": 2,
+      "C1": 5
+    },
+    "records_with_explicit_cefr_label": 13,
+    "explicit_label_matches": 11,
+    "explicit_label_mismatches": 2,
+    "sense_sources_without_explicit_cefr_label": 3,
+    "independently_approved": 0
+  },
+  "provenance_audit": {
+    "reviewed_source_paths": [
+      {
+        "path": "draft/A1-EDITORIAL-STARTER.json",
+        "blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "finding": "Original first-written A1 definitions, Burmese drafts and examples; source evidence and independent review absent."
+      },
+      {
+        "path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "finding": "Original A2-C1 bilingual first drafts; source_level fields are empty and independent review count is zero."
+      },
+      {
+        "path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH57.json",
+        "blob_sha": "7eaf88b9ed7687b26ccde713262f10fb209743a8",
+        "finding": "Original first-pass proposals; CEFR levels explicitly described as unverified hypotheses and source evidence not observed."
+      },
+      {
+        "path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "finding": "Original bilingual first-pass proposals; provisional CEFR and no source evidence."
+      },
+      {
+        "path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+        "blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+        "finding": "Original bilingual first-pass replacements; provisional sense/CEFR and no source evidence."
+      },
+      {
+        "path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH60.json",
+        "blob_sha": "96d54ddb6fdc204e8cbea45e8c97a6c98fb17b11",
+        "finding": "Original bilingual first-pass proposals; source evidence not observed."
+      },
+      {
+        "path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH61.json",
+        "blob_sha": "6a10ae41eb41370a9a5b74d907fa395bb43e18d8",
+        "finding": "Manually composed bilingual first-pass proposals; dictionary, independent Myanmar, graded CEFR and audio approval explicitly absent."
+      }
+    ],
+    "wordnet_status": "UNRESOLVED_NOT_DECLARED_IN_THE_SELECTED_SOURCE_FILES",
+    "wordnet_note": "The inspected shortlist and its seven source files contain no WordNet provenance declaration or WordNet citation. This is not proof that no historical WordNet influence exists; historical provenance remains unresolved until source-level records are recovered.",
+    "named_entity_screen": "A lightweight headword scan found no capitalised headwords or obvious proper-name entries. The lowercase apple entry is explicitly the common fruit sense, but homonym/entity screening is not a substitute for a full human audit.",
+    "source_fields_note": "All 1,000 shortlisted entries still have empty source_english, source_burmese and source_level fields. The 16 Cambridge URLs below are a small evidence sample only."
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0021",
+      "headword": "water",
+      "shortlist_level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "A clear liquid that people drink.",
+      "shortlist_burmese_meaning": "ရေ",
+      "shortlist_example": "I drink water every day.",
+      "source_name": "Cambridge Essential British English Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/water",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The everyday noun sense for the clear liquid people drink.",
+      "source_cefr_label": "A1",
+      "alternate_senses": [
+        {
+          "level": "A2",
+          "sense": "An area of water such as a lake, sea or pool."
+        }
+      ],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "The shortlist definition and example use the A1 drinkable-liquid sense; the A2 water-area sense is distinct.",
+        "The Burmese meaning ရေ is concise and sense-aligned at first pass; independent native review remains pending.",
+        "The example is grammatical and natural; this is an editorial observation, not signoff."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0024",
+      "headword": "family",
+      "shortlist_level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "Parents, children and other relatives.",
+      "shortlist_burmese_meaning": "မိသားစု",
+      "shortlist_example": "My family lives here.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/family",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "A group of people related to one another, especially parents and children.",
+      "source_cefr_label": "A1",
+      "alternate_senses": [
+        {
+          "level": "B1",
+          "sense": "The children in a family; a separate sense."
+        }
+      ],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "The current meaning and example refer to the A1 related-people sense, not the B1 children-only sense.",
+        "My family lives here is grammatical; singular agreement is natural in British English for this collective-noun reading.",
+        "The Burmese meaning မိသားစု is concise; independent native review remains pending."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0233",
+      "headword": "actually",
+      "shortlist_level": "A2",
+      "part_of_speech": "adverb",
+      "shortlist_definition": "Used to say what is true, especially when it differs from what someone expected.",
+      "shortlist_burmese_meaning": "တကယ်တော့၊ အမှန်တကယ်",
+      "shortlist_example": "I thought it was Tuesday, but it is actually Wednesday.",
+      "source_name": "Cambridge Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/actually",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The adverb sense meaning in fact or really.",
+      "source_cefr_label": "A2",
+      "alternate_senses": [
+        {
+          "level": "B1",
+          "sense": "A use that introduces surprising or expectation-reversing information."
+        },
+        {
+          "level": "B2",
+          "sense": "A polite discourse-marker use for correction, disagreement or refusal."
+        }
+      ],
+      "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_EXAMPLE_SENSE_RISK",
+      "editorial_observations": [
+        "The written definition aligns with the A2 IN FACT sense.",
+        "The current example contrasts Tuesday with Wednesday and may cue the B1 surprise/correction use; ask the reviewer to decide whether to rewrite the example to isolate the A2 sense or reconsider the level.",
+        "The Burmese alternatives တကယ်တော့၊ အမှန်တကယ် are plausible first-pass equivalents; native review remains pending.",
+        "The sentence is grammatical; the risk is sense-to-level alignment, not syntax."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0298",
+      "headword": "available",
+      "shortlist_level": "A2",
+      "part_of_speech": "adjective",
+      "shortlist_definition": "Able to be used, bought, or reached at a particular time.",
+      "shortlist_burmese_meaning": "ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော",
+      "shortlist_example": "The meeting room is available after lunch.",
+      "source_name": "Cambridge Essential British English Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/available",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "An adjective meaning that something can be used or obtained.",
+      "source_cefr_label": "A2",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SCOPE_NOTE",
+      "editorial_observations": [
+        "The meeting-room example clearly uses the A2 usable/obtainable sense.",
+        "The shortlist definition also says reached; that nuance is not established by this cited A2 entry and needs a separate sense source or removal.",
+        "The Burmese meaning ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော is plausible for this sense; native review remains pending.",
+        "The example is grammatical and natural; no review flag is changed."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0401",
+      "headword": "direction",
+      "shortlist_level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "The way in which someone or something moves or points.",
+      "shortlist_burmese_meaning": "ဦးတည်ရာ၊ ဦးတည်ချက်",
+      "shortlist_example": "The driver asked which direction to take.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/direction",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The singular noun sense meaning the way or position in which someone or something moves or faces.",
+      "source_cefr_label": "B1",
+      "alternate_senses": [
+        {
+          "level": "A2",
+          "sense": "Plural directions meaning instructions for finding a place."
+        },
+        {
+          "level": "B2",
+          "sense": "The phrase in someone's direction meaning towards that person."
+        }
+      ],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "The singular noun and driver example align with the B1 way/position sense.",
+        "Do not conflate this entry with the separate A2 plural-instructions sense.",
+        "The Burmese meaning ဦးတည်ရာ၊ ဦးတည်ချက် is sense-aligned at first pass; independent native review remains pending.",
+        "The example is grammatical."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0407",
+      "headword": "effort",
+      "shortlist_level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "Physical or mental energy used to achieve something.",
+      "shortlist_burmese_meaning": "ကြိုးစားအားထုတ်မှု",
+      "shortlist_example": "Learning a language requires regular effort.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/effort",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The noun sense for the energy needed to do something; the same entry also labels attempt as B1.",
+      "source_cefr_label": "B1",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "The current definition and example use the B1 energy/effort sense.",
+        "The Burmese meaning ကြိုးစားအားထုတ်မှု is plausible and compact; native review remains pending.",
+        "The example is grammatical and uses the noun naturally."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0466",
+      "headword": "responsible",
+      "shortlist_level": "B1",
+      "part_of_speech": "adjective",
+      "shortlist_definition": "Having a duty to take care of something or someone.",
+      "shortlist_burmese_meaning": "တာဝန်ရှိသော၊ တာဝန်ယူရသော",
+      "shortlist_example": "The supervisor is responsible for checking the machines.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/responsible",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The adjective pattern be responsible for someone or something in the sense of having a duty to take care of it.",
+      "source_cefr_label": "B1",
+      "alternate_senses": [
+        {
+          "level": "B2",
+          "sense": "Being the cause of something bad; having good judgement; or a responsible job."
+        }
+      ],
+      "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_POLYSEMY_NOTE",
+      "editorial_observations": [
+        "The supervisor example clearly selects the B1 duty sense.",
+        "The same headword has B2 blame and good-judgement senses; the task must keep its exact sense explicit.",
+        "The Burmese meaning တာဝန်ရှိသော၊ တာဝန်ယူရသော is plausible for the duty sense; native review remains pending.",
+        "The example is grammatical."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0409",
+      "headword": "impact",
+      "shortlist_level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "A strong effect that something has on a situation.",
+      "shortlist_burmese_meaning": "သက်ရောက်မှု",
+      "shortlist_example": "The new policy had an impact on small businesses.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/impact",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The noun sense meaning the effect that a person, event or situation has on someone or something.",
+      "source_cefr_label": "B2",
+      "alternate_senses": [
+        {
+          "level": "C2",
+          "sense": "The physical force or action of one object hitting another."
+        },
+        {
+          "level": "C1",
+          "sense": "The verb sense meaning to have an influence on something."
+        }
+      ],
+      "evidence_status": "EXPLICIT_CEFR_MISMATCH",
+      "editorial_observations": [
+        "The shortlist definition A strong effect that something has on a situation matches the Cambridge B2 noun-effect sense, not B1.",
+        "The example is grammatical and uses the B2 noun-effect sense.",
+        "The Burmese meaning သက်ရောက်မှု is plausible for this sense; native review remains pending.",
+        "Do not silently move it to B2: the 200-per-level quota requires a human balancing decision or a B1 replacement."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0424",
+      "headword": "analysis",
+      "shortlist_level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "A careful examination of information to understand it.",
+      "shortlist_burmese_meaning": "အသေးစိတ် ခွဲခြမ်းစိတ်ဖြာလေ့လာမှု",
+      "shortlist_example": "The team completed an analysis of the survey results.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/analysis",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The noun sense meaning the process of analysing something.",
+      "source_cefr_label": "B2",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MISMATCH",
+      "editorial_observations": [
+        "The shortlist definition and example match the Cambridge B2 process-of-analysis sense.",
+        "The current B1 assignment is not supported by this source; a human must decide whether to move it with a balancing replacement or select a B1 alternative.",
+        "The Burmese meaning အသေးစိတ် ခွဲခြမ်းစိတ်ဖြာလေ့လာမှု is semantically plausible at first pass; native review remains pending.",
+        "The example is grammatical."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0620",
+      "headword": "significantly",
+      "shortlist_level": "B2",
+      "part_of_speech": "adverb",
+      "shortlist_definition": "By a large or noticeable amount or degree.",
+      "shortlist_burmese_meaning": "သိသိသာသာ၊ အရေးပါသော အတိုင်းအတာဖြင့်",
+      "shortlist_example": "Production costs fell significantly after the redesign.",
+      "source_name": "Cambridge Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/significantly",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The adverb sense meaning in a way that is easy to notice or by a large amount.",
+      "source_cefr_label": "B2",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "The production-cost example fits the B2 amount/degree sense.",
+        "The Burmese wording အရေးပါသော အတိုင်းအတာဖြင့် may sound overly literal; consider a native-reviewed alternative such as သိသိသာသာ၊ အတိုင်းအတာကြီးမားစွာ, but do not treat this suggestion as approval.",
+        "The example is grammatical."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0740",
+      "headword": "crucial",
+      "shortlist_level": "B2",
+      "part_of_speech": "adjective",
+      "shortlist_definition": "Extremely important to the success of something.",
+      "shortlist_burmese_meaning": "အလွန်အရေးကြီးသော",
+      "shortlist_example": "Clear communication is crucial during an emergency.",
+      "source_name": "Cambridge Dictionary",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/english/crucial",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The adjective sense meaning extremely important or necessary.",
+      "source_cefr_label": "B2",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "The shortlist definition and emergency-communication example align with the B2 adjective sense.",
+        "The Burmese meaning အလွန်အရေးကြီးသော is a concise first-pass equivalent; native review remains pending.",
+        "The example is grammatical and natural."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0838",
+      "headword": "subsequently",
+      "shortlist_level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_definition": "After something else has happened.",
+      "shortlist_burmese_meaning": "နောက်ပိုင်းတွင်၊ ထို့နောက်",
+      "shortlist_example": "The design was tested and subsequently improved.",
+      "source_name": "Cambridge Dictionary",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/english/subsequently",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The adverb meaning after something else.",
+      "source_cefr_label": "C1",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "The definition and tested-then-improved example align with the C1 adverb sense.",
+        "The Burmese wording နောက်ပိုင်းတွင်၊ ထို့နောက် is plausible; native review remains pending.",
+        "The example is grammatical."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0916",
+      "headword": "sustainable",
+      "shortlist_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_definition": "Able to continue without exhausting resources or causing serious harm.",
+      "shortlist_burmese_meaning": "သယံဇာတများ မကုန်ခန်းစေဘဲ ရေရှည်ဆက်လက်လုပ်ဆောင်နိုင်သော",
+      "shortlist_example": "The company is developing a sustainable packaging strategy.",
+      "source_name": "Cambridge Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/sustainable",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The adjective sense meaning able to continue over time; a separate C1 specialised environmental sense describes causing little or no environmental damage while continuing long term.",
+      "source_cefr_label": "C1",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_ENVIRONMENTAL_SENSE_NOTE",
+      "editorial_observations": [
+        "The packaging-strategy example selects the specialised environmental sense, which Cambridge labels C1 environment.",
+        "The current English definition blends resource exhaustion and serious harm; align it more tightly to the selected environmental sense before approval.",
+        "The Burmese meaning is long and resource-focused; a native reviewer should check whether ပတ်ဝန်းကျင်ကို ထိခိုက်မှုနည်းစေပြီး ရေရှည်တည်တံ့နိုင်သော better captures this specific sense.",
+        "The example is grammatical."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0991",
+      "headword": "obfuscate",
+      "shortlist_level": "C1",
+      "part_of_speech": "verb",
+      "shortlist_definition": "To make information deliberately difficult to understand.",
+      "shortlist_burmese_meaning": "သတင်းအချက်အလက်ကို ရည်ရွယ်ချက်ရှိရှိ နားလည်ရခက်အောင် ရှုပ်ထွေးစေသည်",
+      "shortlist_example": "Technical jargon can obfuscate the real reasons for a delay.",
+      "source_name": "Cambridge Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/obfuscate",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "A formal verb meaning to make something less clear and harder to understand, especially intentionally.",
+      "source_cefr_label": null,
+      "alternate_senses": [],
+      "evidence_status": "SENSE_SUPPORTED_CEFR_UNSUBSTANTIATED",
+      "editorial_observations": [
+        "The cited page supports the verb sense and formal register but does not display an explicit CEFR band in the consulted entry.",
+        "Formal register alone does not prove C1; the current C1 assignment remains unsupported by this source.",
+        "The current definition is narrower than the source because it limits the object to information; the example is grammatical but technical jargon may obscure unintentionally, whereas the target sense emphasises intention.",
+        "A reviewer may consider a clearer example such as The company used technical jargon to obfuscate the reasons for the delay; this is a proposal only."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0999",
+      "headword": "affable",
+      "shortlist_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_definition": "Friendly and easy to speak to.",
+      "shortlist_burmese_meaning": "ဖော်ရွေပြီး စကားပြောဆက်ဆံရလွယ်ကူသော",
+      "shortlist_example": "Despite his senior position, the director remained affable with new staff.",
+      "source_name": "Cambridge Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/affable",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "An adjective meaning friendly and easy to talk to.",
+      "source_cefr_label": null,
+      "alternate_senses": [],
+      "evidence_status": "SENSE_SUPPORTED_CEFR_UNSUBSTANTIATED",
+      "editorial_observations": [
+        "The cited page supports the adjective meaning but does not display an explicit CEFR band in the consulted entry.",
+        "C1 is not substantiated by this page; formal/advanced impression must not substitute for a CEFR source.",
+        "The Burmese meaning ဖော်ရွေပြီး စကားပြောဆက်ဆံရလွယ်ကူသော is semantically plausible; native review remains pending.",
+        "The example is understandable; affable towards new staff may be more idiomatic than affable with new staff, subject to human review."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-1000",
+      "headword": "alacrity",
+      "shortlist_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "Cheerful willingness and speed in doing something.",
+      "shortlist_burmese_meaning": "အလုပ်တစ်ခုကို စိတ်အားထက်သန်ပျော်ရွှင်စွာနှင့် လျင်မြန်စွာ ဆောင်ရွက်လိုစိတ်",
+      "shortlist_example": "The volunteers responded with alacrity when help was requested.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/alacrity",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "A formal noun meaning speed and eagerness in doing something.",
+      "source_cefr_label": null,
+      "alternate_senses": [],
+      "evidence_status": "SENSE_SUPPORTED_CEFR_UNSUBSTANTIATED",
+      "editorial_observations": [
+        "The cited page supports the noun sense and formal register but does not display an explicit CEFR band in the consulted entry.",
+        "Formal register alone does not prove C1; the current C1 assignment remains unsupported by this source.",
+        "The shortlist adds cheerful to the definition, which is not part of the cited core sense; consider removing that nuance.",
+        "The example uses responded with alacrity naturally; the Burmese translation should be checked after removing the unsupported cheerful nuance."
+      ],
+      "provenance": "Directly inspected the Cambridge dictionary entry for this exact headword on the observation date. CEFR labels are recorded only where the consulted page explicitly displayed one. No WordNet inference or CEFR guess is used.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false
+    }
+  ]
+}
