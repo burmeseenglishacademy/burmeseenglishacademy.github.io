@@ -7,6 +7,9 @@ on:
       - 'draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json'
       - 'draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json'
       - 'draft/CEFR-1000-EVIDENCE-*.md'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-01-C1-INVASION-TERRORISM-B2-CONFLICTS.json'
+      - 'tools/audit_cefr1000_c1_invasion_terrorism.py'
+      - 'tests/test_cefr1000_c1_invasion_terrorism.py'
       - 'draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINERS-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json'
       - 'tools/validate_cefr1000_evidence_notes.py'
@@ -126,6 +129,28 @@ jobs:
         run: |
           python tools/validate_cefr1000_evidence_notes.py
           python -m unittest discover -s tests -p 'test_cefr1000_evidence_notes.py' -v
+
+  c1-invasion-terrorism-research-audit:
+    name: C1 invasion/terrorism exact-sense B2 conflict audit (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Audit two C1 military/political noun conflicts without approval
+        run: |
+          python tools/audit_cefr1000_c1_invasion_terrorism.py
+          python -m unittest discover -s tests -p 'test_cefr1000_c1_invasion_terrorism.py' -v
 
   release-veto-regression:
     name: Assert staging release remains denied

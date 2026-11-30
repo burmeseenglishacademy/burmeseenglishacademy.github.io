@@ -24,6 +24,9 @@ on:
       - tools/audit_cefr1000_c1_naval_treasury.py
       - tests/test_cefr1000_c1_naval_treasury.py
       - draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.json
+      - draft/CEFR-1000-EVIDENCE-2026-12-01-C1-INVASION-TERRORISM-B2-CONFLICTS.json
+      - tools/audit_cefr1000_c1_invasion_terrorism.py
+      - tests/test_cefr1000_c1_invasion_terrorism.py
       - tools/audit_cefr1000_c1_four_unlabelled.py
       - tests/test_cefr1000_c1_four_unlabelled.py
       - 'draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINERS-EXACT-SENSE-TRIAGE.json'
@@ -377,6 +380,10 @@ jobs:
         run: |
           python3 tools/audit_cefr1000_c1_four_unlabelled.py
           python3 -m unittest discover -s tests -p 'test_cefr1000_c1_four_unlabelled.py' -v
+      - name: Audit C1 invasion and terrorism B2 exact-sense conflicts (report only)
+        run: |
+          python3 tools/audit_cefr1000_c1_invasion_terrorism.py
+          python3 -m unittest discover -s tests -p 'test_cefr1000_c1_invasion_terrorism.py' -v
       - name: Audit ten A1 pronoun and determiner exact-sense and Myanmar triage (report only)
         run: |
           python3 tools/audit_cefr1000_a1_pronouns_determiners.py

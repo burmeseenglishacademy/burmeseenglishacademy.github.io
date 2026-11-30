@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_APPROVAL",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-12-01",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "b1272a7a74b885547d7feb7b10574ed3cce7bf0a",
+  "source_batch_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+  "source_batch_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+  "note_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-INVASION-TERRORISM-B2-CONFLICTS.md",
+  "summary": {
+    "entries": 2,
+    "publisher_source_records": 5,
+    "explicit_b2_level_labels": 5,
+    "direct_publisher_page_inspections": 1,
+    "independent_approvals": 0
+  },
+  "methodology_sources": [
+    {
+      "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-01",
+      "source_search_result_ref": "turn472621search0",
+      "direct_open_attempt_ref": "turn754747view2",
+      "direct_open_status": "HTTP_403_FORBIDDEN",
+      "scope": "Oxford explains that CEFR describes language abilities rather than assigning an absolute level to each individual word; Oxford 3000/5000 core vocabulary lists are aligned to CEFR for learner guidance. The Oxford War and conflict topic-list labels below are publisher vocabulary-list evidence, not a universal lexical CEFR test."
+    }
+  ],
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0821",
+      "headword": "terrorism",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 260,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "shortlist_snapshot": {
+        "english_definition": "The use or threat of violence, often against civilians, to achieve political aims.",
+        "burmese_meaning": "အကြမ်းဖက်ဝါဒ",
+        "example_sentence": "The report examines the effects of terrorism on tourism."
+      },
+      "cefr_disposition": "CONFLICT_C1_VS_B2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment — Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/terrorism",
+          "exact_headword": "terrorism",
+          "surface_form": "terrorism",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Cambridge Learner's Dictionary extract labels the noun B2 and defines it as the use of violence for political purposes, with an example involving bombs in public places. This directly matches the shortlist's political-aims sense.",
+          "source_search_result_ref": "turn827322search0",
+          "direct_open_attempt_ref": "turn619088view0",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_TOPIC_DICTIONARY_LIST",
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/topic/war-and-conflict",
+          "exact_headword": "terrorism",
+          "surface_form": "terrorism",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "TOPIC_DICTIONARY_WORD_LEVEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "DIRECT_TOPIC_PAGE_AND_FIND",
+          "direct_page_opened": true,
+          "publisher_source": true,
+          "sense_or_level_note": "The War and conflict topic list displays terrorism as a noun at B2. The page was opened directly; the entry is at lines 4199–4201.",
+          "source_search_result_ref": "turn472621search17",
+          "direct_open_attempt_ref": "turn754747view0",
+          "direct_open_status": "HTTP_200_OK",
+          "line_range_start": 4199,
+          "line_range_end": 4201,
+          "additional_surface_forms": []
+        }
+      ],
+      "english_example_triage": "The frozen sentence is grammatical. The phrase 'effects of terrorism on tourism' is a natural noun phrase with a clear effects-on relationship. An optional simpler alternative is 'The report examines how terrorism affects local communities.'",
+      "myanmar_editorial_triage_unapproved": "“အကြမ်းဖက်ဝါဒ” is concise and conventional. To keep the political-purpose element explicit, a possible explanatory gloss is “နိုင်ငံရေးရည်ရွယ်ချက်ဖြင့် အကြမ်းဖက်မှုကို အသုံးပြုခြင်း”. A fluent Myanmar reviewer must decide which form is clearest for learners.",
+      "cross_level_and_lexical_risks": [
+        "The provisional C1 placement is challenged by both the Cambridge Learner's Dictionary B2 label for the political-violence noun sense and the Oxford War and conflict topic-list B2 tag.",
+        "Oxford's topic-list tag is contextual publisher vocabulary-list evidence; Oxford's methodology describes CEFR as a measure of learner abilities and aligns selected word lists to CEFR. Do not auto-retier from one topic-list tag.",
+        "No level was inferred from WordNet, frequency, political sensitivity or subject matter. Independent adjudication remains required."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "The frozen row uses the ordinary common noun, not a named entity. The project-wide named-entity and homonym audit remains open."
+      },
+      "reviewer_task": "An independent human reviewer must inspect both publisher sources, adjudicate the B2/C1 evidence in the context of the chosen sense and target curriculum, and separately review the English definition, fluent Myanmar meaning and original example grammar. This author-side packet is not independent signoff.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0835",
+      "headword": "invasion",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 279,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "shortlist_snapshot": {
+        "english_definition": "An act of entering a country or area by force, especially with an army.",
+        "burmese_meaning": "ကျူးကျော်ဝင်ရောက်မှု",
+        "example_sentence": "The invasion forced many residents to leave their homes."
+      },
+      "cefr_disposition": "CONFLICT_C1_VS_B2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment — Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/invasion",
+          "exact_headword": "invasion",
+          "surface_form": "invasion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Cambridge Learner's Dictionary extract labels the noun B2 and defines the military sense as an occasion when an army enters a country by force to take control. This is the exact sense in the frozen shortlist.",
+          "source_search_result_ref": "turn827322search1",
+          "direct_open_attempt_ref": "turn137691view0",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Cambridge University Press & Assessment — Cambridge Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/invasion",
+          "exact_headword": "invasion",
+          "surface_form": "invasion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Cambridge English Dictionary extract labels the military noun sense B2. It separately labels unwanted influx and invasion-of-privacy senses C2; those distinct senses must not be transferred to the frozen military sense.",
+          "source_search_result_ref": "turn827322search2",
+          "direct_open_attempt_ref": "turn619088view1",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": [
+            "invasion (large unwanted influx) — C2, separate sense",
+            "invasion (unwanted effect on private life) — C2, separate sense"
+          ]
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_TOPIC_DICTIONARY_LIST",
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/topic/war-and-conflict",
+          "exact_headword": "invasion",
+          "surface_form": "invasion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "TOPIC_DICTIONARY_WORD_LEVEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "DIRECT_TOPIC_PAGE_AND_FIND",
+          "direct_page_opened": true,
+          "publisher_source": true,
+          "sense_or_level_note": "The War and conflict topic list displays invasion as a noun at B2. The page was opened directly; the entry is at lines 2424–2426.",
+          "source_search_result_ref": "turn472621search17",
+          "direct_open_attempt_ref": "turn754747view0",
+          "direct_open_status": "HTTP_200_OK",
+          "line_range_start": 2424,
+          "line_range_end": 2426,
+          "additional_surface_forms": []
+        }
+      ],
+      "english_example_triage": "The frozen sentence is grammatical, but it does not explicitly identify the military sense. An optional clearer alternative is 'The invasion began before dawn, and many families fled their homes.'",
+      "myanmar_editorial_triage_unapproved": "“ကျူးကျော်ဝင်ရောက်မှု” is concise but broad. For the selected military sense, a possible explanatory gloss is “စစ်တပ်ဖြင့် အခြားနိုင်ငံကို အင်အားသုံး ကျူးကျော်ဝင်ရောက်မှု”. A fluent Myanmar reviewer must decide whether this is appropriately concise and natural.",
+      "cross_level_and_lexical_risks": [
+        "The provisional C1 placement is challenged by the Cambridge Learner's Dictionary B2 label, the Cambridge Advanced Learner's Dictionary B2 military sense and the Oxford War and conflict topic-list B2 tag.",
+        "Cambridge labels other invasion senses C2, but those refer to unwanted influx and intrusion into private life. They are not the military sense in the frozen shortlist.",
+        "Oxford's topic-list tag is contextual publisher vocabulary-list evidence, not a universal lexical CEFR test. Do not average or automatically reconcile different list methodologies.",
+        "No level was inferred from WordNet, historical lexical databases, named entities or subject matter. Independent adjudication remains required."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "The frozen row uses the ordinary common noun, not a named entity. The project-wide named-entity and homonym audit remains open."
+      },
+      "reviewer_task": "An independent human reviewer must inspect all three publisher records, confirm the military noun sense, adjudicate the C1/B2 evidence without transferring the separate C2 senses, and separately review the English definition, fluent Myanmar meaning and original example grammar. This author-side packet is not independent signoff.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    }
+  ],
+  "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
+}
