@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_APPROVAL",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-12-01",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "b1272a7a74b885547d7feb7b10574ed3cce7bf0a",
+  "note_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-NAVAL-TREASURY-EXACT-SENSE-NAMED-ENTITY-TRIAGE.md",
+  "methodology_sources": [
+    {
+      "publisher": "Oxford University Press",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-01",
+      "scope": "Oxford explains that CEFR describes learner ability and that Oxford 3000/5000 core vocabulary lists are aligned to CEFR; a topic tag remains word-list evidence, not a universal language-skill judgement."
+    }
+  ],
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0814",
+      "headword": "naval",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 154,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "shortlist_snapshot": {
+        "english_definition": "Connected with a country's navy.",
+        "burmese_meaning": "ရေတပ်ဆိုင်ရာ",
+        "example_sentence": "The port hosts an annual naval exercise."
+      },
+      "cefr_disposition": "CONFLICT_C1_VS_C2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/naval",
+          "exact_headword": "naval",
+          "surface_form": "naval",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The adjective sense means belonging to a country's navy or relating to military ships; Cambridge labels this entry C2."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/naval",
+          "exact_headword": "naval",
+          "surface_form": "naval",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C1",
+          "cefr_scope": "TOPIC_TAG_ON_EXACT_WORD_ENTRY",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The exact adjective sense is connected with a country's navy; the entry displays the War and conflict topic tag at C1."
+        }
+      ],
+      "english_example_triage": "The frozen definition selects the same navy-related adjective sense. The original example 'The port hosts an annual naval exercise.' is grammatical and uses a natural adjective–noun collocation.",
+      "myanmar_editorial_triage_unapproved": "The frozen gloss 'ရေတပ်ဆိုင်ရာ' is concise and semantically aligned. A fluent Myanmar reviewer should check register and whether a military/naval nuance is needed.",
+      "cross_level_and_lexical_risks": [
+        "Cambridge C2 and Oxford topic tag C1 disagree for the same adjective sense; do not average or auto-resolve the labels."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "This is an ordinary adjective in the selected sentence; no named-entity claim is made. Project-wide historical WordNet version/synset audit remains NOT_PERFORMED."
+      },
+      "reviewer_task": "An independent human reviewer must open both publisher pages, adjudicate the C1/C2 conflict for the exact adjective sense, and separately review English, fluent Myanmar and original example grammar. Author-side search evidence is not independent signoff.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0822",
+      "headword": "treasury",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 261,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "shortlist_snapshot": {
+        "english_definition": "The department that manages a government's money and finances.",
+        "burmese_meaning": "အစိုးရဘဏ္ဍာရေးဌာန",
+        "example_sentence": "The treasury released a new budget statement."
+      },
+      "cefr_disposition": "POTENTIAL_C1_VS_C2_NAMED_ENTITY_CASE_RISK",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/treasury",
+          "exact_headword": "treasury",
+          "surface_form": "the Treasury",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The result's first relevant noun sense is the government department responsible for public financial matters; no CEFR label was visible. The source form is 'the Treasury'."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/treasury",
+          "exact_headword": "treasury",
+          "surface_form": "the Treasury",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C2",
+          "cefr_scope": "TOPIC_TAG_ON_EXACT_WORD_ENTRY",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The first noun sense is the government department controlling public money and carries the Money topic tag C2. A separate sense is a place where valuable things are stored."
+        }
+      ],
+      "english_example_triage": "The definition describes a government department, but both publisher entries surface the specific form 'the Treasury'. The example 'The treasury released a new budget statement.' is grammatically possible but lower-case spelling may not match the proper-name sense. A reviewer should decide between capitalized 'The Treasury...' for a specific government department and a different generic lowercase sense.",
+      "myanmar_editorial_triage_unapproved": "The frozen gloss 'အစိုးရဘဏ္ဍာရေးဌာန' matches the government-department sense. A fluent reviewer should confirm whether the lesson needs a country-specific proper name or a generic finance-department term.",
+      "cross_level_and_lexical_risks": [
+        "Potential named-entity/capitalization issue: the observed publisher sense is 'the Treasury', not an unqualified generic lowercase treasury.",
+        "Oxford's C2 topic tag challenges provisional C1, but the exact capitalized/definite-article scope must be adjudicated before calling this a direct C1/C2 sense conflict.",
+        "Do not transfer the separate treasure-storehouse sense to the government-department gloss."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "named_entity_sense_review": "REQUIRED_FOR_THIS_ROW: decide whether 'the Treasury' is a country-specific named government department and whether lowercase 'treasury' is the intended lexical unit. Project-wide historical WordNet version/synset audit remains NOT_PERFORMED."
+      },
+      "reviewer_task": "An independent human reviewer must decide the lexical unit, capitalization, definite article and intended government-department sense; check whether the C2 tag applies to the intended entry; and separately review English, fluent Myanmar and example grammar. Do not infer CEFR from WordNet.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    }
+  ],
+  "release_effect": "Research-only. No shortlist entry, review-task row, reviewer identity, review flag, audio, device, hosting, production or release field changed. Both entries remain on editorial hold."
+}
