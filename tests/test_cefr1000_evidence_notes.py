@@ -139,11 +139,18 @@ class SourceRegisterTests(unittest.TestCase):
 
     def test_editorial_hold_cannot_be_lifted_by_source_lead(self):
         shortlist = copy.deepcopy(SHORTLIST)
-        shortlist["entries"][0]["editorial_hold"] = False
+        word = SOURCE_REGISTER["records"][0]["headword"]
+        next(row for row in shortlist["entries"] if row["word"] == word)["editorial_hold"] = False
         self.assertTrue(any("cannot lift editorial hold" in e for e in self.validate(shortlist=shortlist)))
 
     def test_source_cefr_conflicts_are_retained_not_auto_rejected(self):
         self.assertEqual(self.validate(), [])
+
+    def test_author_source_lead_cannot_mark_task_approved(self):
+        tasks = dict(TASK_BY_ID)
+        task_id = SOURCE_REGISTER["records"][0]["task_id"]
+        tasks[task_id] = dict(tasks[task_id], approval=True)
+        self.assertTrue(any("task must remain pending" in e for e in self.validate(tasks=tasks)))
 
 
 class A1YesNoPacketTests(unittest.TestCase):
