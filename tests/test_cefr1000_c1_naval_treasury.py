@@ -1,6 +1,7 @@
 """Adversarial tests for the C1 naval/treasury exact-sense research packet."""
 from pathlib import Path
 import copy
+import hashlib
 import json
 import shutil
 import sys
@@ -33,6 +34,13 @@ class NavalTreasuryPacketTests(unittest.TestCase):
 
     def save(self, data):
         (self.root / FILES[0]).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def test_git_blob_sha_uses_nul_terminated_header(self):
+        path = self.root / "blob-test.bin"
+        path.write_bytes(b"abc")
+        expected = hashlib.sha1(b"blob 3" + bytes([0]) + b"abc").hexdigest()
+        from audit_cefr1000_c1_naval_treasury import git_blob_sha
+        self.assertEqual(git_blob_sha(path), expected)
 
     def test_current_packet_passes_as_author_side_research_only(self):
         self.assertEqual(audit(self.root), [])
