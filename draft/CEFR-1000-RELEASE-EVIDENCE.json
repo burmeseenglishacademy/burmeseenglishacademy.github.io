@@ -75,7 +75,9 @@
     "2026-11-30 A1 packet validation integrated into the existing evidence-note validator and tested by negative cases: wrong Cambridge host, false exact-sense promotion, independent-verification inflation, task/headword mismatch, missing task, hold lift, false approval, thank-phrase transfer and deployment claim. Latest exact-head push-run IDs/conclusions/logs remain unverified; no CI pass claimed.",
     "2026-11-30 exact audio inventory corrected from per-slot 4,000 to 3,992 distinct voice/text assets for the current provisional shortlist (1,000 unique headwords + 996 unique example strings = 1,996 texts × George/Emma). Recalculate against the final approved manifest. CEFR audio uses cefr-audio/ and cefr-audio-manifest.js; production audio/ and audio-manifest.js remain protected.",
     "2026-11-30: Added 16 Cambridge publisher search-indexed exact-sense/CEFR leads to draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json and a 16-task editorial triage note. Direct Cambridge page inspection was not achieved (two representative opens returned HTTP 403); all 16 are author-side leads only. Cambridge label leads: 13, of which 11 match provisional tiers and 2 challenge B1 (impact, analysis); 3 English entries showed no CEFR label. Cross-publisher challenges retained: direction Cambridge B1 vs Oxford A2 word/POS; sustainable Cambridge C1 vs Oxford B2 word/POS; alacrity Oxford 3000 A2; obfuscate translated-entry B1 lead; affable C2 topic tag is not headword CEFR. No task approval/review flags or shortlist holds changed.",
-    "2026-11-30: Hardened the existing CEFR release boundary without creating a second workflow: the browser UI now checks exact 200-per-level targets and explicit row editorial_hold=false/release_approved=true; the Node release manifest gate and Python release validator require the same explicit flags. Synthetic UI tests cover target mismatch, held rows and missing release approval. The existing evidence-note validator now validates the 16-record search-index-only register and rejects claims of direct inspection or independent approval. Existing structural and go-live workflow path filters include the source register. These checks are not yet confirmed green on the exact head."
+    "2026-11-30: Hardened the existing CEFR release boundary without creating a second workflow: the browser UI now checks exact 200-per-level targets and explicit row editorial_hold=false/release_approved=true; the Node release manifest gate and Python release validator require the same explicit flags. Synthetic UI tests cover target mismatch, held rows and missing release approval. The existing evidence-note validator now validates the 16-record search-index-only register and rejects claims of direct inspection or independent approval. Existing structural and go-live workflow path filters include the source register. These checks are not yet confirmed green on the exact head.",
+    "2026-12-01: Added author-side C1 exact-sense packet draft/CEFR-1000-EVIDENCE-2026-12-01-C1-NAVAL-TREASURY-EXACT-SENSE-NAMED-ENTITY-TRIAGE.json and its Markdown note. Naval: Cambridge C2 vs Oxford War and conflict C1 for the adjective; unresolved publisher conflict. Treasury: Cambridge confirms the government-department sense without visible CEFR, Oxford marks the 'the Treasury' government-department sense Money C2; exact lexical unit/capitalization and named-entity scope require human adjudication. Search-indexed extracts only; direct pages not opened in this pass. No shortlist or review task changed; both remain held and unapproved.",
+    "2026-12-01: Rebound the older A1 pronoun/determiner, C1 tenth-four Oxford, and C1 Cambridge 0801-0810 evidence packet provenance to current review-task blob b1272a7a74b885547d7feb7b10574ed3cce7bf0a after the task metadata refresh. Earlier CI failures were retained; stale pins and the evidence-note disclaimer were repaired, and later exact-head structural/go-live runs passed."
   ],
   "oxford_level_discrepancy_review_receipts": [],
   "ielts_cross_bank_overlap_review_receipts": [],
@@ -109,7 +111,7 @@
   "oxford_c1_followup_twelve_review_receipts": [],
   "oxford_a2_fourth_twelve_review_receipts": [],
   "staging_progress": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "provisional_written_by_level": {
       "A1": 200,
       "A2": 200,
@@ -165,14 +167,14 @@
     "automated_browser_mobile_release_receipts": 0,
     "physical_iphone_safari_evidence": "NOT_RECORDED",
     "final_build_hosting_measurement": "NOT_RECORDED",
-    "protected_production_assets_signoff": "NOT_RECORDED",
+    "protected_production_assets_signoff": "AUTOMATED_SHA_GUARD_PASSED; FINAL_HUMAN_PRESERVATION_SIGNOFF_NOT_RECORDED",
     "production_deployment_confirmation": "NOT_CONFIRMED",
-    "note": "Written counts mean all three first-pass text fields are populated. Independent counts require reviewer receipts; author-side research packets do not count. Author-side Cambridge source leads: 16 (A1 2, A2 2, B1 5, B2 2, C1 5); 13 search-indexed CEFR labels (11 match the provisional tier, 2 mismatch), 3 sense-only pages without an explicit label; direct page inspections 0. These are not independent receipts and do not alter the zero reviewed/approved counts.",
+    "note": "As of 2026-12-01: first-pass text fields are populated for 200 entries per level; independent English, Myanmar, example, exact-sense CEFR and fully checked counts are all 0 per level. All 1,000 remain on editorial hold. Author-side source observations do not count as independent receipts. The 16-record Cambridge register remains 16; separate dated C1 exact-sense packets add naval (Cambridge C2 vs Oxford C1) and treasury (Oxford C2 government-department sense with named-entity/capitalization caveat). The CEFR-specific audio manifest remains empty and cefr-audio/ contains 0 files; 1,996 unique text strings require two voices (3,992 assets). No listening signoffs, release browser/mobile receipts, physical iPhone Safari evidence, actual hosting measurement, final human preservation signoff or production deployment are recorded. Structural and documentary CI passed on the cited head, but these are not release approvals.",
     "cefr_distinct_texts": 1996,
-    "latest_code_snapshot_sha": "6150ea697a66233061a3e631cc0cb88425a3b2f2",
-    "exact_head_ci_status": "NOT_VERIFIED",
-    "exact_head_actions_run_id": null,
-    "exact_head_job_logs": "NOT_AVAILABLE_FROM_CONNECTED_REPOSITORY_INTEGRATION",
+    "latest_code_snapshot_sha": "f016cf584af043fd0c2dc28ea8d40551fcf3a7bd",
+    "exact_head_ci_status": "PASS_STRUCTURAL_AND_GO_LIVE_DOCUMENTARY_GATES_ONLY_NOT_RELEASE_APPROVAL",
+    "exact_head_actions_run_id": 46500180553,
+    "exact_head_job_logs": "Structural QA 46500180553 (11/11 jobs succeeded): https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46500180553 ; go-live documentary QC 46500180524 (1/1 job succeeded, including C1 naval/treasury audit and protected production asset SHA guard): https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46500180524",
     "author_side_source_evidence_leads": 16,
     "author_side_source_evidence_leads_by_level": {
       "A1": 2,
@@ -188,16 +190,55 @@
     "direct_cambridge_page_inspections": 0,
     "exact_sense_independent_review_receipts": 0,
     "exact_head_ci_observation": {
-      "commit_sha": "6150ea697a66233061a3e631cc0cb88425a3b2f2",
-      "structural_workflow": "configured; path filter includes source evidence register",
-      "go_live_workflow": "configured; path filter includes source evidence register",
-      "browser_workflow": "configured; CEFR UI and audio manifest changes are included",
-      "open_pull_requests_for_staging_branch": 0,
-      "fetch_commit_workflow_runs": "returned an empty list; connected wrapper exposes pull-request-triggered runs only",
-      "combined_commit_statuses": 0,
-      "run_ids_and_job_logs": "not surfaced by the available connected repository operations",
-      "conclusion": "NOT_VERIFIED; no pass or failure is inferred"
-    }
+      "commit_sha": "f016cf584af043fd0c2dc28ea8d40551fcf3a7bd",
+      "structural_workflow": {
+        "name": "CEFR-1000 staging structural QA",
+        "run_id": 46500180553,
+        "conclusion": "success",
+        "jobs_total": 11,
+        "jobs_success": 11,
+        "url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46500180553",
+        "scope": "Five A1-C1 structural lanes plus adversarial regressions; structural only, not independent approval."
+      },
+      "go_live_workflow": {
+        "name": "CEFR 1000 go-live evidence QC (staging only; NO deployment)",
+        "run_id": 46500180524,
+        "conclusion": "success",
+        "jobs_total": 1,
+        "jobs_success": 1,
+        "url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46500180524",
+        "scope": "Documentary blocker gate only; new naval/treasury audit and protected production asset SHA check passed; no deployment."
+      },
+      "c1_naval_treasury_audit": {
+        "step": "Audit C1 naval C1/C2 conflict and treasury named-entity risk (report only)",
+        "conclusion": "success",
+        "run_id": 46500180524
+      },
+      "protected_production_assets_check": {
+        "conclusion": "success",
+        "run_id": 46500180524,
+        "detail": "Automated read-only SHA comparison against main reported protected production assets untouched."
+      },
+      "browser_workflow": {
+        "configured": true,
+        "run_on_this_commit": false,
+        "release_browser_mobile_receipts": 0
+      },
+      "physical_iphone_safari": {
+        "status": "NOT_RECORDED"
+      },
+      "hosting_limits": {
+        "status": "NO_ACTUAL_RELEASE_BUILD_MEASUREMENT"
+      },
+      "production_deployment": {
+        "status": "NOT_CONFIRMED"
+      },
+      "conclusion": "PASS_STRUCTURAL_AND_DOCUMENTARY_BLOCKER_CHECKS_ONLY; all release blockers remain and no independent approval or deployment is inferred."
+    },
+    "exact_head_actions_run_ids": [
+      46500180553,
+      46500180524
+    ]
   },
   "author_side_source_evidence_register": {
     "path": "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json",
