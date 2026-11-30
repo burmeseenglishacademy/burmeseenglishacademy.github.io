@@ -721,3 +721,61 @@ Repair on staging:
 - Explicitly sets \`CEFR1000_TEST_MODE: '0'\` on the real structural workflow's release-denial step. Only the isolated negative-test child process receives test mode.
 
 The failed run remains recorded; the repair commit's new exact-head jobs must pass before the harness is considered repaired.
+
+
+---
+
+## 2026-11-30 automation run 8 — C1 tasks 0903–0912 source triage and release-gate recheck
+
+**New author-side research note:** [C1 twelfth ten-word exact-sense, CEFR-conflict and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-30-C1-TWELFTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), covering frozen tasks `CEFR1000-C1-0903` through `CEFR1000-C1-0912`:
+
+`coastal`, `commentary`, `backing`, `bearing`, `striking`, `solely`, `resist`, `gradually`, `repeatedly`, `unexpected`.
+
+The note records Cambridge and Oxford publisher URLs, observation date 2026-11-30, source batch/shortlist/task blob provenance, exact POS/sense, Myanmar gloss refinements, and original-example grammar proposals. Key findings:
+
+- **Publisher level conflicts:** `coastal` Cambridge B2 / Oxford 5000 C1; `backing` Cambridge C2 financial-support sense / Oxford 5000 C1.
+- **Strong provisional-C1 challenges:** `striking` is B2 in both Cambridge and Oxford 5000; `gradually` is Cambridge B2 and Oxford 3000 B2; `unexpected` is Cambridge B1. Do not auto-retier without independent review.
+- **C1 source leads:** `solely` is Cambridge C1 and Oxford 5000 C1; `repeatedly` is Cambridge C1; the frozen `resist` definition matches Cambridge's C1 refusal/opposition sense, while a distinct self-restraint sense is B2.
+- **Sense/POS caution:** Oxford lists `commentary` noun C1, while the inspected Cambridge English page showed no CEFR badge; `bearing` is taught through the collocation “have a bearing on”, so the reviewer must decide whether the lexical unit is the noun sense or the phrase. No CEFR level is inferred for `bearing`.
+- The Oxford PDF inspected is the additional 2,000 B2/C1 entries, not the complete Oxford 3000; no-match results from that PDF alone are not used as evidence of absence or of a lower level.
+- The original A2–C1 starter file describes itself as unverified and has no WordNet synset, lexicographer-file or named-entity provenance fields. Historical WordNet lineage cannot be established or excluded from these records; no WordNet or named-entity-derived CEFR claim is made.
+
+Research-note commit: `c992e216e2a74fe32c0d144ec31a638676024dc8`. Author-side evidence-register update: `aee4391578ebd6acf3e35efa02fe3fdf90d277a5`. The register now has 38 author-side notes; its status remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`. Independent word-review receipts remain 0; George/Emma listening receipts remain 0; browser checks remain empty; iPhone, hosting and production attestations remain null. No approval or review receipt was created.
+
+### Re-read frozen inventory
+
+Both frozen JSON blobs were re-fetched after the research work and remain unchanged:
+
+- Shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
+- Independent-review task blob: `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+| Level | Written | Unique headwords | Unique headword/POS/definition keys | Editorial holds | Pending tasks | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+All five reviewed flags (English, Myanmar, example, level, pronunciation) remain false for all 1,000 entries. No cross-level duplicate headwords were found. These are structural counts only, not independent lexical or CEFR approval.
+
+### Actual GitHub Actions baseline job and log audit
+
+The latest complete run set already recorded in this report is on parent staging SHA `87c44a1da96b8f22499038e1317401cbaa99684e`, before the new research/evidence/report commits. Job conclusions and selected decoded logs were re-fetched and inspected:
+
+- [Five-level Python structural QA — run 46327335516](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335516): **7/7 jobs successful**. Separate A1, A2, B1, B2 and C1 structural jobs plus the release-denial job all completed. The C1 job logged 200 provisional entries, 200 tasks, 0 independently verified, `release: BLOCKED`.
+- [Provisional/adversarial QA — run 46327335474](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335474): **11/11 jobs successful**. Level-specific structural and provisional-intake refusal checks completed.
+- [Cross-level structural/release-adversarial QA — run 46327335475](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335475): **14/14 jobs successful**. Five Node level jobs each logged 200 provisional / 200 review tasks / 0 independently verified / `BLOCKED`; corrupted-data, task-ID swap, audio mismatch and controlled release-denial checks passed.
+- [Independent evidence gate — run 46327335495](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335495): **1/1 job successful**. The Node gate asserted `BLOCKED`, 0 independently verified at every level, and 0 unverified approval claims. This is a successful controlled denial, not approval.
+- [Go-live documentary QC — run 46327335401](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46327335401): **1/1 job successful; 79/80 steps successful; one conditional full-evidence enforcement step skipped** because no approved release candidate exists. Its decoded log states source-reviewed `0/1,000`, both-voice George/Emma listening `0/1,000`, actual production confirmed `False`, no verified physical iPhone Safari/British-audio evidence, and no actual measured GitHub Pages evidence. The log explicitly blocks the missing independent manifest/reviews, audio listening, device QA, hosting measurements and production confirmation. The synthetic protected-production-assets guard passed; this is not the final human preservation attestation.
+
+For the two new research/evidence commits, the commit combined-status endpoint returned no status entries. It does not expose check-run details for these push-triggered workflows. Therefore no exact-head CI pass is claimed for `c992e216e2a74fe32c0d144ec31a638676024dc8` or `aee4391578ebd6acf3e35efa02fe3fdf90d277a5`; their corresponding push-run job conclusions/logs remain to be retrieved. The historical parent-SHA runs above are not relabelled as runs on the new commits.
+
+### Production separation and decision
+
+A fresh compare of `main` against `cefr-5000-bilingual-qa-staging` returned **2,835 commits ahead / 0 behind**. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; the merge base is still that exact SHA. No merge, main edit, publication or deployment occurred.
+
+**Still blocked:** independent English/Myanmar/example/exact-sense CEFR signoffs 0/1,000; final George/Emma listening receipts 0/1,000; matched desktop/mobile browser regression 0; physical iPhone Safari evidence absent; actual measured Pages hosting evidence absent; final 54-lesson, separate IELTS bank, established production audio and privacy attestations incomplete; production deployment unconfirmed.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
