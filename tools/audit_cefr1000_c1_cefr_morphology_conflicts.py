@@ -85,7 +85,7 @@ EXPECTED = {
                 "turn352419search2", "turn736653view6", "HTTP_403_FORBIDDEN", False, None, None),
             "https://dictionary.cambridge.org/dictionary/english-chinese-traditional/stringency": (
                 "stringency", "noun", "C1", "RELATED_DERIVED_FORM_ONLY_NOT_TRANSFERABLE",
-                "turn950751search6", "turn356421view0", "HTTP_200_OK", True, 36, 61),
+                "turn950751search6", "turn356421view0", "HTTP_200_OK", True, 51, 61),
         },
     },
     "CEFR1000-C1-0964": {
@@ -266,6 +266,8 @@ def audit(root: Path = ROOT) -> list[str]:
                 errors.append(f"{task_id}: source form/date/publisher provenance mismatch for {url}")
             if source.get("retrieval_method") != ("DIRECT_PAGE_INSPECTION" if opened else "SEARCH_INDEXED_EXTRACT"):
                 errors.append(f"{task_id}: retrieval method misrepresents access for {url}")
+            if url.endswith("/stringency") and (source.get("cefr_label_line_range_start"), source.get("cefr_label_line_range_end")) != (122, 122):
+                errors.append(f"{task_id}: related noun C1 label line range is missing or altered")
             if label is not None:
                 if scope == "RELATED_DERIVED_FORM_ONLY_NOT_TRANSFERABLE":
                     related_labels += 1
