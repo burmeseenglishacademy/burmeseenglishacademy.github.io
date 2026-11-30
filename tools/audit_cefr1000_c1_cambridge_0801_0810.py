@@ -171,12 +171,15 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"{task_id}: task ID is absent from human-readable note")
 
         notes = row.get("editorial_notes")
-        if not isinstance(notes, dict) or notes.get("myanmar_review") != "PENDING_INDEPENDENT_FLUENT_REVIEW" or notes.get("example_review") != "PENDING_INDEPENDENT_REVIEW":
-            errors.append(f"{task_id}: editorial suggestions cannot be marked independently reviewed")
-        if not isinstance(notes.get("myanmar_candidate"), str) or not notes["myanmar_candidate"].strip():
-            errors.append(f"{task_id}: Myanmar editorial candidate is missing")
-        if not isinstance(notes.get("example_note"), str) or not notes["example_note"].strip():
-            errors.append(f"{task_id}: example grammar note is missing")
+        if not isinstance(notes, dict):
+            errors.append(f"{task_id}: editorial notes must be an object")
+        else:
+            if notes.get("myanmar_review") != "PENDING_INDEPENDENT_FLUENT_REVIEW" or notes.get("example_review") != "PENDING_INDEPENDENT_REVIEW":
+                errors.append(f"{task_id}: editorial suggestions cannot be marked independently reviewed")
+            if not isinstance(notes.get("myanmar_candidate"), str) or not notes["myanmar_candidate"].strip():
+                errors.append(f"{task_id}: Myanmar editorial candidate is missing")
+            if not isinstance(notes.get("example_note"), str) or not notes["example_note"].strip():
+                errors.append(f"{task_id}: example grammar note is missing")
         if row.get("related_form_evidence") is not None:
             errors.append(f"{task_id}: unexpected derivative transfer evidence")
         if row.get("editorial_hold") is not True or row.get("independent_review_pending") is not True or row.get("independent_approval") is not False:
