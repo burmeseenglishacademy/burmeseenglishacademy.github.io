@@ -1233,3 +1233,59 @@ The research-note commit is `96be7c2075cc36be31c21bcc4d1a18accef1b5e2`. Its comb
 Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, main-branch edit, publication or deployment occurred.
 
 **Decision remains: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**
+
+
+---
+
+## A1 nose-to-dog publisher crosswalk and exact-sense triage — 2026-11-30
+
+Added author-side research note [CEFR-1000-EVIDENCE-2026-11-30-A1-NOSE-TO-DOG-EXACT-SENSE-AND-MYANMAR-TRIAGE.md](CEFR-1000-EVIDENCE-2026-11-30-A1-NOSE-TO-DOG-EXACT-SENSE-AND-MYANMAR-TRIAGE.md) at commit `9025db5be595d8bcbdd08f0d582f5a4e507d17c8`, then indexed its dated provenance in `draft/CEFR-1000-RELEASE-EVIDENCE.json` at commit `3a149281f7878fabaf9c1900713c1a66d929406d`.
+
+The packet covers held tasks `CEFR1000-A1-0174`–`CEFR1000-A1-0180`: **nose, mouth, face, hair, foot, cat, dog**. It records Cambridge publisher-owned search-indexed exact-sense A1 leads for the selected everyday noun senses, plus Oxford University Press's official Oxford 3000 by CEFR level A1 word/POS entries. The Oxford PDF was directly opened on 2026-11-30 and the relevant lines checked: nose 539, mouth 504, face 269, hair 350, foot 308, cat 132, dog 217. Cambridge direct page opens returned HTTP 403; its indexed extracts are therefore retained as research leads, not direct-page inspection or independent approval.
+
+Important sense and CEFR boundaries recorded:
+- **mouth:** the body-part sense is A1; Cambridge labels the opening of a cave, container or river mouth C1.
+- **face:** the head/front noun sense is A1; the separate “make a face” expression is B1.
+- **hair:** head-hair mass is A1; an individual strand (“a hair”) is B2 in Cambridge Learner's Dictionary.
+- **foot:** body-part sense A1; measurement sense B1, bottom/end sense C1, and “on foot” A2.
+- **nose:** body-part sense A1; wine-aroma and vehicle-front senses are distinct.
+- **cat / dog:** selected animal nouns are A1; cat-family/initialism and dog verb/slang senses must not inherit that label.
+
+Myanmar and example triage: retain `နှာခေါင်း`, `ပါးစပ်`, `မျက်နှာ`, `ဆံပင်`, `ကြောင်`, `ခွေး`; for **foot**, prefer the narrower `ခြေဖဝါး (ခြေထောက်အောက်ဆုံးပိုင်း)` over an unqualified `ခြေထောက်`. The current examples are grammatical and broadly natural. For **hair**, the definition should describe the mass of head hair, not blur the A1 mass noun with the B2 countable single-strand sense; “Her hair is long” correctly uses uncountable singular agreement.
+
+The packet found no named-entity reason to retier these selected common-noun senses. A historical WordNet audit was not performed and WordNet membership is not treated as CEFR evidence. The shortlist and review-task JSON were not changed; no reviewer identity, receipt, approval, source-review flag, pronunciation flag, audio, or release manifest was created or changed.
+
+### Exact inventory refresh after the research
+
+Both frozen JSON files were fetched and parsed in full after the research:
+- Shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
+- Independent-review task blob remains `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+- Release-evidence register blob after provenance indexing: `e56dfb9ab16f675dba92fc6e1ebf0f0733c0b44e`; author-side `notes` count is 42. Every independent receipt array remains empty.
+
+| Level | Written | Unique headwords | Unique word/POS | Editorial holds | Pending tasks | Independently checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 200 | **0** |
+| A2 | 200 | 200 | 200 | 200 | 200 | **0** |
+| B1 | 200 | 200 | 200 | 200 | 200 | **0** |
+| B2 | 200 | 200 | 200 | 200 | 200 | **0** |
+| C1 | 200 | 200 | 200 | 200 | 200 | **0** |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **1,000** | **0** |
+
+All 200 entries at every level still have all five editorial review flags false. The independent review tasks remain pending. No self-evaluation was converted into a reviewed or approved status.
+
+### Release evidence remains fail-closed
+
+- Independent English, fluent Myanmar, original-example and source-backed exact-sense CEFR signoffs: **0/1,000**.
+- Final approved-manifest George/Emma audio listening receipts: **0/1,000**.
+- Matched desktop/mobile browser regression receipts: **0**.
+- Physical iPhone Safari evidence: **absent**.
+- Measured GitHub Pages hosting evidence: **absent**; automated threshold/adversarial checks are not live measurements.
+- Human preservation/privacy attestation for 54 lessons, the separate IELTS 1,000-word bank and established George/Emma production audio: **absent**.
+- Approved release manifest / dataset SHA-256: **not present / null**.
+- Confirmed production deployment: **null / not evidenced**.
+
+The evidence register status remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`. This report update is staging documentation only. Its exact-head Actions conclusions must be inspected before any CI claim; no workflow success is inferred from previous commits.
+
+Production `main` has not been changed. No merge, publication or deployment occurred.
+
+**Decision: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
