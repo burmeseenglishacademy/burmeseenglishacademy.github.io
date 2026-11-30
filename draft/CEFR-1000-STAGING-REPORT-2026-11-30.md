@@ -1517,3 +1517,24 @@ For the preceding head `f2625a3264b45f40ae72271a72019392da3a3671`, the combined 
 Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. The shortlist, tasks, IELTS bank, 54 lessons, established George/Emma production audio, privacy assets and production configuration were not changed. No merge, main edit, publication or deployment occurred.
 
 **Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
+
+
+---
+
+## 2026-11-30 workflow-definition inspection — staging-only trigger coverage
+
+Fetched and inspected the workflow definitions from this branch after adding the B1/B2 packets:
+
+| Workflow | Definition blob | Relevant structure and trigger coverage |
+|---|---|---|
+| `.github/workflows/cefr-1000-five-level-structural-qa.yml` | `d14f3251dc88565e598091da298a825b5b73f3ec` | Push restricted to `cefr-5000-bilingual-qa-staging`; path filters include `draft/CEFR-1000-EVIDENCE-*.md` and `draft/CEFR-1000-STAGING-REPORT-*.md`; parallel matrix `[A1, A2, B1, B2, C1]`, `fail-fast: false`; structural, provisional-intake-refusal and release-veto-regression jobs. |
+| `.github/workflows/cefr-1000-independent-evidence-gate.yml` | `2fcb53005979d862494b197dc04c2dc35f4c4e93` | Same staging-branch restriction and evidence-note/report path patterns; one controlled-denial job that asserts 1,000 provisional and 0 independently verified. |
+| `.github/workflows/cefr-1000-go-live-qc-gate.yml` | `d8fd392319e618696a33d08582a756b5c6024961` | Same staging-branch restriction and evidence-note/report path patterns; one documentary launch-gate job, explicitly titled staging-only / NO deployment, with negative tests for forged evidence. |
+| `.github/workflows/cefr1000-staging-structural.yml` | `ecb081fb3ae73ccdc00163e14ef893a52f18ad69` | Parallel five-level matrix plus adversarial intake and release-preflight jobs; its current path filters do not include research-note/report-only changes. |
+| `.github/workflows/cefr-1000-provisional-integrity.yml` | `4b7a3ab67aecb7be4ddf5579654b2c8eab0f6c20` | Parallel five-level integrity matrix; path filters are limited to the provisional shortlist and its audit scripts. |
+
+The new research notes and report match the first three workflows' path filters, so those workflows are configured to be eligible on the corresponding staging pushes. The audio-readiness and preservation-guard definitions are separate read-only checks: their paths are limited to audio audit/manifest or protected-asset inputs, so this documentation-only update does not itself constitute an audio or preservation run.
+
+**Execution evidence remains unavailable:** for head `aa1d73926da2cdc5c1e92bc8f4a029b9d80dd197`, the combined status query returned an empty status list and the connected commit-workflow lookup returned no pull-request-triggered runs. That lookup does not expose push-triggered run listings. No run ID, job conclusion or decoded log is therefore asserted for the eligible push workflows. The configured matrix is not a passing test result; the report remains **CI NOT VERIFIED** until exact-head run/job/log evidence is obtained.
+
+This inspection did not modify any workflow file, production setting or branch protection rule. The five-level tests remain read-only structural checks; the go-live workflow is documentary QC only and has no deployment job.
