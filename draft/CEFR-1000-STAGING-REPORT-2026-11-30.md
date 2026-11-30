@@ -1289,3 +1289,16 @@ The evidence register status remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBL
 Production `main` has not been changed. No merge, publication or deployment occurred.
 
 **Decision: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
+
+
+## Exact-head workflow visibility and production-branch comparison — 2026-11-30
+
+For the report commit `3d4fca7f1d053855a5097aeaab4f470a691a7dd8`:
+- GitHub combined commit status returned **no status records**.
+- The connected workflow-run lookup returned **no PR-triggered runs**. That endpoint is PR-only; it does not expose the push-triggered runs configured for this staging branch.
+- The workflow definitions were fetched and inspected at this branch: `.github/workflows/cefr-1000-five-level-structural-qa.yml` (blob `d14f3251dc88565e598091da298a825b5b73f3ec`), `.github/workflows/cefr-1000-independent-evidence-gate.yml` (blob `2fcb53005979d862494b197dc04c2dc35f4c4e93`), and `.github/workflows/cefr-1000-go-live-qc-gate.yml` (blob `d8fd392319e618696a33d08582a756b5c6024961`). The five-level workflow uses an A1/A2/B1/B2/C1 matrix and watches dated staging reports; the independent gate watches the same report path and asserts 200 written / 0 independently verified per level; the go-live workflow watches both the release-evidence register and dated staging reports.
+- These workflow path filters establish that the report/evidence changes are configured to trigger the relevant push workflows. They do **not** prove that a run completed. No run IDs, job conclusions or logs for the push event on `3d4fca7f1d053855a5097aeaab4f470a691a7dd8` are available through the connected run lookup in this session. **No CI pass is claimed for that commit.** Earlier successful run IDs remain historical baseline evidence only.
+
+The default-branch commit was fetched and confirmed as `dca0db7aa30118ecc18350db8dc406e6cac91554`. A GitHub compare of `main` against `cefr-5000-bilingual-qa-staging` reported the staging branch **2,875 commits ahead and 0 behind**, with the merge base equal to the unchanged main SHA. This is branch divergence metadata, not authorization to merge. The commits created in this run touched only the new research note, the author-side release-evidence notes array, and this staging report; no production file was written.
+
+The current release status remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH`. The final report append is itself staging documentation; its push-triggered workflow conclusions cannot be assumed and must be obtained from an Actions run/job listing before any CI pass is stated.
