@@ -25,6 +25,12 @@ on:
       - 'tests/test_cefr1000_a1_pronouns_determiners.py'
       - 'draft/CEFR-1000-STAGING-REPORT-*.md'
       - tools/validate_cefr1000_evidence_notes.py
+      - cefr-vocabulary.js
+      - cefr-vocabulary-data.js
+      - cefr-audio-manifest.js
+      - tests/cefr-ui.cjs
+      - tools/validate_cefr_release.py
+      - tools/audit_cefr_1000_launch_readiness.py
       - tests/test_cefr1000_evidence_notes.py
       - draft/CEFR-1000-C1-SIX-TRIBUTE-CONSISTENTLY-CAMBRIDGE-SENSE-2026-11-03.json
       - tools/audit_cefr_1000_c1_six_tribute_consistently.py
