@@ -71,6 +71,16 @@ def specific_url(url):
                 and "example." not in p.hostname.lower())
 
 
+def valid_iso_timestamp(value):
+    if not isinstance(value, str) or not value.strip():
+        return False
+    try:
+        parsed = datetime.datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return parsed.tzinfo is not None and parsed.utcoffset() is not None
+    except (ValueError, TypeError):
+        return False
+
+
 def independent_source_for_word(record, word):
     """Documentary source-to-headword binding, not an exact-sense judgement.
 
@@ -2614,9 +2624,14 @@ def audit(ledger=None, after_deployment=False):
             and deployment.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
             and deployment.get("http_status") == 200
             and isinstance(deployment.get("deployment_id"), str) and bool(deployment.get("deployment_id").strip())
-            and isinstance(deployment.get("deployed_at"), str) and not __import__("datetime").datetime.fromisoformat(deployment["deployed_at"].replace("Z", "+00:00")) is None
-            and isinstance(deployment.get("verified_live_at"), str)
+            and valid_iso_timestamp(deployment.get("deployed_at"))
+            and valid_iso_timestamp(deployment.get("verified_live_at"))
+            and datetime.datetime.fromisoformat(deployment["verified_live_at"].replace("Z", "+00:00"))
+                >= datetime.datetime.fromisoformat(deployment["deployed_at"].replace("Z", "+00:00"))
+            and isinstance(deployment.get("deployment_id"), str) and bool(deployment["deployment_id"].strip())
+            and deployment.get("http_status") == 200
             and deployment.get("reviewer_id") != deployment.get("author_id")
+            and deployment.get("live_commit") == d.get("production_commit_sha")
             and bool(COMMIT.fullmatch(str(deployment.get("live_commit", "")))))
         if not report["live_site_confirmed"]:
             issues.append("Live GitHub Pages deployment has not been independently confirmed")
