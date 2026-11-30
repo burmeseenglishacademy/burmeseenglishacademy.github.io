@@ -5,7 +5,7 @@
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Frozen shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Frozen review-task blob:** `b1272a7a74b885547d7feb7b10574ed3cce7bf0a`  
-**Method:** Publisher dictionary and topic-tag search-result extracts. The source pages were not directly opened in this research pass; these are dated author-side source observations, not direct-page verification, independent review, or approval. URLs, exact POS/sense, source form, observation date and access method are preserved in the companion JSON packet.
+**Method:** Publisher dictionary and topic-tag search-result extracts. The source pages were not directly opened in this research pass; these are dated author-side source observations, not direct-page verification, independent review, or approval. This is not independent signoff. URLs, exact POS/sense, source form, observation date and access method are preserved in the companion JSON packet.
 
 ## Findings
 
