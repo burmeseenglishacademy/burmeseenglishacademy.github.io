@@ -67,3 +67,22 @@ This is author-side triage only. The review-task file remains authoritative; no 
 Oxford 3000 PDF was opened directly on 2026-11-30; its word/POS list is not a sense-by-sense CEFR judgement. Cambridge publisher-indexed extracts were observed on 2026-11-30, while direct page opens returned HTTP 403. Exact URLs, source limits, Myanmar triage and source/task/starter provenance are recorded in `draft/CEFR-1000-EVIDENCE-2026-11-30-A2-WORLD-LIFE-THROUGH-WHILE-PART-BETTER-TEAM-SOMEONE-EXACT-SENSE-TRIAGE.md`.
 
 No automatic retiering. No shortlist, task, reviewer, review flag, approval, audio, release manifest or production field changed. No independent reviewer participated. These are author-side research leads only. No per-lemma WordNet audit or comprehensive named-entity audit was performed; the selected entries are ordinary common-word senses and WordNet is not CEFR evidence.
+
+
+---
+
+## 2026-11-30 addendum — B1 final-ten source conflicts and exact-sense triage
+
+**Tasks:** `CEFR1000-B1-0591`–`CEFR1000-B1-0600` (silver, spread, adult, artist, edition, apparently, prison, handle, produce, leadership). Frozen shortlist/task blobs: `475e68ae17ab97bd937e73e5ce4794e0dcd76551` / `77abf35146825f05e3e58cfdd7a73b3c7302c967`; original starter blob `b04dd85db5cfae131c25aa4c73109778991b6fdc`, indices 839–843 and 884, 887–890.
+
+Cambridge publisher page extracts observed 2026-11-30 provide exact-sense challenge leads: **silver** metal noun A2; **spread** wider-area verb B2; **adult** noun A1; **artist** visual-art noun A2; **apparently** adverb B2; **prison** noun B1; **handle** deal-with verb B1; **produce** make/grow verb B1; **leadership** noun C1. The earlier edition cross-publisher B1/B2 discrepancy remains unresolved. High-priority provisional-level challenges are silver, spread, adult, artist, apparently and leadership. Do not auto-retier: word/POS, sense, frequency, curriculum fit and exact source granularity need human adjudication.
+
+Myanmar/example triage is in `draft/CEFR-1000-EVIDENCE-2026-11-30-B1-SILVER-TO-LEADERSHIP-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`. In particular, apparently blends reported information and inference; edition remains a prior publisher conflict; and the selected examples are generally grammatical, but the reviewer must confirm sense alignment. This is author-side research only. All ten remain held and pending; no `reviewed_*`, `release_approved`, reviewer identity, signature or task status was changed.
+
+## 2026-11-30 addendum — B2 final-ten source conflicts and unsubstantiated formula sense
+
+**Tasks:** `CEFR1000-B2-0791`–`CEFR1000-B2-0800` (household, occur, alongside, anxiety, charity, discovery, formal, formula, innocent, mystery). Frozen shortlist/task blobs: `475e68ae17ab97bd937e73e5ce4794e0dcd76551` / `77abf35146825f05e3e58cfdd7a73b3c7302c967`; original starter blob `b04dd85db5cfae131c25aa4c73109778991b6fdc`, indices 905–914.
+
+Cambridge publisher page extracts observed 2026-11-30: **household** B2; **occur** selected happen verb B2; **alongside** preposition/adverb C1; **anxiety** worry noun B2; **charity** organisation noun B1; **discovery** finding noun B2; **formal** official/procedural adjective C1 (separate serious/occasion sense B2); **innocent** not-guilty adjective B2; **mystery** unexplained-thing noun B1. **Formula** is a critical source-granularity blocker: Cambridge's C1 marker applies to a standard/accepted method sense, not clearly to the selected mathematical-rule sense; Oxford's “Maths and measurement / Scientific research c1” are topic tags, not headword CEFR. Do not use them as proof of C1 or treat B2 as substantiated without independent exact-sense evidence.
+
+The strongest provisional-level challenges are alongside, charity, formal and mystery; formula remains unsubstantiated for the mathematical sense. Myanmar and original-example triage is in `draft/CEFR-1000-EVIDENCE-2026-11-30-B2-HOUSEHOLD-TO-MYSTERY-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`. In particular, discovery's definition describes the act while its example leans toward the result; reviewers should align the sense. No automatic retiering or copy change was made. All ten remain held and pending; no independent receipt or approval was created.
