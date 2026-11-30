@@ -1,6 +1,6 @@
 # C1 exact-sense and part-of-speech triage: spy, sacred, legendary — 2026-12-01
 
-**Scope:** Three existing C1 provisional shortlist rows only. This is author-side source research, not independent review, not an approval, and not a change to the frozen 1,000-word shortlist.
+**Scope:** Three existing C1 provisional shortlist rows only. This is author-side source research, not independent review, not independent signoff, not an approval, and not a change to the frozen 1,000-word shortlist.
 
 - Branch: `cefr-5000-bilingual-qa-staging`
 - Observation date: 2026-12-01
