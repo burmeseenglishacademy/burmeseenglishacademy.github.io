@@ -157,6 +157,8 @@ def validate(data,root=None,verify_audio=False):
         level=row.get('level')
         if level not in TARGETS:fail(f'{n}: invalid level {level}')
         else:counts[level]+=1
+        if row.get('editorial_hold') is not False:fail(f'{n}: editorial hold must be explicitly lifted by the approved manifest')
+        if row.get('release_approved') is not True:fail(f'{n}: explicit release_approved flag required')
         for field in ('english_definition','burmese_meaning','example_sentence','part_of_speech'):
             if not isinstance(row.get(field),str) or not normalize(row[field]):fail(f'{n}: missing {field}')
         if not MYANMAR.search(str(row.get('burmese_meaning',''))):fail(f'{n}: Burmese script required')
