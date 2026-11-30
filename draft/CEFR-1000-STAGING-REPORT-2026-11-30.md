@@ -868,3 +868,26 @@ The workflow also passed synthetic negative tests for Pages size/bandwidth/build
 The current update is a documentation/research-only commit on cefr-5000-bilingual-qa-staging. Final post-update run IDs and decoded job summaries will be recorded separately in draft/CEFR1000-CI-VERIFICATION-2026-11-30.md after the workflows complete.
 
 **Decision: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** Production main was verified at dca0db7aa30118ecc18350db8dc406e6cac91554 before this staging-only commit and was not modified.
+
+
+---
+
+## C1 fifteenth batch — exact-sense, CEFR and bilingual triage — 2026-11-30
+
+Added [C1 fifteenth ten-word exact-sense, CEFR and bilingual triage](CEFR-1000-EVIDENCE-2026-11-30-C1-FIFTEENTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), covering frozen tasks CEFR1000-C1-0933 through CEFR1000-C1-0942: circumspect, coercion, conundrum, corroborate, credence, deference, delineate, dichotomy, disseminate and eclectic.
+
+The note pins each task to recovery-batch 57 path/index and blob SHA 7eaf88b9ed7687b26ccde713262f10fb209743a, frozen shortlist blob 475e68ae17ab97bd937e73e5ce4794e0dcd76551 and task blob 77abf35146825f05e3e58cfdd7a73b3c7302c967. All ten source records still have blank external English/Myanmar/CEFR source fields and false review/approval flags.
+
+Publisher sense checks were recorded for all ten using Cambridge, Oxford Advanced Learner's Dictionary and Collins COBUILD URLs, with 2026-11-30 observation dates. The official Oxford 3000 and Oxford 5000-by-CEFR PDFs were opened and searched; none of the ten headwords was found in either inspected core list. This is a core-list non-match, not proof of a lower level or proof of unsuitability. Cambridge search-indexed translated dictionary pages surfaced C1 tags for coercion and delineate only; these are weak word-level leads, not direct exact-sense CEFR receipts. No inspected publisher CEFR label was found for the other eight. Collins supplied useful exact-sense definitions but no CEFR assignment in the inspected extracts.
+
+Editorial risks and suggested human-review actions are recorded for all ten. Notable points include: coercion's draft “pressure” is too broad unless force/threat is explicit; conundrum's “no obvious solution” is narrower than the publisher problem sense; deference's draft definition overstates acceptance/obedience; delineate merges a boundary sense with the detailed-description sense; dichotomy needs stronger opposition than mere contrast; and credence must not be confused with the unrelated WordNet noun sense “credence table/sideboard”. Princeton WordNet's own description confirms it is sense-based and no longer actively developed; it is not CEFR evidence. No named entity was detected in these ten headwords/examples, but the source batch has no named-entity provenance metadata.
+
+The note suggests more precise Myanmar wording and new original examples without editing the frozen shortlist. The ten tasks remain pending; no reviewer identity, signed decision, source receipt, approval or review flag was created.
+
+### Frozen inventory and release gate
+
+The shortlist and task blobs remain unchanged. Per-level counts remain 200 written / 200 unique / 200 pending tasks / 0 independently checked / 0 approved for A1, A2, B1, B2 and C1 (1,000 total). All 1,000 editorial holds remain in place.
+
+The release-evidence register remains BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH. There are still 0 independent review receipts and 0 real final-manifest George/Emma listening receipts. Matched desktop/mobile regression, physical iPhone Safari review, measured Pages-limit evidence, final protected-asset/privacy attestations and confirmed production deployment remain absent. This source note does not satisfy any release gate.
+
+**Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** Production main and all protected production assets remain untouched.
