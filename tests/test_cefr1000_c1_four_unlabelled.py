@@ -1,0 +1,110 @@
+"""Adversarial tests for four C1 exact-sense leads without visible CEFR labels."""
+from pathlib import Path
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from audit_cefr1000_c1_four_unlabelled import audit
+
+FILES = (
+    "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.json",
+    "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.md",
+    "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+)
+
+
+class FourUnlabelledC1Tests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        for rel in FILES:
+            target = self.root / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(ROOT / rel, target)
+
+    def packet(self):
+        return json.loads((self.root / FILES[0]).read_text(encoding="utf-8"))
+
+    def save(self, data):
+        (self.root / FILES[0]).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def test_current_packet_passes_as_author_side_research_only(self):
+        self.assertEqual(audit(self.root), [])
+
+    def test_research_cannot_claim_approval(self):
+        data = self.packet()
+        data["approval"] = True
+        self.save(data)
+        self.assertTrue(any("cannot claim independent review or approval" in e for e in audit(self.root)))
+
+    def test_wrong_headword_binding_fails(self):
+        data = self.packet()
+        data["entries"][0]["headword"] = "circumspection"
+        self.save(data)
+        self.assertTrue(any("headword/POS/level/disposition mismatch" in e for e in audit(self.root)))
+
+    def test_invented_cefr_label_fails(self):
+        data = self.packet()
+        data["entries"][1]["source_evidence"][0]["cefr_label"] = "C1"
+        self.save(data)
+        self.assertTrue(any("CEFR label was invented" in e for e in audit(self.root)))
+
+    def test_direct_page_access_cannot_be_fabricated(self):
+        data = self.packet()
+        data["entries"][0]["source_evidence"][0]["direct_page_opened"] = True
+        self.save(data)
+        self.assertTrue(any("publisher access limitation/status misrepresented" in e for e in audit(self.root)))
+
+    def test_wrong_source_url_fails(self):
+        data = self.packet()
+        data["entries"][0]["source_evidence"][0]["url"] = "https://dictionary.cambridge.org/dictionary/english/circumspection"
+        self.save(data)
+        self.assertTrue(any("unexpected publisher URL" in e for e in audit(self.root)))
+
+    def test_shortlist_blob_drift_fails(self):
+        path = self.root / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
+        path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
+        self.assertTrue(any("shortlist_blob_sha" in e for e in audit(self.root)))
+
+    def test_review_task_blob_drift_fails(self):
+        path = self.root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
+        path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
+        self.assertTrue(any("review_tasks_blob_sha" in e for e in audit(self.root)))
+
+    def test_editorial_hold_cannot_be_cleared(self):
+        shortlist_path = self.root / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
+        data = json.loads(shortlist_path.read_text(encoding="utf-8"))
+        row = next(r for r in data["entries"] if r["word"] == "circumspect")
+        row["editorial_hold"] = False
+        shortlist_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        self.assertTrue(any("shortlist_blob_sha" in e for e in audit(self.root)))
+
+    def test_wordnet_cannot_supply_cefr(self):
+        data = self.packet()
+        data["entries"][0]["wordnet_and_named_entity_provenance"]["wordnet_derived_cefr"] = True
+        self.save(data)
+        self.assertTrue(any("WordNet must not supply a CEFR label" in e for e in audit(self.root)))
+
+    def test_task_level_source_fields_are_not_silently_mutated(self):
+        path = self.root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        row = next(r for r in data["tasks"] if r["task_id"] == "CEFR1000-C1-0933")
+        row["source_evidence_urls"] = ["https://dictionary.cambridge.org/dictionary/english/circumspect"]
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        self.assertTrue(any("review_tasks_blob_sha" in e for e in audit(self.root)))
+
+    def test_note_must_disclose_search_extract_and_no_signoff(self):
+        path = self.root / FILES[1]
+        text = path.read_text(encoding="utf-8").replace("not independent signoff", "reviewed")
+        path.write_text(text, encoding="utf-8")
+        self.assertTrue(any("not independent signoff" in e for e in audit(self.root)))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

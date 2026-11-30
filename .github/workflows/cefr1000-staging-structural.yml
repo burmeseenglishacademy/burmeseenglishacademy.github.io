@@ -13,6 +13,13 @@ on:
       - 'scripts/cefr1000_release_preflight.py'
       - 'tests/test_cefr1000_release_preflight_adversarial.py'
       - '.github/workflows/cefr1000-staging-structural.yml'
+      - 'draft/CEFR-1000-EVIDENCE-*.md'
+      - 'draft/CEFR-1000-EVIDENCE-*.json'
+      - 'draft/CEFR-1000-STAGING-REPORT-*.md'
+      - 'tools/validate_cefr1000_evidence_notes.py'
+      - 'tests/test_cefr1000_evidence_notes.py'
+      - 'tools/audit_cefr1000_c1_four_unlabelled.py'
+      - 'tests/test_cefr1000_c1_four_unlabelled.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -53,6 +60,12 @@ jobs:
           python-version: '3.12'
       - name: Check all 1000 entries and independent-review task alignment
         run: python scripts/cefr1000_fail_closed_intake.py
+      - name: Validate dated author-side source notes and C1 exact-sense packet
+        run: |
+          python tools/validate_cefr1000_evidence_notes.py
+          python tools/audit_cefr1000_c1_four_unlabelled.py
+          python -m unittest discover -s tests -p 'test_cefr1000_c1_four_unlabelled.py' -v
+          python tests/test_cefr1000_evidence_notes.py
       - name: Exercise adversarial provenance regressions
         run: python -m unittest discover -s tests -p 'test_cefr1000_review_intake_provenance.py' -v
 

@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_APPROVAL",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-12-01",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "b1272a7a74b885547d7feb7b10574ed3cce7bf0a",
+  "note_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.md",
+  "summary": {
+    "entries": 4,
+    "publisher_dictionary_extracts": 8,
+    "explicit_word_level_cefr_labels": 0,
+    "direct_publisher_page_inspections": 0,
+    "independent_approvals": 0
+  },
+  "methodology_sources": [
+    {
+      "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-01",
+      "source_search_result_ref": "turn713824search5",
+      "direct_open_attempt_ref": "turn611796view9",
+      "direct_open_status": "HTTP_403_FORBIDDEN",
+      "scope": "Oxford states CEFR grades language abilities, not individual vocabulary items; Oxford 3000 and Oxford 5000 core vocabulary lists are aligned to CEFR for learner guidance. This methodology statement does not assign a level to any of the four headwords."
+    }
+  ],
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0933",
+      "headword": "circumspect",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH57.json",
+      "source_index": 15,
+      "source_blob_sha": "7eaf88b9ed7687b26ccde713262f10fb209743a8",
+      "shortlist_snapshot": {
+        "english_definition": "Careful to consider possible risks before acting or speaking.",
+        "burmese_meaning": "လုပ်ဆောင်ခြင်း သို့မဟုတ် ပြောဆိုခြင်းမပြုမီ ဖြစ်နိုင်သည့် အန္တရာယ်များကို သတိထားစဉ်းစားသော",
+        "example_sentence": "The director was circumspect when discussing the proposed merger."
+      },
+      "cefr_disposition": "UNSUBSTANTIATED_C1_NO_VISIBLE_PUBLISHER_CEFR_LABEL",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/circumspect",
+          "exact_headword": "circumspect",
+          "surface_form": "circumspect",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Cambridge English Dictionary extract defines the adjective as careful not to take risks and gives an example about officials being circumspect when discussing talks.",
+          "source_search_result_ref": "turn283323search2",
+          "direct_open_attempt_ref": "turn611796view2",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/circumspect",
+          "exact_headword": "circumspect",
+          "surface_form": "circumspect",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Oxford extract defines the adjective as thinking very carefully before acting because risks may be involved; it gives a financial-affairs example.",
+          "source_search_result_ref": "turn317354search0",
+          "direct_open_attempt_ref": "turn611796view5",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        }
+      ],
+      "english_example_triage": "The sentence is grammatical; “when discussing” correctly introduces the context in which the director is cautious. Both publisher extracts support the risk-aware adjective sense.",
+      "myanmar_editorial_triage_unapproved": "The first-pass gloss conveys risk awareness, but its long relative-clause form may be simplified to “အန္တရာယ်ဖြစ်နိုင်ခြေများကို ထည့်သွင်းစဉ်းစားပြီး သတိကြီးစွာ ပြောဆို/လုပ်ဆောင်သော”. A fluent reviewer should choose the most natural concise learner gloss.",
+      "cross_level_and_lexical_risks": [
+        "No same-headword cross-level duplicate was found in the frozen 1,000-entry shortlist for this row; this is a mechanical spelling check, not semantic adjudication.",
+        "The publisher extracts support the selected lexical sense but show no explicit CEFR level for that headword. Do not infer C1 from formality, rarity, dictionary inclusion or WordNet.",
+        "Oxford's methodology page says CEFR describes learner abilities and that Oxford 3000/5000 lists are aligned to CEFR; these entry extracts do not establish inclusion in Oxford 5000."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "No named-entity sense is indicated by the frozen ordinary-word example for this row. The project-wide named-entity and historical WordNet provenance audits remain open."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher entries, verify the exact lexical sense and an appropriate CEFR framework/list placement, and separately review English, fluent Myanmar and original example grammar. The author-side search extracts are not independent signoff.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0984",
+      "headword": "equanimity",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_index": 37,
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "shortlist_snapshot": {
+        "english_definition": "Calmness and self-control during difficult situations.",
+        "burmese_meaning": "ခက်ခဲသော အခြေအနေများတွင် တည်ငြိမ်စိတ်နှင့် မိမိကိုယ်ကို ထိန်းချုပ်နိုင်မှု",
+        "example_sentence": "She handled the unexpected criticism with remarkable equanimity."
+      },
+      "cefr_disposition": "UNSUBSTANTIATED_C1_NO_VISIBLE_PUBLISHER_CEFR_LABEL",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/equanimity",
+          "exact_headword": "equanimity",
+          "surface_form": "equanimity",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Cambridge entry defines the uncountable noun as a calm mental state, especially after shock, disappointment or in a difficult situation.",
+          "source_search_result_ref": "turn713824search1",
+          "direct_open_attempt_ref": "turn611796view3",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/equanimity",
+          "exact_headword": "equanimity",
+          "surface_form": "equanimity",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Oxford entry defines the noun as a calm state of mind in which a person does not become angry or upset, especially in difficult situations.",
+          "source_search_result_ref": "turn317354search1",
+          "direct_open_attempt_ref": "turn611796view6",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        }
+      ],
+      "english_example_triage": "The sentence is grammatical and the collocation “with equanimity” matches both publisher examples. The definition and example both select calm self-control under difficulty.",
+      "myanmar_editorial_triage_unapproved": "“ခက်ခဲသော အခြေအနေများတွင် စိတ်တည်ငြိမ်စွာ ရင်ဆိုင်နိုင်မှု” may read more naturally and directly than the current abstract wording. This is an editorial suggestion only.",
+      "cross_level_and_lexical_risks": [
+        "No same-headword cross-level duplicate was found in the frozen 1,000-entry shortlist for this row; this is a mechanical spelling check, not semantic adjudication.",
+        "The publisher extracts support the selected lexical sense but show no explicit CEFR level for that headword. Do not infer C1 from formality, rarity, dictionary inclusion or WordNet.",
+        "Oxford's methodology page says CEFR describes learner abilities and that Oxford 3000/5000 lists are aligned to CEFR; these entry extracts do not establish inclusion in Oxford 5000."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "No named-entity sense is indicated by the frozen ordinary-word example for this row. The project-wide named-entity and historical WordNet provenance audits remain open."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher entries, verify the exact lexical sense and an appropriate CEFR framework/list placement, and separately review English, fluent Myanmar and original example grammar. The author-side search extracts are not independent signoff.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0963",
+      "headword": "tenacious",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH57.json",
+      "source_index": 47,
+      "source_blob_sha": "7eaf88b9ed7687b26ccde713262f10fb209743a8",
+      "shortlist_snapshot": {
+        "english_definition": "Very determined and unwilling to give up.",
+        "burmese_meaning": "အလွန်စိတ်ပိုင်းဖြတ်ထားပြီး အလွယ်တကူ လက်မလျှော့သော",
+        "example_sentence": "The tenacious researcher continued despite repeated setbacks."
+      },
+      "cefr_disposition": "UNSUBSTANTIATED_C1_NO_VISIBLE_PUBLISHER_CEFR_LABEL",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/tenacious",
+          "exact_headword": "tenacious",
+          "surface_form": "tenacious",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Cambridge English Dictionary entry distinguishes physical holding from the determined sense; the determined sense is unwilling to accept defeat or stop doing something.",
+          "source_search_result_ref": "turn283323search3",
+          "direct_open_attempt_ref": "turn611796view4",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/tenacious",
+          "exact_headword": "tenacious",
+          "surface_form": "tenacious",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Oxford entry includes a determined sense: not giving up something easily; it separately includes physical grip and persistence of an illness.",
+          "source_search_result_ref": "turn317354search3",
+          "direct_open_attempt_ref": "turn611796view7",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        }
+      ],
+      "english_example_triage": "The sentence is grammatical and selects the determined-person sense, not the separate physical-grip or persistent-illness senses. “Tenacious researcher” is a natural adjective–noun combination.",
+      "myanmar_editorial_triage_unapproved": "“ဇွဲမလျှော့သော၊ အလွယ်တကူ လက်မလျှော့သော” is shorter and more idiomatic for the selected determined-person sense. A fluent reviewer should check register and redundancy.",
+      "cross_level_and_lexical_risks": [
+        "No same-headword cross-level duplicate was found in the frozen 1,000-entry shortlist for this row; this is a mechanical spelling check, not semantic adjudication.",
+        "The publisher extracts support the selected lexical sense but show no explicit CEFR level for that headword. Do not infer C1 from formality, rarity, dictionary inclusion or WordNet.",
+        "Oxford's methodology page says CEFR describes learner abilities and that Oxford 3000/5000 lists are aligned to CEFR; these entry extracts do not establish inclusion in Oxford 5000."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "No named-entity sense is indicated by the frozen ordinary-word example for this row. The project-wide named-entity and historical WordNet provenance audits remain open."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher entries, verify the exact lexical sense and an appropriate CEFR framework/list placement, and separately review English, fluent Myanmar and original example grammar. The author-side search extracts are not independent signoff.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0964",
+      "headword": "ubiquitous",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH57.json",
+      "source_index": 48,
+      "source_blob_sha": "7eaf88b9ed7687b26ccde713262f10fb209743a8",
+      "shortlist_snapshot": {
+        "english_definition": "Present or found almost everywhere.",
+        "burmese_meaning": "နေရာတိုင်းနီးပါးတွင် တွေ့ရှိနိုင်သော",
+        "example_sentence": "Smartphones have become ubiquitous in large cities."
+      },
+      "cefr_disposition": "UNSUBSTANTIATED_C1_NO_VISIBLE_PUBLISHER_CEFR_LABEL",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/ubiquitous",
+          "exact_headword": "ubiquitous",
+          "surface_form": "ubiquitous",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Cambridge Learner's Dictionary extract defines the adjective as seeming to be in all places.",
+          "source_search_result_ref": "turn699370search3",
+          "direct_open_attempt_ref": "turn752643view0",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Learner's Dictionaries",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/ubiquitous",
+          "exact_headword": "ubiquitous",
+          "surface_form": "ubiquitous",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_VISIBLE_CEFR_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "publisher_source": true,
+          "sense_or_level_note": "The Oxford entry defines the adjective as seeming to be everywhere or in several places at once; very common.",
+          "source_search_result_ref": "turn317354search4",
+          "direct_open_attempt_ref": "turn611796view8",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "additional_surface_forms": []
+        }
+      ],
+      "english_example_triage": "The sentence is grammatical and uses the sense of something becoming very common or seemingly everywhere. It is a suitable original example for the selected adjective sense.",
+      "myanmar_editorial_triage_unapproved": "“နေရာအနှံ့အပြားတွင် တွေ့ရသော” is a more concise natural alternative to the current literal wording. A fluent reviewer should decide whether “နေရာတိုင်းနီးပါး” or “နေရာအနှံ့အပြား” best expresses the intended register.",
+      "cross_level_and_lexical_risks": [
+        "No same-headword cross-level duplicate was found in the frozen 1,000-entry shortlist for this row; this is a mechanical spelling check, not semantic adjudication.",
+        "The publisher extracts support the selected lexical sense but show no explicit CEFR level for that headword. Do not infer C1 from formality, rarity, dictionary inclusion or WordNet.",
+        "Oxford's methodology page says CEFR describes learner abilities and that Oxford 3000/5000 lists are aligned to CEFR; these entry extracts do not establish inclusion in Oxford 5000."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "No named-entity sense is indicated by the frozen ordinary-word example for this row. The project-wide named-entity and historical WordNet provenance audits remain open."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher entries, verify the exact lexical sense and an appropriate CEFR framework/list placement, and separately review English, fluent Myanmar and original example grammar. The author-side search extracts are not independent signoff.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    }
+  ],
+  "release_effect": "Research-only. No shortlist entry, review task, reviewer identity, review flag, source task URL/date field, audio, device, hosting, production or release field changed. All four entries remain on editorial hold."
+}
