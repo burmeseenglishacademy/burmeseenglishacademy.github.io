@@ -32,3 +32,18 @@ Research entry points for reviewers (**not newly verified sources in this run**)
 
 ## Release-blocker inventory
 No evidence here establishes independent review, final approved lexical-sense manifest, George/Emma four-recordings-per-entry generation and actual listening, browser/mobile regression, physical iPhone Safari QA, GitHub Pages hosting clearance, or production deployment. Existing production 54 lessons, separate IELTS 1,000-word bank, audio and privacy remain protected. **Do not merge, publish or promote.**
+
+
+---
+
+## 2026-11-30 addendum — A1 `stand` verb publisher-level conflict
+
+**Ticket:** `CEFR1000-A1-0197` — `stand`, verb, selected meaning “to be upright on your feet.” The frozen A1 example is “I stand near the door.” Myanmar gloss: `မတ်တတ်ရပ်သည်`.
+
+- Cambridge Learner's Dictionary, `stand` verb (ON FEET), labels the upright body-position sense **A2**: https://dictionary.cambridge.org/dictionary/learner-english/stand
+- Oxford University Press, official Oxford 3000 PDF, lists `stand v. A1` and `stand n. B2` (directly opened/searched 2026-11-30, PDF line 2564): https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf
+- Cambridge's selected-sense label is more explicit for the body-position meaning; Oxford supplies word/POS-level evidence without a finer sense split. This is a genuine publisher disagreement, not a basis for automatic retiering.
+- Disposition: **retain provisional A1 only as a held candidate; require independent exact-sense adjudication before any decision**. Do not mark source-reviewed or approved. The headword/POS is not a named entity. A per-lemma WordNet 3.1 audit has not been performed; WordNet must not be used as a CEFR label.
+- Observation date: 2026-11-30. Research packet: `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-BANANA-TO-SPEAK-EXACT-SENSE-AND-MYANMAR-TRIAGE.md`. Source shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`.
+
+This is author-side triage only. The review-task file remains authoritative; no reviewer identity, receipt, `reviewed_*` flag, approval or editorial-hold field was changed.
