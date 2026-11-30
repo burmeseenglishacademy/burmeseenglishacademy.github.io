@@ -1375,3 +1375,51 @@ For report commit `944ed7197201cc7e5ba7716b8fa24cc268398b6d`, the connected GitH
 The relevant workflow definitions remain configured for pushes to `cefr-5000-bilingual-qa-staging` and include the A1–C1 structural matrix, controlled independent-evidence denial, and go-live evidence QC path filters. Configuration is not a completed run. Historical successful run IDs listed above remain tied to their exact historical commits only.
 
 No workflow was rerun, no branch protection setting was changed, and no production setting or branch was touched. The final report append itself will create another staging commit; until exact-head run IDs, job conclusions and decoded logs are available for that new commit, it must also be treated as **CI NOT VERIFIED**.
+
+
+---
+
+## A1 banana-to-speak exact-sense and publisher crosswalk — 2026-11-30
+
+Added author-side research packet `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-BANANA-TO-SPEAK-EXACT-SENSE-AND-MYANMAR-TRIAGE.md` in commit `51c93e5def433d89faa0e77802c67fe90265224a`, then indexed its provenance in `draft/CEFR-1000-RELEASE-EVIDENCE.json` at commit `8640811fd077c90d98b27b1a5764c936f9cf4bda`. The author-side notes array now contains **44** notes. All independent-review, audio, browser, physical-device, hosting, preservation and deployment receipt arrays remain empty.
+
+The packet covers held tasks `CEFR1000-A1-0191`–`CEFR1000-A1-0200`: **banana, potato, soup, walk, run, sit, stand, sleep, wake, speak**. Cambridge publisher extracts observed 2026-11-30 label the selected banana/potato/soup noun senses A1 and the selected walk/run/sit/sleep/wake/speak verb senses A1. Cambridge labels the selected upright-body **stand** verb A2. Oxford's official Oxford 3000 PDF was directly opened and searched on 2026-11-30: banana noun A1 (line 223), potato noun A1 (2032), soup noun A1 (2527), run verb A1/noun A2 (2306), sit verb A1 (2461), sleep verb A1/noun A2 (2475), speak verb A1 (2532), stand verb A1/noun B2 (2564), wake verb A1 (2923), and walk verb/noun A1 (2924).
+
+**Material discrepancy:** the provisional A1 **stand** verb is Cambridge A2 versus Oxford 3000 A1. Cambridge labels the selected body-position sense directly; Oxford records word/POS rather than a detailed sense split. This remains unresolved and held; no automatic retiering was made. The run/sleep/walk noun-level differences are not transferred to the selected verb entries.
+
+Myanmar triage found the ten current glosses broadly accurate: ငှက်ပျောသီး, အာလူး, ဟင်းချို/စွပ်ပြုတ်, လမ်းလျှောက်သည်, ပြေးသည်, ထိုင်သည်, မတ်တတ်ရပ်သည်, အိပ်သည်, အိပ်ရာနိုးသည်, စကားပြောသည်. The ten current examples are grammatical and broadly natural. “I sleep eight hours” is grammatical; “I sleep for eight hours each night” is a fuller optional alternative. “I wake at seven” is idiomatic British English. These are author-side suggestions only, not review receipts.
+
+The note records exact Cambridge and Oxford URLs, observation date, task IDs, source indices and shortlist/task/starter blob provenance. Princeton WordNet documentation says the project is no longer developed and that its lexical database represents distinct meanings in separate synsets; this reinforces sense separation for polysemous verbs such as run, stand, sleep, wake, walk and speak. A per-lemma WordNet 3.1 audit was **not** performed and WordNet is not CEFR evidence. No comprehensive named-entity audit is claimed.
+
+### Exact inventory and release status
+
+The frozen shortlist and task JSON remain unchanged: shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; task blob `77abf35146825f05e3e58cfdd7a73b3c7302c967`. The inventory remains 200 written / 200 unique / 200 holds / 200 pending tasks / 0 independently approved at each of A1, A2, B1, B2 and C1. Total: 1,000 written, 1,000 holds, 1,000 pending, 0 independently approved. All English, Myanmar, example, CEFR and pronunciation review flags remain false.
+
+### Actual Actions baseline for the preceding branch head
+
+Before the research-note and register commits, branch head `88cd1664d91dbf8970df7ad3698406d8ab2265e0` had these push-triggered runs, fetched from the repository Actions API and inspected at job and decoded-log level:
+
+| Workflow | Run | Actual result |
+|---|---:|---|
+| Five-level structural QA | [46404433989](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46404433989) | 7/7 jobs successful. A1, A2, B1, B2 and C1 each logged 200 provisional, 200 review tasks, 0 independently verified, BLOCKED; intake/adversarial and release-veto jobs passed. |
+| Staging structural QA | [46404433827](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46404433827) | 14/14 jobs successful, including five per-level integrity and five cross-level jobs, corruption rejection, audio adversarial checks and controlled release denial. |
+| Independent evidence gate | [46404433857](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46404433857) | 1/1 job successful by verifying the expected controlled denial: 1,000 provisional, 0 independently approved. |
+| Go-live documentary QC | [46404433900](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46404433900) | 1/1 job successful. Logs explicitly block publication: no independent manifest, no real George/Emma listening, no matched desktop/mobile regression, no physical iPhone Safari evidence, no measured hosting evidence, no preservation/privacy attestation, and no formal approval. Protected production-asset diff passed. |
+
+These runs checked out exactly `88cd1664d91dbf8970df7ad3698406d8ab2265e0`; they are a verified historical baseline, not CI evidence for the new research, register or report commits. The go-live run's Pages size/bandwidth/deployment/build-frequency assertions are synthetic guard checks, not live hosting measurements.
+
+The current report append creates another staging commit. Its push-triggered runs must be fetched and checked separately; no pass is inferred from the baseline above.
+
+### Release blockers and production protection
+
+- Independent English/Myanmar/example/exact-sense CEFR approvals: **0/1,000**.
+- Real George/Emma final headword/example listening receipts: **0/1,000**.
+- Matched desktop/mobile browser regression receipts: **0**.
+- Physical iPhone Safari evidence: **absent**.
+- Measured GitHub Pages hosting evidence: **absent**.
+- Human preservation/privacy attestation for 54 lessons, the separate IELTS 1,000-word bank and established production audio: **absent**.
+- Approved release manifest and confirmed production deployment: **not evidenced**.
+
+Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No shortlist/task/reviewer/approval/audio/manifest/production field was changed. No branch protection setting was changed. No merge, main edit, publication or deployment occurred.
+
+**Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
