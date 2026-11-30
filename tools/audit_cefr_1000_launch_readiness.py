@@ -2543,7 +2543,7 @@ def audit(ledger=None, after_deployment=False):
                 or r.get("generator_provenance_url") == r.get("listening_evidence_url")):
             issues.append("Missing independent human listening or British voice generation provenance: " + text[:30] + "/" + voice)
             continue
-        file = ROOT / "audio" / voice / (hashlib.sha256(text.encode("utf8")).hexdigest()[:24] + ".mp3")
+        file = ROOT / "cefr-audio" / voice / (hashlib.sha256(text.encode("utf8")).hexdigest()[:24] + ".mp3")
         if not file.is_file() or hashlib.sha256(file.read_bytes()).hexdigest() != r["recording_sha256"]:
             issues.append("Audio listening fingerprint mismatch: " + text[:30] + "/" + voice)
             continue
