@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "observed_on": "2026-11-30",
+  "scope": "CEFR-1000 ONLY; author-side research, not independent signoff",
+  "frozen_provenance": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "77abf35146825f05e3e58cfdd7a73b3c7302c967",
+    "starter_path": "draft/A1-EDITORIAL-STARTER.json",
+    "starter_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "source_indices": "14-33"
+  },
+  "oxford_source": {
+    "title": "Oxford 3000",
+    "publisher": "Oxford University Press",
+    "url": "https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf",
+    "opened_directly_on": "2026-11-30",
+    "evidence_type": "headword/POS/level list; not exact-sense approval"
+  },
+  "cambridge_source_observation": {
+    "publisher": "Cambridge University Press",
+    "observed_on": "2026-11-30",
+    "evidence_type": "publisher search-index extracts; direct page access not independently confirmed in this run"
+  },
+  "entries": [
+    {
+      "task_id": "CEFR1000-A1-0015",
+      "headword": "yes",
+      "part_of_speech": "exclamation",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 3044,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/us/dictionary/essential-british-english/yes",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 agreement, willingness or positive answer; exclamation in Cambridge Essential British English.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0016",
+      "headword": "no",
+      "part_of_speech": "exclamation",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1790,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/no",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 negative answer/disagreement; distinguish the separate abbreviation no. = number.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0017",
+      "headword": "please",
+      "part_of_speech": "politeness marker",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 2003,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/please",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 polite-request marker; Oxford marks the separate verb A2.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0018",
+      "headword": "hello",
+      "part_of_speech": "exclamation",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1278,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/hello",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 greeting when meeting/starting a conversation; telephone greeting is another A1 use.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0019",
+      "headword": "goodbye",
+      "part_of_speech": "exclamation",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1207,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/goodbye",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 expression used when someone leaves.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0020",
+      "headword": "thank",
+      "part_of_speech": "verb",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 2722,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/thank-you",
+        "observed_on": "2026-11-30",
+        "sense_lead": "Oxford is direct A1 verb evidence; Cambridge A1 thank you is a phrase and must not be transferred to the verb.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0021",
+      "headword": "water",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 2950,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/water",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 uncountable liquid; area/body-of-water sense is A2; verb is B1 in Oxford.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0022",
+      "headword": "food",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1111,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/food",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 edible things people/animals eat; plant-nutrient use is contextual.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0023",
+      "headword": "home",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1309,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/home",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 noun place where one lives/belongs; adverb is also A1, adjective A2.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0024",
+      "headword": "family",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1026,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/us/dictionary/essential-british-english/family",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 related group especially parents and children; narrower children-of-two-parents sense B1.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0025",
+      "headword": "mother",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1725,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/mother",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 female-parent sense; title and verb uses separate.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0026",
+      "headword": "father",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1041,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/father",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 male-parent sense; priest/title and verb uses separate.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0027",
+      "headword": "school",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 2356,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/school",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 educational place; learning period/activities also A1; school-day time A2.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0028",
+      "headword": "teacher",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 2698,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/teacher",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 someone whose job is to teach, especially in a school or college.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0029",
+      "headword": "student",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 2624,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/student",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 someone studying at a school or university.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0030",
+      "headword": "book",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 323,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/book",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 noun pages fastened in a cover; booking/reserving verb A2.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0031",
+      "headword": "read",
+      "part_of_speech": "verb",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 2179,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/read",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 understand written words/symbols; reading aloud to others is a separate A2 use.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0032",
+      "headword": "in",
+      "part_of_speech": "preposition",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1374,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/in",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 spatial inside and temporal during senses; this card's example is spatial.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0033",
+      "headword": "on",
+      "part_of_speech": "preposition",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1847,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/on",
+        "observed_on": "2026-11-30",
+        "sense_lead": "A1 surface-contact/position sense; date/day is also A1; extended uses can be higher.",
+        "independent_verification": false
+      }
+    },
+    {
+      "task_id": "CEFR1000-A1-0034",
+      "headword": "have",
+      "part_of_speech": "verb",
+      "shortlist_level": "A1",
+      "oxford_3000": {
+        "level": "A1",
+        "line": 1258,
+        "exact_sense_verified": false
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/have",
+        "observed_on": "2026-11-30",
+        "sense_lead": "Main verb possession A1; auxiliary A2; have to modal A1.",
+        "independent_verification": false
+      }
+    }
+  ],
+  "editorial_triage": {
+    "example_flags": [
+      {
+        "task_id": "CEFR1000-A1-0023",
+        "issue": "The frozen example 'I go home after school' uses home adverbially, not as the selected noun.",
+        "candidate": "My home is near the school."
+      },
+      {
+        "task_id": "CEFR1000-A1-0020",
+        "issue": "'I thank my teacher' is grammatical but stiff/formal in ordinary conversation.",
+        "candidate": "I want to thank my teacher."
+      }
+    ],
+    "definition_flags": [
+      {
+        "task_id": "CEFR1000-A1-0028",
+        "issue": "Frozen English definition is broader than the occupational dictionary sense.",
+        "candidate": "Someone whose job is to teach, especially in a school or college."
+      },
+      {
+        "task_id": "CEFR1000-A1-0030",
+        "issue": "Frozen book definition could more clearly describe pages fastened together in a cover.",
+        "candidate": "A set of pages fastened together in a cover, usually with writing or pictures."
+      }
+    ],
+    "myanmar_register_flags": [
+      {
+        "task_id": "CEFR1000-A1-0017",
+        "issue": "ကျေးဇူးပြု၍ is formal/written; spoken alternatives depend on context."
+      },
+      {
+        "task_id": "CEFR1000-A1-0019",
+        "issue": "သွားတော့မယ်နော် is specifically the leaving speaker; no single Burmese equivalent fits all goodbye contexts."
+      },
+      {
+        "task_id": "CEFR1000-A1-0029",
+        "issue": "ကျောင်းသား/ကျောင်းသူ are gendered forms while English student is gender-neutral."
+      },
+      {
+        "task_id": "CEFR1000-A1-0033",
+        "issue": "အပေါ်မှာ is context-sensitive; မျက်နှာပြင်ပေါ်မှာ can clarify surface contact."
+      }
+    ],
+    "cross_level_risks": [
+      "please A1 exclamation vs A2 verb",
+      "water A1 liquid noun vs A2 area noun and B1 verb",
+      "family A1 related group vs B1 children-of-two-parents sense",
+      "home A1 noun/adverb vs A2 adjective",
+      "book A1 noun vs A2 verb",
+      "read A1 understanding written text vs A2 reading aloud",
+      "have A1 main verb vs A2 auxiliary; have to A1 modal"
+    ]
+  },
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_or_task_fields_changed": false,
+    "audio_generated_or_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  }
+}
