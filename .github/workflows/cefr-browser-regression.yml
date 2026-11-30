@@ -10,6 +10,7 @@ on:
       - cefr-vocabulary.js
       - cefr-vocabulary-data.js
       - cefr-audio-manifest.js
+      - 'cefr-audio/**'
       - audio-player.js
       - audio-integration.js
       - tests/production-browser.cjs
