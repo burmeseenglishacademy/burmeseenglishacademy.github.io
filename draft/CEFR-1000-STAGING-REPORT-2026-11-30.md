@@ -1320,3 +1320,47 @@ The go-live log's explicit blockers were: no independently approved 1,000-entry 
 The adversarial audio/release job in run 46365782121 rejected synthetic/forged cases for wrong-commit deployment, missing live URL, changed 54-lesson hash, privacy bound to another commit, wrong-manifest browser evidence, mobile evidence for another manifest, simulator-as-physical-iPhone evidence, Pages size/artifact/bandwidth/build-rate/deployment-time violations, author self-review/self-listening, generation provenance presented as listening, AI reviewer identity, stale content hashes, pending/conflicting CEFR signoff, generic source lists without exact headword excerpts, wrong spoken headword, and duplicate/mismatched George/Emma audio.
 
 These successful jobs demonstrate that the staging structural and fail-closed denial checks worked at that **older exact commit**. They do not establish that the new nose-to-dog research/report commits passed CI, and they do not satisfy human review, listening, physical-device, hosting measurement, preservation, or production gates. The final report head's own combined status and PR-only run lookup remain empty; no push-run success is inferred.
+
+
+---
+
+## A1 bird-to-chicken publisher crosswalk and level-conflict triage — 2026-11-30
+
+Added author-side research note `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-BIRD-TO-CHICKEN-EXACT-SENSE-AND-LEVEL-CONFLICT-TRIAGE.md` in commit `f956514b782312855c85518ab5697860b51bc726`; indexed the provenance note in `draft/CEFR-1000-RELEASE-EVIDENCE.json` at commit `491ab5371d562bb49e878b2c6ee4baaec49b6577`. The release-evidence register now has 43 author-side notes. Its independent-review, audio, browser, physical-device, hosting, preservation and deployment receipt fields remain empty/null.
+
+The packet covers held tasks `CEFR1000-A1-0181`–`CEFR1000-A1-0190`: **bird, fish, horse, cow, rabbit, rice, bread, egg, milk, chicken**. It records Cambridge Learner's Dictionary publisher search-indexed exact-sense CEFR labels observed on 2026-11-30 and a directly opened Oxford University Press Oxford 3000 by CEFR level PDF. Cambridge A1 labels were found for bird, fish, horse, cow, rice, bread, the food sense of egg, and milk. Cambridge labels the selected rabbit animal noun A2 and chicken bird/meat nouns A2. The Oxford A1 list includes bird (line 86), bread (104), chicken (143), cow (179), egg (235), fish (299), horse (380), milk (487), and rice (661). The PDF text search did not find rabbit; that non-match is not evidence for any alternative level. The Oxford Advanced Learner's Dictionary chicken entry has Birds a1 / Food a1 topic labels, which are not treated as a direct CEFR badge.
+
+**Material CEFR discrepancies:** rabbit is provisionally placed at A1 but Cambridge explicitly labels the selected animal noun A2; chicken is Cambridge A2 versus Oxford 3000 A1. Both remain on editorial hold for independent source reconciliation. No automatic retiering was made. The egg food sense is A1 in Cambridge, while its separate embryo/biological sense is B2; the senses must not be merged.
+
+Myanmar/editorial triage: distinguish **နွားမ** (the sex-specific cow sense) from generic **နွား**; distinguish **ဆန်** (uncooked rice grains) from **ထမင်း** (cooked rice); specify **ကြက်ဥ (အစားအစာအဖြစ်)** for the selected egg-food sense; and keep **ကြက်** (bird) separate from **ကြက်သား** (meat). Other selected glosses are broadly accurate. The ten frozen examples are grammatical and natural; “The fish swims in the river” correctly uses singular agreement, and the mass nouns rice, bread and milk correctly appear without articles. The note also proposes modest definition refinements for bird, fish, horse, cow and rabbit.
+
+The Cambridge evidence is from publisher-owned search-indexed extracts; the note does not claim that every full Cambridge page was directly fetched. The Oxford CEFR PDF was opened directly and the listed A1 lines checked. No independent human reviewer participated. No historical WordNet audit or comprehensive named-entity audit was performed; no WordNet membership is used as CEFR evidence.
+
+### Exact inventory recheck after the research
+
+The frozen shortlist and independent-review tasks were fetched and parsed in full after the research and evidence-register updates. Their blob SHAs remain shortlist `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and tasks `77abf35146825f05e3e58cfdd7a73b3c7302c967`. The counts are:
+
+| Level | Written | Unique headwords | Unique word/POS | Editorial holds | Pending review tasks | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 200 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 200 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 200 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 200 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 200 | 0 |
+| **Total** | **1000** | **1000** | **1000** | **1000** | **1000** | **0** |
+
+No shortlist or review-task fields were modified. All five editorial review flags remain false for every entry; no self-evaluation was converted into a human review receipt or approval.
+
+### Release blockers remain unchanged
+
+- Independent English, fluent Myanmar, original-example and source-backed exact-sense CEFR review: **0/1,000**.
+- Final British George/Emma headword and example audio actually listened to and signed off: **0/1,000**.
+- Matched desktop/mobile browser regression: **0 receipts**.
+- Physical iPhone Safari evidence: **absent**.
+- Measured GitHub Pages hosting/build-limit evidence: **absent**; synthetic threshold checks are not live measurements.
+- Human preservation/privacy attestation for 54 lessons, the separate IELTS 1,000-word bank and established George/Emma production audio: **absent**.
+- Approved release manifest and confirmed production deployment: **not evidenced**.
+
+Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. The staging branch comparison remains 2,877 commits ahead and 0 behind; this is not merge authorization. No merge, main edit, publication or deployment occurred. The exact-head Actions conclusions for the report commit must be fetched separately; no CI pass is inferred from historical runs.
+
+**Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.**
