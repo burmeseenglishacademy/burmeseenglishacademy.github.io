@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_APPROVAL",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-11-30",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "77abf35146825f05e3e58cfdd7a73b3c7302c967",
+  "source_batch_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+  "source_batch_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+  "note_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-C1-CAMBRIDGE-0801-0810-LEVEL-CONFLICTS.md",
+  "methodology_sources": [
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/",
+      "observed_on": "2026-11-30",
+      "scope": "Cambridge Learner's Dictionary description says it covers B1-B2 vocabulary from the English Vocabulary Profile; this is dictionary-wide scope, not a per-word label."
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/about.html",
+      "observed_on": "2026-11-30",
+      "scope": "Publisher and corpus provenance; not a per-word CEFR label."
+    }
+  ],
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0801",
+      "level": "C1",
+      "headword": "tribute",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 31,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "Something said or done to show respect or admiration.",
+      "burmese_meaning": "ဂုဏ်ပြုမှု၊ လေးစားအသိအမှတ်ပြုမှု",
+      "example_sentence": "The concert was a tribute to the late musician.",
+      "cefr_disposition": "CONFLICT_C1_VS_C2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/tribute",
+          "exact_headword": "tribute",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The noun sense is something said, written or given to show respect and admiration; it matches the shortlist's respectful-action sense. Cambridge marks this exact sense C2."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "လေးစားဂုဏ်ပြုကြောင်း ဖော်ပြသည့် စကား သို့မဟုတ် လုပ်ရပ်",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical and natural; the concert is the event organised in honour of the late musician.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0802",
+      "level": "C1",
+      "headword": "trigger",
+      "part_of_speech": "verb",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 32,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "To cause a particular event or reaction to happen.",
+      "burmese_meaning": "ဖြစ်ပေါ်စေသည်၊ အစပျိုးစေသည်",
+      "example_sentence": "A sudden price rise could trigger more complaints.",
+      "cefr_disposition": "UNSUBSTANTIATED_C1_NO_EXACT_LEVEL_LABEL",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/trigger",
+          "exact_headword": "trigger",
+          "exact_part_of_speech": "verb",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_LEVEL_MARKER",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The verb sense means to make something begin to happen and matches the shortlist definition. No exact word-level CEFR marker was visible in the inspected result."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "ဖြစ်ရပ် သို့မဟုတ် တုံ့ပြန်မှုတစ်ခု စတင်ဖြစ်ပေါ်လာစေသည်",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical causal verb use; 'a sudden price rise' is a singular event that could cause complaints.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0803",
+      "level": "C1",
+      "headword": "racism",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 71,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "Unfair treatment of people because of their race.",
+      "burmese_meaning": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု",
+      "example_sentence": "The organisation runs programmes to challenge racism.",
+      "cefr_disposition": "CONFLICT_C1_VS_B2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/racism",
+          "exact_headword": "racism",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The noun entry includes unfair treatment because of race and marks the word B2. The shortlist definition captures the unfair-treatment component, though the dictionary also includes the related belief sense."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "လူမျိုးအပေါ် အခြေခံ၍ မမျှတစွာ ဆက်ဆံခြင်း",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical; the definition is narrower than the full Cambridge entry because it omits the belief/policy dimension. A human reviewer should decide whether to broaden the definition.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0804",
+      "level": "C1",
+      "headword": "signature",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 75,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "A person's name written in their own handwriting.",
+      "burmese_meaning": "လက်မှတ်ရေးထိုးချက်",
+      "example_sentence": "Please add your signature at the bottom of the form.",
+      "cefr_disposition": "CONFLICT_C1_VS_B1",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/signature",
+          "exact_headword": "signature",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B1",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The noun sense is a person's own written name, usually difficult for another person to copy; this matches the shortlist's handwriting sense and is marked B1."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "လက်မှတ်",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical and natural; 'at the bottom of the form' is a clear location phrase. 'Please sign at the bottom of the form' would test the related verb, not this noun.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0805",
+      "level": "C1",
+      "headword": "abortion",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 78,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "The intentional ending of a pregnancy.",
+      "burmese_meaning": "ကိုယ်ဝန်ကို ရည်ရွယ်ချက်ရှိရှိ ဖျက်ချခြင်း",
+      "example_sentence": "The article discussed access to abortion services.",
+      "cefr_disposition": "SUPPORTED_C1_EXACT_SENSE",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/abortion",
+          "exact_headword": "abortion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C1",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The main noun sense is the intentional ending of a pregnancy and is marked C1, matching the shortlist definition. The page also shows a separate specialised medical sense for an unintentional early ending; do not conflate the senses."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "ကိုယ်ဝန်ဖျက်ချခြင်း (ရည်ရွယ်ချက်ရှိရှိ ကိုယ်ဝန်ရပ်စဲခြင်း)",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical and neutral; 'access to abortion services' is a natural noun collocation.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0806",
+      "level": "C1",
+      "headword": "consistently",
+      "part_of_speech": "adverb",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 110,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "In the same way or to the same standard over time.",
+      "burmese_meaning": "အမြဲတစေ တစ်သမတ်တည်း",
+      "example_sentence": "The factory consistently meets its quality targets.",
+      "cefr_disposition": "CONFLICT_C1_VS_C2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/consistently",
+          "exact_headword": "consistently",
+          "exact_part_of_speech": "adverb",
+          "cefr_label": "C2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The adverb sense is 'in a way that does not change', which closely matches the shortlist's same-way/same-standard-over-time sense; Cambridge marks it C2."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "တစ်သမတ်တည်း၊ အစဉ်တစိုက်",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical and natural adverb placement before 'meets'; the example illustrates reliable repeated performance.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0807",
+      "level": "C1",
+      "headword": "conversion",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 111,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "The process of changing something into a different form or use.",
+      "burmese_meaning": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း",
+      "example_sentence": "The conversion of the old office into flats took a year.",
+      "cefr_disposition": "CONFLICT_C1_VS_C2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/conversion",
+          "exact_headword": "conversion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The noun sense is the process of converting something from one thing to another, matching the shortlist's change-of-form-or-use sense; Cambridge marks it C2. Religious, building and business senses are distinct."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "တစ်စုံတစ်ရာကို ပုံစံတစ်မျိုး သို့မဟုတ် အသုံးပြုပုံတစ်မျိုးမှ အခြားတစ်မျိုးသို့ ပြောင်းလဲခြင်း",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical noun construction; 'conversion of X into Y' directly illustrates a change of use.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0808",
+      "level": "C1",
+      "headword": "copyright",
+      "part_of_speech": "noun",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 112,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "The legal right to control how an original creative work is copied or used.",
+      "burmese_meaning": "မူပိုင်ခွင့်",
+      "example_sentence": "The publisher owns the copyright to the illustrations.",
+      "cefr_disposition": "UNSUBSTANTIATED_C1_NO_EXACT_LEVEL_LABEL",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/copyright",
+          "exact_headword": "copyright",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "EXACT_SENSE_ONLY_NO_LEVEL_MARKER",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "HTTP_403",
+          "publisher_source": true,
+          "sense_or_level_note": "The noun sense is the legal right to control use of an original work and matches the shortlist definition. No exact word-level CEFR marker was visible in the inspected result."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "မူပိုင်ခွင့်",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical; 'owns the copyright to' is idiomatic and preserves the legal-right sense.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0809",
+      "level": "C1",
+      "headword": "diverse",
+      "part_of_speech": "adjective",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 115,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "Including people or things of many different types.",
+      "burmese_meaning": "အမျိုးမျိုးကွဲပြားသော",
+      "example_sentence": "The conference brought together a diverse group of researchers.",
+      "cefr_disposition": "CONFLICT_C1_VS_B2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/diverse",
+          "exact_headword": "diverse",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The adjective sense means including many different types of people or things and is marked B2, matching the shortlist definition."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "အမျိုးမျိုးကွဲပြားသော၊ အမျိုးအစားစုံလင်သော",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical and natural adjective-noun collocation; 'diverse group' illustrates different types of people.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0810",
+      "level": "C1",
+      "headword": "exclusively",
+      "part_of_speech": "adverb",
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 116,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+      "english_definition": "Only for a particular person, group or purpose.",
+      "burmese_meaning": "သီးသန့်သာ၊ တစ်ခုတည်းအတွက်သာ",
+      "example_sentence": "This entrance is used exclusively by staff.",
+      "cefr_disposition": "SUPPORTED_C1_EXACT_SENSE",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "publisher_product": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/exclusively",
+          "exact_headword": "exclusively",
+          "exact_part_of_speech": "adverb",
+          "cefr_label": "C1",
+          "cefr_scope": "EXACT_SENSE_WORD_LEVEL",
+          "observed_on": "2026-11-30",
+          "retrieval_method": "WEB_SEARCH_INDEXED_RESULT",
+          "direct_page_open_result": "NOT_ATTEMPTED",
+          "publisher_source": true,
+          "sense_or_level_note": "The adverb is explicitly labelled C1 with the sense 'only'; the shortlist's restriction to a particular person, group or purpose is consistent with it."
+        }
+      ],
+      "related_form_evidence": null,
+      "editorial_notes": {
+        "myanmar_candidate": "သီးသန့်၊ သတ်မှတ်ထားသော လူ/အဖွဲ့/ရည်ရွယ်ချက်အတွက်သာ",
+        "myanmar_review": "PENDING_INDEPENDENT_FLUENT_REVIEW",
+        "example_note": "Grammatical passive construction; 'exclusively by staff' expresses restriction to one group.",
+        "example_review": "PENDING_INDEPENDENT_REVIEW"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    }
+  ]
+}
