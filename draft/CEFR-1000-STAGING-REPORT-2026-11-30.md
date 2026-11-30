@@ -1679,3 +1679,66 @@ Remaining blockers:
 8. Confirmed production deployment and independent live-site verification: not recorded.
 
 **Decision: `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — STAGING ONLY.** No shortlist/task approval flags were changed; no human-independent signoff is claimed; no merge, production edit, publication or deployment occurred.
+
+
+---
+
+## 2026-11-30 run update — source-lead triage and fail-closed checks
+
+**Functional code/test snapshot:** `6150ea697a66233061a3e631cc0cb88425a3b2f2`  
+**Source-register update:** `5ebb324473bcf590f7ea60c80783d4cbf4733133`  
+**16-word triage note:** `d4ce43faa4f336dc9eec162d9617dc0020eb5e29`  
+**Release-evidence ledger update:** `8481814ad8841fbbf6d7765bfdf7875abd36c332`
+
+### Written and independently checked counts
+
+| Level | First-pass written | Independent English | Independent Myanmar | Independent examples | Exact-sense CEFR independently checked | Fully independently checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| A2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B1 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| C1 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** | **0** | **0** | **0** | **0** |
+
+“Written” means the three first-pass text fields are populated. The 16 source leads below do not increase any independent-review count.
+
+### New source-lead sample (not direct inspection and not approval)
+
+A 16-word Cambridge search-indexed lead register was added:
+- A1: 2; A2: 2; B1: 5; B2: 2; C1: 5.
+- 13 search-indexed Cambridge CEFR-label leads: 11 match the provisional level and 2 challenge the proposed B1 tier (`impact`, `analysis`).
+- 3 English entries surfaced with no explicit CEFR label (`obfuscate`, `affable`, `alacrity`).
+- Cross-publisher challenges retained: `direction` Cambridge B1 vs Oxford A2 word/POS; `sustainable` Cambridge C1 vs Oxford B2 word/POS; `alacrity` Oxford 3000 A2; `obfuscate` translated-entry B1 lead; `affable` C2 topic label is not a headword CEFR level.
+- Cambridge direct opens for representative `actually` and `sustainable` pages returned HTTP 403. All 16 records are therefore explicitly labelled search-indexed publisher leads; direct Cambridge page inspections = 0.
+- `actually` remains a sense/example alignment risk (A2 “in fact” vs B1/B2 discourse use). `family` and `responsible` remain polysemy-sensitive. Myanmar and example notes are editorial suggestions only, not native review.
+
+The register and detailed note are:
+- `draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json`
+- `draft/CEFR-1000-EVIDENCE-2026-11-30-16-CAMBRIDGE-SENSE-AND-CEFR-TRIAGE.md`
+
+The review task file received source URLs and observation dates for these 16 tasks only. No review flags, approval flags, reviewer identities or editorial holds were changed.
+
+### Safeguard improvements
+
+- The existing front-end CEFR gate now requires exact 200-per-level targets and explicit `editorial_hold: false` plus `release_approved: true` on every row before rendering. The empty provisional data/audio placeholders remain `UNVERIFIED_DRAFT_DO_NOT_PUBLISH`.
+- The existing Node release-manifest gate and Python release-data validator now require those same explicit hold-lift and release-approval flags.
+- Synthetic CEFR UI tests now reject wrong per-level targets, held entries and rows without release approval.
+- The existing evidence-note validator now validates the 16-record source register and rejects claims of direct publisher-page inspection or independent approval. Adversarial tests cover false direct-access claims, forged approval, task/headword mismatch, wrong source URL and attempts to lift editorial holds.
+- The existing five-level structural and go-live workflow path filters now include the source-evidence register. No second workflow or deployment workflow was added.
+
+### Exact-head Actions status
+
+The exact functional snapshot `6150ea697a66233061a3e631cc0cb88425a3b2f2` remains **NOT VERIFIED** for CI. The connected workflow-run lookup returned no runs because it exposes pull-request-triggered runs only; the staging branch has no open pull request, and the combined commit-status query returned zero status records. No Actions run ID, job conclusion or decoded log was available. This is not recorded as either a pass or a failure. The release-evidence ledger retains `exact_head_actions_run_id: null` and `exact_head_job_logs: NOT_AVAILABLE_FROM_CONNECTED_REPOSITORY_INTEGRATION`.
+
+### Unchanged blockers and release decision
+
+- Independent English, fluent Myanmar, original-example and exact-sense CEFR signoffs: **0/1,000**.
+- CEFR George/Emma audio: **0/3,992** generated; **0/3,992** real listening signoffs.
+- Automated browser/mobile release receipts on the exact head: **0 verified**.
+- Physical iPhone Safari review: **not recorded**.
+- Final GitHub Pages artifact size, deploy duration and bandwidth measurement: **not recorded**.
+- Full protected 54-lesson, IELTS-bank, production-audio and privacy preservation signoff: **not recorded**.
+- Confirmed production deployment and live-site verification: **not recorded**.
+
+**Decision remains `BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH` — staging only.** No merge, main-branch edit, publication, audio generation/listening claim or deployment occurred.
