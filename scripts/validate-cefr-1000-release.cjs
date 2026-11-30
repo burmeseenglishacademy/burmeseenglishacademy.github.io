@@ -99,6 +99,10 @@ function validateStructure(selectedLevel = null) {
 
   const seenWords = new Map();
   const entryByKey = new Map();
+  const taskIdByEntryKey = new Map(tasks.map(task => [
+    task.level + '|' + norm(task.headword) + '|' + norm(task.part_of_speech),
+    task.task_id
+  ]));
   for (const entry of entries) {
     const word = norm(entry.word);
     const level = entry.level;
@@ -115,8 +119,9 @@ function validateStructure(selectedLevel = null) {
       if (!nonEmpty(entry[field])) fail('Missing ' + field + ' for ' + word);
     }
     if (typeof entry.editorial_hold !== 'boolean') fail('Editorial hold must remain an explicit boolean: ' + word);
+    const linkedTaskId = taskIdByEntryKey.get(key);
     const entryReceipt = Array.isArray(evidence.independent_word_review_receipts)
-      ? evidence.independent_word_review_receipts.find(r => r.task_id === entry.task_id)
+      ? evidence.independent_word_review_receipts.find(r => r.task_id === linkedTaskId)
       : null;
     for (const field of ['reviewed_english', 'reviewed_burmese', 'reviewed_example', 'reviewed_level', 'reviewed_pronunciation', 'release_approved']) {
       if (typeof entry[field] !== 'boolean') fail('Review flag must remain an explicit boolean: ' + field + ' for ' + word);
