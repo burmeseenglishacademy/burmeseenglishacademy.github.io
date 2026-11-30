@@ -360,3 +360,15 @@ The new workflow integration commit is `73e5dee830439460635445caa0d42d12a9ccf9cf
 British George/Emma headword/example audio remains 0 generated and 0 real listening signoffs. Matched browser/mobile regression, physical iPhone Safari evidence, actual Pages hosting measurements, final human production-preservation signoff and confirmed production deployment remain missing. The 54 lessons, separate IELTS bank, established production audio and privacy assets remain protected; no merge, publication or deployment occurred.
 
 **Disposition: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
+
+
+### Go-live preflight binding
+
+A further fail-closed integration was committed after the structural workflow update:
+
+- `scripts/cefr1000_release_preflight.py` now imports and runs `tools/audit_cefr1000_c1_cefr_morphology_conflicts.py` whenever the release preflight runs against the repository root. If the author-side packet auditor is missing or raises an error, preflight records a blocking error.
+- This integrity check does **not** turn author-side research into independent approval and does not satisfy any release gate.
+- Release-preflight script blob: `39bd5a3589b48303e745c170c157fc7b1372b90d`.
+- Integration commit: `a4aa9e81a1310cccd25fd6583942ff52f1158058`.
+
+The new preflight integration is committed, but no actual Actions run/job logs for this commit or the preceding morphology-packet workflow commits were retrievable in this pass. Do not infer that the new 20-test suite or go-live invocation has passed until a run tied to the new commit is inspected.
