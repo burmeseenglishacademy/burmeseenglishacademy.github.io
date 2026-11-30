@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Latest code/evidence validation commit:** `8b2ef21c415c98bb8d1256b0a890f51c56d721d7` (verified by staging structural, five-level QA and documentary go-live runs 46503982141, 46503981958 and 46503981878; see the latest revalidation section below).  
+**Latest previously verified CI commit:** `8b2ef21c415c98bb8d1256b0a890f51c56d721d7` (historical run evidence below; it does not validate the newer research/guard commits). **Latest research/guard commit before this report update:** `496e5819caed97b8beb63e84b42dbb4a8e638fb8` (new push-run conclusion not yet retrievable; see latest section).  
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -372,3 +372,63 @@ A further fail-closed integration was committed after the structural workflow up
 - Integration commit: `a4aa9e81a1310cccd25fd6583942ff52f1158058`.
 
 The new preflight integration is committed, but no actual Actions run/job logs for this commit or the preceding morphology-packet workflow commits were retrievable in this pass. Do not infer that the new 20-test suite or go-live invocation has passed until a run tied to the new commit is inspected.
+
+
+## C1 exact-sense, POS and bilingual triage — spy, sacred, legendary — 2026-12-01
+
+This run added a source-bound author-side packet for three existing C1 provisional rows. It did not change the shortlist, CEFR level, English definition, Myanmar meaning or example, and it did not record any independent approval.
+
+### Source findings
+
+| Task | Frozen target sense | Publisher evidence observed | Editorial disposition |
+|---|---|---|---|
+| CEFR1000-C1-0818 | **spy — noun** | Cambridge Learner's and Advanced dictionary extracts label the noun B1; Oxford's noun entry and War and conflict topic list label the noun C1. Cambridge's separate C1 label is for the verb, not the noun. | Genuine Cambridge B1 vs Oxford C1 exact-POS conflict. Hold for independent adjudication; never transfer verb C1 to the noun. |
+| CEFR1000-C1-0817 | **sacred — adjective, holy/religious sense** | Cambridge labels the holy and connected-with-religion senses C1, but a separate figurative “too important to be changed” sense C2. Oxford's directly inspected Religion and festivals topic tag is C1 for the religious sense. | C1 evidence aligns for the frozen religious meaning. Keep the separate C2 figurative sense distinct. |
+| CEFR1000-C1-0836 | **legendary — adjective, famous/admired sense** | Cambridge labels both the famous/admired sense and the separate “from a legend” sense C1. Oxford confirms both senses but the captured extract shows no CEFR label. | C1 publisher evidence for the target sense; refine Myanmar wording so “famous and admired” is not confused with “from a legend”. |
+
+The packet contains **13 publisher source records**, **9 explicit CEFR labels for the target headword/POS**, **1 related-POS CEFR label recorded only to prevent transfer**, and **2 direct publisher page inspections**. Cambridge entry-page attempts and several Oxford entry-page attempts returned HTTP 403; those records are explicitly marked as search-indexed extracts. The two direct inspections were Oxford's War and conflict topic list (spy noun/verb, lines 3902–3912) and Oxford's sacred entry (religious sense C1 topic tag, lines 107–117; separate figurative sense at lines 134–138). No search-indexed result is misrepresented as a direct page inspection.
+
+### English, Myanmar and example triage
+
+- **spy:** the frozen English definition is understandable but broad; the example is grammatical, although “passed information to another country” is less precise than naming a recipient. An optional original alternative for human review is “The spy secretly sent military information to a foreign government.” “သူလျှို” is concise; a longer explanatory Myanmar gloss is only a suggestion.
+- **sacred:** the frozen definition and example are grammatical and clearly select the religious/holy sense. A fluent Myanmar reviewer should decide whether the two phrases in the current gloss are complementary or repetitive.
+- **legendary:** the frozen definition and example select the famous/admired sense, not the “from a legend” sense. The current Myanmar phrase “ဒဏ္ဍာရီလာလို” may blur those senses; a possible clearer gloss is “အလွန်ကျော်ကြားပြီး လူအများက လေးစားပြောဆိုကြသော”. This is editorial triage only.
+
+All three examples remain unchanged. These suggestions are not independent English, Myanmar or grammar signoff.
+
+### Files and commits on the staging branch
+
+- Review-task source URL/date update (only the three matching tasks): commit `498d8d1f5e2dc817a161f7e63fb45ad5776064ce`; task blob `1fac127729a151e527369b4e012cb9d5270f4c4b`.
+- Evidence JSON packet: final corrected packet commit `f68b4341a3e23afa286803d1a1d807cb02bd9c62`; blob `77e445631fa6197b9604b0777439ec26cd58d6e6`.
+- Research note: final scope-disclosure commit `e3d4a93cf7ce40a887532e3897d9a15aca686722`; blob `a70541e7154870c861ebf89f7882aece19687659`.
+- Read-only source auditor: commit `6c9fba2dd9c2cf0ff05aa9721e0e0bac78b7b651`.
+- Adversarial test suite: commit `0d348f7d386ab01ff67509839ab9bd3061041f95`; 29 test methods.
+- Parallel staging structural workflow integration: commit `9b6ca086c9daac477d82c3273933bb17c9bd8cf6`.
+- Default-deny release preflight integration: commit `496e5819caed97b8beb63e84b42dbb4a8e638fb8`.
+
+The new auditor binds all three packet rows to the frozen shortlist and separate review-task identities, source-batch SHA, exact POS/sense, dated source URLs, direct-open status and Oxford line ranges. It rejects altered CEFR labels, noun/verb transfers, fabricated direct access, changed source provenance, WordNet-derived CEFR, invented reviewer identities, forged approvals and removal of editorial holds. The 29-test suite is wired into the existing staging structural workflow; the release preflight also fails closed if this auditor is missing or invalid. The existing parallel A1/A2/B1/B2/C1 matrix remains in place.
+
+### CI freshness boundary for the new commits
+
+The latest research/guard commit at this point is `496e5819caed97b8beb63e84b42dbb4a8e638fb8`. Its combined commit-status response returned **no status contexts**. The available commit-workflow-run query returned **no runs**; that connector endpoint is PR-triggered-run filtered and does not expose the push-triggered staging runs needed here. Therefore **no new run ID, job conclusion or successful execution of the 29 tests is claimed**. The workflow and preflight integrations are committed, but actual Actions execution for these latest commits remains unverified. Earlier successful run IDs elsewhere in this report validate earlier commits only and must not be reused as evidence for this new packet.
+
+### Exact inventory remains unchanged
+
+| CEFR | Written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+All three new rows remain `PENDING_INDEPENDENT_REVIEW`, reviewer identity/signature unset, approval false and editorial hold true. No shortlist CEFR level or bilingual content was changed. The review-task source URLs/date were added as author-side research provenance only.
+
+### Release blockers and protection boundary
+
+No new British George/Emma CEFR headword/example audio was generated and no real listening receipt was added: **0 generated / 0 listened-and-signed-off** remains the recorded state. Matched desktop/mobile Chromium and WebKit regression, physical iPhone Safari evidence, actual GitHub Pages artifact/bandwidth/deployment measurements, final human production-preservation signoff and confirmed production deployment remain missing. The historical WordNet/synset audit and project-wide named-entity/homonym audit remain open.
+
+This run wrote only to `cefr-5000-bilingual-qa-staging`: the review-task source metadata, research packet/note, read-only auditor/tests, staging workflow and release-preflight script. The frozen shortlist was not edited. No merge, publication or deployment occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not changed.
+
+**Disposition: STAGING ONLY — no public release until every independent review, audio/listening, browser/mobile, physical iPhone Safari, hosting, production-preservation and confirmed-live deployment gate is genuinely evidenced.**
