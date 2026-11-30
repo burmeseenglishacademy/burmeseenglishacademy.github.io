@@ -1,0 +1,108 @@
+name: CEFR-1000 staging QC (fail closed)
+
+on:
+  push:
+    branches:
+      - cefr-5000-bilingual-qa-staging
+    paths:
+      - .github/workflows/cefr-1000-staging-qa.yml
+      - draft/CEFR-1000-PROVISIONAL-SHORTLIST.json
+      - draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json
+      - draft/CEFR-1000-RELEASE-EVIDENCE.json
+      - draft/CEFR-1000-APPROVED-RELEASE.json
+      - scripts/validate-cefr-1000-release.cjs
+      - tests/production-static.cjs
+      - tests/production-browser.cjs
+      - content.js
+      - ielts-vocabulary-data.js
+      - audio-manifest.js
+      - audio-player.js
+      - audio-integration.js
+      - audio/**
+      - index.html
+      - script.js
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cefr-1000-staging-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  structural:
+    name: Structural validation ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [A1, A2, B1, B2, C1]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate 1,000-word structure and selected level
+        run: node scripts/validate-cefr-1000-release.cjs --level ${{ matrix.level }}
+
+  protected-production:
+    name: Preserve production lessons, IELTS, audio and privacy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch production baseline
+        run: git fetch origin main --depth=1
+      - name: Fail if protected production assets differ from main
+        run: |
+          git diff --exit-code origin/main -- content.js ielts-vocabulary-data.js audio-manifest.js audio-player.js audio-integration.js audio/
+      - name: Verify all 54 lessons, IELTS bank, full George/Emma catalogue and privacy
+        run: node tests/production-static.cjs
+
+  browser-mobile-regression:
+    name: Chromium, WebKit and mobile-emulation regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright browsers
+        run: |
+          npm install --no-save playwright@1.56.0
+          npx playwright install --with-deps chromium webkit
+      - name: Start local static server
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/bea-http.log 2>&1 &
+          for i in $(seq 1 40); do
+            if curl -sf http://127.0.0.1:8765/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          exit 1
+      - name: Test Chromium/WebKit desktop, Pixel 7 and iPhone 13 emulation
+        run: node tests/production-browser.cjs
+      - name: Print HTTP server diagnostics on failure
+        if: failure()
+        run: tail -80 /tmp/bea-http.log || true
+
+  predeploy-release-gate:
+    name: Human evidence and pre-deployment release gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs:
+      - structural
+      - protected-production
+      - browser-mobile-regression
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Require independent bilingual review, 4,000 real listening receipts, device and hosting evidence
+        run: node scripts/validate-cefr-1000-release.cjs --predeploy
