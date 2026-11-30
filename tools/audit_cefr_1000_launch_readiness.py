@@ -2578,8 +2578,11 @@ def audit(ledger=None, after_deployment=False):
                 and run_path_ok
                 and b.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
                 and re.fullmatch(r"[a-f0-9]{40}", str(b.get("tested_commit_sha", ""))) is not None
+                and b.get("tested_commit_sha") == d.get("production_commit_sha")
                 and b.get("workflow_run_conclusion") == "success"
-                and b.get("logs_inspected") is True):
+                and b.get("logs_inspected") is True
+                and isinstance(b.get("author_id"), str) and bool(b.get("author_id").strip())
+                and b.get("reviewer_id") != b.get("author_id")):
             have.add(b.get("browser"))
     report["browser_evidence_complete"] = set(BROWSERS).issubset(have)
     if not report["browser_evidence_complete"]:
@@ -2590,6 +2593,7 @@ def audit(ledger=None, after_deployment=False):
         and ios.get("physical_device") is True and ios.get("both_voices_listened") is True
         and specific_url(ios.get("evidence_url")) and ios.get("approved_dataset_sha256") == d.get("approved_dataset_sha256")
         and re.fullmatch(r"[a-f0-9]{40}", str(ios.get("tested_commit_sha", ""))) is not None
+        and ios.get("tested_commit_sha") == d.get("production_commit_sha")
         and ios.get("browser") == "Safari"
         and isinstance(ios.get("author_id"), str) and bool(ios.get("author_id").strip())
         and ios.get("reviewer_id") != ios.get("author_id"))
@@ -2637,6 +2641,7 @@ def audit(ledger=None, after_deployment=False):
             and valid_iso_timestamp(deployment.get("verified_live_at"))
             and datetime.datetime.fromisoformat(deployment["verified_live_at"].replace("Z", "+00:00"))
                 >= datetime.datetime.fromisoformat(deployment["deployed_at"].replace("Z", "+00:00"))
+            and isinstance(deployment.get("author_id"), str) and bool(deployment.get("author_id").strip())
             and deployment.get("reviewer_id") != deployment.get("author_id")
             and deployment.get("live_commit") == d.get("production_commit_sha")
             and bool(COMMIT.fullmatch(str(deployment.get("live_commit", "")))))
