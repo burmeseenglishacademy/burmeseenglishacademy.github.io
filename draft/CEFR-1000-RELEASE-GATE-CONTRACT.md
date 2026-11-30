@@ -1,66 +1,58 @@
-# CEFR-1000 release-gate evidence contract
+# CEFR-1000 release-readiness contract
 
-This contract applies only to the user-approved 1,000-total CEFR A1–C1 project. It does not authorize a deployment. The staging workflow is read-only and has no production deploy job.
+This is a staging-only description of the repository's existing QC controls. It applies to the user-approved 1,000-total CEFR A1–C1 project, not the superseded 5,000-word plan. No workflow described here merges, publishes, changes `main`, changes GitHub Pages settings or deploys.
 
-## Structural invariants
+## Existing automated safeguards
 
-- The provisional shortlist and independent-review tasks each contain exactly 1,000 records: exactly 200 at each of A1, A2, B1, B2 and C1.
-- Headwords are unique across all 1,000 records (case/whitespace normalized). No silent cross-level duplicates.
-- Each review task maps one-to-one to a shortlist headword, level and part of speech.
-- All provisional shortlist entries remain on editorial hold. All `reviewed_*` and `release_approved` flags remain false; review tasks remain pending until a human independently signs a receipt.
-- Structural CI is five parallel jobs, one per CEFR level. Passing structural CI is not editorial approval.
+- `.github/workflows/cefr-1000-five-level-structural-qa.yml` runs five parallel A1/A2/B1/B2/C1 matrix jobs using `scripts/cefr-1000-level-structural-qa.cjs`. It also runs provisional-intake refusal tests, author-side A1 research audits and a release-veto regression. Passing this workflow is structural QA only, not approval.
+- `.github/workflows/cefr-1000-go-live-qc-gate.yml` runs source-note provenance checks, extensive exact-sense/CEFR conflict audits, launch-readiness report/self-tests and a protected-production-assets diff. Its optional full-QC dispatch remains a check only; it has no deployment step.
+- `.github/workflows/cefr-browser-regression.yml` covers Chromium/WebKit desktop and mobile browser emulation. Emulation is not a physical iPhone.
+- `.github/workflows/cefr-1000-preservation-guard.yml` and `tools/verify_cefr_protected_baseline.py` compare protected learning, IELTS, audio and privacy paths against `origin/main`.
+- `tools/validate_cefr_release.py` checks final-manifest shape, human-review flags, source references and (when requested) actual audio file existence/decoding. A pass does not prove real listening or independent review.
+- `tools/audit_cefr_1000_launch_readiness.py` is the current release-evidence ledger auditor. It reads `draft/CEFR-1000-RELEASE-EVIDENCE.json`, the separate `draft/CEFR-1000-APPROVED-RELEASE.json` and the named research/conflict packets. It can report blockers without claiming the truth of human attestations.
+- `scripts/cefr-1000-release-readiness-gate.cjs` is an additional stricter legacy schema guard that expects separate `draft/CEFR-1000-APPROVED-RELEASE-MANIFEST.json` and `draft/CEFR-1000-INDEPENDENT-RELEASE-EVIDENCE.json` files. Those files are not present; do not treat that guard as passed or manufacture those files merely to satisfy it.
 
-## Independent word-review receipt
+The new A1 packet `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.md/.json` is checked by `tools/validate_cefr1000_evidence_notes.py` against the frozen shortlist and review-task provenance. This is author-side research integrity only.
 
-The release evidence `independent_word_review_receipts` must contain exactly one unique receipt for every final approved-manifest task ID. Required fields:
+## Required approved manifest and independent word receipts
 
-- `receipt_id`, `task_id`, `headword`, `level`, `part_of_speech`
-- `content_sha256`: SHA-256 of the UTF-8 string `english_definition + "\n" + burmese_meaning + "\n" + example_sentence` from the approved manifest.
-- `reviewer_identity`, `reviewer_role`, `myanmar_proficiency` (`fluent`, `native` or `professional`), `independence_attestation: true`, `conflict_of_interest: false`, `signed_at` (ISO date/time).
-- `checks.english`, `checks.myanmar`, `checks.example` each contain `status: "PASS"` and substantive `notes`.
-- `checks.cefr` contains `status: "PASS"` and at least one source object with HTTPS `url`, `source_name`, `observed_on`, `level` matching the manifest, `part_of_speech` matching the manifest, non-empty `exact_sense`, and `exact_sense_matches: true`.
+The canonical final dataset path in the current ledger is `draft/CEFR-1000-APPROVED-RELEASE.json`. It must contain exactly 1,000 final records, exactly 200 at each level, globally unique headwords, canonical POS/sense identities, English definition, fluent Myanmar meaning and original grammatical example. It must preserve the original task/source provenance; any replacement or retiering needs a documented independent exact-sense decision, not a guessed CEFR label.
 
-The project author account `waiyanlinyuwai-cpu` cannot be the independent reviewer. Author-side research packets, automated linting, self-assessment, empty receipts or unsigned reviewer assignments do not count.
+The current ledger's `independent_word_review_receipts` must cover every approved `(level, word)` exactly once. Each receipt must bind to the final visible content using `reviewed_content_sha256` (the current audit hashes `word`, `level`, `part_of_speech`, `english_definition`, `burmese_meaning` and `example_sentence`). Its `checks` must include all four stages:
 
-## Full British audio and real listening receipts
+- `english_sense`
+- `myanmar_meaning`
+- `original_example`
+- `sense_specific_cefr`
 
-For every final manifest task, `audio_listening_receipts` must cover all four combinations:
+Each stage needs a dated result, a named non-automated independent human editor/linguist, notes and a reviewer-attestation URL. English and CEFR stages require a directly observed publisher dictionary entry for the exact headword and exact sense; an Oxford word/POS list, a search snippet, dictionary presence or an unlabelled sense is not a source-specific CEFR label. The CEFR source must identify the exact approved level and provide a short source quotation/locator. The reviewer must be distinct from the content author. Myanmar signoff must be by a genuinely fluent/native/professional Myanmar reviewer, not inferred from a bilingual draft or an automated translation.
 
-- George / headword
-- George / example
-- Emma / headword
-- Emma / example
+## British George/Emma audio and actual listening
 
-That is 4,000 unique receipts for 1,000 words. Each receipt must include `task_id`, `voice`, `asset_type`, local `asset_path`, `asset_sha256`, `text_sha256`, `generated_at`, `generator`, `listener_identity`, `listened_at`, `listening_method: "human_playback"`, `verdict: "PASS"` and notes. The asset must exist in the checked-out site and match its SHA-256. `text_sha256` must match the exact headword or example text. The listener cannot be the project author. Synthesis completion, MP3 integrity, browser mocks or a file existing are not real listening signoff.
+For every approved headword and every original example sentence, both production voices are required: `bm_george` and `bf_emma`. This is 4,000 voice/text pairs for 1,000 entries. The ledger's `audio_listening_receipts` must cover the exact text/voice set without duplicates, include a reviewer, review date, notes and the recording SHA-256, and match the actual immutable MP3 bytes at the production audio-manifest path. A file existing, a generated file, a successful HTTP request, waveform inspection or a synthetic fixture is not real listening. A human must listen to the complete headword and complete example for each voice and sign off. Generation provenance must identify the correct British George/Emma voice and `en-GB` locale; listening evidence must be separate from generation provenance and the listener must not be the content author.
 
-## Automated browser/mobile regression
+## Browser/mobile and physical iPhone
 
-`automated_browser_checks` must contain passing, commit-bound evidence for all four profiles:
+The ledger must include four successful, manifest-hash-bound browser profiles: `desktop-chromium`, `desktop-webkit`, `mobile-chromium`, `mobile-webkit`. Each needs a real Actions run URL, named human reviewer, date, notes and the exact approved dataset SHA-256. This covers automated browser/mobile regression, not physical-device certification.
 
-- `chromium-desktop`
-- `webkit-desktop`
-- `chromium-pixel7`
-- `webkit-iphone13-emulation`
+`physical_iphone_safari_check` must identify an actual physical iPhone, model, iOS version, Safari version, reviewer, date, evidence URL, the exact approved dataset SHA-256 and explicit confirmation that both British voices were listened to. Simulator or iPhone emulation cannot satisfy this gate.
 
-Each receipt needs `result: "PASS"`, `tested_at`, a 40-character `tested_commit_sha`, `workflow_run_id`, HTTPS `workflow_run_url`, and true checks for CEFR route/content, George/Emma audio selection, all 54 lessons, the separate 1,000-word IELTS bank and privacy. Emulation is not a physical iPhone.
+## GitHub Pages hosting limits
 
-## Physical iPhone Safari
+The ledger's `hosting_limits_check` must be measured against the exact approved dataset and production commit, include the artifact SHA-256, official policy URL, measurement method, human reviewer, date and real Pages Actions run URL.
 
-`physical_iphone_safari_check` must identify `physical_device: true`, an actual iPhone model, Safari, iOS and Safari versions, a tested commit SHA, timestamp, independent tester, `result: "PASS"`, evidence URLs and passing checks for CEFR vocabulary, real George and Emma audio, lesson navigation, IELTS and privacy. Simulator/emulator screenshots cannot satisfy this gate.
+Current official guardrails: published site max 1 GB; source repository recommended size 1 GB; Pages deployment timeout 10 minutes; monthly bandwidth soft limit 100 GB; native Pages builds soft limit 10/hour (custom Actions publishing is exempt from that build-frequency limit); Actions Pages artifact upload cap 10 GB. The final measurement must include all CEFR audio and the actual deploy artifact, not an estimate based only on the existing production site.
 
-## GitHub Pages hosting and protected production assets
+Official reference: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
-`hosting_limits_check` must be an actual measured GitHub Pages assessment with a verifier, timestamp, evidence URLs and these measured values: published site bytes, source repository bytes, deployment duration, monthly bandwidth estimate, builds in the busiest hour and whether a custom Actions publishing workflow is used.
+## Production preservation and confirmed live deployment
 
-Current documented GitHub Pages guardrails: published site max 1 GB; deployment timeout 10 minutes; soft bandwidth limit 100 GB/month; soft limit 10 builds/hour (the build-frequency limit does not apply to a custom Actions publishing workflow); recommended source-repository size 1 GB. Measure the full final site including all CEFR audio; do not extrapolate from the current production build.
+Before release, verify unchanged production paths against `main`: the 54-lesson catalogue, separate 1,000-word IELTS bank, George/Emma production audio manifest and files, player/integration code, privacy tools/policy and site configuration. The protected baseline comparison is a read-only pre-deployment check, not proof of user-facing QA or live deployment.
 
-`protected_production_assets_check` must be a signed PASS comparison against `main`, with base/staging SHAs, evidence URLs, and exact unchanged hashes for `content.js`, `ielts-vocabulary-data.js`, `audio-manifest.js`, `audio-player.js` and `audio-integration.js`. It must confirm 54 lessons, 1,000 IELTS entries, the existing 2,326 George and 2,326 Emma production audio assets, and privacy regression. The staging workflow independently diffs these protected paths against `origin/main` and runs the existing production static/browser suites.
+The ledger's `protected_production_assets_check` must be independently documented and tied to the exact production commit. `production_deployment_confirmation` must be a separate post-deployment receipt for `https://burmeseenglishacademy.github.io/`, with the exact live commit, approved manifest SHA-256, human reviewer, timestamp and notes. The audit's after-deployment mode must confirm the live site; a staging commit, successful workflow or expected URL is not deployment evidence.
 
-Official limits: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+## Current evidence boundary
 
-## Two-stage release boundary
+The first-pass shortlist and review tasks remain frozen, with all 1,000 entries on editorial hold and 0 independently approved. The staging report records 200 written first-pass entries per level and 0 independently checked entries per level. The A1 source packet is author-side only; it does not populate review receipts, audio receipts, browser/device signoffs, hosting clearance, protected-asset signoff or production deployment evidence.
 
-- `--predeploy` checks every editorial, audio, browser, physical-device, hosting and protected-asset gate. It must pass before a human initiates any production release. Evidence status must be `READY_FOR_DEPLOYMENT`.
-- `--postdeploy` repeats those checks and additionally requires a production deployment confirmation with `environment: "production"`, `deployed_ref: "main"`, deployed SHA, deployment run ID/URL, HTTPS production URL, HTTP 200, live approved-manifest SHA, timestamp and verifier. Evidence status must be `LIVE_CONFIRMED`.
-- The staging workflow never merges, publishes, modifies `main`, changes GitHub Pages settings or deploys. A successful structural/browser CI run is not permission to publish.
-- Until every required receipt and the real production confirmation exist, status stays blocked and the project stays on staging.
+Until the current ledger auditor reports every required gate complete against the final approved manifest and the live production deployment is independently confirmed, remain on `cefr-5000-bilingual-qa-staging` only.
