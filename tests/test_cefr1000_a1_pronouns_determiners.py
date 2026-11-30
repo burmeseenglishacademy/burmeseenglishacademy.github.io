@@ -79,7 +79,7 @@ class A1PronounDeterminerPacketTests(unittest.TestCase):
         packet, shortlist, tasks, starter, oxford = self.fresh()
         packet["records"][0]["task_id"] = "CEFR1000-A1-0199"
         errors = audit.validate(packet, shortlist, tasks, starter, oxford)
-        self.assertTrue(any("task ID binding" in e or "missing frozen shortlist entry" in e for e in errors))
+        self.assertTrue(any("task ID binding" in e or "task level/headword binding" in e or "missing frozen shortlist entry" in e for e in errors))
 
     def test_missing_example_grammar_assessment_fails(self):
         packet, shortlist, tasks, starter, oxford = self.fresh()
