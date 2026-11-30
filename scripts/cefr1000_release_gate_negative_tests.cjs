@@ -323,7 +323,7 @@ try{
  writeManifest();writeEvidence();
  const selfMyanmar=runGate();
  assert.equal(selfMyanmar.status,1,'A Myanmar reviewer who is also the author must be rejected');
- assert.ok(selfMyanmar.report.blockers.some(x=>x.includes('independent myanmar reviewer must be identified and differ from author')));
+ assert.ok(selfMyanmar.report.blockers.some(x=>x.includes('independent myanmar reviewer must be') && x.includes('different from author')));
  console.log('PASS: author self-review is rejected for a review dimension');
  myanmarSignoff.reviewer_id=originalMyanmarReviewer;
 
