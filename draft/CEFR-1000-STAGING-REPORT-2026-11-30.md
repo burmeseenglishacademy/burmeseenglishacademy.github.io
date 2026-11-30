@@ -973,3 +973,49 @@ The author-side evidence index now contains **41 notes**. Independent word-revie
 The working branch head before this report append was `a9e69059ae3e1bd854f1d47df0b37114820c069f`. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no production file, merge, publication or deployment was changed.
 
 **Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
+
+
+---
+
+## C1 exact-sense research and exact-head Actions verification — 2026-11-30
+
+### New source research (author-side only)
+
+Added [C1 tenth four-word Oxford topic-level triage](CEFR-1000-EVIDENCE-2026-11-30-C1-TENTH-4-OXFORD-TOPIC-C2-CONFLICTS.md), commit `4d4289b193393857cb4b8b17ee3124f8040603a2`. This adds four author-side observations, taking the previously reported 41-note set to 42. It does not create any independent receipt or alter the frozen shortlist/review-task blobs.
+
+- `abstruse` (C1-0996): Oxford OALD supports the adjective sense “difficult to understand”; the exact inspected entry showed no CEFR word-list marker. C1 remains unsubstantiated.
+- `acrimonious` (C1-0997): Oxford OALD and Cambridge support the bitter-anger/dispute sense; Oxford's Feelings topic list tags the exact adjective C2, conflicting with provisional C1.
+- `adulation` (C1-0998): Oxford supports the uncountable noun sense “great praise”; no CEFR label was visible for the noun. The related adjective `adulatory` has an Oxford 5000 C1 label, but this cannot be transferred across headword/POS; its topic listing also carries C2.
+- `affable` (C1-0999): Oxford and Cambridge support the friendly/easy-to-talk-to adjective sense; Oxford's Personal qualities topic list tags the exact adjective C2, conflicting with provisional C1.
+
+Oxford source URLs, observation date (2026-11-30), search-index provenance, direct-fetch limitations, Burmese gloss observations and original-example grammar notes are recorded in the linked research note. No shortlist field, task status or approval flag was changed. All four entries remain held.
+
+### Completed GitHub Actions for the research-note commit
+
+All four runs below checked out exact head `4d4289b193393857cb4b8b17ee3124f8040603a2` on `refs/heads/cefr-5000-bilingual-qa-staging` and completed on 2026-11-30:
+
+| Workflow / run | Actual result | Job/log evidence |
+|---|---|---|
+| [Five-level structural QA — 46359542992](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359542992) | **7/7 jobs successful** | Separate A1, A2, B1, B2 and C1 logs each report `provisional_written=200`, `review_tasks=200`, `independently_verified=0`, `release=BLOCKED`, `STRUCTURAL_ONLY_NOT_APPROVAL`. The intake adversarial suites ran 18 + 15 tests; the release-veto suite ran 13 tests. |
+| [Cross-level / adversarial structural QA — 46359543007](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359543007) | **14/14 jobs successful** | Five level-specific structural jobs, five cross-level jobs, corrupted-data rejection, approved-manifest denial, unverified-release assertion and adversarial release/audio checks all completed successfully. Logs reject author self-review/self-listening, generation provenance used as listening, AI reviewer identities, stale example signoff, pending/conflicting CEFR evidence, generic list references, wrong spoken text/voice and invalid audio signatures. |
+| [Independent evidence gate — 46359543008](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359543008) | **1/1 job successful** | The job asserts authenticated independent evidence is still missing. It confirms 200 written / 0 independently verified per level and a controlled release denial. This is a successful denial check, not approval. |
+| [Go-live documentary QC — 46359543048](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359543048) | **1/1 job successful; 79/80 steps successful; 1 conditional step skipped** | Logs report source-reviewed **0/1,000**, George/Emma both-voice listening **0/1,000**, and actual production confirmed **false**. Missing: approved manifest/reviews, real listening receipts, matched desktop/mobile browser regression, physical iPhone Safari, measured Pages limits, final preservation/privacy evidence and formal release candidate. The “Explicitly enforce ALL evidence if release candidate manually checked” step was skipped because no approved release candidate exists. |
+
+The go-live log's synthetic Pages threshold tests are guard tests, **not** measurements of the live site. The automated protected-asset diff passed, but that is not the required human preservation attestation. No run performed real audio listening, browser/mobile regression or physical iPhone testing.
+
+### Current per-level state and release decision
+
+| Level | First-pass written | Review tasks pending | Independently checked/approved | Editorial holds |
+|---|---:|---:|---:|---:|
+| A1 | 200 | 200 | 0 | 200 |
+| A2 | 200 | 200 | 0 | 200 |
+| B1 | 200 | 200 | 0 | 200 |
+| B2 | 200 | 200 | 0 | 200 |
+| C1 | 200 | 200 | 0 | 200 |
+| **Total** | **1,000** | **1,000** | **0** | **1,000** |
+
+All shortlist review flags remain false. Final George/Emma audio listening receipts: **0/1,000**. Browser/mobile regression receipts: **0**. Physical iPhone Safari evidence: **none**. Measured GitHub Pages hosting evidence: **none**. Production deployment confirmation: **false/absent**. Protected-production automated diff: passed; human 54-lesson / separate IELTS 1,000-word bank / established George-Emma audio / privacy preservation attestation: **absent**.
+
+The production `main` ref was re-read as `dca0db7aa30118ecc18350db8dc406e6cac91554` and is unchanged. No merge, publication or deployment occurred. These Actions results validate the research-note commit above; they do not automatically validate a later report/documentation commit.
+
+**Decision: BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH — STAGING ONLY.**

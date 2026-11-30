@@ -64,3 +64,19 @@ The release gate was not weakened. The later 14/14 adversarial run passed the co
 **STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
 
 The automated checks prove structural consistency and that false evidence is rejected. They do not prove independent word review, correct Burmese, real audio generation/listening, mobile regression, physical iPhone Safari, actual hosting capacity, preserved production assets by human signoff or live deployment. No approved release manifest exists; the release-evidence register remains BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH.
+
+
+## Exact-head follow-up — 2026-11-30
+
+**Commit under test:** `4d4289b193393857cb4b8b17ee3124f8040603a2` (C1 tenth four-word source note). All runs below have this exact `head_sha` and use the staging branch only.
+
+| Run | Conclusion | Verified evidence |
+|---|---|---|
+| [46359542992 — five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359542992) | **7/7 jobs success** | A1–C1 each logged 200 provisional entries, 200 tasks, 0 independently verified, release BLOCKED. Intake adversarial tests: 18 + 15; release-veto tests: 13. |
+| [46359543007 — staging structural/adversarial QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359543007) | **14/14 jobs success** | Five structural levels, cross-level checks, corrupt-data refusal, approved-manifest denial and audio/reviewer/CEFR adversarial tests all passed. |
+| [46359543008 — independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359543008) | **1/1 job success** | Controlled denial; 200 written / 0 independently verified each level. A green denial check is not an approval. |
+| [46359543048 — go-live documentary QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46359543048) | **1/1 job success; 79/80 steps success, 1 skipped** | 0/1,000 source-reviewed, 0/1,000 both-voice listened, production false. The conditional full-evidence step was skipped because no approved release candidate exists. All live QA/hosting/preservation/deployment evidence remains missing. |
+
+The go-live run's synthetic Pages-limit tests are not live measurements. The protected production file diff was clean, but no human preservation attestation was supplied. No independent review, real audio listening, browser/mobile regression, physical iPhone Safari test or deployment was created by these runs.
+
+The report update that follows is a new commit and is **not** covered by these exact-head run IDs. Recheck its own Actions before making any current-head CI claim.
