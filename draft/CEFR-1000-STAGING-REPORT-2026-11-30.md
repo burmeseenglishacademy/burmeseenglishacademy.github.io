@@ -779,3 +779,57 @@ A fresh compare of `main` against `cefr-5000-bilingual-qa-staging` returned **2,
 **Still blocked:** independent English/Myanmar/example/exact-sense CEFR signoffs 0/1,000; final George/Emma listening receipts 0/1,000; matched desktop/mobile browser regression 0; physical iPhone Safari evidence absent; actual measured Pages hosting evidence absent; final 54-lesson, separate IELTS bank, established production audio and privacy attestations incomplete; production deployment unconfirmed.
 
 **Decision remains: STAGING ONLY — DO NOT PUBLISH.**
+
+
+---
+
+## C1 thirteenth batch, CI repair and latest staging verification — 2026-11-30
+
+**New author-side source note:** [C1 thirteenth ten-word exact-sense, CEFR-conflict and Myanmar triage](CEFR-1000-EVIDENCE-2026-11-30-C1-THIRTEENTH-10-EXACT-SENSE-AND-CEFR-TRIAGE.md), covering frozen tasks \`CEFR1000-C1-0913\` through \`CEFR1000-C1-0922\`: congressional, destiny, adopt, sustainable, acknowledge, advisory, respective, scenario, qualify and partially.
+
+The note preserves publisher URLs, observation date 2026-11-30, exact POS/sense, original starter indices, starter blob SHA \`b04dd85db5cfae131c25aa4c73109778991b6fdc\`, frozen shortlist blob SHA \`475e68ae17ab97bd937e73e5ce4794e0dcd76551\`, and review-task blob SHA \`77abf35146825f05e3e58cfdd7a73b3c7302c967\`. Cambridge direct opens returned HTTP 403, so Cambridge indexed extracts are explicitly treated as research leads; the Oxford 5000-by-CEFR PDF was opened and searched directly.
+
+Key findings:
+- **Oxford C1 word/POS:** congressional and respective. **Oxford B2 word/POS:** sustainable, scenario and partially; the live Oxford 3000/5000 list also labels adopt verb B2.
+- **Cambridge exact-sense leads:** destiny C1; sustainable C1; acknowledge C1; respective C1; scenario C2 for the future-events sense; qualify B2 for the legal-entitlement/grant-eligibility sense; partially C1.
+- **Conflict / provisional-C1 challenges:** sustainable has Cambridge C1 vs Oxford B2; scenario has Cambridge C2 for the selected future-situation sense vs Oxford B2 word/POS; partially has Cambridge C1 vs Oxford B2; adopt has Oxford B2; qualify has Cambridge B2. Do not auto-retier.
+- **No comparable Cambridge CEFR marker in the retrieved extracts:** congressional, adopt and advisory. Oxford C2 topic tags for destiny/advisory are topic metadata, not headword CEFR levels; Oxford B1 topic tags for qualify belong to job-training and sports senses, not the shortlisted grant-eligibility sense.
+- **Editorial risks:** congressional is US-institution-specific and needs British-learning context; advisory's draft “without making the final decision” restriction is unsupported; qualify's “before applying” sequence is awkward. The note proposes tighter Myanmar glosses and original example revisions without changing the shortlist.
+
+The author-side release-evidence note index now contains **39 notes**. Its status remains \`BLOCKED_PENDING_INDEPENDENT_QC_DO_NOT_PUBLISH\`; all independent review receipts, audio listening receipts, browser checks and discrepancy-reconciliation receipts remain empty. Physical iPhone, hosting, protected-production attestation and production deployment fields remain null.
+
+### Frozen inventory and exact per-level state
+
+The shortlist and independent-review task JSON blobs were re-fetched and remain unchanged. Structural counts remain:
+
+| Level | Written | Unique headwords | Editorial hold | Pending tasks | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+All English, Myanmar, example, level and pronunciation review flags remain false. Cross-level duplicate headwords remain 0. These are structural facts, not independent linguistic approval.
+
+### Actual GitHub Actions failures, repairs and exact-head verification
+
+Two stale assertions in the negative-test harness were repaired; the fail-closed release gate itself was not weakened:
+
+1. [Run 46329679111](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46329679111), on SHA \`e01715be2eececa0aba975acd497ba6472604041\`, failed because the test expected the old live-URL blocker wording. The gate correctly emitted the newer non-placeholder verified-live-URL wording. Test-only repair: commit \`397063a292f5116f711b62d1a2b028c8869209c1\`.
+2. [Run 46336286278](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336286278), on SHA \`397063a292f5116f711b62d1a2b028c8869209c1\`, exposed a second stale test expectation for the Myanmar reviewer error. The gate correctly requires a non-automated human identity different from the author. Test-only repair: commit \`1b3069fb66e870fe742e0b88c58c13ecf1985201\`.
+
+After both repairs, the exact code commit \`1b3069fb66e870fe742e0b88c58c13ecf1985201\` passed:
+- [Staging structural QA run 46336512980](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336512980): **14/14 jobs successful**. Five Node cross-level logs each report 200 provisional entries, 200 matching review tasks, 0 independently verified and \`release: BLOCKED\` for A1, A2, B1, B2 and C1. The five Python level-specific structural jobs, corrupted-data rejection, controlled release denial and adversarial release-audio evidence job all concluded successful. The repaired negative tests reject stale review hashes, pending CEFR signoff, wrong-level source labels, generic non-exact CEFR evidence, mismatched/reused audio and invalid audio signatures.
+- [Go-live documentary QC run 46336512975](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336512975): **1/1 job successful; 79/80 steps successful; one conditional full-evidence enforcement step skipped** because there is no manually approved release candidate. Its decoded log explicitly reports source-reviewed 0/1,000, both-voice listening 0/1,000 and actual production confirmed false. It blocks the missing approved manifest, real George/Emma listening, physical iPhone Safari evidence, measured GitHub Pages hosting evidence, final preservation attestations and formal release-candidate approval. The automated protected-production-assets comparison passed; this is not a human preservation signoff.
+
+These are successful structural/controlled-denial checks, not approval. The conditional full-evidence release step remains intentionally unavailable until a genuine approved candidate exists.
+
+### Production separation and decision
+
+Immediately before this documentation-only update, branch head was \`1b3069fb66e870fe742e0b88c58c13ecf1985201\`; compare with production \`main\` showed 2,839 commits ahead / 0 behind. Production \`main\` remains \`dca0db7aa30118ecc18350db8dc406e6cac91554\`. No merge, main edit, publication or deployment was performed.
+
+**Still blocked:** independent English/Myanmar/example/exact-sense CEFR signoffs 0/1,000; real George/Emma listening receipts 0/1,000; matched browser/mobile regression absent; physical iPhone Safari evidence absent; actual Pages hosting measurements absent; final 54-lesson, separate IELTS bank, established production audio and privacy attestations incomplete; production deployment unconfirmed.
+
+**Decision remains: STAGING ONLY — DO NOT PUBLISH.**
