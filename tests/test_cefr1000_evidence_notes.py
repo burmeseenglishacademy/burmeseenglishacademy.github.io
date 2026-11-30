@@ -1,13 +1,23 @@
 #!/usr/bin/env python3
 """Synthetic negative tests for CEFR-1000 evidence-note provenance validation."""
 from pathlib import Path
+import copy
+import json
 import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
-from validate_cefr1000_evidence_notes import validate_note_text  # noqa: E402
+from validate_cefr1000_evidence_notes import (  # noqa: E402
+    validate_note_text,
+    validate_a1_yes_no_packet,
+)
+
+PACKET = json.loads((ROOT / "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json").read_text(encoding="utf-8"))
+SHORTLIST = json.loads((ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json").read_text(encoding="utf-8"))
+TASKS_DATA = json.loads((ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json").read_text(encoding="utf-8"))
+TASK_BY_ID = {item["task_id"]: item for item in TASKS_DATA["tasks"]}
 
 TASKS = {
     "CEFR1000-A1-0001": {
@@ -89,6 +99,65 @@ class EvidenceNoteTests(unittest.TestCase):
         self.assertTrue(any("invalid observation date" in x for x in validate_note_text(
             VALID.replace("2026-11-29", "2026-19-45"), TASKS
         )))
+
+
+class A1YesNoPacketTests(unittest.TestCase):
+    def validate(self, packet=None, shortlist=None, tasks=None):
+        return validate_a1_yes_no_packet(
+            copy.deepcopy(PACKET if packet is None else packet),
+            copy.deepcopy(SHORTLIST if shortlist is None else shortlist),
+            dict(TASK_BY_ID if tasks is None else tasks),
+        )
+
+    def test_current_twenty_record_packet_matches_frozen_tasks(self):
+        self.assertEqual(self.validate(), [])
+
+    def test_wrong_cambridge_host_fails(self):
+        packet = copy.deepcopy(PACKET)
+        packet["entries"][0]["cambridge"]["url"] = "https://example.com/dictionary/english/yes"
+        self.assertTrue(any("Cambridge publisher URL invalid" in e for e in self.validate(packet=packet)))
+
+    def test_word_level_conflict_cannot_be_promoted_as_exact_sense_approval(self):
+        packet = copy.deepcopy(PACKET)
+        packet["entries"][0]["oxford_3000"]["exact_sense_verified"] = True
+        self.assertTrue(any("must not be represented as exact-sense approval" in e for e in self.validate(packet=packet)))
+
+    def test_cambridge_indexed_lead_cannot_be_claimed_independently_verified(self):
+        packet = copy.deepcopy(PACKET)
+        packet["entries"][0]["cambridge"]["independent_verification"] = True
+        self.assertTrue(any("must remain unverified independently" in e for e in self.validate(packet=packet)))
+
+    def test_cross_level_task_identity_mismatch_fails(self):
+        packet = copy.deepcopy(PACKET)
+        packet["entries"][0]["headword"] = "different"
+        self.assertTrue(any("task/headword/POS mismatch" in e for e in self.validate(packet=packet)))
+
+    def test_missing_record_fails_exact_coverage(self):
+        packet = copy.deepcopy(PACKET)
+        packet["entries"].pop()
+        self.assertTrue(any("exactly 20" in e or "coverage mismatch" in e for e in self.validate(packet=packet)))
+
+    def test_editorial_hold_cannot_be_lifted_by_author_side_packet(self):
+        shortlist = copy.deepcopy(SHORTLIST)
+        next(e for e in shortlist["entries"] if e["word"] == "yes")["editorial_hold"] = False
+        self.assertTrue(any("editorial hold changed" in e for e in self.validate(shortlist=shortlist)))
+
+    def test_task_cannot_be_marked_approved_by_research_packet(self):
+        tasks = dict(TASK_BY_ID)
+        tasks["CEFR1000-A1-0015"] = dict(tasks["CEFR1000-A1-0015"], approval=True)
+        self.assertTrue(any("no longer pending" in e for e in self.validate(tasks=tasks)))
+
+    def test_thank_phrase_boundary_is_mandatory(self):
+        packet = copy.deepcopy(PACKET)
+        packet["entries"][5]["cambridge"]["sense_lead"] = "A1 source for the verb."
+        self.assertTrue(any("thank packet must explicitly distinguish" in e for e in self.validate(packet=packet)))
+
+    def test_production_deployment_must_remain_false(self):
+        packet = copy.deepcopy(PACKET)
+        packet["release_boundary"]["production_deployment"] = True
+        self.assertTrue(any("production_deployment must remain False" in e for e in self.validate(packet=packet)))
+
+
 
 
 if __name__ == "__main__":
