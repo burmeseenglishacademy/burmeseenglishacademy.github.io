@@ -12,9 +12,11 @@ sys.path.insert(0, str(ROOT / "tools"))
 from validate_cefr1000_evidence_notes import (  # noqa: E402
     validate_note_text,
     validate_a1_yes_no_packet,
+    validate_source_register,
 )
 
 PACKET = json.loads((ROOT / "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json").read_text(encoding="utf-8"))
+SOURCE_REGISTER = json.loads((ROOT / "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json").read_text(encoding="utf-8"))
 SHORTLIST = json.loads((ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json").read_text(encoding="utf-8"))
 TASKS_DATA = json.loads((ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json").read_text(encoding="utf-8"))
 TASK_BY_ID = {item["task_id"]: item for item in TASKS_DATA["tasks"]}
@@ -99,6 +101,49 @@ class EvidenceNoteTests(unittest.TestCase):
         self.assertTrue(any("invalid observation date" in x for x in validate_note_text(
             VALID.replace("2026-11-29", "2026-19-45"), TASKS
         )))
+
+
+class SourceRegisterTests(unittest.TestCase):
+    def validate(self, register=None, shortlist=None, tasks=None):
+        return validate_source_register(
+            copy.deepcopy(SOURCE_REGISTER if register is None else register),
+            copy.deepcopy(SHORTLIST if shortlist is None else shortlist),
+            dict(TASK_BY_ID if tasks is None else tasks),
+        )
+
+    def test_search_indexed_register_passes_without_independent_approval(self):
+        self.assertEqual(self.validate(), [])
+
+    def test_direct_page_inspection_cannot_be_claimed(self):
+        register = copy.deepcopy(SOURCE_REGISTER)
+        register["source_access_policy"]["direct_page_inspection"] = True
+        self.assertTrue(any("direct publisher-page inspection" in e for e in self.validate(register=register)))
+
+    def test_single_record_cannot_claim_direct_inspection_or_approval(self):
+        register = copy.deepcopy(SOURCE_REGISTER)
+        register["records"][0]["direct_page_inspection"] = True
+        self.assertTrue(any("search-index access limitation" in e for e in self.validate(register=register)))
+        register = copy.deepcopy(SOURCE_REGISTER)
+        register["records"][0]["independent_approval"] = True
+        self.assertTrue(any("cannot claim independent approval" in e for e in self.validate(register=register)))
+
+    def test_task_identity_must_match_frozen_headword_and_level(self):
+        register = copy.deepcopy(SOURCE_REGISTER)
+        register["records"][0]["headword"] = "different"
+        self.assertTrue(any("task/headword/POS mismatch" in e for e in self.validate(register=register)))
+
+    def test_task_url_and_date_must_match_register(self):
+        register = copy.deepcopy(SOURCE_REGISTER)
+        register["records"][0]["source_url"] = "https://dictionary.cambridge.org/dictionary/english/not-water"
+        self.assertTrue(any("URL must be the Cambridge publisher entry" in e for e in self.validate(register=register)))
+
+    def test_editorial_hold_cannot_be_lifted_by_source_lead(self):
+        shortlist = copy.deepcopy(SHORTLIST)
+        shortlist["entries"][0]["editorial_hold"] = False
+        self.assertTrue(any("cannot lift editorial hold" in e for e in self.validate(shortlist=shortlist)))
+
+    def test_source_cefr_conflicts_are_retained_not_auto_rejected(self):
+        self.assertEqual(self.validate(), [])
 
 
 class A1YesNoPacketTests(unittest.TestCase):
