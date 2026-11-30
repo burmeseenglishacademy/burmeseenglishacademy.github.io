@@ -13,7 +13,8 @@
  function ready(){
   const data=root.CEFR_VOCAB_BANK,manifest=root.CEFR_AUDIO_MANIFEST;
   if(!data||data.release_status!=='VERIFIED_FOR_RELEASE'||!Array.isArray(data.entries)||data.entries.length!==1000)return false;
-  if(!manifest||manifest.release_status!=='VERIFIED_FOR_RELEASE'||!manifest.clips)return false;
+  if(!manifest||manifest.release_status!=='VERIFIED_FOR_RELEASE'||!manifest.clips||!manifest.voices)return false;
+  if(!['bm_george','bf_emma'].every(v=>manifest.voices[v]?.locale==='en-GB'))return false;
   const levels={A1:0,A2:0,B1:0,B2:0,C1:0},seen=new Set();
   for(const row of data.entries){
    if(!row||!Object.hasOwn(levels,row.level)||!row.word||!row.english_definition||!row.burmese_meaning||!row.example_sentence||!row.part_of_speech)return false;
