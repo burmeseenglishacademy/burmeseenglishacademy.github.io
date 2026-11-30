@@ -155,10 +155,21 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     args = parser.parse_args()
+    root = args.root.resolve()
     try:
-        errors = audit(args.root.resolve())
+        errors = audit(root)
     except (OSError, ValueError, TypeError) as exc:
         errors = [f"unreadable release evidence: {exc}"]
+    # The documentary go-live preflight also verifies that the current
+    # author-side C1 morphology packet is internally source-bound and still
+    # non-independent. This is an integrity check, never an approval input.
+    if root == ROOT.resolve():
+        try:
+            sys.path.insert(0, str(root / "tools"))
+            from audit_cefr1000_c1_cefr_morphology_conflicts import audit as audit_c1_morphology
+            errors.extend(f"C1 author-side research integrity: {item}" for item in audit_c1_morphology(root))
+        except Exception as exc:
+            errors.append(f"C1 author-side research integrity auditor unavailable: {exc}")
     if errors:
         for error in errors[:35]:
             print("RELEASE BLOCKED:", error, file=sys.stderr)
