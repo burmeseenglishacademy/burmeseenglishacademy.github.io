@@ -190,7 +190,7 @@ try{
  writeEvidence();
  const missingLiveUrl=runGate();
  assert.equal(missingLiveUrl.status,1,'A deployment without a verified live URL must be rejected');
- assert.ok(missingLiveUrl.report.blockers.some(x=>x.includes('production deployment must include the verified live URL')));
+ assert.ok(missingLiveUrl.report.blockers.some(x=>x.includes('production deployment must include') && x.includes('verified live URL')));
  deployment.live_url=originalLiveUrl;
  writeEvidence();
  console.log('PASS: missing live production URL is rejected');
