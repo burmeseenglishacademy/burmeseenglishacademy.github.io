@@ -950,3 +950,26 @@ These observations strengthen the requirement to distinguish publisher word-list
 The working branch head before this report append was `d2a98861a58baad21bb0f45c6c93143cfe115553`. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no merge, publication, deployment or production asset change occurred. Exact-head Actions evidence for the report commit will be checked separately; prior run results are not carried forward as proof for this update.
 
 **Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
+
+
+---
+
+## Re-verified Actions baseline and exact-head observability — 2026-11-30
+
+The latest completed Actions evidence currently recorded for this staging line was re-fetched at the job and decoded-log level. All three runs below checked out **`5089f4e08863e65ccf6aa808a2b60881614eb008`** from `refs/heads/cefr-5000-bilingual-qa-staging`; these results do **not** certify later commits.
+
+| Workflow run | Actual job conclusions | Relevant decoded log evidence |
+|---|---|---|
+| [Five-level structural QA — 46336907340](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336907340) | **7/7 jobs successful**: separate A1, A2, B1, B2, C1 jobs, provisional-intake adversarial tests and release-denial regression | Each level job checked out the staging branch and logged exactly 200 provisional entries, 200 matching review tasks, 0 independently verified and `release: BLOCKED`. Intake adversarial tests passed 18 + 15 cases; release-veto tests passed 13 cases. The logs explicitly state this is structural-only and not approval. |
+| [Independent evidence gate — 46336907359](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336907359) | **1/1 job successful** | The Node gate deliberately exited with controlled denial and asserted 200 written / 0 independently verified for each level, zero unverified approval claims and at least 1,009 blockers. The artifact was uploaded. This is a successful denial check, not a release pass. |
+| [Go-live documentary QC — 46336907336](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46336907336) | **1/1 job successful; 79/80 steps successful; 1 conditional step skipped** | The step “Explicitly enforce ALL evidence if release candidate manually checked” was skipped because no approved release candidate exists. Logs report 0/1,000 source-reviewed, 0/1,000 both-voice listening, production confirmed false; no real George/Emma listening, browser/mobile, physical iPhone Safari, measured hosting, preservation attestation or release candidate. Synthetic negative tests passed, including 171/171 and 134/134 mutation suites. The production-asset comparison reported no protected-asset drift. |
+
+The go-live job's synthetic GitHub Pages threshold checks are **guard tests**, not live measurements: the log still says actual hosting evidence is absent. Likewise, the production-asset comparison is automated branch-diff evidence, not the required final human preservation attestation.
+
+**Exact-head limitation:** for report commit `b5f1711f64e1fb928f4265eb42b0534deb113454`, the combined commit-status endpoint returned an empty status list and the available workflow-run retrieval endpoint returned an empty list. The latter explicitly filters to pull-request-triggered runs and does not expose push-triggered runs. No exact-head run ID, job conclusion or log could therefore be verified for that commit. This is an observability limitation, not a pass or failure. The subsequent author-side evidence-index update is commit `a9e69059ae3e1bd854f1d47df0b37114820c069f`; it has not been represented as CI-verified. The latest verified CI baseline remains the older SHA above.
+
+The author-side evidence index now contains **41 notes**. Independent word-review receipts remain 0; George/Emma listening receipts remain 0; browser checks remain 0; physical iPhone Safari, measured hosting, protected-production attestation and production deployment fields remain null. The five-level mechanical inventory remains 200 written / 200 pending / 0 independently approved per level, with 1,000 editorial holds.
+
+The working branch head before this report append was `a9e69059ae3e1bd854f1d47df0b37114820c069f`. Production `main` remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no production file, merge, publication or deployment was changed.
+
+**Decision remains: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.**
