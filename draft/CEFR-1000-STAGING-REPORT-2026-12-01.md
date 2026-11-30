@@ -249,3 +249,49 @@ The report-only follow-up commit `8721c703899ed14eba74718a5e51541a7a6efa7c` was 
 - [46504778193 — CEFR-1000 independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46504778193): **1/1 job succeeded by controlled denial** because authenticated independent evidence is absent. This is not approval.
 
 The staging branch head at this verification was `8721c703899ed14eba74718a5e51541a7a6efa7c`; `main` remained `dca0db7aa30118ecc18350db8dc406e6cac91554`. These checks do not waive any human, audio, device, hosting or production gate.
+
+
+## C1 invasion/terrorism exact-sense B2 conflict research — 2026-12-01
+
+Evidence packet commit: `0e390c8cc33016a5a0412f497c7a8805916c4bf1` on `cefr-5000-bilingual-qa-staging`.
+
+Added an author-side research packet for two frozen C1 noun rows:
+
+- `CEFR1000-C1-0821 — terrorism`: Cambridge Learner's Dictionary labels the political-violence noun sense B2; Oxford's War and conflict topic list also displays B2.
+- `CEFR1000-C1-0835 — invasion`: Cambridge Learner's Dictionary labels the military noun sense B2; Cambridge Advanced Learner's Dictionary separately labels the military sense B2 and distinct unwanted-influx/privacy senses C2; Oxford's War and conflict topic list displays B2.
+
+The packet retains **five publisher source records** (three Cambridge, two Oxford), direct URLs, observation date 2026-12-01, search-result references, direct-open attempts and access outcomes, and Oxford topic-page line ranges (invasion 2424–2426; terrorism 4199–4201). The Cambridge entry pages returned HTTP 403 on direct open, so their evidence is accurately labelled search-indexed extracts. The Oxford topic page opened successfully. The Oxford CEFR-methodology page direct-open attempt returned HTTP 403; the captured publisher search extract explains CEFR as learner ability and the Oxford core word lists as CEFR-aligned guidance. The Oxford topic-list B2 tags are not treated as a universal lexical CEFR test.
+
+The C1 placements are challenged by convergent B2 publisher evidence, but **no level was automatically changed**. The Cambridge C2 labels for non-military invasion senses were not transferred to the military sense. Author-side English example triage records that the terrorism example is grammatical and the invasion example is grammatical but could signal its military sense more clearly. Myanmar alternatives are suggestions only: “အကြမ်းဖက်ဝါဒ” with the political-purpose element made explicit, and a more specific military-sense gloss for invasion. No fluent Myanmar approval is claimed.
+
+Added the read-only auditor `tools/audit_cefr1000_c1_invasion_terrorism.py`, 18 adversarial tests at `tests/test_cefr1000_c1_invasion_terrorism.py`, and workflow integration in the go-live and five-level structural workflows. The auditor binds each packet row to its exact shortlist/task identity and source-batch blob SHA, checks publisher URLs, CEFR labels, observation dates, access status and line ranges, and rejects fabricated approvals, reviewer identities, changed editorial holds, WordNet-derived CEFR and altered source provenance.
+
+The frozen shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the review-task blob remains `b1272a7a74b885547d7feb7b10574ed3cce7bf0a`. The task file and shortlist were not edited. Both rows remain on editorial hold; all independent review dimensions remain pending and approvals remain false. No WordNet version/synset was supplied; historical WordNet audit and project-wide named-entity/homonym audit remain open.
+
+### Actual GitHub Actions results for evidence packet commit 0e390c8cc33016a5a0412f497c7a8805916c4bf1
+
+- [46519922757 — CEFR 1000 go-live evidence QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46519922757): **1/1 job succeeded; 86/86 steps succeeded**. The new two-word auditor passed and all **18/18** adversarial tests passed. The release-readiness output still explicitly reports all five levels at 200 written and 0 independently checked, both-voice listening 0, and `actual production confirmed False`. It blocks the missing independently approved release manifest, 1,000 independent word-review packets, real George/Emma listening, matched desktop/mobile Chromium and WebKit regression, physical iPhone Safari evidence, actual hosting measurements, final production-preservation signoff and formal release approval. This is a successful documentary gate run with a blocked release, not a launch approval.
+- [46519922814 — CEFR-1000 five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46519922814): **10/10 jobs succeeded**. The five parallel level jobs each logged exactly 200 provisional entries, 200 review tasks and 0 independently verified entries; each level's release state remained BLOCKED. The new C1 packet job passed and ran **18/18 tests**.
+- [46519922828 — CEFR-1000 staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46519922828): **14/14 jobs succeeded**.
+- [46519922864 — CEFR-1000 staging structural checks](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46519922864): **8/8 jobs succeeded**.
+- [46519922729 — CEFR-1000 staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46519922729): **11/11 jobs succeeded**.
+- [46519922678 — CEFR-1000 independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46519922678): **1/1 job succeeded by controlled denial** because authenticated independent approval evidence is absent. This is not approval.
+
+The go-live log validates **90 author-side evidence notes and 440 canonical task IDs referenced**, with dates, URLs, provenance SHAs and non-independent scope present. The Pages policy guard checked the documented 1 GB artifact, 100 GB bandwidth, 600-second deployment and native 10-builds/hour limits, but the log still reports no actual hosting measurements. The automated protected-production diff check passed: no drift was detected in the protected 54-lesson/site content, separate IELTS bank, established production audio integration or privacy paths. That automated check does not replace final human preservation signoff.
+
+### Exact inventory and remaining release blockers after commit 0e390c8
+
+| CEFR | First-pass written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+The CEFR-only audio manifest still has an empty `clips` object; no CEFR headword/example clips are present in that manifest. British George/Emma voices are declared as en-GB placeholders only; generated audio and real listening receipts remain **0**. Matched browser/mobile regression remains missing; physical iPhone Safari evidence remains missing; actual Pages hosting measurements remain missing; final human production-preservation signoff remains missing; production confirmation remains false.
+
+The staging branch head for the evidence packet validation was `0e390c8cc33016a5a0412f497c7a8805916c4bf1`; the observed `main` head remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. This report-only update triggers a fresh staging revalidation; its own run IDs are not yet available at the time of this report commit.
+
+**Disposition: STAGING ONLY — DO NOT MERGE, PUBLISH OR DEPLOY.** No shortlist level, independent review flag, reviewer identity, approval flag, production asset or `main` content was changed.
