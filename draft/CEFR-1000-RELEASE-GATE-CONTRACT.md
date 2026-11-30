@@ -58,3 +58,12 @@ The ledger's `protected_production_assets_check` must be independently documente
 The first-pass shortlist and review tasks remain frozen, with all 1,000 entries on editorial hold and 0 independently approved. The staging report records 200 written first-pass entries per level and 0 independently checked entries per level. The current CEFR audio target is 3,992 distinct voice/text assets (1,996 unique texts × two voices), with 0 generated and 0 human-listening signoffs. The A1 source packet is author-side only; it does not populate review receipts, audio receipts, browser/device signoffs, hosting clearance, protected-asset signoff or production deployment evidence.
 
 Until the current ledger auditor reports every required gate complete against the final approved manifest and the live production deployment is independently confirmed, remain on `cefr-5000-bilingual-qa-staging` only.
+
+
+## Explicit row-level editorial-hold and release-approval flags
+
+The frozen provisional shortlist must retain `editorial_hold: true` and `release_approved: false` for every unapproved row. An author-side source note, search-indexed dictionary snippet, automated test, self-assessment or generated audio file cannot lift that hold.
+
+Every row in a future approved release manifest and browser dataset must explicitly carry `editorial_hold: false` and `release_approved: true`. These are separate final-state assertions, not substitutes for the per-dimension independent English, fluent Myanmar, original-example and exact-sense CEFR receipts. The Node release-manifest gate, Python release-data validator and browser UI gate all enforce the explicit booleans. A missing field is a failure, not an implicit approval.
+
+The browser data must also declare the exact `targets` object `{A1: 200, A2: 200, B1: 200, B2: 200, C1: 200}`; the UI counts the actual entries independently. The empty staging placeholder remains `UNVERIFIED_DRAFT_DO_NOT_PUBLISH`.
