@@ -60,9 +60,27 @@
     ],
     "wordnet_status": "UNRESOLVED_NOT_DECLARED_IN_THE_SELECTED_SOURCE_FILES",
     "wordnet_note": "The inspected shortlist and its seven source files contain no WordNet provenance declaration or WordNet citation. This is not proof that no historical WordNet influence exists; historical provenance remains unresolved until source-level records are recovered. This 16-word sample does not close the full historical WordNet audit.",
-    "named_entity_screen": "A lightweight scan found no capitalised headwords and no obvious proper-name headword in this 16-word sample; the common-noun apple fruit sense elsewhere remains a homonym/entity collision to keep explicit. This is not a full 1,000-headword named-entity audit.",
+    "named_entity_screen": "All 1,000 lowercase headwords were checked against a targeted list of likely proper-name/homonym candidates; no capitalised headwords were found. Two lexical collisions were surfaced: apple is explicitly the A1 common fruit sense (but shares spelling with the Apple brand), and hope is the A2 common verb sense (but can also be a personal name). Neither is a named-entity entry on the current definition; this is only a targeted screen, not full manual named-entity adjudication.",
     "source_fields_note": "All 1,000 shortlisted entries still have empty source_english, source_burmese and source_level fields. Sixteen Cambridge URLs were attached to task records as author-side research leads only. They are not eligible independent source receipts because the pages were not directly inspected and no reviewer signed them.",
-    "source_access_policy": "Cambridge search-indexed publisher extracts only; direct page opens for actually and sustainable returned HTTP 403 on 2026-11-30. No direct page inspection is claimed for any of the 16 records."
+    "source_access_policy": "Cambridge search-indexed publisher extracts only; direct page opens for actually and sustainable returned HTTP 403 on 2026-11-30. No direct page inspection is claimed for any of the 16 records.",
+    "named_entity_candidate_collisions": [
+      {
+        "word": "apple",
+        "level": "A1",
+        "part_of_speech": "noun",
+        "current_sense": "round fruit",
+        "entity_collision": "Apple technology brand",
+        "disposition": "COMMON_NOUN_SENSE; retain explicit definition; manual review still required"
+      },
+      {
+        "word": "hope",
+        "level": "A2",
+        "part_of_speech": "verb",
+        "current_sense": "want something to happen and believe it might",
+        "entity_collision": "Hope as a personal name",
+        "disposition": "COMMON_VERB_SENSE; not an entity entry"
+      }
+    ]
   },
   "records": [
     {
