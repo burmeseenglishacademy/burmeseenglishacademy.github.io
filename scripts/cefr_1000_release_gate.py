@@ -40,7 +40,7 @@ ROW_REVIEW_FLAGS = (
     "reviewed_level",
     "reviewed_pronunciation",
 )
-REQUIRED_RELEASE_GATES = (
+PREDEPLOY_GATES = (
     "independent_review",
     "source_evidence",
     "audio_generation",
@@ -50,8 +50,8 @@ REQUIRED_RELEASE_GATES = (
     "physical_iphone_safari",
     "hosting_limits",
     "protected_assets",
-    "production_deployment",
 )
+POSTDEPLOY_GATES = PREDEPLOY_GATES + ("production_deployment",)
 BROWSER_PROJECTS = ("chromium-desktop", "firefox-desktop", "webkit-desktop")
 MOBILE_PROJECT = "webkit-mobile-emulation"
 PROTECTED_FILES = {
@@ -353,7 +353,8 @@ def check_release_evidence(shortlist: dict, tasks_doc: dict, mode: str):
     if not isinstance(data.get("entries"), list) or len(data.get("entries", [])) != 1000:
         add_blocker(counts, examples, "browser_data", "browser data does not contain exactly 1,000 entries")
     gate = data.get("release_gate") or {}
-    for gate_name in REQUIRED_RELEASE_GATES:
+    required_gates = POSTDEPLOY_GATES if mode == "postdeploy" else PREDEPLOY_GATES
+    for gate_name in required_gates:
         if gate.get(gate_name) is not True:
             add_blocker(counts, examples, "browser_data", f"browser release_gate.{gate_name} is not true")
 
