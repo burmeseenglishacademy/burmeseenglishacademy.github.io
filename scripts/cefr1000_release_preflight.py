@@ -160,14 +160,15 @@ def main():
         errors = audit(root)
     except (OSError, ValueError, TypeError) as exc:
         errors = [f"unreadable release evidence: {exc}"]
-    # The documentary go-live preflight also verifies that the current
-    # author-side C1 morphology packet is internally source-bound and still
-    # non-independent. This is an integrity check, never an approval input.
+    # Documentary preflight validates author-side research integrity only.
+    # Neither auditor can approve an entry or satisfy any human release gate.
     if root == ROOT.resolve():
         try:
             sys.path.insert(0, str(root / "tools"))
             from audit_cefr1000_c1_cefr_morphology_conflicts import audit as audit_c1_morphology
-            errors.extend(f"C1 author-side research integrity: {item}" for item in audit_c1_morphology(root))
+            from audit_cefr1000_c1_spy_sacred_legendary import audit as audit_c1_pos_senses
+            errors.extend(f"C1 morphology research integrity: {item}" for item in audit_c1_morphology(root))
+            errors.extend(f"C1 POS/sense research integrity: {item}" for item in audit_c1_pos_senses(root))
         except Exception as exc:
             errors.append(f"C1 author-side research integrity auditor unavailable: {exc}")
     if errors:
