@@ -476,3 +476,67 @@ The canonical review-task inventory remains 1,000 pending tasks, exactly 200 per
 Audio remains 0/4,000 final-shortlist clips verified and 0 real both-voice listening signoffs. Final-manifest browser/mobile regression is not verified; physical iPhone Safari evidence is absent; actual Pages hosting measurements and preservation checksums are absent; production deployment is not performed.
 
 **Disposition: STAGING ONLY.** No merge, main-branch write, publish or production deployment was performed.
+
+
+## Additional A2 comparative lexical-conflict research — 2 December 2026
+
+A new ten-record packet compares the provisional A2 senses of **better, business, must, part, party, possible, show, service, side** and **however** against Cambridge exact-sense publisher extracts and the directly opened Oxford 3000 by CEFR level PDF.
+
+Files:
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-COMPARATIVE-LEXICAL-CONFLICTS-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-COMPARATIVE-LEXICAL-CONFLICTS-TRIAGE.md`
+- `scripts/qa/audit_cefr1000_a2_comparative_lexical_conflicts.py`
+- `tests/test_cefr1000_a2_comparative_lexical_conflicts.py`
+
+Key source findings:
+- Cambridge labels the selected **better, part, party, possible** and **show** senses A1; Oxford also lists those headwords/POS at A1.
+- **Business** has separate Cambridge A1 trade and A2 organisation noun senses. The current definition selects trade while the example selects an organisation; Oxford's A1 noun list is not sense-specific.
+- **Must**: Cambridge's selected necessity/obligation modal use is A2; Oxford lists the modal headword at A1. The B1 suggestion and B2 deduction uses are separate.
+- **Service**: Cambridge labels customer-help and system/service noun uses B1, while Oxford lists the noun headword at A2. The shortlist definition describes customer help, but its shuttle-service example selects a transport system.
+- **Side**: the selected flat-surface sense is Cambridge A2 and Oxford A2; the Myanmar gloss `ဘေးဘက်` may be less natural for the flat side of paper than `ဒီဘက်`.
+- **However**: Cambridge's contrastive linking adverb is A2; Oxford lists the adverb headword at A1. The B2 concessive construction is a separate use.
+
+Oxford source: [Oxford 3000 by CEFR level PDF](https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf). Its A1 section begins at extracted line 4 and A2 at line 919; individual word/POS line references are pinned in the JSON packet. The PDF is an older edition. Oxford list labels are headword/POS guidance only, not exact-sense CEFR certification. Cambridge sources are publisher-owned search-result extracts; target pages were not directly opened in this run, so direct Cambridge page inspection is not claimed.
+
+Bilingual/example notes identify:
+- the business trade-versus-organisation gloss mismatch;
+- service/customer-help versus shuttle-system sense mismatch;
+- possible's A1 feasibility sense versus the separate A2 “as … as possible” construction;
+- party's possible preference for `မွေးနေ့ပွဲ` in this example;
+- side's `ဒီဘက်` versus `ဘေးဘက်` fluency question;
+- correct grammar in `family runs`, `must + bare infinitive`, `show me the picture`, `possible + to-infinitive`, and semicolon + `however`.
+
+The packet is separate from the canonical review-task file so the frozen review-task blob and existing audit pins remain unchanged. All ten task IDs remain pending; reviewer identities and signatures are empty; approval remains false. No shortlist text, provisional level, quota, editorial hold or review flag was changed. No WordNet mapping or comprehensive named-entity screen is claimed.
+
+### New audit and CI integration
+
+- Fail-closed audit: `scripts/qa/audit_cefr1000_a2_comparative_lexical_conflicts.py`
+- Adversarial suite: `tests/test_cefr1000_a2_comparative_lexical_conflicts.py` — 43 test methods authored.
+- Parallel job: `a2-comparative-lexical-conflict-research-integrity` added to `.github/workflows/cefr-1000-release-readiness.yml` and to the release-readiness dependency list.
+- Research packet blob SHA: `922a1bdea4386e9649002762beba9337be204d09`.
+- Workflow integration commit: `8ec054c1376478a3f48c2321b6bf36e154b32e06`.
+- Audit Git-blob NUL separator repair: `fc04478e54a9df51b045008afb83355d88ee5d39`.
+- Test suite commit: `f658e09e6a9df2694c883a73bb2a73e8bb87a3d6`.
+
+The push-run reader and commit-status read returned no records for the new workflow commit; the available workflow-run reader only returns pull-request-triggered runs. The new 43-test job, audit and browser matrix are therefore **AWAITING_ACTIONS_VERIFICATION**. Authored tests are not claimed as passed.
+
+### Fresh inspection of prior Actions failures
+
+- Run [46727717712](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717712): all 17 preflight jobs and the whole-manifest structural job passed. The final release gate job `142931136563` failed closed as expected. Its log lists missing independent reviewer roster/signoffs, 2,000 British clips and real listening signoff for each voice, browser/mobile run evidence, real iPhone attestation, measured Pages usage, production deployment and preservation checksums for 54 lessons plus the separate IELTS bank and George/Emma production audio.
+- Run [46737604717](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46737604717): desktop and mobile Chromium each passed five tests. Desktop and mobile WebKit each failed before launching tests because `libgtk-4.so.1` was missing. The failed A1 and C1 adversarial jobs also logged a stale review-task blob SHA (`03134501097a336007b88b4196aff3e87c88ab20`) against the current frozen task SHA (`2a4a098a23910ebdf56d1507fe69e5d822848477`). The current staging browser workflow now uses `npx playwright install --with-deps webkit`; a fresh run on the repair commit is still required.
+- New push commits have no visible commit-status records through the available read interface. No fresh run ID or job conclusion is invented.
+
+## Current inventory and release decision
+
+| Level | Written | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+The canonical review-task file remains at 1,000 pending tasks. Existing task-file source-lead counts remain 127 tasks, 254 URL references and 183 unique URLs; the new ten-record packet is separately documented and is not silently added to those task-file counts.
+
+**STAGING ONLY.** No merge, main-branch write, public publish or production deployment was performed. All 1,000 entries remain on editorial hold. The independent review, complete George/Emma audio and real listening, browser/mobile verification on a release candidate, physical iPhone Safari evidence, Pages measurements, formal production asset preservation receipt and confirmed production deployment gates remain outstanding.
