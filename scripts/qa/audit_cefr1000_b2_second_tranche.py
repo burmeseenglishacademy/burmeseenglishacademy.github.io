@@ -60,7 +60,7 @@ def read(path):
 
 def blob_sha(path):
  raw=path.read_bytes()
- return hashlib.sha1(b"blob "+str(len(raw)).encode("ascii")+b"\\0"+raw).hexdigest()
+ return hashlib.sha1(b"blob "+str(len(raw)).encode("ascii")+b"\0"+raw).hexdigest()
 
 def validate_data(shortlist,tasks,packet):
  errors=[]
