@@ -91,7 +91,7 @@
         "Oxford's B2 topic tag is visible in the search extract, but its attachment to one of three senses is ambiguous; do not overstate it as an exact-sense B2 label.",
         "The frozen definition combines repeated behaviour and consistent standards; a human reviewer should decide whether it captures one sense or blends related uses."
       ],
-      "wordnet_and_named_entity_risks": "No WordNet or named-entity evidence was used. This is an ordinary adverb, not a proper name."
+      "wordnet_and_named_entity_risks": "No WordNet evidence was used to assign CEFR; no named-entity evidence was used. The target is the ordinary adverb consistently, not a proper name."
     },
     {
       "task_id": "CEFR1000-C1-0814",
@@ -155,7 +155,7 @@
         "The Cambridge Advanced Dictionary label is not silently overridden by the Oxford topic tag; the discrepancy requires human adjudication.",
         "Do not confuse naval (adjective) with navy (noun) or naval as a proper-name component."
       ],
-      "wordnet_and_named_entity_risks": "No WordNet or named-entity evidence was used. The target is the ordinary adjective naval, not a proper name."
+      "wordnet_and_named_entity_risks": "No WordNet evidence was used to assign CEFR; no named-entity evidence was used. The target is the ordinary adjective naval, not a proper name."
     },
     {
       "task_id": "CEFR1000-C1-0816",
@@ -217,7 +217,7 @@
         "Oxford corroborates the noun meaning but supplies no observed CEFR label in the captured extract; do not invent an Oxford C1 label.",
         "The example collocation grow in popularity is ordinary and may be easier than the provisional C1 level suggests; independent curriculum review is needed."
       ],
-      "wordnet_and_named_entity_risks": "No WordNet or named-entity evidence was used. The target is an ordinary abstract noun."
+      "wordnet_and_named_entity_risks": "No WordNet evidence was used to assign CEFR; no named-entity evidence was used. The target is the ordinary abstract noun popularity, not a proper name."
     }
   ]
 }
