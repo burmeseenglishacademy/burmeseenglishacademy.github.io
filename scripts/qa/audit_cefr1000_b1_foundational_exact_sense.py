@@ -27,6 +27,18 @@ EXPECTED = {
     "basic": ("CEFR1000-B1-0445", "adjective"),
     "grow": ("CEFR1000-B1-0441", "verb"),
 }
+EXPECTED_SOURCE_LABELS = {
+    "weekend": {"Cambridge University Press": "A1", "Oxford University Press": "A1"},
+    "rich": {"Cambridge University Press": "A2"},
+    "machine": {"Cambridge University Press": "A2"},
+    "band": {"Cambridge University Press": "A1"},
+    "worst": {"Cambridge University Press": "A2", "Oxford University Press": "A2"},
+    "cash": {"Cambridge University Press": "A2"},
+    "trip": {"Cambridge University Press": "A2"},
+    "ship": {"Cambridge University Press": "A2"},
+    "basic": {"Cambridge University Press": "B1"},
+    "grow": {"Cambridge University Press": "A2"},
+}
 REVIEW_FLAGS = ("reviewed_english", "reviewed_burmese", "reviewed_example",
                 "reviewed_level", "reviewed_pronunciation", "release_approved")
 TASK_REVIEW_FIELDS = ("english_definition_review", "myanmar_meaning_review",
@@ -167,6 +179,9 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any],
                 errors.append(f"{word}: unexpected publisher")
             if source.get("cefr_label") not in {"A1", "A2", "B1", "B2", "C1", "C2"}:
                 errors.append(f"{word}: invalid or missing CEFR label")
+            expected_label = EXPECTED_SOURCE_LABELS.get(word, {}).get(publisher)
+            if expected_label != source.get("cefr_label"):
+                errors.append(f"{word}: publisher CEFR label differs from the captured research record")
             if not source.get("exact_sense_summary") or not source.get("capture_method"):
                 errors.append(f"{word}: exact-sense summary or capture provenance missing")
             if "search-index" not in source.get("capture_method", "").lower():
