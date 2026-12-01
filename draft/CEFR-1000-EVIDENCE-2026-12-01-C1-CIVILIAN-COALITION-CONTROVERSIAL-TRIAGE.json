@@ -113,10 +113,13 @@
         "historical_wordnet_audit": "NOT_PERFORMED",
         "named_entity_sense_review": "Coalition is treated as a lowercase common noun in the selected sense; project-wide named-entity/homonym audit remains open."
       },
-      "reviewer_task": "Independently adjudicate whether the target is the political-party sense or the broader alliance sense, verify the Oxford C1 tag scope and Cambridge sense alignment, then review English, fluent Myanmar and original example. No signoff is recorded here.",
+      "reviewer_task": "An independent human reviewer must independently adjudicate whether the target is the political-party sense or the broader alliance sense, verify the Oxford C1 tag scope and Cambridge sense alignment, then review English, fluent Myanmar and original example. No signoff is recorded here.",
       "editorial_hold": true,
       "independent_review_pending": true,
-      "independent_approval": false
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 272,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
     },
     {
       "task_id": "CEFR1000-C1-0829",
@@ -214,10 +217,13 @@
         "historical_wordnet_audit": "NOT_PERFORMED",
         "named_entity_sense_review": "Civilian is treated as a lowercase common noun; project-wide named-entity/homonym audit remains open."
       },
-      "reviewer_task": "Independently verify the noun sense and Cambridge C2 evidence, reject any transfer from Oxford adjective C1, correct the example POS mismatch if approved, and review English and Myanmar. No signoff is recorded here.",
+      "reviewer_task": "An independent human reviewer must independently verify the noun sense and Cambridge C2 evidence, reject any transfer from Oxford adjective C1, correct the example POS mismatch if approved, and review English and Myanmar. No signoff is recorded here.",
       "editorial_hold": true,
       "independent_review_pending": true,
-      "independent_approval": false
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 271,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
     },
     {
       "task_id": "CEFR1000-C1-0831",
@@ -297,10 +303,13 @@
         "historical_wordnet_audit": "NOT_PERFORMED",
         "named_entity_sense_review": "Controversial is treated as a lowercase common adjective; project-wide named-entity/homonym audit remains open."
       },
-      "reviewer_task": "Independently adjudicate the C1/B2 publisher evidence, verify the selected adjective sense, and review English, fluent Myanmar and original example grammar. No signoff is recorded here.",
+      "reviewer_task": "An independent human reviewer must independently adjudicate the C1/B2 publisher evidence, verify the selected adjective sense, and review English, fluent Myanmar and original example grammar. No signoff is recorded here.",
       "editorial_hold": true,
       "independent_review_pending": true,
-      "independent_approval": false
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 273,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
     }
   ],
   "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
