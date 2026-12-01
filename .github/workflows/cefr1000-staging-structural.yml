@@ -18,6 +18,8 @@ on:
       - 'draft/CEFR-1000-STAGING-REPORT-*.md'
       - 'tools/validate_cefr1000_evidence_notes.py'
       - 'tests/test_cefr1000_evidence_notes.py'
+      - 'tools/audit_cefr1000_a1_pronouns_determiners.py'
+      - 'tests/test_cefr1000_a1_pronouns_determiners.py'
       - 'tools/audit_cefr1000_c1_four_unlabelled.py'
       - 'tests/test_cefr1000_c1_four_unlabelled.py'
       - 'tools/audit_cefr1000_c1_cefr_morphology_conflicts.py'
@@ -77,6 +79,8 @@ jobs:
       - name: Validate dated author-side source notes and C1 exact-sense packet
         run: |
           python tools/validate_cefr1000_evidence_notes.py
+          python tools/audit_cefr1000_a1_pronouns_determiners.py
+          python -m unittest discover -s tests -p 'test_cefr1000_a1_pronouns_determiners.py' -v
           python tools/audit_cefr1000_c1_four_unlabelled.py
           python -m unittest discover -s tests -p 'test_cefr1000_c1_four_unlabelled.py' -v
           python tools/audit_cefr1000_c1_cefr_morphology_conflicts.py
