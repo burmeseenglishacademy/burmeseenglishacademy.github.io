@@ -19,6 +19,10 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-01-B1-FOUNDATIONAL-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_b1_foundational_exact_sense.py"
       - "tests/test_cefr1000_b1_foundational_exact_sense.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-01-B2-CORE-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-01-B2-CORE-EXACT-SENSE-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_b2_core_exact_sense.py"
+      - "tests/test_cefr1000_b2_core_exact_sense.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
   workflow_dispatch:
 
@@ -108,9 +112,24 @@ jobs:
       - name: Validate frozen B1 source pointers, exact senses and pending review state
         run: python scripts/qa/audit_cefr1000_b1_foundational_exact_sense.py
 
+  b2-core-exact-sense-research-integrity:
+    name: B2 core exact-sense research integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run B2 source-provenance and adversarial approval-boundary tests
+        run: python tests/test_cefr1000_b2_core_exact_sense.py
+      - name: Validate frozen B2 source pointers, exact senses and pending review state
+        run: python scripts/qa/audit_cefr1000_b2_core_exact_sense.py
+
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, b1-foundational-exact-sense-research-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:
