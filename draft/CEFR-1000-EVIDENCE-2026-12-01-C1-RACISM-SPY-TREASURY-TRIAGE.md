@@ -5,7 +5,7 @@
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Review-task blob:** `55d893c5ca5eb597e88264ce9b682349e046d7cc`  
-**Status:** Author-side publisher search-result research only; this is not an independent review, approval or release.
+**Status:** Author-side publisher search-result research only; this is not an independent review, approval or release. No approval is claimed or recorded.
 
 ## Findings
 
