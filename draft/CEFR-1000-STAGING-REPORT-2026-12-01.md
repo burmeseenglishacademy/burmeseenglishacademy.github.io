@@ -630,3 +630,18 @@ A fresh read of both frozen JSON files confirms 1,000 shortlist rows and 1,000 u
 The current `main` head remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; staging head at this verification point is `09c6f3617a2b8276a37fb1470ae7d4d61b144848`. No merge, publication, production deployment or main-branch edit occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets remain protected.
 
 **Disposition: STAGING ONLY.** Structural CI is now green on the current code-under-test commit, but that is not independent linguistic approval or release readiness. All 1,000 remain on editorial hold.
+
+
+## Post-report revalidation on report commit 8c655058ecc2bdfb276df04e946b2b6a4261299c
+
+The report-only commit triggered a fresh set of staging workflows. Actual run/job conclusions:
+
+- [46563336943 — staging structural checks](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46563336943): success, 8/8 jobs.
+- [46563336944 — staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46563336944): success, 14/14 jobs, including five level-specific structural checks, five Node cross-level checks, corrupted-provisional-data rejection, audio-evidence adversarial checks and explicit release denial.
+- [46563336853 — five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46563336853): success, 10/10 jobs, including A1 and C1 author-side packet audits and five CEFR level-specific structural jobs.
+- [46563336835 — independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46563336835): success, 1/1 job; it confirms authenticated independent evidence is missing and does not grant approval.
+- [46563336866 — go-live evidence QC, staging only](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46563336866): success as a documentary gate run (85/85 steps), **not** release approval or deployment. The actual log reports 0 independent word-review packets, 0 independent English/Myanmar/example/exact-sense CEFR checks, 0 George/Emma both-voice listening signoffs, no real audio listening receipts, no matched desktop/mobile Chromium and WebKit regression evidence, no physical iPhone Safari evidence, no measured Pages usage, no final human preservation evidence and no formal release-candidate approval. It separately confirms that the staging migration did not modify protected production assets.
+
+Latest blocker artifact: [15446916694](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46563336866/artifacts/15446916694), SHA-256 `8dda8c7568a29146befe1dace1791abe74e56598be752c8ad35ee91c835a1c31`.
+
+These fresh green structural/documentary runs confirm that the safeguards execute; they do not change any of the 1,000 editorial holds or turn absent human/device/audio/hosting evidence into approvals. **STAGING ONLY.**
