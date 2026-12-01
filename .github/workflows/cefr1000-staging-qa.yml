@@ -112,7 +112,7 @@ jobs:
         run: npm install --no-save --no-package-lock @playwright/test@1.55.0
       - name: Install selected browser and system dependencies
         # ubuntu-24.04 hosted runners already provide browser system libraries; avoid a repeated apt dependency install on each matrix leg.
-        run: npx playwright install --with-deps ${{ matrix.browser }}
+        run: npx playwright install ${{ matrix.browser }}
       - name: Record exact staging commit and browser target
         run: |
           echo "tested_commit=$GITHUB_SHA"
