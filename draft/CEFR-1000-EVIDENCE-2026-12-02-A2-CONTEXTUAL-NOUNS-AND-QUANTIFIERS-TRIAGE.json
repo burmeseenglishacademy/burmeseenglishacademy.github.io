@@ -1,0 +1,718 @@
+{
+  "schema": 1,
+  "project_scope": "USER_APPROVED_1000_TOTAL_A1_C1_NOT_SUPERSEDED_5000",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW_OR_APPROVAL",
+  "observed_on": "2026-12-02",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+  "review_task_linkage_note": "Eight records link to pending canonical task IDs. The canonical review-task file is byte-identical to its frozen baseline; no reviewer, review dimension, signature or approval fields were changed. All source URLs and observation dates are retained in this separate packet.",
+  "source_access_limitations": {
+    "cambridge": "All eight Cambridge target-page open attempts returned HTTP 403 on 2026-12-02. Evidence is limited to publisher-owned search-result extracts; direct page inspection is not claimed.",
+    "oxford": "Oxford evidence is limited to publisher-owned word-list search-result extracts. The Oxford word-list pages were not directly opened in this tranche; labels are headword/POS-level only and must not be treated as exact-sense CEFR proof."
+  },
+  "interpretation": {
+    "cefr": "Cambridge labels apply to the described sense and POS only. Oxford 3000/5000 word-list labels are headword/POS guidance and may not identify which sense is used in the shortlist. Neither source is universal CEFR certification.",
+    "scope": "The eight provisional A2 records are compared with publisher evidence for the exact sense selected by each existing definition/example. Conflicts are editorial challenges, not automatic re-level decisions.",
+    "counts": {
+      "records": 8,
+      "clear_lower_or_other_level_sense_conflicts": 7,
+      "quantifier_pos_and_publisher_taxonomy_conflict": 1,
+      "independent_approvals": 0
+    },
+    "limitations": [
+      "Cambridge direct pages returned HTTP 403; publisher-owned search extracts only.",
+      "Oxford list labels are headword/POS evidence, not exact-sense evidence.",
+      "No independent human review or signoff was performed.",
+      "No shortlist text, level, hold or approval fields were changed.",
+      "No comprehensive WordNet, named-entity or project-wide cross-level audit is claimed."
+    ]
+  },
+  "historical_wordnet": {
+    "status": "UNRESOLVED",
+    "synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from historical WordNet synset order, frequency or version-specific sense ordering; no historical synset provenance was established in this tranche."
+  },
+  "named_entity_screen": {
+    "status": "NOT_A_COMPREHENSIVE_MANUAL_SCREEN",
+    "rule": "These eight ordinary lexical records were not subjected to a complete manual named-entity or canonical-form adjudication."
+  },
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_modified": false,
+    "review_tasks_review_fields_modified": false,
+    "audio_generated": false,
+    "audio_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "counts_by_level": {
+    "A1": 200,
+    "A2": 200,
+    "B1": 200,
+    "B2": 200,
+    "C1": 200
+  },
+  "independently_approved_by_level": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 0,
+    "B2": 0,
+    "C1": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A2-0212",
+      "headword": "group",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "several people or things considered together",
+      "candidate_level_assessment": "CURRENT_A2_ENTRY_MATCHES_CAMBRIDGE_A1_GROUP_NOUN_SENSE; OXFORD_A1_NOUN_CORROBORATES_HEADWORD_POS",
+      "frozen_shortlist": {
+        "english_definition": "Several people or things considered together.",
+        "burmese_meaning": "အုပ်စု",
+        "example_sentence": "Our group meets every Saturday.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 184,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/group",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "A1 noun: a number of people or things together in one place or connected; a separate A1 music-group sense."
+            },
+            {
+              "cefr_label": "C1",
+              "summary": "C1 verb: to form a group or put people or things into groups."
+            }
+          ],
+          "search_extract": "Cambridge labels the ordinary collective noun A1; its separate verb is C1.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 / Oxford 5000 CEFR word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a1&list=ox3000",
+          "observed_on": "2026-12-02",
+          "label_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "group noun — Oxford 3000 A1 headword/POS listing."
+            }
+          ],
+          "search_extract": "Oxford 3000 lists group as an A1 noun.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_OPENED_SEARCH_RESULT_VISIBLE",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "အုပ်စု is understandable; အဖွဲ့ is often more natural for a group of people meeting regularly. The current meaning and example select the ordinary A1 collective noun.",
+      "proposed_myanmar_example_translation": "ကျွန်တော်တို့အဖွဲ့က စနေနေ့တိုင်း တွေ့ဆုံကြတယ်။",
+      "example_grammar_note": "Group is a singular count noun here. The verb meets agrees with the group treated as one unit; the example selects the general set/collection sense, not a higher-level specialist use.",
+      "cross_level_and_sense_risks": [
+        "CURRENT_A2_ENTRY_MATCHES_CAMBRIDGE_A1_GROUP_NOUN_SENSE; OXFORD_A1_NOUN_CORROBORATES_HEADWORD_POS",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0213",
+      "headword": "public",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "all ordinary people considered as a group",
+      "candidate_level_assessment": "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_THE_PUBLIC_NOUN_SENSE",
+      "frozen_shortlist": {
+        "english_definition": "People in a community or society in general.",
+        "burmese_meaning": "ပြည်သူလူထု",
+        "example_sentence": "The library is open to the public.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 185,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/public",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "summary": "B1 noun: the general public, all ordinary people considered as a group."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 adjective uses: relating to ordinary people, open for everyone to use, or known to everyone."
+            }
+          ],
+          "search_extract": "Cambridge labels the noun the general public B1; several adjective uses are B2.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "ပြည်သူလူထု is clear; အများပြည်သူ is a natural collocation in public-access notices. Keep the noun phrase the public distinct from adjective uses such as public transport.",
+      "proposed_myanmar_example_translation": "စာကြည့်တိုက်ကို အများပြည်သူအတွက် ဖွင့်လှစ်ထားတယ်။",
+      "example_grammar_note": "The public is a collective noun phrase taking the definite article. Open to the public is a fixed, natural access expression; Cambridge labels this noun sense B1.",
+      "cross_level_and_sense_risks": [
+        "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_THE_PUBLIC_NOUN_SENSE",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0214",
+      "headword": "system",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a set of connected equipment or devices that operate together",
+      "candidate_level_assessment": "CURRENT_EXAMPLE_SELECTS_CAMBRIDGE_B1_EQUIPMENT_SYSTEM_SENSE; CAMBRIDGE_B2_METHOD_SENSE_IS_DISTINCT",
+      "frozen_shortlist": {
+        "english_definition": "A set of connected parts that work together.",
+        "burmese_meaning": "စနစ်",
+        "example_sentence": "The new system keeps track of our orders.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 188,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/system",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "summary": "B1 noun: a set of connected pieces of equipment that operate together."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 noun: a way or method of doing things."
+            },
+            {
+              "cefr_label": "C2",
+              "summary": "C2 noun: body parts working together, such as the immune system."
+            }
+          ],
+          "search_extract": "Cambridge distinguishes B1 equipment, B2 method and C2 body-system senses.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "စနစ် is a natural concise gloss. The current example suggests an order-tracking software/equipment system; it does not clearly select the separate B2 method/way-of-doing-things sense.",
+      "proposed_myanmar_example_translation": "အော်ဒါတွေကို မှတ်တမ်းတင်စောင့်ကြည့်ဖို့ စနစ်အသစ်ကို အသုံးပြုနေတယ်။",
+      "example_grammar_note": "Keep track of is a phrasal verb taking the object our orders. The example is grammatical and selects a functioning equipment/software system, Cambridge B1, rather than the B2 method sense.",
+      "cross_level_and_sense_risks": [
+        "CURRENT_EXAMPLE_SELECTS_CAMBRIDGE_B1_EQUIPMENT_SYSTEM_SENSE; CAMBRIDGE_B2_METHOD_SENSE_IS_DISTINCT",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0215",
+      "headword": "case",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a particular situation or example of something",
+      "candidate_level_assessment": "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_SITUATION_SENSE; CAMBRIDGE_A2_CONTAINER_AND_BAG_SENSES_ARE_DIFFERENT",
+      "frozen_shortlist": {
+        "english_definition": "A particular situation or example of something.",
+        "burmese_meaning": "အခြေအနေ၊ ဖြစ်ရပ်",
+        "example_sentence": "In this case, we should wait.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 190,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/case",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "A2 noun: a container for storing or protecting something; also a suitcase/bag sense."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "B1 noun: a particular situation or example of something."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 noun: court-of-law and crime-investigation senses; B2 discourse idioms."
+            }
+          ],
+          "search_extract": "Cambridge labels the selected situation sense B1 and separate container/bag senses A2.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 / Oxford 5000 CEFR word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a2&list=ox3000",
+          "observed_on": "2026-12-02",
+          "label_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "case noun — Oxford 3000 A2 headword/POS listing."
+            }
+          ],
+          "search_extract": "Oxford 3000 lists case noun at A2; this is not an exact-sense label for the Cambridge B1 situation sense.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_OPENED_SEARCH_RESULT_VISIBLE",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "အခြေအနေ is natural for the selected situation sense. ဖြစ်ရပ် can suggest an event and may be less exact here. Oxford's A2 noun headword/POS listing does not establish that this B1 situation sense is A2.",
+      "proposed_myanmar_example_translation": "ဒီအခြေအနေမှာ ကျွန်တော်တို့ စောင့်သင့်တယ်။",
+      "example_grammar_note": "In this case is a conventional prepositional phrase used to refer to the present situation. Should wait is a correct modal-plus-bare-infinitive pattern; Cambridge labels this situation sense B1.",
+      "cross_level_and_sense_risks": [
+        "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_SITUATION_SENSE; CAMBRIDGE_A2_CONTAINER_AND_BAG_SENSES_ARE_DIFFERENT",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0216",
+      "headword": "person",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a human being",
+      "candidate_level_assessment": "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_A1_HUMAN_BEING_SENSE; OXFORD_A1_NOUN_CORROBORATES",
+      "frozen_shortlist": {
+        "english_definition": "One human being considered as an individual.",
+        "burmese_meaning": "လူတစ်ဦး",
+        "example_sentence": "Only one person can enter at a time.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 191,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/person",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "A1 count noun: a human being."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 phrase in person: doing or going somewhere oneself."
+            }
+          ],
+          "search_extract": "Cambridge labels the human-being noun A1; the phrase in person is B2.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 / Oxford 5000 CEFR word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a1&list=ox3000",
+          "observed_on": "2026-12-02",
+          "label_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "person noun — Oxford 3000 A1 headword/POS listing."
+            }
+          ],
+          "search_extract": "Oxford 3000 lists person noun at A1.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_OPENED_SEARCH_RESULT_VISIBLE",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "လူတစ်ဦး is accurate and natural. The example selects the basic human-being count noun, not the B2 phrase in person.",
+      "proposed_myanmar_example_translation": "တစ်ကြိမ်မှာ လူတစ်ယောက်ပဲ ဝင်ခွင့်ရှိတယ်။",
+      "example_grammar_note": "Person is a singular count noun after one; can enter is grammatical. At a time means on each occasion. The current example selects Cambridge A1.",
+      "cross_level_and_sense_risks": [
+        "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_A1_HUMAN_BEING_SENSE; OXFORD_A1_NOUN_CORROBORATES",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0218",
+      "headword": "enough",
+      "level": "A2",
+      "part_of_speech": "determiner",
+      "exact_sense_summary": "as much or as many as is necessary",
+      "candidate_level_assessment": "CAMBRIDGE_A2_NECESSARY_QUANTIFIER_SENSE; OXFORD_LISTS_ENOUGH_DETERMINER_A1_AND_ADVERB_A2; POS_TAXONOMY_REQUIRES_ADJUDICATION",
+      "frozen_shortlist": {
+        "english_definition": "As much or as many as needed.",
+        "burmese_meaning": "လုံလောက်သော",
+        "example_sentence": "We have enough chairs for everyone.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 193,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/enough",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "A2 pronoun/quantifier: as much as is necessary; examples include enough fuel and enough chairs."
+            },
+            {
+              "cefr_label": "A2",
+              "summary": "A2 adverb: to the necessary degree, as in old enough or fast enough."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 quantity use meaning as much as or more than wanted."
+            }
+          ],
+          "search_extract": "Cambridge Learner's Dictionary labels the necessary-quantity quantifier and adverb A2, and a separate wanted-quantity use B2.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 / Oxford 5000 CEFR word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000",
+          "observed_on": "2026-12-02",
+          "label_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "enough determiner — Oxford 3000 A1 headword/POS listing."
+            },
+            {
+              "cefr_label": "A1",
+              "summary": "enough pronoun — Oxford 3000 A1 headword/POS listing."
+            },
+            {
+              "cefr_label": "A2",
+              "summary": "enough adverb — Oxford 3000 A2 headword/POS listing."
+            }
+          ],
+          "search_extract": "Oxford distinguishes enough determiner/pronoun A1 from adverb A2; the current shortlist POS is determiner.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_OPENED_SEARCH_RESULT_VISIBLE",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "လုံလောက်သော works before a noun; အလုံအလောက် is also natural in many Burmese sentence patterns. The exact POS label differs across learner references: Cambridge calls the A2 use a pronoun/quantifier, while Oxford lists determiner at A1 and adverb at A2.",
+      "proposed_myanmar_example_translation": "လူတိုင်းအတွက် ကုလားထိုင် အလုံအလောက်ရှိတယ်။",
+      "example_grammar_note": "Enough precedes the plural count noun chairs, so the current entry is specifically the determiner use. Cambridge's A2 necessary-quantity sense fits the meaning, but Oxford's A1 determiner headword/POS label creates a real cross-publisher level/POS conflict; do not treat the A2 adverb label as proof for this determiner use.",
+      "cross_level_and_sense_risks": [
+        "CAMBRIDGE_A2_NECESSARY_QUANTIFIER_SENSE; OXFORD_LISTS_ENOUGH_DETERMINER_A1_AND_ADVERB_A2; POS_TAXONOMY_REQUIRES_ADJUDICATION",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0219",
+      "headword": "support",
+      "level": "A2",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "to help someone emotionally or in a practical way",
+      "candidate_level_assessment": "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_HELP_VERB_SENSE; OXFORD_WORDLIST_A2_VERB_HEADWORD_POS_LEAD_CONFLICTS",
+      "frozen_shortlist": {
+        "english_definition": "To help someone succeed or manage a difficulty.",
+        "burmese_meaning": "ကူညီပံ့ပိုးသည်",
+        "example_sentence": "My colleagues support me when I need help.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 198,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/support",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "summary": "B1 verb: to help someone emotionally or in a practical way."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "B1 verb: to provide the money someone needs for living."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 verb: to provide money for an activity or habit."
+            }
+          ],
+          "search_extract": "Cambridge English Dictionary labels practical/emotional help and financial maintenance B1; funding an activity is B2.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/support",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "summary": "B1 verb: to support a person financially."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "B1 verb: to support a sports team."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 verb: to agree with an idea, group or person; a separate holding-weight sense is also B2."
+            }
+          ],
+          "search_extract": "Cambridge Learner's Dictionary exposes B1 and B2 verb senses distinct from the current practical-help example.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 / Oxford 5000 CEFR word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b2&list=ox5000",
+          "observed_on": "2026-12-02",
+          "label_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "support verb — Oxford 5000 A2 headword/POS listing."
+            }
+          ],
+          "search_extract": "Oxford 5000 search result lists support verb A2; this is a headword/POS band, not an exact-sense label.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_OPENED_SEARCH_RESULT_VISIBLE",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "ကူညီပံ့ပိုးသည် is natural for practical help. Keep it distinct from agreeing with a proposal, financially maintaining someone, or physically holding something up.",
+      "proposed_myanmar_example_translation": "အကူအညီလိုတဲ့အခါ လုပ်ဖော်ကိုင်ဖက်တွေက ကျွန်တော့်ကို ကူညီပံ့ပိုးပေးကြတယ်။",
+      "example_grammar_note": "Support is transitive here and takes the object me. Colleagues is plural, so support is the correct present-simple form. Cambridge labels the practical/emotional help sense B1; Oxford's A2 verb word-list label is headword/POS-level evidence, not exact-sense proof.",
+      "cross_level_and_sense_risks": [
+        "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_HELP_VERB_SENSE; OXFORD_WORDLIST_A2_VERB_HEADWORD_POS_LEAD_CONFLICTS",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0220",
+      "headword": "power",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "an official or legal right to do something",
+      "candidate_level_assessment": "CURRENT_DEFINITION_SELECTS_CAMBRIDGE_B2_CONTROL_SENSE_BUT_EXAMPLE_SELECTS_OFFICIAL_RIGHT_SENSE_WITH_NO_EXPLICIT_CEFR_LABEL_IN_EXTRACT",
+      "frozen_shortlist": {
+        "english_definition": "The ability to control or influence what happens.",
+        "burmese_meaning": "အာဏာ၊ စွမ်းအား",
+        "example_sentence": "The manager has the power to approve requests.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 199,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/power",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "summary": "B1 noun: energy, usually electricity, used to provide light or heat."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "B2 noun: control or influence over people and events; political control."
+            },
+            {
+              "cefr_label": "C1",
+              "summary": "C1 noun strength sense is shown in the Cambridge English Dictionary entry, not this Learner's Dictionary extract."
+            }
+          ],
+          "search_extract": "Cambridge Learner's Dictionary labels energy B1 and control/influence B2; the manager's official-right example is a separate unlabelled sense in the consulted extract.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/power",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "C1",
+              "summary": "C1 noun: physical strength or force."
+            }
+          ],
+          "search_extract": "Cambridge English Dictionary labels the strength/force noun sense C1.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "အာဏာ is broad; လုပ်ပိုင်ခွင့် is more precise for an official right or authority to approve requests. The current definition and example may select different senses.",
+      "proposed_myanmar_example_translation": "တောင်းဆိုချက်တွေကို အတည်ပြုဖို့ မန်နေဂျာမှာ လုပ်ပိုင်ခွင့်ရှိတယ်။",
+      "example_grammar_note": "The pattern power to + infinitive is grammatical. However, the example selects the official-right/authority sense, while the definition says control or influence; Cambridge labels control/influence B2 but the consulted extract does not expose a CEFR label for the official-right sense.",
+      "cross_level_and_sense_risks": [
+        "CURRENT_DEFINITION_SELECTS_CAMBRIDGE_B2_CONTROL_SENSE_BUT_EXAMPLE_SELECTS_OFFICIAL_RIGHT_SENSE_WITH_NO_EXPLICIT_CEFR_LABEL_IN_EXTRACT",
+        "Do not automatically change the provisional level, quota or shortlist; an independent reviewer must adjudicate the exact sense and publisher-label scope."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
