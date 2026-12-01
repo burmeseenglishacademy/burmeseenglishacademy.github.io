@@ -1,0 +1,595 @@
+{
+  "schema": 1,
+  "project_scope": "USER_APPROVED_1000_TOTAL_A1_C1_NOT_SUPERSEDED_5000",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW_OR_APPROVAL",
+  "observed_on": "2026-12-02",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "61c4eeb74e0a3e514572a586b154404cb9363190",
+  "review_task_linkage_note": "Eight task records carry dated author-side Cambridge URLs; review dimensions remain pending, reviewer identities/signatures absent, and no approvals were created.",
+  "source_access_limitations": {
+    "cambridge": "All eight headword-page open attempts returned HTTP 403. The evidence below is publisher-owned search-result extracts only; direct page inspection is not claimed.",
+    "oxford": "No Oxford evidence was collected for this tranche. Do not infer Oxford CEFR placement from this packet."
+  },
+  "interpretation": {
+    "cefr": "Cambridge's CEFR labels apply to the described sense and POS only. They are publisher-specific evidence leads, not universal CEFR certification. Oxford or another publisher's headword/POS list would be separate corroboration, not exact-sense proof.",
+    "scope": "The current provisional A2 sense, POS and example are compared with Cambridge's labelled senses. Contradictions are editorial challenges, not automatic re-level decisions.",
+    "counts": {
+      "records": 8,
+      "cambridge_sense_conflicts": 4,
+      "cambridge_a2_sense_alignments": 4,
+      "independent_approvals": 0
+    },
+    "limitations": [
+      "Search extracts are not direct page inspection.",
+      "No independent human review or signoff was performed.",
+      "No shortlist text, level, hold or approval fields were changed.",
+      "No comprehensive WordNet, named-entity or cross-project audit is claimed."
+    ]
+  },
+  "historical_wordnet": {
+    "status": "UNRESOLVED",
+    "synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from historical WordNet synset order, frequency or version-specific sense ordering; this tranche does not establish historical provenance."
+  },
+  "named_entity_screen": {
+    "status": "NOT_A_COMPREHENSIVE_MANUAL_SCREEN",
+    "rule": "These eight ordinary lexical records were not subjected to a complete manual named-entity/canonical-form adjudication."
+  },
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_modified": false,
+    "review_tasks_review_fields_modified": false,
+    "audio_generated": false,
+    "audio_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "counts_by_level": {
+    "A1": 200,
+    "A2": 200,
+    "B1": 200,
+    "B2": 200,
+    "C1": 200
+  },
+  "independently_approved_by_level": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 0,
+    "B2": 0,
+    "C1": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A2-0201",
+      "headword": "world",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "the Earth and all the people, places, and things on it",
+      "candidate_level_assessment": "CURRENT_A2_ENTRY_USES_CAMBRIDGE_A1_EARTH_SENSE; CAMBRIDGE_A2_LIFE_EXPERIENCE_SENSE_IS_DIFFERENT",
+      "frozen_shortlist": {
+        "english_definition": "The Earth and all the people and places on it.",
+        "burmese_meaning": "ကမ္ဘာကြီး",
+        "example_sentence": "People around the world speak different languages.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 7,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/world",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "A1: the Earth and all the people, places, and things on it; B1: people and things involved in a particular activity or subject; A2: your life and experiences."
+            },
+            {
+              "cefr_label": "A2",
+              "summary": "A1: the Earth and all the people, places, and things on it; B1: people and things involved in a particular activity or subject; A2: your life and experiences."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "A1: the Earth and all the people, places, and things on it; B1: people and things involved in a particular activity or subject; A2: your life and experiences."
+            }
+          ],
+          "search_extract": "A1: the Earth and all the people, places, and things on it; B1: people and things involved in a particular activity or subject; A2: your life and experiences.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "ကမ္ဘာကြီး is natural for the Earth/world sense, but it does not express the separate A2 'your life and experiences' sense.",
+      "proposed_myanmar_example_translation": "သူမ ထွက်ခွာသွားပြီးနောက် သူ့ဘဝတစ်ခုလုံး ပြိုလဲသွားသလို ခံစားခဲ့ရတယ်။",
+      "example_grammar_note": "The example 'People around the world speak different languages' is grammatical, but it selects the A1 Earth/world sense. Cambridge's A2 'your world' sense is possessive and refers to a person's life and experiences.",
+      "cross_level_and_sense_risks": [
+        "The selected A2 label is not supported by the sense used in the current definition/example; A1 exact-sense evidence is stronger.",
+        "If retaining A2, the definition, Burmese gloss and example must be rewritten to the A2 life/experience sense; do not silently keep the A1 example."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0203",
+      "headword": "through",
+      "level": "A2",
+      "part_of_speech": "preposition",
+      "exact_sense_summary": "from one end or side of a place or thing to the other",
+      "candidate_level_assessment": "ALIGNS_WITH_CAMBRIDGE_A2_PLACE_SENSE",
+      "frozen_shortlist": {
+        "english_definition": "From one side or end of a place to the other.",
+        "burmese_meaning": "တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်း၍",
+        "example_sentence": "We walked through the park to reach the station.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 80,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/through",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "A2: from one end or side of something to the other; examples include walking through woods, wading through water and driving through a tunnel."
+            }
+          ],
+          "search_extract": "A2: from one end or side of something to the other; examples include walking through woods, wading through water and driving through a tunnel.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်း၍ is understandable but wordy; '...ကို ဖြတ်၍' may be more natural when attached to a place.",
+      "proposed_myanmar_example_translation": "ဘူတာကို ရောက်ဖို့ ကျွန်တော်တို့ ပန်းခြံကို ဖြတ်လျှောက်သွားခဲ့တယ်။",
+      "example_grammar_note": "'walk through + place' is a standard transitive prepositional pattern. 'through the park' is a place complement; the current example selects the A2 place sense.",
+      "cross_level_and_sense_risks": [
+        "Cambridge labels through as both preposition and adverb; the current shortlist POS is preposition and the example clearly uses a preposition.",
+        "Other uses such as throughout a period, because of, or completing a process must not be conflated with the selected place sense."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0205",
+      "headword": "part",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "some but not all of a thing",
+      "candidate_level_assessment": "CURRENT_DEFINITION_AND_EXAMPLE_MAY_SELECT_A1_COMPONENT_SENSE; A2_SOME_NOT_ALL_SENSE_NEEDS_EXACTER_WORDING",
+      "frozen_shortlist": {
+        "english_definition": "One piece or section of a larger whole.",
+        "burmese_meaning": "အစိတ်အပိုင်း",
+        "example_sentence": "The final part of the lesson is a short quiz.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 84,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/part",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "A2 [U]: some but not all of a thing; C2 in part: partly or to some degree."
+            },
+            {
+              "cefr_label": "C2",
+              "summary": "A2 [U]: some but not all of a thing; C2 in part: partly or to some degree."
+            }
+          ],
+          "search_extract": "A2 [U]: some but not all of a thing; C2 in part: partly or to some degree.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/part",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "A1: one of the things that, with other things, makes the whole; A2: some but not all of a thing; B1: a person in a film or play and other uses."
+            },
+            {
+              "cefr_label": "A2",
+              "summary": "A1: one of the things that, with other things, makes the whole; A2: some but not all of a thing; B1: a person in a film or play and other uses."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "A1: one of the things that, with other things, makes the whole; A2: some but not all of a thing; B1: a person in a film or play and other uses."
+            }
+          ],
+          "search_extract": "A1: one of the things that, with other things, makes the whole; A2: some but not all of a thing; B1: a person in a film or play and other uses.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "အစိတ်အပိုင်း usually names a component/section; တစ်စိတ်တစ်ပိုင်း more clearly expresses 'some but not all'. The current example may be read as a component of a lesson.",
+      "proposed_myanmar_example_translation": "လမ်းရဲ့ တစ်စိတ်တစ်ပိုင်းကို ပြုပြင်နေတဲ့အတွက် ပိတ်ထားတယ်။",
+      "example_grammar_note": "'part of + noun phrase' is grammatical. To foreground the A2 quantity/portion sense, use a sentence where only some of a whole is affected, rather than 'the final part' as a named section.",
+      "cross_level_and_sense_risks": [
+        "Cambridge distinguishes an A1 component sense from an A2 some-but-not-all sense; the current definition 'one piece or section of a larger whole' and example 'final part of the lesson' may select the A1 component sense.",
+        "The proposed Myanmar translation is an editorial prompt only and needs fluent independent review."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0206",
+      "headword": "better",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "of a higher quality, more effective, or more suitable than another",
+      "candidate_level_assessment": "CURRENT_ADJECTIVE_QUALITY_SENSE_IS_CAMBRIDGE_A1; A2_HAD_BETTER_IS_A_FIXED_CONSTRUCTION_NOT_THIS_ADJECTIVE_SENSE",
+      "frozen_shortlist": {
+        "english_definition": "Of a higher quality or more suitable than something else.",
+        "burmese_meaning": "ပိုကောင်းသော",
+        "example_sentence": "The second plan is better for our budget.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 86,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/better",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "A1 adjective (QUALITY): comparative of good; of a higher quality, more effective or more enjoyable. A1 adjective (ILLNESS): healthy or less sick than before. A2 'had better' is a fixed advice construction."
+            },
+            {
+              "cefr_label": "A2",
+              "summary": "A1 adjective (QUALITY): comparative of good; of a higher quality, more effective or more enjoyable. A1 adjective (ILLNESS): healthy or less sick than before. A2 'had better' is a fixed advice construction."
+            }
+          ],
+          "search_extract": "A1 adjective (QUALITY): comparative of good; of a higher quality, more effective or more enjoyable. A1 adjective (ILLNESS): healthy or less sick than before. A2 'had better' is a fixed advice construction.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "ပိုကောင်းသော is suitable for the comparative quality sense. ပိုသင့်တော်သော may fit the 'more suitable' nuance in some contexts.",
+      "proposed_myanmar_example_translation": "ဒုတိယအစီအစဉ်က ကျွန်တော်တို့ရဲ့ ဘတ်ဂျက်နဲ့ ပိုသင့်တော်တယ်။",
+      "example_grammar_note": "'better + than' is a comparative adjective pattern; 'better for + noun' is also grammatical. The current example is natural and selects the A1 quality/suitability sense.",
+      "cross_level_and_sense_risks": [
+        "The A2 had-better label belongs to a fixed modal-like construction, not the standalone adjective POS selected in this entry.",
+        "Cambridge labels the current adjective quality sense A1; the A2 placement is challenged."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0209",
+      "headword": "must",
+      "level": "A2",
+      "part_of_speech": "modal verb",
+      "exact_sense_summary": "used to say that something is necessary or required",
+      "candidate_level_assessment": "ALIGNS_WITH_CAMBRIDGE_A2_NECESSITY_SENSE; KEEP_B1_SUGGESTION_AND_B2_DEDUCTION_SEPARATE",
+      "frozen_shortlist": {
+        "english_definition": "Used to say that something is necessary or required.",
+        "burmese_meaning": "မဖြစ်မနေ လုပ်ရမည်",
+        "example_sentence": "You must wear a helmet at work.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 123,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/must",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "A2 necessity/requirement; B1 suggestion ('You must come...'); B2 likelihood or deduction ('It must have been...')."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "A2 necessity/requirement; B1 suggestion ('You must come...'); B2 likelihood or deduction ('It must have been...')."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "A2 necessity/requirement; B1 suggestion ('You must come...'); B2 likelihood or deduction ('It must have been...')."
+            }
+          ],
+          "search_extract": "A2 necessity/requirement; B1 suggestion ('You must come...'); B2 likelihood or deduction ('It must have been...').",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "မဖြစ်မနေ လုပ်ရမည် is clear as a general gloss; in a workplace safety example, 'မဖြစ်မနေ ဝတ်ဆင်ရမယ်' is more contextually natural.",
+      "proposed_myanmar_example_translation": "အလုပ်မှာ ဦးထုပ်ဆောင်းကို မဖြစ်မနေ ဝတ်ဆင်ရမယ်။",
+      "example_grammar_note": "'must + bare infinitive' is correct; do not add 'to' or inflect the following verb. The current helmet rule selects necessity, not B1 invitation/advice or B2 deduction.",
+      "cross_level_and_sense_risks": [
+        "Must has distinct CEFR-labelled modal uses; only the necessity/obligation sense is selected here.",
+        "A fluent Myanmar reviewer should assess register: မဖြစ်မနေ can sound strong and should match the rule/requirement context."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0210",
+      "headword": "show",
+      "level": "A2",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "to let someone look at something",
+      "candidate_level_assessment": "CURRENT_VERB_LET_SOMEONE_SEE_SENSE_IS_CAMBRIDGE_A1_NOT_A2",
+      "frozen_shortlist": {
+        "english_definition": "To let another person see something.",
+        "burmese_meaning": "ပြသည်၊ ပြသသည်",
+        "example_sentence": "Can you show me the picture?",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 124,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/show",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "summary": "A1: let someone look at something; B1: teach someone how to do something, take someone around a place, or picture/map information; B2: prove something or express a feeling."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "A1: let someone look at something; B1: teach someone how to do something, take someone around a place, or picture/map information; B2: prove something or express a feeling."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "A1: let someone look at something; B1: teach someone how to do something, take someone around a place, or picture/map information; B2: prove something or express a feeling."
+            }
+          ],
+          "search_extract": "A1: let someone look at something; B1: teach someone how to do something, take someone around a place, or picture/map information; B2: prove something or express a feeling.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "ပြသည်၊ ပြသသည် is broadly correct; ပြပေးသည် often sounds more natural for 'show me your photos/picture' in a request.",
+      "proposed_myanmar_example_translation": "ဓာတ်ပုံလေးကို ကျွန်တော့်ကို ပြပေးနိုင်မလား။",
+      "example_grammar_note": "'show + indirect object + direct object' is grammatical: 'show me the picture'. The current verb sense is the A1 let-someone-see sense.",
+      "cross_level_and_sense_risks": [
+        "Current definition and example match Cambridge A1, not A2.",
+        "Keep B1 teaching/taking-around senses and B2 prove/express senses separate."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0225",
+      "headword": "line",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a long, thin mark",
+      "candidate_level_assessment": "ALIGNS_WITH_CAMBRIDGE_A2_MARK_SENSE",
+      "frozen_shortlist": {
+        "english_definition": "A long, narrow mark on a surface.",
+        "burmese_meaning": "မျဉ်းကြောင်း",
+        "example_sentence": "Draw a straight line across the page.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 204,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/line",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "A2 MARK: a long, thin mark; B1 includes a row of words in a song or poem; B2 includes the connection between two telephones."
+            },
+            {
+              "cefr_label": "B1",
+              "summary": "A2 MARK: a long, thin mark; B1 includes a row of words in a song or poem; B2 includes the connection between two telephones."
+            },
+            {
+              "cefr_label": "B2",
+              "summary": "A2 MARK: a long, thin mark; B1 includes a row of words in a song or poem; B2 includes the connection between two telephones."
+            }
+          ],
+          "search_extract": "A2 MARK: a long, thin mark; B1 includes a row of words in a song or poem; B2 includes the connection between two telephones.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "မျဉ်းကြောင်း is a clear and natural gloss for the mark sense.",
+      "proposed_myanmar_example_translation": "စာမျက်နှာပေါ်မှာ မျဉ်းဖြောင့်တစ်ကြောင်း ဆွဲပါ။",
+      "example_grammar_note": "'draw a line across + surface' is a natural transitive verb pattern. The example selects the A2 mark sense, not a text line or telephone connection.",
+      "cross_level_and_sense_risks": [
+        "The headword has several POS-compatible noun senses at different levels; keep mark, poem/text row and telephone connection separate.",
+        "No evidence here for a CEFR level of every other line sense."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0223",
+      "headword": "side",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a flat outer surface of an object, especially not the top, bottom, front or back",
+      "candidate_level_assessment": "ALIGNS_WITH_CAMBRIDGE_A2_SURFACE_SENSE; CURRENT_GLOSS_MAY_BLUR_SURFACE_AND_EDGE",
+      "frozen_shortlist": {
+        "english_definition": "One of the surfaces or edges of an object.",
+        "burmese_meaning": "ဘေးဘက်၊ တစ်ဖက်",
+        "example_sentence": "Write your name on this side of the paper.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 202,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary (Learner's Dictionary or Essential British English as indicated by URL)",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/side",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "summary": "A2 SURFACE: a flat outer surface of an object; A2 EDGE: an edge or border of something."
+            }
+          ],
+          "search_extract": "A2 SURFACE: a flat outer surface of an object; A2 EDGE: an edge or border of something.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "myanmar_editorial_note": "ဘေးဘက် can suggest an edge or lateral position; တစ်ဖက် is broad. For paper, 'စာရွက်ရဲ့ ဒီဘက်ခြမ်း' may better fit the surface/face sense.",
+      "proposed_myanmar_example_translation": "ကျေးဇူးပြု၍ စာရွက်ရဲ့ ဒီဘက်ခြမ်းမှာ သင့်နာမည်ကို ရေးပါ။",
+      "example_grammar_note": "'on this side of the paper' is grammatical. The example selects a surface/face sense, not the edge/border sense.",
+      "cross_level_and_sense_risks": [
+        "The current English definition joins surface and edge meanings; reviewer should decide whether to narrow it to the example's surface sense.",
+        "Myanmar ဘေးဘက် may lead learners toward an edge/side-position interpretation rather than the face of a sheet."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
