@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Latest previously verified CI commit:** `8b2ef21c415c98bb8d1256b0a890f51c56d721d7` (historical run evidence below; it does not validate the newer research/guard commits). **Latest research/guard commit before this report update:** `496e5819caed97b8beb63e84b42dbb4a8e638fb8` (new push-run conclusion not yet retrievable; see latest section).  
+**Latest previously inspected successful CI evidence:** commit `9607567fdf15cf9d82c3a8f8913f82e6f897e7b8` (historical runs below; they do not validate newer changes). **Latest code/evidence commit in this update:** `48c6e2c89cf269f438efab96a6f903a0f0b6a981`; actual push-run conclusion is not retrievable through the available run/status queries and is not claimed.  
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -430,5 +430,70 @@ All three new rows remain `PENDING_INDEPENDENT_REVIEW`, reviewer identity/signat
 No new British George/Emma CEFR headword/example audio was generated and no real listening receipt was added: **0 generated / 0 listened-and-signed-off** remains the recorded state. Matched desktop/mobile Chromium and WebKit regression, physical iPhone Safari evidence, actual GitHub Pages artifact/bandwidth/deployment measurements, final human production-preservation signoff and confirmed production deployment remain missing. The historical WordNet/synset audit and project-wide named-entity/homonym audit remain open.
 
 This run wrote only to `cefr-5000-bilingual-qa-staging`: the review-task source metadata, research packet/note, read-only auditor/tests, staging workflow and release-preflight script. The frozen shortlist was not edited. No merge, publication or deployment occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not changed.
+
+**Disposition: STAGING ONLY — no public release until every independent review, audio/listening, browser/mobile, physical iPhone Safari, hosting, production-preservation and confirmed-live deployment gate is genuinely evidenced.**
+
+
+## C1 exact-sense and cross-publisher challenge batch — consistently, naval, popularity — 2026-12-01
+
+This update adds three source-bound author-side research records for existing C1 provisional rows. It does not change the frozen shortlist, any CEFR level, bilingual field, example, review status, reviewer identity or approval.
+
+### Publisher findings
+
+| Task | Frozen target | Publisher evidence observed | Editorial disposition |
+|---|---|---|---|
+| CEFR1000-C1-0806 | **consistently — adverb**, same way / same standard over time | Cambridge Dictionary search extract labels the adverb C2. Oxford search extract shows three adverb senses and an Opinion and argument B2 topic tag, but the captured extract does not establish which numbered sense the tag attaches to. | C1 challenged. Do not overstate Oxford B2 as an exact-sense label; direct inspection remains needed. |
+| CEFR1000-C1-0814 | **naval — adjective**, connected with a country's navy | Cambridge Advanced Learner's Dictionary search extract labels the adjective C2. Oxford's directly inspected page defines the same adjective sense and shows War and conflict C1. | Clear publisher disagreement: C1 vs C2 for the same POS and closely matching sense. Hold for independent adjudication. |
+| CEFR1000-C1-0816 | **popularity — noun**, the state/quality of being liked by many | Cambridge Learner's Dictionary labels the matching noun sense B2. Oxford confirms the noun meaning and collocations but no CEFR band was visible in the captured extract. | C1 challenged by Cambridge B2. Oxford is meaning evidence only, not C1 evidence. |
+
+Source URLs and retrieval provenance (all observed 2026-12-01):
+- Cambridge consistently adverb: https://dictionary.cambridge.org/dictionary/english/consistently — C2 search-indexed extract; direct open HTTP 403.
+- Oxford consistently adverb: https://www.oxfordlearnersdictionaries.com/us/definition/english/consistently — B2 Opinion and argument tag in search-indexed extract; direct open HTTP 403; tag-to-sense attachment ambiguous.
+- Cambridge naval adjective: https://dictionary.cambridge.org/dictionary/english/naval — C2 search-indexed extract; direct open HTTP 403.
+- Oxford naval adjective: https://www.oxfordlearnersdictionaries.com/us/definition/english/naval — direct HTTP 200 inspection; adjective definition and War and conflict C1 tag at lines 88–107.
+- Cambridge popularity noun: https://dictionary.cambridge.org/dictionary/learner-english/popularity — B2 search-indexed extract; direct open HTTP 403.
+- Oxford popularity noun: https://www.oxfordlearnersdictionaries.com/definition/english/popularity — matching noun definition/collocations, no CEFR label observed; direct open HTTP 403.
+
+The packet records 6 publisher source rows, 5 visible CEFR-label records (4 exact headword/POS labels and 1 ambiguous Oxford topic tag), 1 unlabelled Oxford meaning record, and 1 direct publisher-page inspection. Search-indexed extracts are not represented as direct inspection. Publisher tags are not treated as automatic universal CEFR decisions.
+
+### English, Myanmar and example triage — not approval
+
+- **consistently:** the frozen example “The factory consistently meets its quality targets.” is grammatical and idiomatic. The Myanmar gloss is understandable but may be repetitive; a possible context rendering is “စက်ရုံသည် ၎င်း၏ အရည်အသွေးစံနှုန်းများကို အမြဲတမ်း တစ်သမတ်တည်း ပြည့်မီသည်။”
+- **naval:** the frozen example “The port hosts an annual naval exercise.” is grammatical and natural. “ရေတပ်ဆိုင်ရာ” is concise; “ရေတပ်နှင့် သက်ဆိုင်သော” is a more explicit alternative.
+- **popularity:** the frozen example “The programme grew in popularity.” is grammatical and uses a natural collocation. “လူကြိုက်များမှု” is a concise noun gloss. An optional original example for human review is “The programme's popularity grew after a new presenter joined.” A possible Myanmar rendering is “တင်ဆက်သူအသစ် ပါဝင်လာပြီးနောက် အစီအစဉ်၏ လူကြိုက်များမှု ပိုမိုမြင့်တက်လာခဲ့သည်။”
+
+No bilingual or example text was changed. These suggestions are author-side triage, not fluent-Myanmar, English or grammar signoff.
+
+### Files, safeguards and commits
+
+- Evidence JSON: `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CONSISTENTLY-NAVAL-POPULARITY-CONFLICTS.json` — create commit `38156645167df52533809f75553e8c38ef953bf2`.
+- Research note: matching `.md` file — create commit `1b6f9826df5545116edbb399b9c12f2705299f08`.
+- Read-only auditor: `tools/audit_cefr1000_c1_consistently_naval_popularity.py` — create commit `c1375ff2a6ec118ee0c28304cff75d1f3d33e74e`.
+- Adversarial tests: `tests/test_cefr1000_c1_consistently_naval_popularity.py` — create commit `042a26dae1438bf43284e92b338c5db3ac8bae0f`; 20 test methods.
+- Parallel staging workflow integration: `.github/workflows/cefr1000-staging-structural.yml` — update commit `ca35da97f32f361be032ea5c8387ee1627f166c3`. The existing A1/A2/B1/B2/C1 parallel structural matrix remains; the new auditor and test suite were added to the evidence/provenance job and push path filters.
+- Default-deny release preflight integration: `scripts/cefr1000_release_preflight.py` — update commit `48c6e2c89cf269f438efab96a6f903a0f0b6a981`. Missing or failing C1 cross-publisher auditor now adds a blocking preflight error.
+
+The auditor pins the frozen shortlist and review-task blob SHAs, exact C1 task IDs and source indexes, source-batch SHA, POS, source URLs, CEFR labels, direct-open state and line range. It rejects forged approvals, changed holds, source URL/label tampering, false direct-inspection claims, ambiguous topic-tag promotion, unlabelled-source promotion, and WordNet-based CEFR claims. The review-task file itself was deliberately not changed in this batch, avoiding invalidation of the existing task-blob pins in earlier packets; the new source URLs, date and provenance are retained in the dedicated evidence packet and note.
+
+### CI freshness boundary for this batch
+
+The new code/evidence commit is `48c6e2c89cf269f438efab96a6f903a0f0b6a981`. The available combined-status query returned no status contexts for this commit, and the available commit-workflow-run query returned no run records (it exposes only PR-triggered runs, not the required push-triggered staging runs). Therefore **no run ID, job conclusion or successful execution of the new 20-test suite is claimed**. Previous successful Actions runs in this report validate earlier commits only and must not be reused for this batch. The new workflow is committed and configured to run on matching staging pushes, but actual execution remains unverified here.
+
+### Inventory and release state unchanged
+
+| CEFR | Written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+All 1,000 remain on editorial hold. The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the review-task blob remains `f8bb730fedb04b0611b312a1815fff224cda8bd1`. All 1,000 review tasks remain pending; no independent approval was created.
+
+British George/Emma headword/example audio remains 0 generated and 0 real listening signoffs. Browser/mobile regression, physical iPhone Safari evidence, actual GitHub Pages hosting measurements, final human production-preservation signoff and confirmed production deployment remain missing. The historical WordNet/synset audit and project-wide named-entity/homonym audit remain open.
+
+The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not changed. No main-branch change, merge, publication or deployment occurred.
 
 **Disposition: STAGING ONLY — no public release until every independent review, audio/listening, browser/mobile, physical iPhone Safari, hosting, production-preservation and confirmed-live deployment gate is genuinely evidenced.**
