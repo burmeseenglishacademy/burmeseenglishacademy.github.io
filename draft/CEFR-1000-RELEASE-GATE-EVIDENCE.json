@@ -178,7 +178,7 @@
       "preflight_jobs_passed": 17,
       "preflight_jobs_failed": 0,
       "final_gate_job": {
-        "job_id": 142929000000,
+        "job_id": 142929127230,
         "conclusion": "failure",
         "disposition": "FAILED_CLOSED_EXPECTED_BLOCKERS"
       }
@@ -222,7 +222,8 @@
       "conclusion": "failure",
       "preflight_jobs_passed": 17,
       "preflight_jobs_failed": 0,
-      "final_gate": "FAILED_CLOSED_EXPECTED_BLOCKERS"
+      "final_gate": "FAILED_CLOSED_EXPECTED_BLOCKERS",
+      "final_gate_job_id": 142929127230
     },
     "five_level_structural": {
       "run_id": 46714598146,
