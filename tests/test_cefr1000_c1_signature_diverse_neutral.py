@@ -2,7 +2,7 @@
 import copy
 import unittest
 from tools.audit_cefr1000_c1_signature_diverse_neutral import (
-    audit_data, EXPECTED, SHORTLIST_SHA, TASKS_SHA, OBSERVED
+    audit_data, EXPECTED, SHORTLIST_SHA, TASKS_SHA, CURRENT_TASKS_SHA, OBSERVED
 )
 
 def fixtures():
@@ -64,7 +64,7 @@ class C1LevelConflictAuditTests(unittest.TestCase):
     def setUp(self):
         self.shortlist,self.tasks,self.packet=fixtures()
     def run_audit(self):
-        return audit_data(self.shortlist,self.tasks,self.packet,SHORTLIST_SHA,TASKS_SHA)
+        return audit_data(self.shortlist,self.tasks,self.packet,SHORTLIST_SHA,CURRENT_TASKS_SHA)
     def test_baseline_author_side_packet_passes(self):
         self.assertEqual(self.run_audit(),[])
     def test_shortlist_sha_mismatch_fails(self):
