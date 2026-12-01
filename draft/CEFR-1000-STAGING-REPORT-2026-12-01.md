@@ -766,3 +766,89 @@ The actual launch-readiness audit reported:
 The separate staging diff guard did pass: protected production paths were untouched by this staging migration. That does not replace the missing final preservation signoff. The current main head observed during this run is **dca0db7aa30118ecc18350db8dc406e6cac91554**; no main-branch write, merge, production publish or deployment was performed.
 
 **Disposition remains STAGING ONLY.** The 1,000-word scope, five 200-word quotas and branch name are unchanged. All 1,000 shortlist entries remain on editorial hold; all 1,000 review tasks remain pending, with 0 independent approvals. No audio was generated or listened to, no physical iPhone test was claimed, no hosting measurement was claimed, and no production deployment was attempted.
+
+
+---
+
+## Automation run 11 — C1 batch 58–59 publisher evidence and repaired provenance gate (2026-12-01)
+
+### New author-side C1 research packet
+
+Added a paired Markdown/JSON evidence packet:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-BATCH58-59-EXACT-SENSE-CEFR-MYANMAR-TRIAGE.md`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-BATCH58-59-EXACT-SENSE-CEFR-MYANMAR-TRIAGE.json`
+
+The packet is pinned to frozen shortlist blob **475e68ae17ab97bd937e73e5ce4794e0dcd76551**, unchanged review-task blob **b1ddf387c34b8e0075e85ad87dab8dec099b5989**, and source batches 58/59:
+- batch 58: **da7df62123acfac89a0acedad4652ec499c7ed3d**
+- batch 59: **228c772697e4879f6b8a30f85709d188a1df266c**
+
+It adds exact-sense publisher observations and unapproved English/Myanmar/example triage for eight held C1 tasks: `abstruse`, `acrimonious`, `adulation`, `acquiescence`, `assiduous`, `arbitrariness`, `culpability` and `salience` (task IDs CEFR1000-C1-0996, 0997, 0998, 0968, 0972, 0971, 0978 and 0995).
+
+Material CEFR findings:
+- Oxford topic metadata shows C2 for **acrimonious**, **acquiescence** and **assiduous**. These are C1-placement challenges requiring independent adjudication; no automatic retiering was made.
+- The consulted exact-entry extracts did not show an explicit CEFR band for **abstruse**, **adulation**, **arbitrariness**, **culpability** or **salience**.
+- Exact-text searches of the opened Oxford 5000 PDF returned no match for these eight headwords. Oxford 5000 is a curated B2–C1 core list, not an exhaustive CEFR inventory; omission is not proof that a word is outside C1.
+- The Cambridge Advanced vocabulary index includes `abstruse`, but advanced-resource inclusion is not a CEFR label.
+- Two page-layout traps were explicitly recorded: the Oxford `arbitrariness` page's adjacent C1 `mobilize` widget is not a level label for `arbitrariness`; the Oxford `culpability` page's adjacent B1 `moonlight` widget is not a label for `culpability`.
+- English and Myanmar prompts cover over-narrow definitions, blame/reluctance nuance and collocation; examples were checked for grammar only as author-side triage, not independently approved.
+
+Publisher-access limitation is retained: Cambridge direct opens returned HTTP 403, while publisher search-indexed extracts were available. Some Oxford pages were also search-indexed only; `arbitrariness` and `culpability` were directly opened. URLs, observation date and access limitations are retained in both packets. No WordNet version/synset was used; the historical WordNet ancestry audit for batches 58/59 and the wider project remains unresolved. The eight headwords are treated as common lexical forms, not proper names; this is not a project-wide named-entity audit.
+
+The review-task JSON was deliberately **not changed**, preserving its current blob SHA and existing audit pins. Consequently, the task inventory still has dated `source_evidence_urls` on **33/1,000 tasks** (A1 2, A2 2, B1 5, B2 6, C1 18) with **65 URL entries**. The additional eight records are retained in the paired research packet and are not counted as task-file source-lead fields.
+
+### Evidence-note validation failure and repair
+
+The first packet version retained source URLs in JSON but omitted literal URLs from the Markdown note. The fail-closed evidence-note validator correctly rejected it with “no retained source URL”; this caused the initial staging structural/go-live runs **46571505335**, **46571505343**, **46571505388** and **46571508502** to fail. No approval or release was inferred from those failures.
+
+The Markdown note was repaired by adding the publisher URL list and shared Oxford word-list methodology URL. On final staging commit **4b3a198e91bb66e7fb3273a4740384670ceed7fc**, the evidence-note validator passed:
+- **97** author-side evidence notes validated
+- **449** canonical task IDs referenced
+- dates, source URLs, provenance SHAs and non-independent scope present
+
+### Verified GitHub Actions on final research commit
+
+All five runs below checked final staging commit **4b3a198e91bb66e7fb3273a4740384670ceed7fc**:
+
+- [Five-level structural QA — run 46571749068](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46571749068): **success**. Actual A1, A2, B1, B2 and C1 jobs all completed successfully; each log reported 200 provisional entries, 200 review tasks, 0 independently verified and release BLOCKED.
+- [Staging structural checks — run 46571749083](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46571749083): **success**. A1/A2/B1/B2/C1 structural jobs, fail-closed review provenance, adversarial tests and release-preflight negative tests all passed. The preflight correctly remained blocked because the approved manifest, independent evidence ledger and release-QA artifact are absent.
+- [Staging structural QA — run 46571748996](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46571748996): **success**. Node cross-level and structural checks, corrupted-data rejection, audio-evidence adversarial checks and default-deny checks passed.
+- [Independent evidence gate — run 46571749019](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46571749019): **success**. Its actual job confirmed authenticated independent evidence is missing; this is a successful denial check, not an independent-review pass.
+- [Go-live evidence QC, staging only / no deployment — run 46571749050](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46571749050): **success, 167 steps** (the conditional final-release enforcement step was skipped because there is no approved release candidate). The 97-note validator passed; all configured research/provenance and synthetic forgery checks passed; Pages-limit negative tests passed; and the protected-production-path guard passed. The run is a successful blocker audit, not a release.
+
+The go-live run uploaded artifact **cefr-1000-go-live-blocker-report**, artifact ID **15450258588**, size **1,578 bytes**, SHA-256 **d68d0ab041fceeef4fdca5c5a97ec26f2f1e61f0978beb5a007020ba03744aa0**. [Blocker report artifact](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46571749050/artifacts/15450258588).
+
+### Current frozen inventory and independent-review counts
+
+The current shortlist and task inventory were re-read and counted:
+- **1,000** provisional entries, **1,000** review tasks
+- **200** entries/tasks in each of A1, A2, B1, B2 and C1
+- **1,000 unique headwords** and **1,000 unique level/headword/POS keys**; no cross-level headword duplicates detected in this snapshot
+
+| Level | Written | Tasks | Independent English | Independent Myanmar | Independent examples | Exact-sense CEFR | Pronunciation | Fully approved |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| A2 | 200 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B1 | 200 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B2 | 200 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| C1 | 200 | 200 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **0** | **0** | **0** | **0** | **0** | **0** |
+
+The launch-readiness audit independently echoed 0/1,000 English, Myanmar, example, exact-sense/CEFR, fully checked and both-voice listening signoffs; actual production confirmed remained **false**.
+
+### Exact remaining release blockers
+
+The actual run 46571749050 reported:
+1. No separately independently approved 1,000-entry release manifest.
+2. Only 0/1,000 independent word-review packets.
+3. No complete 200-per-level independent English, fluent Myanmar, original-example and exact-sense/CEFR signoffs.
+4. No real George/Emma headword-and-example listening receipts.
+5. No matched final-manifest desktop/mobile Chromium and WebKit regression evidence.
+6. No verified physical iPhone Safari and British-audio evidence.
+7. No evidence of actual measured GitHub Pages hosting usage/limits. The automated check only tested the documented 1 GB size, 100 GB bandwidth, 600-second deployment and native 10-builds/hour constraints; it did not measure actual production usage.
+8. No final independently signed preservation receipt for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets.
+9. No formally approved release candidate and no confirmed live production deployment.
+
+The protected-production-path diff guard **did pass** on this staging commit: protected production assets were untouched by this migration. This is not the missing final human preservation signoff. The observed main head remains **dca0db7aa30118ecc18350db8dc406e6cac91554**; no main write, merge, publish or deployment was performed.
+
+**Disposition remains STAGING ONLY.** The 1,000-word scope, five 200-word quotas and branch name are unchanged. All 1,000 shortlist entries remain on editorial hold; all 1,000 review tasks remain pending, with 0 independent approvals. No audio was generated or listened to, no mobile/iPhone QA was claimed, no production hosting usage was measured, and no production deployment was attempted.
