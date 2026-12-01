@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Latest previously inspected successful CI evidence:** commit `9607567fdf15cf9d82c3a8f8913f82e6f897e7b8` (historical runs below; they do not validate newer changes). **Latest C1 evidence/guard commit before this report update:** `346dda5dc2e0310ad946a30f3e3e8a8565e8e21b`; combined-status queries returned no status contexts for the new packet/auditor/workflow/preflight commits, so no new successful run is claimed.  
+**Latest staging code commit:** `28848c3da4e8df22c6e77a1e835fbd0c59dc4fd3`. **Latest verified structural CI on that commit:** runs `46574768933`, `46574769020` and `46574769032` all succeeded. **Latest five-level and go-live QC:** runs `46574424750` and `46574424847` succeeded on commit `585030dcef845f76c5fd8c04364996a75bd8a5be`; the go-live run is a documentary blocker audit only and did not deploy.  
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -16,7 +16,7 @@
 | C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
 | **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
 
-All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16-record Cambridge source register and 24 review-task source URL/date fields (including eight later C1 cross-publisher leads) are explicitly author-side research only, not direct publisher verification or independent signoff.
+All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16-record Cambridge source register remains author-side research only. In the current review-task blob `55d893c5ca5eb597e88264ce9b682349e046d7cc`, 36 tasks carry 76 dated source URLs (A1 2 tasks/2 URLs; A2 2/2; B1 5/5; B2 6/21; C1 21/46). These are source leads, not direct publisher verification or independent signoff.
 
 ## Source-supported research added
 
@@ -852,3 +852,52 @@ The actual run 46571749050 reported:
 The protected-production-path diff guard **did pass** on this staging commit: protected production assets were untouched by this migration. This is not the missing final human preservation signoff. The observed main head remains **dca0db7aa30118ecc18350db8dc406e6cac91554**; no main write, merge, publish or deployment was performed.
 
 **Disposition remains STAGING ONLY.** The 1,000-word scope, five 200-word quotas and branch name are unchanged. All 1,000 shortlist entries remain on editorial hold; all 1,000 review tasks remain pending, with 0 independent approvals. No audio was generated or listened to, no mobile/iPhone QA was claimed, no production hosting usage was measured, and no production deployment was attempted.
+
+
+## Latest 2026-12-01 evidence refresh — C1 exact sense and CEFR risks
+
+Added the author-side packet and note:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CIVILIAN-COALITION-CONTROVERSIAL-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CIVILIAN-COALITION-CONTROVERSIAL-TRIAGE.md`
+
+The packet contains 3 shortlist tasks and 10 publisher source records, plus one Oxford CEFR methodology source. All were captured as search-result extracts on **2026-12-01**; no direct publisher page was inspected in this pass. Direct opens attempted on publisher pages returned HTTP 403. No CEFR level was inferred from WordNet or from word rarity.
+
+| Task | Frozen POS and sense | New source finding | Editorial risk / hold reason |
+|---|---|---|---|
+| CEFR1000-C1-0830 — coalition | Noun; alliance/coalition | Oxford's Politics C1 tag is attached to sense 1 (government formed by political parties). Cambridge Learner's confirms the political-party sense but shows no CEFR label. | The example selects the political-party sense, but the frozen definition is broader and closer to Oxford sense 2. C1 support is conditional on aligning the definition with the example's sense. |
+| CEFR1000-C1-0829 — civilian | Noun; person outside armed forces/police | Cambridge labels the exact noun sense C2. Oxford's C1 tag is for the adjective, not the noun. | The C1 adjective tag cannot be transferred to the noun. The frozen example “civilian families” uses the adjective although the shortlist POS is noun; example/POS mismatch requires correction. |
+| CEFR1000-C1-0831 — controversial | Adjective; causing disagreement | Cambridge Learner's and Advanced Dictionary label the sense B2; Oxford shows Opinion and argument B2 and Feelings B2 topic tags. | Strong publisher challenge to provisional C1; no automatic retiering. |
+
+The task rows now retain their publisher URLs and observation date. The source-task counts above were re-read from the live branch after the update. All three tasks remain `PENDING_INDEPENDENT_REVIEW`; reviewer identity/signature remain null and approval remains false. The first-pass shortlist itself was not edited.
+
+### Review-task pin repair and CI verification
+
+Changing the review-task blob to retain the new source URLs invalidated several historical packet pins. The fail-closed workflows correctly rejected the stale provenance instead of silently accepting it. The following were repaired without changing any review decision:
+
+- Re-pinned nine C1 evidence packets to the current review-task blob.
+- Re-pinned the A1 pronoun/determiner research packet and its audit constants.
+- Re-pinned the remaining C1 author-side packets and four audit scripts whose task-blob constants were stale.
+
+The repaired current staging commit is `28848c3da4e8df22c6e77a1e835fbd0c59dc4fd3`. Actual run conclusions and job results:
+
+- [Staging structural QA — run 46574768933](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46574768933): **success**. All five Node cross-level structural lanes (A1, A2, B1, B2, C1), structural integrity and release-denial checks completed successfully.
+- [Staging structural QA — run 46574769020](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46574769020): **success**. All five provisional structural lanes and all five adversarial structural regression lanes completed successfully.
+- [Staging structural checks — run 46574769032](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46574769032): **success**. Fail-closed review provenance, adversarial tests, A1/A2/B1/B2/C1 structural checks and release-preflight denial all completed successfully.
+- [Five-level structural QA — run 46574424750](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46574424750): **success** on commit `585030dcef845f76c5fd8c04364996a75bd8a5be`; A1/A2/B1/B2/C1 jobs and the A1 source-packet audit all passed.
+- [Go-live evidence QC, staging only / no deployment — run 46574424847](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46574424847): **success** on commit `585030dcef845f76c5fd8c04364996a75bd8a5be`. Actual job steps passed the inventory, evidence-note, source-packet, release-gate, browser syntax, adversarial mutation, Pages documented-limit and protected-production-path checks. The conditional final-release enforcement step was skipped because there was no approved release candidate. The run uploaded blocker artifact ID `15451208784` (1,578 bytes; SHA-256 `dffb0c6bf6dc8b7212ea558c08ffb42a89377a36a47a39344a68f615ffa721ae`).
+
+The go-live job explicitly reported:
+- First-pass written: 200 at each level; independent English, Myanmar, example, exact-sense/CEFR and fully checked counts: **0 at every level**.
+- Both-voice George/Emma listening signoffs: **0**; actual production confirmed: **false**.
+- No independently approved 1,000-entry manifest or independent word-review packets.
+- No real George/Emma headword-and-example listening receipts.
+- No matched final-manifest desktop/mobile Chromium and WebKit regression evidence.
+- No verified physical iPhone Safari and British-audio evidence.
+- No measured actual GitHub Pages usage. The documented 1 GB size, 100 GB bandwidth, 600-second deployment and native 10-builds/hour checks passed, but actual production usage was not measured.
+- No final independently signed preservation receipt for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets.
+- No confirmed production deployment.
+
+The same go-live job's protected-production-path diff guard passed: protected production assets were untouched by the staging work. This is not a substitute for the missing final preservation receipt. The current main head remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no main write, merge, publish or deployment was performed.
+
+**Current disposition remains STAGING ONLY.** The 1,000-word scope, branch name and five 200-word quotas remain unchanged. All 1,000 entries remain on editorial hold and all 1,000 review tasks remain pending, with **0 independently approved**. No audio was generated or listened to, no physical iPhone QA was claimed, no production hosting usage was measured, and no production deployment was attempted.
