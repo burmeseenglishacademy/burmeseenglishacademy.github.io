@@ -1,0 +1,69 @@
+name: CEFR-1000 desktop and mobile browser regression (staging only)
+
+on:
+  push:
+    branches:
+      - cefr-5000-bilingual-qa-staging
+    paths:
+      - 'index.html'
+      - 'style.css'
+      - 'script.js'
+      - 'content.js'
+      - 'site-config.js'
+      - 'cefr-vocabulary.js'
+      - 'cefr-vocabulary-data.js'
+      - 'cefr-audio-manifest.js'
+      - 'playwright.config.cjs'
+      - 'tests/browser/**'
+      - '.github/workflows/cefr1000-browser-regression.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cefr1000-browser-regression-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  browser-regression:
+    name: ${{ matrix.project }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - project: desktop-chromium
+            browser: chromium
+          - project: desktop-webkit
+            browser: webkit
+          - project: mobile-chromium
+            browser: chromium
+          - project: mobile-webkit
+            browser: webkit
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install pinned Playwright test runner
+        run: npm install --no-save --no-package-lock @playwright/test@1.55.0
+      - name: Install selected browser and system dependencies
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Record exact staging commit and test target
+        run: |
+          echo "tested_commit=$GITHUB_SHA"
+          echo "browser_project=${{ matrix.project }}"
+          echo "branch=$GITHUB_REF_NAME"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
+      - name: Run matched browser regression
+        run: npx playwright test --config=playwright.config.cjs --project=${{ matrix.project }}
+      - name: Upload browser trace, screenshots and JSON results for human inspection
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cefr1000-${{ matrix.project }}-${{ github.sha }}
+          path: test-results/
+          if-no-files-found: warn
+          retention-days: 14

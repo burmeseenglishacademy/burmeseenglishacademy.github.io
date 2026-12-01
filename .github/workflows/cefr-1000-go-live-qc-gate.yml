@@ -46,6 +46,9 @@ on:
       - cefr-audio-manifest.js
       - 'cefr-audio/**'
       - tests/cefr-ui.cjs
+      - playwright.config.cjs
+      - tests/browser/**
+      - .github/workflows/cefr1000-browser-regression.yml
       - tools/validate_cefr_release.py
       - tools/audit_cefr_1000_launch_readiness.py
       - tests/test_cefr1000_evidence_notes.py
