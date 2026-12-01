@@ -206,9 +206,9 @@ def validate_source_register(register: dict, shortlist: dict, task_by_id: dict) 
         errors.append("source register: representative Cambridge HTTP 403 limitation must be retained")
 
     records = register.get("records")
-    if not isinstance(records, list) or len(records) != 16:
-        errors.append("source register: exactly 16 source-lead records required")
-        records = records if isinstance(records, list) else []
+    if not isinstance(records, list):
+        errors.append("source register: records must be an array")
+        records = []
     seen: set[str] = set()
     counts: dict[str, int] = {level: 0 for level in ("A1", "A2", "B1", "B2", "C1")}
     explicit = matching = mismatches = unlabelled = 0
@@ -279,7 +279,7 @@ def validate_source_register(register: dict, shortlist: dict, task_by_id: dict) 
         cefr = record.get("source_cefr_label")
         if cefr is None:
             unlabelled += 1
-        elif cefr in ("A1", "A2", "B1", "B2", "C1"):
+        elif cefr in ("A1", "A2", "B1", "B2", "C1", "C2"):
             explicit += 1
             if cefr == level:
                 matching += 1

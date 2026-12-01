@@ -152,6 +152,23 @@ class SourceRegisterTests(unittest.TestCase):
         tasks[task_id] = dict(tasks[task_id], approval=True)
         self.assertTrue(any("task must remain pending" in e for e in self.validate(tasks=tasks)))
 
+    def test_register_inventory_is_not_hard_coded_to_sixteen_records(self):
+        self.assertEqual(len(SOURCE_REGISTER["records"]), 21)
+        self.assertEqual(SOURCE_REGISTER["summary"]["records"], 21)
+        self.assertEqual(self.validate(), [])
+
+    def test_c2_publisher_label_is_a_valid_explicit_cefr_conflict(self):
+        civilian = next(r for r in SOURCE_REGISTER["records"] if r["headword"] == "civilian")
+        dignity = next(r for r in SOURCE_REGISTER["records"] if r["headword"] == "dignity")
+        self.assertEqual(civilian["source_cefr_label"], "C2")
+        self.assertEqual(dignity["source_cefr_label"], "C2")
+        self.assertEqual(self.validate(), [])
+
+    def test_source_register_summary_count_must_match_inventory(self):
+        register = copy.deepcopy(SOURCE_REGISTER)
+        register["summary"]["records"] -= 1
+        self.assertTrue(any("summary record count mismatch" in e for e in self.validate(register=register)))
+
 
 class A1YesNoPacketTests(unittest.TestCase):
     def validate(self, packet=None, shortlist=None, tasks=None):

@@ -4,20 +4,20 @@
   "status": "AUTHOR_SIDE_SEARCH_INDEXED_PUBLISHER_LEADS_ONLY_NOT_INDEPENDENT_REVIEW",
   "observed_on": "2026-11-30",
   "summary": {
-    "records": 16,
+    "records": 21,
     "records_by_shortlist_level": {
       "A1": 2,
       "A2": 2,
       "B1": 5,
       "B2": 2,
-      "C1": 5
+      "C1": 10
     },
-    "records_with_explicit_cefr_label": 13,
-    "explicit_label_matches": 11,
-    "explicit_label_mismatches": 2,
-    "sense_sources_without_explicit_cefr_label": 3,
+    "records_with_explicit_cefr_label": 17,
+    "explicit_label_matches": 12,
+    "explicit_label_mismatches": 5,
+    "sense_sources_without_explicit_cefr_label": 4,
     "independently_approved": 0,
-    "publisher_search_indexed_leads": 16,
+    "publisher_search_indexed_leads": 21,
     "direct_publisher_page_inspections": 0
   },
   "provenance_audit": {
@@ -59,9 +59,9 @@
       }
     ],
     "wordnet_status": "UNRESOLVED_NOT_DECLARED_IN_THE_SELECTED_SOURCE_FILES",
-    "wordnet_note": "The inspected shortlist and its seven source files contain no WordNet provenance declaration or WordNet citation. This is not proof that no historical WordNet influence exists; historical provenance remains unresolved until source-level records are recovered. This 16-word sample does not close the full historical WordNet audit.",
+    "wordnet_note": "The inspected shortlist and its seven source files contain no WordNet provenance declaration or WordNet citation. This is not proof that no historical WordNet influence exists; historical provenance remains unresolved until source-level records are recovered. This 21-record source sample does not close the full historical WordNet audit.",
     "named_entity_screen": "All 1,000 lowercase headwords were checked against a targeted list of likely proper-name/homonym candidates; no capitalised headwords were found. Two lexical collisions were surfaced: apple is explicitly the A1 common fruit sense (but shares spelling with the Apple brand), and hope is the A2 common verb sense (but can also be a personal name). Neither is a named-entity entry on the current definition; this is only a targeted screen, not full manual named-entity adjudication.",
-    "source_fields_note": "All 1,000 shortlisted entries still have empty source_english, source_burmese and source_level fields. Sixteen Cambridge URLs were attached to task records as author-side research leads only. They are not eligible independent source receipts because the pages were not directly inspected and no reviewer signed them.",
+    "source_fields_note": "All 1,000 shortlisted entries still have empty source_english, source_burmese and source_level fields. Twenty-one Cambridge URLs are attached to task records as author-side research leads only. They are not eligible independent source receipts because Cambridge pages were not directly inspected and no reviewer signed them.",
     "source_access_policy": "Cambridge search-indexed publisher extracts only; direct page opens for actually and sustainable returned HTTP 403 on 2026-11-30. No direct page inspection is claimed for any of the 16 records.",
     "named_entity_candidate_collisions": [
       {
@@ -285,38 +285,6 @@
       }
     },
     {
-      "task_id": "CEFR1000-B1-0466",
-      "headword": "responsible",
-      "shortlist_level": "B1",
-      "part_of_speech": "adjective",
-      "shortlist_definition": "Having a duty to take care of something or someone.",
-      "shortlist_burmese_meaning": "တာဝန်ရှိသော၊ တာဝန်ယူရသော",
-      "shortlist_example": "The supervisor is responsible for checking the machines.",
-      "source_name": "Cambridge Learner's Dictionary",
-      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/responsible",
-      "source_observed_on": "2026-11-30",
-      "exact_sense_summary": "The adjective pattern be responsible for someone or something in the sense of having a duty to take care of it.",
-      "source_cefr_label": "B1",
-      "alternate_senses": [
-        {
-          "level": "B2",
-          "sense": "Being the cause of something bad; having good judgement; or a responsible job."
-        }
-      ],
-      "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_POLYSEMY_NOTE",
-      "editorial_observations": [
-        "The supervisor example clearly selects the B1 duty sense.",
-        "The same headword has B2 blame and good-judgement senses; the task must keep its exact sense explicit.",
-        "The Burmese meaning တာဝန်ရှိသော၊ တာဝန်ယူရသော is plausible for the duty sense; native review remains pending.",
-        "The example is grammatical."
-      ],
-      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
-      "independent_review_status": "NOT_REVIEWED",
-      "independent_approval": false,
-      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
-      "direct_page_inspection": false
-    },
-    {
       "task_id": "CEFR1000-B1-0409",
       "headword": "impact",
       "shortlist_level": "B1",
@@ -428,6 +396,38 @@
       ]
     },
     {
+      "task_id": "CEFR1000-B1-0466",
+      "headword": "responsible",
+      "shortlist_level": "B1",
+      "part_of_speech": "adjective",
+      "shortlist_definition": "Having a duty to take care of something or someone.",
+      "shortlist_burmese_meaning": "တာဝန်ရှိသော၊ တာဝန်ယူရသော",
+      "shortlist_example": "The supervisor is responsible for checking the machines.",
+      "source_name": "Cambridge Learner's Dictionary",
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/responsible",
+      "source_observed_on": "2026-11-30",
+      "exact_sense_summary": "The adjective pattern be responsible for someone or something in the sense of having a duty to take care of it.",
+      "source_cefr_label": "B1",
+      "alternate_senses": [
+        {
+          "level": "B2",
+          "sense": "Being the cause of something bad; having good judgement; or a responsible job."
+        }
+      ],
+      "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_POLYSEMY_NOTE",
+      "editorial_observations": [
+        "The supervisor example clearly selects the B1 duty sense.",
+        "The same headword has B2 blame and good-judgement senses; the task must keep its exact sense explicit.",
+        "The Burmese meaning တာဝန်ရှိသော၊ တာဝန်ယူရသော is plausible for the duty sense; native review remains pending.",
+        "The example is grammatical."
+      ],
+      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
+    },
+    {
       "task_id": "CEFR1000-B2-0620",
       "headword": "significantly",
       "shortlist_level": "B2",
@@ -480,6 +480,87 @@
       "direct_page_inspection": false
     },
     {
+      "task_id": "CEFR1000-C1-0829",
+      "headword": "civilian",
+      "shortlist_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "A person who is not a member of the armed forces or police.",
+      "shortlist_burmese_meaning": "အရပ်သား",
+      "shortlist_example": "The shelter was opened for civilian families.",
+      "source_name": "Cambridge Dictionary — Cambridge University Press",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/civilian",
+      "source_observed_on": "2026-12-01",
+      "exact_sense_summary": "The noun denotes a person who is not a member of the police or armed forces; this matches the selected common-noun sense.",
+      "source_cefr_label": "C2",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_CONFLICT",
+      "editorial_observations": [
+        "Cambridge search extract places C2 at the entry level; do not treat the label as a separately sense-local CEFR decision.",
+        "Oxford Advanced Learner's Dictionary noun sense 1 directly inspected: definition matches the shortlist; the page places the entry under War and conflict C1.",
+        "The frozen example 'The shelter was opened for civilian families.' uses civilian attributively as an adjective, not as the selected noun. A better original noun example candidate is 'The shelter was opened for civilians displaced by the fighting.'",
+        "The frozen Myanmar gloss အရပ်သား is concise and sense-aligned; fluent review remains required."
+      ],
+      "provenance": "Cambridge publisher-owned search-indexed extract observed on 2026-12-01. Direct Cambridge page open returned HTTP 403. Oxford corroboration and sense-specific limitations are documented in the companion research note. Author-side lead only; not direct Cambridge inspection or independent review.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0830",
+      "headword": "coalition",
+      "shortlist_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "An alliance of groups working together toward a shared aim.",
+      "shortlist_burmese_meaning": "မဟာမိတ်အဖွဲ့၊ ပူးပေါင်းအဖွဲ့",
+      "shortlist_example": "Several parties formed a coalition after the election.",
+      "source_name": "Cambridge Dictionary — Cambridge University Press",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/coalition",
+      "source_observed_on": "2026-12-01",
+      "exact_sense_summary": "The noun covers political parties or groups joining for a shared purpose, including a government formed by parties; the shortlist example selects the government-forming sense.",
+      "source_cefr_label": null,
+      "alternate_senses": [],
+      "evidence_status": "SENSE_EVIDENCE_NO_EXPLICIT_CEFR_LABEL",
+      "editorial_observations": [
+        "Cambridge English and Learner's Dictionary extracts support the political-party noun sense; no explicit per-word CEFR band was visible.",
+        "Oxford Advanced Learner's Dictionary search extract gives the government sense and a Politics C1 topic tag; the broader group sense is separately described.",
+        "The example 'Several parties formed a coalition after the election.' is grammatical and selects the political-government sense.",
+        "The Myanmar gloss မဟာမိတ်အဖွဲ့၊ ပူးပေါင်းအဖွဲ့ is broad; ညွန့်ပေါင်းအဖွဲ့ may better fit a political coalition, subject to fluent review."
+      ],
+      "provenance": "Cambridge publisher-owned search-indexed extract observed on 2026-12-01. Direct Cambridge page open returned HTTP 403. Oxford corroboration and sense-specific limitations are documented in the companion research note. Author-side lead only; not direct Cambridge inspection or independent review.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0831",
+      "headword": "controversial",
+      "shortlist_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_definition": "Causing strong disagreement among people.",
+      "shortlist_burmese_meaning": "အငြင်းပွားဖွယ်ဖြစ်သော",
+      "shortlist_example": "The proposal remains controversial.",
+      "source_name": "Cambridge Dictionary — Cambridge University Press",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/controversial",
+      "source_observed_on": "2026-12-01",
+      "exact_sense_summary": "The adjective means causing disagreement or discussion; the shortlist definition and example select this same general sense.",
+      "source_cefr_label": "B2",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_CONFLICT",
+      "editorial_observations": [
+        "Cambridge Dictionary search extract explicitly labels the adjective B2.",
+        "Oxford Advanced Learner's Dictionary search extract places the same adjective under Opinion and argument B2 and Feelings B2.",
+        "The example 'The proposal remains controversial.' is grammatical, natural and sense-aligned.",
+        "The Burmese gloss အငြင်းပွားဖွယ်ဖြစ်သော is plausible; fluent Myanmar review remains required."
+      ],
+      "provenance": "Cambridge publisher-owned search-indexed extract observed on 2026-12-01. Direct Cambridge page open returned HTTP 403. Oxford corroboration and sense-specific limitations are documented in the companion research note. Author-side lead only; not direct Cambridge inspection or independent review.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
+    },
+    {
       "task_id": "CEFR1000-C1-0838",
       "headword": "subsequently",
       "shortlist_level": "C1",
@@ -500,6 +581,61 @@
         "The example is grammatical."
       ],
       "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0889",
+      "headword": "dignity",
+      "shortlist_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "The quality of deserving respect and being treated with honour.",
+      "shortlist_burmese_meaning": "ဂုဏ်သိက္ခာ",
+      "shortlist_example": "Every patient deserves to be treated with dignity.",
+      "source_name": "Cambridge Dictionary — Cambridge University Press",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/dignity",
+      "source_observed_on": "2026-12-01",
+      "exact_sense_summary": "The uncountable noun includes the importance and value a person has that makes others respect them or makes them respect themselves; this matches the selected respect-and-honour sense.",
+      "source_cefr_label": "C2",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_CONFLICT",
+      "editorial_observations": [
+        "Cambridge Dictionary search extract displays C2 at entry level, with more than one noun meaning; the tag is not explicitly attached only to the selected respect/value sense.",
+        "Oxford Advanced Learner's Dictionary search extract distinguishes calm, serious behaviour from the separate fact of being given honour and respect; the latter matches the shortlist definition and example, but no CEFR tag was visible.",
+        "The example 'Every patient deserves to be treated with dignity.' is grammatical and selects the respect/honour sense.",
+        "The Burmese gloss ဂုဏ်သိက္ခာ is concise and plausible; independent fluent Myanmar review remains required."
+      ],
+      "provenance": "Cambridge publisher-owned search-indexed extract observed on 2026-12-01. Direct Cambridge page open returned HTTP 403. Oxford corroboration and sense-specific limitations are documented in the companion research note. Author-side lead only; not direct Cambridge inspection or independent review.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_approval": false,
+      "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+      "direct_page_inspection": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0896",
+      "headword": "harassment",
+      "shortlist_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_definition": "Repeated unwanted behaviour that causes distress or fear.",
+      "shortlist_burmese_meaning": "နှောင့်ယှက်စော်ကားမှု",
+      "shortlist_example": "The company has a policy against workplace harassment.",
+      "source_name": "Cambridge Dictionary — Cambridge University Press",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/english/harassment",
+      "source_observed_on": "2026-12-01",
+      "exact_sense_summary": "The uncountable noun means behaviour that annoys or upsets someone; Cambridge Business English separately describes a legal/workplace sense involving repeated unwanted contacts and other conduct.",
+      "source_cefr_label": "C1",
+      "alternate_senses": [],
+      "evidence_status": "EXPLICIT_CEFR_MATCH",
+      "editorial_observations": [
+        "Cambridge Dictionary search extract explicitly labels the noun C1 and gives a broad behaviour sense; the label is at entry level rather than explicitly separated by legal/workplace sense.",
+        "Oxford Advanced Learner's Dictionary search extract defines the noun as annoying or worrying someone through pressure or unpleasant things said or done, and shows an Oxford 3000 B2 headword tag.",
+        "Cambridge Learner's Dictionary supports the broad behaviour sense without an explicit CEFR label.",
+        "The frozen definition 'Repeated unwanted behaviour that causes distress or fear.' is too narrow as a general definition: repetition and fear are not necessary in every use. The example 'The company has a policy against workplace harassment.' is grammatical and natural.",
+        "The frozen Burmese gloss နှောင့်ယှက်စော်ကားမှု may add an insult nuance; နှောင့်ယှက်မှု, or လုပ်ငန်းခွင်အတွင်း နှောင့်ယှက်မှု in context, is a candidate for fluent review."
+      ],
+      "provenance": "Cambridge publisher-owned search-indexed extract observed on 2026-12-01. Direct Cambridge page open returned HTTP 403. Oxford corroboration and sense-specific limitations are documented in the companion research note. Author-side lead only; not direct Cambridge inspection or independent review.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_approval": false,
       "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
@@ -728,8 +864,33 @@
         "url": "https://dictionary.cambridge.org/dictionary/english/sustainable",
         "observed_on": "2026-11-30",
         "result": "HTTP 403 Forbidden"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/english/civilian",
+        "observed_on": "2026-12-01",
+        "result": "HTTP 403 Forbidden"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/english/coalition",
+        "observed_on": "2026-12-01",
+        "result": "HTTP 403 Forbidden"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/english/controversial",
+        "observed_on": "2026-12-01",
+        "result": "HTTP 403 Forbidden"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/english/dignity",
+        "observed_on": "2026-12-01",
+        "result": "HTTP 403 Forbidden"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/harassment",
+        "observed_on": "2026-12-01",
+        "result": "HTTP 403 Forbidden"
       }
     ],
-    "interpretation": "The CEFR labels and sense summaries in this register are publisher-owned search-indexed leads, not direct page inspection, not a human review receipt and not independent approval. They must be reopened and verified by an independent human reviewer before any release use."
+    "interpretation": "The CEFR labels and sense summaries in all 21 Cambridge records are publisher-owned search-indexed leads, not direct page inspection, not a human review receipt and not independent approval. They must be reopened and verified by an independent human reviewer before any release use."
   }
 }
