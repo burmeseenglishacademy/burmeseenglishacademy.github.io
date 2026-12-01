@@ -137,12 +137,12 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "ယုံကြည်သည် သည် ယုံကြည်မှုအတွက် သဘာဝကျသည်။ အားနည်းသော ယူဆချက်ဆိုလျှင် ထင်သည် နှင့် ခွဲရန်။",
+      "myanmar_editorial_note": "ယုံကြည်သည် သည် ယုံကြည်မှုကို ဖော်ပြရာတွင် သဘာဝကျသည်။ အားနည်းသော ယူဆချက်ဆိုလျှင် ထင်သည် နှင့် မတူညီကြောင်း reviewer စစ်ရန်။",
       "proposed_myanmar_example_translation": "သူ့ရှင်းပြချက်ကို ကျွန်တော် ယုံကြည်တယ်။",
-      "example_grammar_note": "believe + noun phrase or (that)-clause is standard; the current object pattern is grammatical.",
+      "example_grammar_note": "'believe + noun phrase' and 'believe (that) + clause' are both standard. The current example uses the noun-object pattern and expresses confidence in the explanation.",
       "cross_level_and_sense_risks": [
-        "Cambridge A2 exact sense versus Oxford A1 verb headword.",
-        "Do not import B1 idioms into the simple belief sense."
+        "Cambridge labels the selected true-belief verb sense A2, while Oxford lists the verb headword at A1; publisher labels differ and neither is universal CEFR certification.",
+        "Do not import B1 fixed expressions such as 'believe it or not' into the selected simple verb sense."
       ],
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
@@ -222,16 +222,18 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "ကျွန်တော်တို့ နေ့လယ်စာ မှာလိုက်တယ်။",
-      "proposed_myanmar_example_translation": "place an order for + goods/food is grammatical, but the ten-box example does not instantiate the captured A2 restaurant sense.",
-      "example_grammar_note": [
-        "Current definition is broader than the Cambridge A2 restaurant sense.",
-        "Current ten-box example does not match that exact sense; Oxford A1 is headword/POS evidence only."
-      ],
+      "myanmar_editorial_note": "မှာယူမှု သည် ဝယ်ယူရန်တောင်းဆိုသည့် order အတွက် သဘာဝကျသည်။ အမိန့် သည် command sense ဖြစ်၍ မရောထွေးရန်။ အော်ဒါ သည် လုပ်ငန်းသုံးစကားဖြစ်သော်လည်း ပထမသင်ခန်းစာ gloss အဖြစ် မဖြစ်မနေမလို။",
+      "proposed_myanmar_example_translation": "ကျွန်တော်တို့ နေ့လယ်စာ မှာလိုက်တယ်။",
+      "example_grammar_note": "'place an order for + goods/food' is grammatical. The current ten-box example selects a general commercial purchase, whereas the Cambridge A2 labelled sense found here is specifically a restaurant request for food and drinks.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "The current definition 'a request to buy goods or services' is broader than Cambridge's A2 restaurant-order sense.",
+        "The current ten-box example does not instantiate the Cambridge A2 restaurant sense; Oxford's A1 headword/POS label is not exact-sense proof.",
+        "Keep the noun distinct from the verb 'order' and the B1 arrangement/command senses."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0244",
@@ -306,16 +308,17 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "သူမ အင်္ဂလိပ်စာ သင်တန်းတိုတစ်ခု တက်ဖို့ စာရင်းသွင်းခဲ့တယ်။",
-      "proposed_myanmar_example_translation": "a course is countable; enrol in a course is standard British usage.",
-      "example_grammar_note": [
-        "Both consulted sources place the classes/study-plan sense at A1, not provisional A2.",
-        "Keep the B1 sports-area sense separate."
-      ],
+      "myanmar_editorial_note": "သင်တန်း သည် classes များကို ဆိုလိုသည့် course အတွက် ပိုသဘာဝကျသည်။ သင်ရိုး သည် curriculum သို့မဟုတ် syllabus ကို ပိုမိုရည်ညွှန်းနိုင်သည်။",
+      "proposed_myanmar_example_translation": "သူမ အင်္ဂလိပ်စာ သင်တန်းတိုတစ်ခု တက်ဖို့ စာရင်းသွင်းခဲ့တယ်။",
+      "example_grammar_note": "'a course' is a countable noun; 'enrol in a course' is standard British usage. The current definition and example match the A1 classes/study-plan sense in the consulted Cambridge extract.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "Both consulted publisher sources place the classes/study-plan sense at A1, while the provisional shortlist assigns A2.",
+        "Do not confuse this sense with B1 'golf course' or another sports-area sense."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0247",
@@ -394,16 +397,17 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "အပင်တွေ ရေလိုအပ်တယ်ဆိုတာ အမှန်တရားပါ။",
-      "proposed_myanmar_example_translation": "It is a fact that + clause is grammatical; the current example selects the A2 true-thing sense.",
-      "example_grammar_note": [
-        "Cambridge A2 true-thing sense versus Oxford A1 noun headword.",
-        "Separate from B1 in fact and B2 fact/fiction usage."
-      ],
+      "myanmar_editorial_note": "အမှန်ဖြစ်ကြောင်း သိထားသည့်အချက် သည် fact အတွက် ပိုတိကျသည်။ အချက်အလက် သည် information/data ကိုလည်း ဆိုလိုနိုင်သဖြင့် အစားထိုးတိုင်း မသင့်ပါ။",
+      "proposed_myanmar_example_translation": "အပင်တွေ ရေလိုအပ်တယ်ဆိုတာ အမှန်တရားပါ။",
+      "example_grammar_note": "'It is a fact that + clause' is grammatical and natural. The current example selects the A2 true-thing sense, not the B1 discourse marker 'in fact' or B2 fact/fiction contrast.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the selected true-thing noun sense A2, whereas Oxford lists the noun headword at A1.",
+        "Keep the A2 true-thing sense separate from B1 'in fact' and B2 fact-versus-fiction usage."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0250",
@@ -497,16 +501,18 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "ရှင်းပြချက်ကို ကြားပြီးနောက် သူ့သဘောထား ပြောင်းသွားတယ်။",
-      "proposed_myanmar_example_translation": "change one's mind is a B1 phrase and does not exemplify the literal mental-capacity noun definition.",
-      "example_grammar_note": [
-        "A2 noun entry definition selects Cambridge B1 mental-capacity noun.",
-        "Current example selects B1 change-your-mind phrase; Oxford A2 headword/POS does not settle exact sense."
-      ],
+      "myanmar_editorial_note": "စိတ် သည် mental faculty အတွက် အများအားဖြင့် သဘာဝကျသည်။ ဦးနှောက် သည် anatomical brain ကို ပိုမိုရည်ညွှန်းသည်။ 'change one's mind' အတွက် သဘောထားပြောင်းသည်/စိတ်ပြောင်းသည် ကို သုံးနိုင်သည်။",
+      "proposed_myanmar_example_translation": "ရှင်းပြချက်ကို ကြားပြီးနောက် သူ့သဘောထား ပြောင်းသွားတယ်။",
+      "example_grammar_note": "'change one's mind' is a fixed B1 phrase meaning to form a new opinion or decision. It does not exemplify the definition 'the part of a person that thinks and remembers' without a sense change. Cambridge's noun label is B1; its polite-request and 'never mind' expressions are A2.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "The provisional A2 POS is noun, but its definition selects Cambridge's B1 mental-capacity noun sense.",
+        "The current example uses the B1 phrase 'change one's mind', not the literal mental-capacity definition.",
+        "Oxford's A2 headword/POS list is not exact-sense evidence and does not cancel Cambridge's B1 sense label."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0251",
@@ -577,16 +583,17 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "သူမ အင်ဂျင်နီယာတစ်ယောက် ဖြစ်လာဖို့ မျှော်လင့်တယ်။",
-      "proposed_myanmar_example_translation": "become + noun/adjective is a linking-verb pattern; become an engineer is grammatical.",
-      "example_grammar_note": [
-        "Cambridge A2 exact verb sense versus Oxford A1 verb headword.",
-        "Keep the ordinary linking sense separate from older transitive suit/attractiveness use."
-      ],
+      "myanmar_editorial_note": "ဖြစ်လာသည် သည် အခြေအနေအသစ်တစ်ခုသို့ ရောက်လာခြင်းကို သဘာဝကျစွာ ဖော်ပြသည်။ ဖြစ်သည် တစ်ခုတည်းထက် change-of-state nuance ကို ပိုရှင်းစေသည်။",
+      "proposed_myanmar_example_translation": "သူမ အင်ဂျင်နီယာတစ်ယောက် ဖြစ်လာဖို့ မျှော်လင့်တယ်။",
+      "example_grammar_note": "'become + noun phrase/adjective' is the standard linking-verb pattern. 'Become an engineer' correctly uses the singular count-noun article.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the begin-to-be verb sense A2, while Oxford lists become v. at A1.",
+        "Do not confuse the ordinary linking-verb sense with the older transitive 'become someone' meaning suit or look attractive."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0258",
@@ -657,16 +664,18 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "မိုးသည်းထန်စွာရွာတာက ရေကြီးမှုကို ဖြစ်စေနိုင်တယ်။",
-      "proposed_myanmar_example_translation": "cause + noun phrase is transitive; cause flooding is natural with flooding as an uncountable event noun.",
-      "example_grammar_note": [
-        "Cambridge B2 causative verb sense versus Oxford A2 headword/POS listing.",
-        "Oxford A2 wordlist label is not exact-sense proof; keep noun and verb distinct."
-      ],
+      "myanmar_editorial_note": "ဖြစ်စေသည် သည် verb sense အတွက် သဘာဝကျသည်။ အကြောင်းရင်း သည် noun sense ဖြစ်၍ POS မတူပါ။",
+      "proposed_myanmar_example_translation": "မိုးသည်းထန်စွာရွာတာက ရေကြီးမှုကို ဖြစ်စေနိုင်တယ်။",
+      "example_grammar_note": "'cause + noun phrase' is transitive; 'cause flooding' is natural, with flooding used as an uncountable event noun. The current definition 'make something happen' and example select the Cambridge B2 causative verb sense.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the selected causative verb sense B2, while Oxford lists the headword noun and verb at A2.",
+        "The A2 wordlist headword/POS label is not proof that this exact causative sense is A2.",
+        "Keep the verb 'cause' separate from the noun 'cause' meaning reason or principle."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0278",
@@ -751,16 +760,18 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "ပန်းအိုးကို စားပွဲပေါ်မှာ ချထားပါ။",
-      "proposed_myanmar_example_translation": "set + object + place complement is grammatical; captured put sense is unlabelled, so do not infer its CEFR from neighbouring senses.",
-      "example_grammar_note": [
-        "Current A2 entry is a verb; Oxford search extract places set verb B1 and set noun A2.",
-        "Cambridge put sense has no captured CEFR label; do not borrow A2 noun or B1/B2 other-verb labels."
-      ],
+      "myanmar_editorial_note": "ထားသည်/ချထားသည် သည် put sense အတွက် သင့်တော်သည်။ သတ်မှတ်သည်၊ စီစဉ်သည် တို့သည် set a date/level စသည့် အခြား sense များဖြစ်၍ gloss တစ်ခုတည်းဖြင့် မဖုံးလွှမ်းနိုင်ပါ။",
+      "proposed_myanmar_example_translation": "ပန်းအိုးကို စားပွဲပေါ်မှာ ချထားပါ။",
+      "example_grammar_note": "The put sense commonly takes an object plus a place complement, e.g. 'set the vase on the table'. The Cambridge learner extract supplies explicit B1/B2 labels for other verb senses, but the captured put sense itself is unlabelled; do not assign it a Cambridge CEFR level from neighbouring senses.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "The current A2 entry is a verb, while Oxford's POS-specific wordlist extract places set verb at B1 and set noun at A2.",
+        "The Cambridge learner extract labels other verb senses B1/B2 but does not label the put sense captured in the general English entry; its CEFR remains unsubstantiated by this evidence.",
+        "Do not transfer the A2 noun label to the verb or use B1/B2 labels for unrelated senses."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0281",
@@ -835,16 +846,18 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "ဒီသတိပေးဆိုင်းဘုတ်က ဘာကို ဆိုလိုတာလဲ။",
-      "proposed_myanmar_example_translation": "What does X mean? is standard; current example selects A2 meaning, while definition adds a separate B1 intention sense.",
-      "example_grammar_note": [
-        "Current definition merges Cambridge A2 and B1 senses.",
-        "Oxford lists mean verb A1; publisher difference requires review."
-      ],
+      "myanmar_editorial_note": "အဓိပ္ပာယ်ရသည်/ဆိုလိုသည် သည် meaning sense အတွက် သဘာဝကျသည်။ ရည်ရွယ်သည် သည် intend sense ဖြစ်၍ သီးခြားခွဲရန်။",
+      "proposed_myanmar_example_translation": "ဒီသတိပေးဆိုင်းဘုတ်က ဘာကို ဆိုလိုတာလဲ။",
+      "example_grammar_note": "'What does X mean?' is the standard question pattern. The current example selects the A2 meaning sense. The definition's added 'intention' wording also covers the distinct B1 express/intend sense and should not be merged without review.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "Cambridge separates the A2 have-a-meaning sense from the B1 intend-to-express sense; the provisional definition combines them.",
+        "Oxford lists mean v. at A1, creating a publisher-level difference from Cambridge's A2 exact sense.",
+        "Do not use 'ရည်ရွယ်သည်' as the only Burmese gloss for the A2 meaning sense."
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0291",
@@ -919,16 +932,18 @@
           "independent_review": false
         }
       ],
-      "myanmar_editorial_note": "မန်နေဂျာက အဲဒီကိစ္စကို သူ့အဖွဲ့နဲ့ ဆွေးနွေးခဲ့တယ်။",
-      "proposed_myanmar_example_translation": "discuss the matter is grammatical but selects B2 subject/situation sense, not the A2 fixed expression.",
-      "example_grammar_note": [
-        "Current definition and example select Cambridge B2 noun sense.",
-        "A2 evidence is a fixed expression; Oxford A2 headword/POS is not exact-sense proof."
-      ],
+      "myanmar_editorial_note": "ကိစ္စ/အကြောင်းအရာ သည် subject or situation sense အတွက် သင့်တော်သည်။ 'What's the matter?' ကို ဘာဖြစ်တာလဲ/ဘာဖြစ်နေတာလဲ ဟု သီးခြားပြန်ဆိုရမည်။",
+      "proposed_myanmar_example_translation": "မန်နေဂျာက အဲဒီကိစ္စကို သူ့အဖွဲ့နဲ့ ဆွေးနွေးခဲ့တယ်။",
+      "example_grammar_note": "'discuss the matter with someone' is grammatical and natural, but it selects the B2 subject/situation sense. The A2 evidence found is the fixed question 'What's the matter?', not this general count-noun use.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "cross_level_and_sense_risks": [
+        "The current definition and example select Cambridge's B2 situation/subject noun sense.",
+        "Cambridge's A2 evidence is the fixed expression 'what's the matter?', a different construction and sense.",
+        "Oxford's A2 noun headword/POS label is not exact-sense proof."
+      ]
     }
   ]
 }

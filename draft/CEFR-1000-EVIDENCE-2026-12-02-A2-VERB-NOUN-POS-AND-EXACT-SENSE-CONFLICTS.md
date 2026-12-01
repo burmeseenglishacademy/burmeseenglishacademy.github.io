@@ -51,3 +51,10 @@ Oxford University Press:
 - [Oxford methodology](https://www.oxfordlearnersdictionaries.com/about/wordlists/) explains its corpus-based CEFR-aligned lists. Word/POS placement is not exact-sense proof.
 
 Historical WordNet remains unresolved; no synset mapping or comprehensive named-entity screen was performed. All ten entries remain on hold; task reviews remain pending; independent approval remains zero. No final audio/listening, physical iPhone QA, production preservation receipt, or production deployment is claimed.
+
+## Frozen provenance pointers
+
+- Canonical shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Canonical review-task blob SHA: `2a4a098a23910ebdf56d1507fe69e5d822848477`
+- This research packet blob SHA: `c88aa397f07281982c9417cc0de6fd90e1137eb7`
+- Fail-closed audit script blob SHA: `5cef01d512863c49e668a258c0e15e8862a01e01`
