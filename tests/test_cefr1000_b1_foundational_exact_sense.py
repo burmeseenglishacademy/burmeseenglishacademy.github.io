@@ -28,6 +28,26 @@ class B1FoundationalExactSenseTests(unittest.TestCase):
     def test_packet_is_valid_and_unapproved(self):
         self.assertEqual(validate_data(*self.fresh()), [])
 
+    def test_wordnet_context_is_reference_only(self):
+        s, t, p = self.fresh()
+        context = p["legacy_wordnet_context"]
+        self.assertEqual(context["status"], "OFFICIAL_REFERENCE_CONTEXT_ONLY_NO_HEADWORD_SYNSET_MAPPING_CLAIMED")
+        self.assertIs(context["headword_synset_mapping_performed"], False)
+        self.assertEqual(context["independent_review_status"], "NOT_REVIEWED")
+
+    def test_fabricated_wordnet_headword_mapping_is_rejected(self):
+        s, t, p = self.fresh()
+        p["legacy_wordnet_context"]["headword_synset_mapping_performed"] = True
+        self.assertTrue(any("no headword mapping claim" in e or "no-mapping boundary" in e
+                            for e in validate_data(s, t, p)))
+
+    def test_wordnet_source_must_be_official_and_pinned(self):
+        s, t, p = self.fresh()
+        p["legacy_wordnet_context"]["source_observations"][0]["source_url"] = "https://example.invalid/wordnet"
+        self.assertTrue(any("pinned official Princeton references" in e or
+                            "WordNet reference URL set" in e
+                            for e in validate_data(s, t, p)))
+
     def test_git_blob_sha_uses_nul_delimited_git_header(self):
         with tempfile.NamedTemporaryFile() as handle:
             handle.write(b"abc")
