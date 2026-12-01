@@ -17,7 +17,7 @@ NOTE = "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.md"
 SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "55d893c5ca5eb597e88264ce9b682349e046d7cc"
+TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
 OBSERVED = "2026-12-01"
 FLAGS = ("reviewed_english", "reviewed_burmese", "reviewed_example",
          "reviewed_level", "reviewed_pronunciation", "release_approved")

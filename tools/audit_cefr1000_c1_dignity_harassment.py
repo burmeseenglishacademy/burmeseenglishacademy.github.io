@@ -12,17 +12,17 @@ SHORTLIST="draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS="draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 OBSERVED="2026-12-01"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="55d893c5ca5eb597e88264ce9b682349e046d7cc"
+TASKS_SHA="d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
 LEVELS=("A1","A2","B1","B2","C1")
 REVIEW_FLAGS=("reviewed_english","reviewed_burmese","reviewed_example","reviewed_level","reviewed_pronunciation","release_approved")
 TASK_FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review")
 EXPECTED={
  "CEFR1000-C1-0889":{"word":"dignity","pos":"noun","disposition":"C1_CHALLENGED_BY_CAMBRIDGE_C2_ENTRY_LEVEL_NOUN_LABEL; NO_OXFORD_CEFR_LABEL_OBSERVED","sources":{
-  "https://dictionary.cambridge.org/us/dictionary/english/dignity":("noun","C2","ENTRY_LEVEL_CEFR_LABEL_NOT_SENSE_LOCAL"),
+  "https://dictionary.cambridge.org/dictionary/english/dignity":("noun","C2","ENTRY_LEVEL_CEFR_LABEL_NOT_SENSE_LOCAL"),
   "https://dictionary.cambridge.org/dictionary/learner-english/dignity":("noun",None,"NO_EXPLICIT_CEFR_LABEL_OBSERVED"),
   "https://www.oxfordlearnersdictionaries.com/definition/english/dignity":("noun",None,"NO_EXPLICIT_CEFR_LABEL_OBSERVED")}},
  "CEFR1000-C1-0896":{"word":"harassment","pos":"noun","disposition":"CAMBRIDGE_C1_VS_OXFORD_3000_B2_ENTRY_TAG_CONFLICT; NEITHER_TAG_IS_SENSE_LOCAL","sources":{
-  "https://dictionary.cambridge.org/dictionary/english/harassment":("noun","C1","ENTRY_LEVEL_CEFR_LABEL_NOT_SENSE_LOCAL"),
+  "https://dictionary.cambridge.org/us/dictionary/english/harassment":("noun","C1","ENTRY_LEVEL_CEFR_LABEL_NOT_SENSE_LOCAL"),
   "https://dictionary.cambridge.org/dictionary/learner-english/harassment":("noun",None,"NO_EXPLICIT_CEFR_LABEL_OBSERVED"),
   "https://www.oxfordlearnersdictionaries.com/us/definition/english/harassment":("noun","B2","OXFORD_3000_HEADWORD_TAG_NOT_SENSE_LOCAL")}}
 }
@@ -47,8 +47,8 @@ def audit(root:Path=ROOT)->list[str]:
   "branch":"cefr-5000-bilingual-qa-staging","status":"AUTHOR_SIDE_PUBLISHER_RESEARCH_ONLY_NOT_INDEPENDENT_SIGNOFF",
   "author_side_only":True,"independent_review":False,"approval":False,"observed_on":OBSERVED,
   "shortlist_path":SHORTLIST,"shortlist_blob_sha":SHORTLIST_SHA,"review_tasks_path":TASKS,"review_tasks_blob_sha":TASKS_SHA,
-  "review_task_linkage":"RESEARCH_PACKET_ONLY_TASK_JSON_NOT_UPDATED_TO_PRESERVE_EXISTING_AUDIT_PINS",
-  "release_effect":"NO_SHORTLIST_CHANGE_NO_REVIEW_TASK_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"}
+  "review_task_linkage":"DATED_AUTHOR_SIDE_SOURCE_URLS_AND_OBSERVATION_DATES_RECORDED_IN_TASK_ROWS; ALL_REVIEW_DIMENSIONS_PENDING",
+  "release_effect":"NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"}
  for k,v in meta.items():
   if packet.get(k)!=v: errors.append(f"packet metadata/provenance mismatch: {k}")
  if blob_sha(root/SHORTLIST)!=SHORTLIST_SHA: errors.append("frozen shortlist blob SHA mismatch")
@@ -93,7 +93,9 @@ def audit(root:Path=ROOT)->list[str]:
   if task.get("review_status")!="PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False: errors.append(f"{tid}: task is not pending/unapproved")
   if any(task.get(f)!="PENDING" for f in TASK_FIELDS): errors.append(f"{tid}: a review dimension was changed")
   if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None: errors.append(f"{tid}: reviewer identity/signature must remain unset")
-  if task.get("source_evidence_urls")!=[] or task.get("source_observed_on") is not None: errors.append(f"{tid}: task JSON must remain explicitly unlinked in this packet-only update")
+  expected_task_urls=set(spec["sources"])
+  if set(task.get("source_evidence_urls",[]))!=expected_task_urls or task.get("source_observed_on")!=OBSERVED:
+   errors.append(f"{tid}: task JSON source URLs/date do not match packet evidence")
   sources=row.get("source_evidence"); expected=spec["sources"]
   if not isinstance(sources,list) or len(sources)!=len(expected): errors.append(f"{tid}: publisher source count mismatch"); continue
   urls=set()

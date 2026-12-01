@@ -11,8 +11,8 @@
   "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
   "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
   "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
-  "review_tasks_blob_sha": "55d893c5ca5eb597e88264ce9b682349e046d7cc",
-  "review_task_linkage": "RESEARCH_PACKET_ONLY_TASK_JSON_NOT_UPDATED_TO_PRESERVE_EXISTING_AUDIT_PINS",
+  "review_tasks_blob_sha": "d9b5dc04b3632ee263a6332b53f9c0d7b5990726",
+  "review_task_linkage": "DATED_AUTHOR_SIDE_SOURCE_URLS_AND_OBSERVATION_DATES_RECORDED_IN_TASK_ROWS; ALL_REVIEW_DIMENSIONS_PENDING",
   "summary": {
     "entries": 2,
     "publisher_source_records": 6,
@@ -44,7 +44,7 @@
         {
           "publisher": "Cambridge University Press — Cambridge Dictionary",
           "source_role": "PUBLISHER_DICTIONARY_ENTRY",
-          "url": "https://dictionary.cambridge.org/us/dictionary/english/dignity",
+          "url": "https://dictionary.cambridge.org/dictionary/english/dignity",
           "exact_headword": "dignity",
           "surface_form": "dignity",
           "exact_part_of_speech": "noun",
@@ -54,8 +54,8 @@
           "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
           "direct_page_opened": false,
           "direct_open_status": "HTTP_403_FORBIDDEN",
-          "source_search_result_ref": "turn938468search8",
-          "direct_open_result_ref": "turn210856view0",
+          "source_search_result_ref": "turn241519search4",
+          "direct_open_result_ref": "turn143940view3",
           "publisher_source": true,
           "sense_or_level_note": "C2 is shown at entry level; the noun entry includes a calm/serious manner sense and a separate importance/value sense. The frozen definition aligns most closely with the latter."
         },
@@ -133,7 +133,7 @@
         {
           "publisher": "Cambridge University Press — Cambridge Dictionary",
           "source_role": "PUBLISHER_DICTIONARY_ENTRY",
-          "url": "https://dictionary.cambridge.org/dictionary/english/harassment",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/harassment",
           "exact_headword": "harassment",
           "surface_form": "harassment",
           "exact_part_of_speech": "noun",
@@ -143,8 +143,8 @@
           "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
           "direct_page_opened": false,
           "direct_open_status": "HTTP_403_FORBIDDEN",
-          "source_search_result_ref": "turn340726search12",
-          "direct_open_result_ref": "turn499940view0",
+          "source_search_result_ref": "turn399269search12",
+          "direct_open_result_ref": "turn143940view12",
           "publisher_source": true,
           "sense_or_level_note": "Labels the uncountable noun C1 and defines behaviour that annoys or upsets someone; its Business subsection adds legal/workplace context and repeated unwanted contacts."
         },
@@ -205,5 +205,5 @@
       "independent_approval": false
     }
   ],
-  "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_TASK_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
+  "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
 }

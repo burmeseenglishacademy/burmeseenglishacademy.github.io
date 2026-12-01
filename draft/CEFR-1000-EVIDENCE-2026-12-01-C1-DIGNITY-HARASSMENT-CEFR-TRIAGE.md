@@ -4,10 +4,10 @@
 **Scope:** User-approved CEFR-1000 only; two existing C1 noun tasks.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Frozen shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
-**Frozen review-task blob:** `55d893c5ca5eb597e88264ce9b682349e046d7cc`  
+**Frozen review-task blob:** `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`  
 **Status:** Author-side publisher search-result research only; not independent signoff, not approval and not release evidence.
 
-The review-task JSON was deliberately left unchanged to preserve existing audit pins. Source URLs and dated observations are preserved in this packet and note, keyed to canonical task IDs; they have not been copied into the task rows' `source_evidence_urls` fields in this pass.
+The two review-task rows now retain the dated Cambridge and Oxford source URLs in `source_evidence_urls`, with `source_observed_on=2026-12-01`. All English, Myanmar, example, exact-sense/CEFR and pronunciation review dimensions remain `PENDING`; reviewer identity/signature remain unset and approval remains false.
 
 ## CEFR1000-C1-0889 — dignity (noun)
 
@@ -16,7 +16,7 @@ The review-task JSON was deliberately left unchanged to preserve existing audit 
 - Frozen example: “Every patient deserves to be treated with dignity.”
 - **Sense:** Oxford confirms an uncountable noun sense meaning being given honour and respect; Cambridge's second definition describes the importance and value a person has that makes others respect them or themselves. The example naturally selects this respect/honour sense.
 - **CEFR:** Cambridge Dictionary displays **C2** on the noun entry. This is an entry-level label, not a separate label printed beside the selected sense. It challenges provisional C1 but does not settle exact-sense CEFR.
-- Cambridge Dictionary: https://dictionary.cambridge.org/us/dictionary/english/dignity — search `turn938468search8`; direct open `turn210856view0` returned HTTP 403.
+- Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/dignity — search `turn938468search8`; direct open `turn210856view0` returned HTTP 403.
 - Cambridge Learner's Dictionary: https://dictionary.cambridge.org/dictionary/learner-english/dignity — search `turn938468search3`; direct open `turn210856view2` returned HTTP 403; no CEFR label visible.
 - Oxford Advanced Learner's Dictionary: https://www.oxfordlearnersdictionaries.com/definition/english/dignity — search `turn938468search1`; direct open `turn210856view1` returned HTTP 403; three uncountable noun senses, no CEFR label visible.
 - **Myanmar prompt (unapproved):** `ဂုဏ်သိက္ခာ` is concise; for “treated with dignity”, `လူ့ဂုဏ်သိက္ခာကို လေးစားစွာ ဆက်ဆံခြင်း` may express the intended meaning more clearly. Fluent Myanmar review is required.
@@ -29,7 +29,7 @@ The review-task JSON was deliberately left unchanged to preserve existing audit 
 - Frozen example: “The company has a policy against workplace harassment.”
 - **Sense:** Cambridge defines the uncountable noun broadly as behaviour that annoys or upsets someone. Oxford describes annoying or worrying someone through pressure or unpleasant actions and includes workplace harassment examples. Cambridge Business adds legal/workplace context involving mental or emotional suffering and repeated unwanted contacts.
 - **CEFR:** Cambridge Dictionary displays **C1** on the noun entry; Oxford shows **Oxford 3000 — B2** for the headword. This is a publisher-level disagreement; both captured tags are entry/headword level, not sense-local. Do not call it a resolved sense-specific C1/B2 verdict.
-- Cambridge Dictionary: https://dictionary.cambridge.org/dictionary/english/harassment — search `turn340726search12`; direct open `turn499940view0` returned HTTP 403.
+- Cambridge Dictionary: https://dictionary.cambridge.org/us/dictionary/english/harassment — search `turn340726search12`; direct open `turn499940view0` returned HTTP 403.
 - Cambridge Learner's Dictionary: https://dictionary.cambridge.org/dictionary/learner-english/harassment — search `turn340726search19`; direct open `turn499940view2` returned HTTP 403; no CEFR label visible.
 - Oxford Advanced Learner's Dictionary: https://www.oxfordlearnersdictionaries.com/us/definition/english/harassment — search `turn340726search1`; direct open `turn499940view1` returned HTTP 403; Oxford 3000 B2 tag visible in the captured result.
 - **Myanmar prompt (unapproved):** `နှောင့်ယှက်စော်ကားမှု` is understandable, but `စော်ကားမှု` may add an insult/offence nuance. For workplace context, `လုပ်ငန်းခွင်အတွင်း မလိုလားအပ်သော နှောင့်ယှက်မှု` may be more neutral. Fluent review is required.

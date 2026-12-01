@@ -34,12 +34,27 @@ class C1DignityHarassmentTests(unittest.TestCase):
  def test_approval_cannot_be_forged(self):
   d=self.packet(); d["approval"]=True; self.save(d)
   self.assertTrue(any("packet metadata/provenance mismatch: approval" in e for e in self.errors()))
- def test_task_json_linkage_cannot_be_implied(self):
+ def test_task_rows_retain_exact_dated_source_urls(self):
+  d=json.loads((self.root/audit.TASKS).read_text(encoding="utf-8"))
+  expected={
+   "CEFR1000-C1-0889":{
+    "https://dictionary.cambridge.org/dictionary/english/dignity",
+    "https://dictionary.cambridge.org/dictionary/learner-english/dignity",
+    "https://www.oxfordlearnersdictionaries.com/definition/english/dignity"},
+   "CEFR1000-C1-0896":{
+    "https://dictionary.cambridge.org/us/dictionary/english/harassment",
+    "https://dictionary.cambridge.org/dictionary/learner-english/harassment",
+    "https://www.oxfordlearnersdictionaries.com/us/definition/english/harassment"}}
+  for tid, urls in expected.items():
+   row=next(x for x in d["tasks"] if x["task_id"]==tid)
+   self.assertEqual(set(row["source_evidence_urls"]),urls)
+   self.assertEqual(row["source_observed_on"],"2026-12-01")
+ def test_task_json_mutation_breaks_frozen_task_provenance(self):
   p=self.root/audit.TASKS; d=json.loads(p.read_text(encoding="utf-8"))
   r=next(x for x in d["tasks"] if x["task_id"]=="CEFR1000-C1-0889")
-  r["source_evidence_urls"]=["https://dictionary.cambridge.org/us/dictionary/english/dignity"]
+  r["source_evidence_urls"].append("https://example.invalid/fake")
   p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-  self.assertTrue(any("review-task blob SHA mismatch" in e or "task JSON must remain explicitly unlinked" in e for e in self.errors()))
+  self.assertTrue(any("review-task blob SHA mismatch" in e for e in self.errors()))
  def test_note_must_retain_source_urls(self):
   p=self.root/audit.NOTE; s=p.read_text(encoding="utf-8")
   p.write_text(s.replace("https://dictionary.cambridge.org/dictionary/english/harassment","https://example.invalid/harassment"),encoding="utf-8")

@@ -6,7 +6,7 @@
 
 **Canonical tasks:** CEFR1000-C1-0829 (civilian), CEFR1000-C1-0830 (coalition), CEFR1000-C1-0831 (controversial), CEFR1000-C1-0889 (dignity), CEFR1000-C1-0896 (harassment).
 
-**Frozen provenance:** shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task blob after dated source URL additions `a4f4930cf9934d9a5255ee2eae16984ad987c654`; Cambridge source-evidence register after this batch `560553217eafbc1edbfcb19224a831c43ab978d9`. Original A2–C1 starter blob: `b04dd85db5cfae131c25aa4c73109778991b6fdc`.
+**Frozen provenance:** shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task blob after dated source URL additions `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`; Cambridge source-evidence register after this batch `560553217eafbc1edbfcb19224a831c43ab978d9`. Original A2–C1 starter blob: `b04dd85db5cfae131c25aa4c73109778991b6fdc`.
 
 ## Research method and access limits
 
