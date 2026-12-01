@@ -1020,7 +1020,7 @@ A fail-closed auditor and 15 adversarial tests were added to the five-level work
 | C1 | 200/200 | 200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 | 42 | 99 |
 | **Total** | **1,000/1,000** | **1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **57** | **129** |
 
-The 1,000 shortlist entries have 1,000 unique lowercase headwords and 1,000 unique level/POS/English-sense keys. All 1,000 remain on editorial hold; all review dimensions remain pending; all task approvals are false; all shortlist review/release flags remain false. The 129 task-level URLs above exclude the separate misconstrue packet, which intentionally does not alter the task blob.
+The 1,000 shortlist entries have 1,000 unique lowercase headwords and 1,000 unique level/POS/English-sense keys. All 1,000 remain on editorial hold; all review dimensions remain pending; all task approvals are false; all shortlist review/release flags remain false. The 129 task-level URLs above exclude the separate author-side source packets for misconstrue and invasion/terrorism; these packets intentionally preserve their source URLs and observation dates without changing the review-task blob.
 
 ### CI runs, actual conclusions and repair history
 
