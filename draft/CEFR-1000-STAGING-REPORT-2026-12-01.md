@@ -16,7 +16,7 @@
 | C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
 | **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
 
-All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16-record Cambridge source register remains author-side research only. The current review-task blob is `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`; it contains 57 tasks with 129 dated author-side source URLs (A1 2 tasks/2 URLs; A2 2/2; B1 5/5; B2 6/21; C1 42/99). These are source leads, not direct publisher verification or independent signoff. The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
+All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16-record Cambridge source register remains author-side research only. The current review-task blob is `d359cbe47e4ea334fa931efe3fbdde0fa1214928`; it contains 67 tasks with 141 dated author-side source URLs (A1 2 tasks/2 URLs; A2 2/2; B1 15/17; B2 6/21; C1 42/99). These are source leads, not direct publisher verification or independent signoff. The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
 
 ## Source-supported research added
 
@@ -1123,7 +1123,22 @@ Added `draft/CEFR-1000-EVIDENCE-2026-12-01-A2-EXACT-SENSE-TRIAGE.json` and the c
 
 Important Myanmar/example prompts: **team**'s Monday meeting example cues a B1 work team rather than A2 sports team; **power**'s အာဏာ and စွမ်းအား may conflate authority with physical strength; **life**'s ဘဝ gloss is broad and the example cues experience/way of living; **actually** blends two discourse functions. The packet is author-side research only. The review-task JSON was not modified and no independent approval was recorded.
 
-Across the two new packets there are 21 author-side research records (10 A2 and 11 C1), with 22 unique publisher URLs retained. These records map to existing review-task IDs but remain supplemental research packets; they do not increase the review-task file's 57-task/129-URL count and do not count as independent checks.
+Across the A2 and C1 supplemental packets there are 21 author-side research records (10 A2 and 11 C1), with 22 unique publisher URLs retained. A third B1 packet adds 10 records and 11 unique publisher URLs. Its ten source URL/date updates increase the review-task file from 57 tasks/129 URLs to 67 tasks/141 URLs (A1 2/2; A2 2/2; B1 15/17; B2 6/21; C1 42/99). These are author-side research leads only and do not count as independent checks.
+
+## B1 foundational exact-sense and cross-level triage — 2026-12-01
+
+Added the ten-record machine-readable packet `draft/CEFR-1000-EVIDENCE-2026-12-01-B1-FOUNDATIONAL-EXACT-SENSE-TRIAGE.json` and companion note `draft/CEFR-1000-EVIDENCE-2026-12-01-B1-FOUNDATIONAL-EXACT-SENSE-TRIAGE.md`. The packet maps to ten existing B1 review-task IDs, retains 11 unique official publisher URLs, exact CEFR labels, POS/sense alignment, Myanmar prompts, example-grammar observations, observation date and provenance.
+
+| Triage outcome | Count | Headwords |
+|---|---:|---|
+| Challenged lower-level exact sense in B1 lane | 9 | **weekend** (A1 noun), **rich** (A2 money adjective), **machine** (A2 equipment noun), **band** (A1 music noun), **worst** (A2 adjective; keep B1 noun and B2 adverb separate), **cash** (A2 notes-and-coins sense; separate B1 “money in any form” sense), **trip** (A2 journey noun), **ship** (A2 boat noun), **grow** (A2 plant-growth sense selected by the example). |
+| B1 exact-sense alignment lead | 1 | **basic** (B1 main/necessary/simple adjective sense). |
+
+The Oxford wordlist search-index extract independently shows **weekend noun A1** and **worst adjective A2**. Its POS-level bands are not treated as sense-level labels. Cambridge extracts show the other exact sense labels; direct page inspection was not confirmed. The note records the distinction between **worst** adjective/noun/adverb, **cash** physical cash vs money in any form, **rich** wealth vs other uses, and **grow** plant/increase/hair/gradual-change senses. Myanmar prompts distinguish physical cash, wealth, plant growth, and the music-group sense. Example observations confirm the frozen sentences are generally grammatical, while warning that grammatical naturalness does not justify B1 placement.
+
+The task file was updated only for the ten existing B1 tasks' `source_evidence_urls` and `source_observed_on`; the current task blob is `d359cbe47e4ea334fa931efe3fbdde0fa1214928`. No shortlist entry, level, definition, Myanmar gloss, example, reviewer field, review dimension, editorial hold or approval flag was changed. All ten remain pending, and the packet records 0 independent approvals.
+
+Added `scripts/qa/audit_cefr1000_b1_foundational_exact_sense.py` and `tests/test_cefr1000_b1_foundational_exact_sense.py` (12 adversarial tests), and added a B1 research-integrity job to `.github/workflows/cefr-1000-release-readiness.yml`. The job validates frozen source pointers, task/source URL alignment, official domains, capture method, exact-sense labels, and all pending/no-signoff boundaries. The workflow push commit is `28a4834829929a84722b07ed02010df83847e3e5`; the later report/artifact corrections are not yet covered by a verified Actions run. The connected commit-run lookup returned no PR-triggered run for the push commit, so the new B1 job is **NOT VERIFIED**. Do not infer a pass from the workflow file or from older CI runs.
 
 ## Verified CI snapshot — staging commit `dde40989d4307fdbfd93e3de5b3b86254b115bc6`
 
