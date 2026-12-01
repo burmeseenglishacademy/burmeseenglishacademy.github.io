@@ -2,84 +2,85 @@
 
 **Observed:** 2026-12-01  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Scope:** the user-approved 1,000-word CEFR A1–C1 project only. This is not the superseded 5,000-word plan.  
+**Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
 
 ## Written and independently checked counts
 
-“Written” below means the existing provisional first-pass shortlist entry is present. It does not mean the entry is correct or approved.
+“Written” means the provisional first-pass shortlist entry is present. It does not mean the entry is correct or approved.
 
 | Level | Written shortlist entries | Independent checks completed | Independently approved | Tasks with author-side source leads |
 |---|---:|---:|---:|---:|
 | A1 | 200 | 0 | 0 | 2 |
 | A2 | 200 | 0 | 0 | 2 |
-| B1 | 200 | 0 | 0 | 5 |
-| B2 | 200 | 0 | 0 | 6 |
-| C1 | 200 | 0 | 0 | 40 |
-| **Total** | **1,000** | **0** | **0** | **55** |
+| B1 | 200 | 0 | 0 | 15 |
+| B2 | 200 | 0 | 0 | 23 |
+| C1 | 200 | 0 | 0 | 42 |
+| **Total** | **1,000** | **0** | **0** | **84** |
 
-The review-task file contains 1,000 tasks and 123 author-side source URLs across 55 tasks. These are research leads only. They do not count as independent source verification, human review or approval. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 174 source-URL references (137 unique URLs) across 84 tasks. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
-## Substantive research added
+## Substantive research added this run
 
-A dated 19-entry C1 risk-tranche research log was added at `draft/CEFR-1000-SOURCE-EVIDENCE-RESEARCH-LOG.json`. It records the shortlist sense, Myanmar first-pass meaning, example, publisher URLs, observed CEFR labels, sense alignment and unresolved risks.
+A dated 10-record B2 second-tranche research packet was added:
 
-High-priority C1 conflicts or cautions identified:
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-B2-SECOND-TRANCHE-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-B2-SECOND-TRANCHE-EXACT-SENSE-TRIAGE.md`
 
-- **racism:** Cambridge and Oxford list B2, not the shortlist's C1.
-- **signature:** Cambridge lists the handwritten-name sense at B1 and Oxford lists the noun at B2, not C1.
-- **diverse:** Cambridge and Oxford list B2, not C1.
-- **functional:** Cambridge learner entry indicates B2 while Oxford lists C1; retain as a publisher disagreement.
-- **spy:** Cambridge learner entry indicates B1 while Oxford lists C1; retain as a publisher disagreement.
-- **asset:** Cambridge marks the useful-quality/person and financial-asset senses C1 while Oxford lists the noun at B2; the current definition blends distinct senses.
-- **upgrade:** Cambridge lists the relevant verb sense at B2, not C1.
-- **discipline:** Cambridge lists the training/self-control noun sense at B2; the current wording combines related but distinguishable meanings.
-- **dominant:** Oxford lists the adjective at B2, not C1.
-- **furthermore:** Cambridge lists the linking adverb at B2, not C1.
-- **interpretation:** Oxford lists the noun at B2, not C1.
+Five entries have Cambridge B2 exact-sense alignment leads: **client, incident, expansion, significantly, widely**. Five are challenged by lower-level or sense-specific evidence: **sight (B1), manage (B1), quit (B1), attractive (A2 visual sense versus a separate B2 interesting/useful sense), height (Oxford A2 measurement-topic marker)**.
 
-Other findings: Cambridge supports C1 for the moral adjective sense of **noble** and for the pregnancy-ending sense of **abortion**; Cambridge and Oxford support C1 for **integration**; Oxford lists **advocate**, **custody**, **excess**, and **operational** in its C1 section. The current **custody** definition joins child-custody and detention senses and needs disambiguation. **Treasury** has an exact Cambridge learner-dictionary definition but no displayed CEFR label in the observed entry and was not found in the Oxford 5000 search; no level is inferred from absence.
+Important editorial observations:
+- **incident:** the current example's “the incident” is grammatical but assumes a previously identifiable event; “an incident” is more self-contained for first mention.
+- **significantly:** `သိသိသာသာ` is natural for degree/amount; `အရေးပါသော အတိုင်းအတာဖြင့်` may add an unintended importance nuance.
+- **attractive:** the current packaging-design example selects the visual A2 sense, not the separate B2 “interesting or useful” sense.
+- **height:** the current definition and box-measurement example use a basic measurement sense with Oxford A2 topic markers.
+- **manage:** the current example correctly uses `manage + to-infinitive`; the selected Cambridge sense is B1.
+- **quit:** the Myanmar gloss combines leaving a job and stopping an activity; the example uses the job sense only.
 
-Source provenance is explicitly marked author-side automated research only. All 19 records also now include Myanmar-meaning prompts, example-grammar observations and sense-disambiguation notes; these are explicitly marked `AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED`. Cambridge direct-page opens returned 403 for some pages, so reviewers must reopen publisher pages themselves. Oxford's official British-English Oxford 5000 by CEFR PDF was opened and searched directly. None of these observations changes any reviewed or approved flag.
+The Oxford 5000 PDF was directly opened and lists **expansion** as a B2 noun. Cambridge and Oxford dictionary-page opens returned HTTP 403; their search-index extracts are retained with per-observation provenance and are not claimed as direct page inspection. No third-party CEFR labels were used. The research packet records source URLs, observation dates and exact label scope. The review-task JSON was updated with the source URLs and date for the ten corresponding tasks; all review dimensions remain `PENDING`, reviewer identities remain null, approvals remain false and editorial holds remain unchanged.
 
-## Structural and release safeguards
+Additional author-side safeguards:
+- `scripts/qa/audit_cefr1000_b2_second_tranche.py`
+- `tests/test_cefr1000_b2_second_tranche.py`
+- A parallel `b2-second-tranche-research-integrity` GitHub Actions job was added to `.github/workflows/cefr-1000-release-readiness.yml`.
+- The audit pins the frozen shortlist/task blobs, exact task IDs, source URLs/labels, shortlist bilingual/example snapshots, observation dates, WordNet and named-entity non-claims, and pending review state. It cannot write or promote approvals.
 
-Added a read-only fail-closed validator at `scripts/qa/validate_cefr_1000_release.py` and a GitHub Actions workflow at `.github/workflows/cefr-1000-release-readiness.yml`.
+## Existing research and review safeguards
 
-The workflow is scoped to pushes on this staging branch and manual dispatch. It defines parallel A1, A2, B1, B2 and C1 structural jobs, a whole-manifest structural job, and a separate release-readiness job. The validator checks exact per-level counts, task-to-entry provenance linkage by headword, POS, source path, source index and source blob SHA, unique task IDs, duplicate headword/POS/sense records and required review dimensions. Its release mode requires human task approvals and evidence for every release gate; it does not write or promote any approval.
+The prior C1, A2, B1 and B2 research packets remain author-side leads only. They do not alter the provisional CEFR levels or independent-review status. Historical WordNet synset mapping and full named-entity screening remain unperformed; exact version/synset provenance must be recorded if WordNet is later used.
 
-A same-run data-shape audit of the fetched repository files found:
-- 1,000 shortlist entries and 1,000 review tasks;
-- exactly 200 entries and 200 tasks at each of A1, A2, B1, B2 and C1;
-- zero duplicate task IDs, zero duplicate same-level headword/POS/sense keys and zero task-link mismatches;
-- all four added provenance/conflict review dimensions present on all 1,000 tasks;
-- zero approvals.
+The structural workflow retains parallel A1/A2/B1/B2/C1 level jobs, whole-manifest structural checks and the fail-closed human/production release gate. This run added a second B2 author-side integrity job; no review/approval field was promoted.
 
-This is a data-shape audit, not a GitHub Actions pass. No push-run ID, job conclusion or job log was available through the connected workflow-run read action in this run; the available commit-run read returned no PR-triggered runs for the workflow commit. Therefore CI execution remains **NOT VERIFIED** and no Actions pass is claimed.
+## CI execution state
 
-Implementation commits:
-- Initial research log: `4e7fe65578a8dbd30b51a69fcba81a21f8b6f3e4`
-- Myanmar/example editorial prompts added to research log: `1c301495fb27a4dc59241c1c6b78464b3d06cbdb`
-- Release-gate evidence manifest: `71b588bfd7dac9bcc1af69672dc43590534f9beb`
-- Review-task provenance/conflict dimensions: `0ee1085c679941fe54c9b260c9a540d1de3a0977`
-- Validator initial implementation: `dd9483b3a11d38ba9f206de808005d9395921438`
-- Validator exact-sense/source-key matching: `1a0096b90f4c156dc88e186f443ca61eeaccefb0`
-- Validator SHA-256 manifest and numeric run-ID validation: `dfbe3f7ea0423b2fd18669908970e9040e1f1c4e`
-- GitHub Actions workflow: `72a0369ab144af268d78434829bc1f1b7cb1fba7`
+The workflow file was updated to include the new B2 second-tranche test/audit and the job is configured to run in parallel with the other research-integrity jobs. A successful workflow run, every job conclusion and the corresponding logs have **not yet been verified for the final workflow commit**. Do not infer a pass from the presence of the workflow or local/static inspection.
 
-## Remaining release blockers
+## Release blockers
 
 | Gate | Evidence state |
 |---|---|
-| Independent English, fluent Myanmar, original example, exact-sense/CEFR, named-entity, legacy WordNet and cross-level review | 0/1,000 independently checked; all pending |
-| George and Emma British headword + example audio | Not generated for final shortlist; 0 clips signed off |
-| Real listening signoff for both voices | Not performed |
-| Browser and mobile regression | Workflow added; actual run/job results not verified |
-| Physical iPhone Safari review | No evidence |
-| GitHub Pages hosting capacity | Official limits recorded; actual repository/site size, build duration and traffic headroom not measured |
-| Confirmed production deployment | Not verified; no production release performed |
-| Preservation of 54 lessons, separate IELTS 1,000-word bank and established production audio | No production assets changed by this staging work; before/after checksum evidence still required |
+| Independent English, fluent Myanmar, example grammar, exact-sense/CEFR, named-entity, historical WordNet and cross-level review | **0/1,000 independently checked; 0 approved** |
+| British George + Emma headword and example audio | Not generated for final shortlist; 0 final clips signed off |
+| Real human listening signoff for both voices | Not performed |
+| Browser and mobile regression on final approved manifest | Existing CI coverage is not release-commit evidence for an approved manifest; current final run not verified |
+| Physical iPhone Safari review | No physical-device evidence |
+| GitHub Pages hosting capacity | Official limits recorded; actual published artifact, build duration, bandwidth and headroom not measured |
+| Confirmed production deployment | Not performed; no production release |
+| Production asset preservation | No production assets changed by staging research; formal before/after checksums and preservation receipt still required for 54 lessons, separate IELTS 1,000-word bank and established George/Emma audio |
 
-The official GitHub Pages limits reference is https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits. It documents a recommended 1 GB source-repository size, a 1 GB published-site maximum, a 10-minute deployment timeout, a soft 100 GB/month bandwidth limit and a soft 10-builds/hour limit (with the stated custom-Actions exception). Actual project measurements remain outstanding.
+The official GitHub Pages limits reference is https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits. Actual repository/published artifact size, deployment duration and traffic headroom remain unmeasured.
 
-The machine-readable gate checklist is `draft/CEFR-1000-RELEASE-GATE-EVIDENCE.json`. All seven gates remain `NOT_VERIFIED`. Do not merge, publish, alter `main`, or claim launch readiness until independent human evidence, audio/listening, browser/mobile, physical iPhone, hosting, deployment and production-asset preservation gates all pass.
+## Protected production and branch policy
+
+All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publish, production deploy or main-branch write was requested or performed. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not intentionally edited. A formal before/after checksum receipt is still required before any eventual launch.
+
+## Implementation commits
+
+- Review-task author-side source leads: `d64c4553677f0acefb127b3ee06ab96f5fde2637`
+- New B2 research packet: `bd0f939353d014aabe994366464a9c9ef85a888e`
+- B2 research note: `9c9ec77c2e8128af84ff538228ac5eea9aba885c`
+- B2 fail-closed audit: `f542bf898011424d6190e8809a76faa4f2bb2d2c`
+- B2 adversarial tests: `66435fa8fe698bbdd74b905929a7225df8593bbd`
+- Workflow integration: `f096c711e9ea33420eb1854675af61dd28d02493`
+
+All new evidence is dated 2026-12-01. This report is staging-only and does not claim independent verification or release readiness.
