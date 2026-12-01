@@ -32,6 +32,10 @@ EXPECTED = {
                 "Oxford University Press — Oxford Learner's Dictionaries",
                 "PUBLISHER_TOPIC_DICTIONARY_LIST", "B2", "TOPIC_DICTIONARY_WORD_LEVEL",
                 "turn472621search17", "turn754747view0", "HTTP_200_OK", True, 4199, 4201),
+            "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf": (
+                "Oxford University Press — The Oxford 5000 by CEFR level", "PUBLISHER_CEFR_WORD_LIST", "B2",
+                "OXFORD_5000_B2_SECTION_WORD_LIST_ENTRY",
+                "turn512172search3", "turn197901view0", "HTTP_200_OK", True, 449, 449),
         },
     },
     "CEFR1000-C1-0835": {
@@ -49,6 +53,10 @@ EXPECTED = {
                 "Oxford University Press — Oxford Learner's Dictionaries",
                 "PUBLISHER_TOPIC_DICTIONARY_LIST", "B2", "TOPIC_DICTIONARY_WORD_LEVEL",
                 "turn472621search17", "turn754747view0", "HTTP_200_OK", True, 2424, 2426),
+            "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf": (
+                "Oxford University Press — The Oxford 5000 by CEFR level", "PUBLISHER_CEFR_WORD_LIST", "B2",
+                "OXFORD_5000_B2_SECTION_WORD_LIST_ENTRY",
+                "turn512172search3", "turn197901view0", "HTTP_200_OK", True, 294, 294),
         },
     },
 }
@@ -224,7 +232,14 @@ def audit(root: Path = ROOT) -> list[str]:
                 errors.append(f"{task_id}: direct-page access status misrepresented")
             if source.get("publisher_source") is not True:
                 errors.append(f"{task_id}: publisher source status must be true")
-            if line_start is None:
+            if url == "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf":
+                if source.get("line_range_start") != line_start or source.get("line_range_end") != line_end:
+                    errors.append(f"{task_id}: Oxford 5000 PDF headword line range mismatch")
+                if source.get("cefr_section_heading_line_start") != 3 or source.get("cefr_section_heading_line_end") != 5:
+                    errors.append(f"{task_id}: Oxford 5000 PDF B2 section heading locator mismatch")
+                if source.get("retrieval_method") != "DIRECT_PDF_TEXT_INSPECTION":
+                    errors.append(f"{task_id}: Oxford 5000 PDF retrieval method mismatch")
+            elif line_start is None:
                 if "line_range_start" in source or "line_range_end" in source:
                     errors.append(f"{task_id}: unexpected line range on search-indexed source")
                 if source.get("retrieval_method") != "WEB_SEARCH_RESULT_EXTRACT":
@@ -256,7 +271,7 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"human-readable note must explicitly disclose: {phrase}")
 
     summary = packet.get("summary")
-    if not isinstance(summary, dict) or summary.get("entries") != 2 or summary.get("publisher_source_records") != 5 or summary.get("explicit_b2_level_labels") != 5 or summary.get("direct_publisher_page_inspections") != 1 or summary.get("independent_approvals") != 0:
+    if not isinstance(summary, dict) or summary.get("entries") != 2 or summary.get("publisher_source_records") != 7 or summary.get("explicit_b2_level_labels") != 7 or summary.get("direct_publisher_page_inspections") != 2 or summary.get("independent_approvals") != 0:
         errors.append("packet summary counts are incorrect")
 
     return errors
