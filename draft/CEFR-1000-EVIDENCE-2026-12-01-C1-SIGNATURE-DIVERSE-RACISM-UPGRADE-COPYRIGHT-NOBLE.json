@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "project": "BEA user-approved CEFR-1000 A1-C1",
+  "batch_id": "C1-POS-SENSE-LEVEL-CHALLENGE-2026-12-01",
+  "observed_on": "2026-12-01",
+  "scope": "Author-side source research and editorial triage only. Not independent review, approval, CEFR adjudication, or release evidence.",
+  "frozen_shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "frozen_review_tasks_blob_sha": "f8bb730fedb04b0611b312a1815fff224cda8bd1",
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0804",
+      "shortlist_index": 3,
+      "headword": "signature",
+      "part_of_speech": "noun",
+      "provisional_level": "C1",
+      "intended_sense": "A person's name written in their own handwriting, normally in a consistent personal form.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/signature",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "dictionary_entry_cefr",
+          "cefr_label": "B1",
+          "sense_relation": "exact",
+          "claim": "Cambridge Learner's Dictionary labels the handwritten-name noun sense B1."
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/signature",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "definition_only",
+          "cefr_label": null,
+          "sense_relation": "exact",
+          "claim": "Oxford defines the noun as the name a person usually writes; no CEFR band was visible in the captured extract."
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "The frozen definition is close to the Cambridge/Oxford handwritten-name sense; 'written in their own handwriting' is more precise than simply 'written by themselves'.",
+        "myanmar_note": "လက်မှတ်ရေးထိုးချက် is understandable; လက်မှတ် is the simpler everyday headword gloss. A fluent Myanmar reviewer should choose register and countability wording.",
+        "frozen_example": "Please add your signature at the bottom of the form.",
+        "example_grammar": "Grammatical and natural; add your signature is a standard collocation.",
+        "optional_example_for_review": "The form is valid only after the customer adds their signature.",
+        "status": "EDITORIAL_TRIAGE_ONLY_NOT_APPROVED"
+      },
+      "disposition": "Strong C1 challenge: Cambridge exact noun sense is B1. Do not retier automatically; independent review must decide whether the selected shortlist sense and target level are defensible."
+    },
+    {
+      "task_id": "CEFR1000-C1-0809",
+      "shortlist_index": 8,
+      "headword": "diverse",
+      "part_of_speech": "adjective",
+      "provisional_level": "C1",
+      "intended_sense": "Including people or things of many different types; varied.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/diverse",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "dictionary_entry_cefr",
+          "cefr_label": "B2",
+          "sense_relation": "exact",
+          "claim": "Cambridge Advanced Learner's Dictionary labels the adjective sense 'including many different types' B2."
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b2&list=ox3000",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "NOT_ATTEMPTED",
+          "evidence_kind": "oxford_wordlist",
+          "cefr_label": "B2",
+          "sense_relation": "headword_pos_only",
+          "claim": "Oxford 3000/5000 wordlist extract lists diverse as an adjective at B2; this is headword/POS list evidence, not a numbered dictionary-sense mapping."
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "The frozen definition is aligned with the Cambridge sense. 'Including people or things of many different types' is more direct than 'many different types' alone.",
+        "myanmar_note": "အမျိုးမျိုးကွဲပြားသော is acceptable but broad; in this example, နောက်ခံအမျိုးမျိုးကွဲပြားသော သုတေသီအုပ်စု may read more naturally.",
+        "frozen_example": "The conference brought together a diverse group of researchers.",
+        "example_grammar": "Grammatical and idiomatic; diverse group is a natural adjective-noun collocation.",
+        "optional_example_for_review": "The programme brings together people from diverse professional backgrounds.",
+        "status": "EDITORIAL_TRIAGE_ONLY_NOT_APPROVED"
+      },
+      "disposition": "Strong C1 challenge: Cambridge exact adjective sense and Oxford wordlist both point to B2. Oxford list evidence is not a universal word-level verdict."
+    },
+    {
+      "task_id": "CEFR1000-C1-0803",
+      "shortlist_index": 2,
+      "headword": "racism",
+      "part_of_speech": "noun",
+      "provisional_level": "C1",
+      "intended_sense": "Unfair treatment of people because of their race, and/or the belief that some races are superior to others.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/racism",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "dictionary_entry_cefr",
+          "cefr_label": "B2",
+          "sense_relation": "exact",
+          "claim": "Cambridge Learner's Dictionary labels the noun sense covering belief and unfair treatment B2."
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/racism?q=racism",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "direct_page_open",
+          "direct_open_status": "HTTP_200",
+          "line_range": [
+            88,
+            144
+          ],
+          "evidence_kind": "oxford_topic_tag",
+          "cefr_label": "B2",
+          "sense_relation": "exact",
+          "claim": "Directly inspected Oxford noun entry defines unfair treatment and beliefs of racial superiority; both senses carry Social issues B2 and People in society B2 topic tags."
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "The frozen definition covers unfair treatment but omits the belief component that Cambridge and Oxford include. A reviewer should decide whether to keep a narrower sense or broaden the definition.",
+        "myanmar_note": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု captures discriminatory treatment; if the belief sense is retained, a separate explanatory phrase may be needed.",
+        "frozen_example": "The organisation runs programmes to challenge racism.",
+        "example_grammar": "Grammatical and natural; challenge racism is supported by Oxford collocation evidence.",
+        "optional_example_for_review": "The school introduced a policy to prevent racism and support equal treatment.",
+        "status": "EDITORIAL_TRIAGE_ONLY_NOT_APPROVED"
+      },
+      "disposition": "Strong C1 challenge: Cambridge and directly inspected Oxford evidence both place the matching noun sense/topic at B2. Definition scope also needs independent review."
+    },
+    {
+      "task_id": "CEFR1000-C1-0823",
+      "shortlist_index": 22,
+      "headword": "upgrade",
+      "part_of_speech": "verb",
+      "provisional_level": "C1",
+      "intended_sense": "To improve a machine, computer system, or service by replacing it with a newer or better version.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/upgrade",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "dictionary_entry_cefr",
+          "cefr_label": "B2",
+          "sense_relation": "exact",
+          "claim": "Cambridge labels the verb sense 'improve quality/usefulness or change for something newer or better' B2."
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/upgrade_1",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "oxford_topic_tag",
+          "cefr_label": "C1",
+          "sense_relation": "exact",
+          "claim": "Oxford's first verb sense is to make a machine/computer system more powerful and efficient or use a newer version; the Computers topic tag is C1."
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "The frozen definition is broader than Oxford's technology-specific first sense but overlaps with it. Preserve the distinction between improving equipment/software, improving facilities, and giving someone a better seat or room.",
+        "myanmar_note": "အဆင့်မြှင့်တင်သည် is concise and suitable; the object should make clear whether software, equipment, facilities, or a service is upgraded.",
+        "frozen_example": "We will upgrade the software next month.",
+        "example_grammar": "Grammatical and natural. The example selects the software/technology sense clearly.",
+        "optional_example_for_review": "The IT team will upgrade the warehouse system before the new scanners arrive.",
+        "status": "EDITORIAL_TRIAGE_ONLY_NOT_APPROVED"
+      },
+      "disposition": "Publisher tension for the technology verb sense: Cambridge B2 versus Oxford Computers C1. This may reflect different list/tag systems and scope; retain hold for human adjudication."
+    },
+    {
+      "task_id": "CEFR1000-C1-0808",
+      "shortlist_index": 7,
+      "headword": "copyright",
+      "part_of_speech": "noun",
+      "provisional_level": "C1",
+      "intended_sense": "The legal right to control how an original work is copied, published, broadcast, performed, or otherwise used.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/copyright",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "definition_only",
+          "cefr_label": null,
+          "sense_relation": "exact",
+          "claim": "Cambridge Learner's Dictionary confirms the legal-right noun sense but the captured extract displays no CEFR label."
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/topic/law-and-justice",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "NOT_ATTEMPTED",
+          "evidence_kind": "oxford_topic_tag",
+          "cefr_label": "C2",
+          "sense_relation": "exact",
+          "claim": "Oxford Law and justice topic list extract marks copyright noun C2."
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/topic/law-and-justice",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "NOT_ATTEMPTED",
+          "evidence_kind": "oxford_topic_tag",
+          "cefr_label": "C1",
+          "sense_relation": "related_pos_only",
+          "claim": "The same Oxford topic list separately marks copyright adjective C1; this label must not be transferred to the shortlist noun."
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "The frozen noun definition matches the legal-right sense. Keep noun and adjective entries distinct.",
+        "myanmar_note": "မူပိုင်ခွင့် is a concise and appropriate noun gloss; the legal scope should be clear to learners.",
+        "frozen_example": "The publisher owns the copyright to the illustrations.",
+        "example_grammar": "Grammatical and natural; owns the copyright to is idiomatic.",
+        "optional_example_for_review": "The photographer retains the copyright to every image in the collection.",
+        "status": "EDITORIAL_TRIAGE_ONLY_NOT_APPROVED"
+      },
+      "disposition": "C1 is challenged by Oxford's C2 noun tag. Explicit POS trap: Oxford's C1 adjective tag is a different lexical unit and cannot support the noun."
+    },
+    {
+      "task_id": "CEFR1000-C1-0819",
+      "shortlist_index": 18,
+      "headword": "noble",
+      "part_of_speech": "adjective",
+      "provisional_level": "C1",
+      "intended_sense": "Showing admirable moral qualities such as honesty, courage, kindness, or generosity.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/noble",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "NOT_ATTEMPTED",
+          "evidence_kind": "dictionary_entry_cefr",
+          "cefr_label": "C1",
+          "sense_relation": "exact",
+          "claim": "Cambridge labels the moral-quality adjective sense C1."
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/noble_1",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "search_indexed_extract",
+          "direct_open_status": "HTTP_403",
+          "evidence_kind": "oxford_topic_tag",
+          "cefr_label": "C1",
+          "sense_relation": "exact",
+          "claim": "Oxford's adjective entry defines admirable personal qualities including courage, honesty and care for others; Personal qualities topic tag is C1."
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "The frozen definition is close to the publisher moral sense; 'showing' is preferable to merely 'having' if the example describes conduct.",
+        "myanmar_note": "မြင့်မြတ်သော can sound elevated or religious; ဂုဏ်သိက္ခာရှိသော and မွန်မြတ်သော may fit different contexts. A fluent Myanmar reviewer should select the best register.",
+        "frozen_example": "The volunteers worked for a noble cause.",
+        "example_grammar": "Grammatical and idiomatic; noble cause is a conventional collocation.",
+        "optional_example_for_review": "She made a noble decision to protect the workers despite the cost.",
+        "status": "EDITORIAL_TRIAGE_ONLY_NOT_APPROVED"
+      },
+      "disposition": "Positive alignment control: Cambridge and Oxford both provide C1 evidence for the moral adjective sense. This does not independently approve the entry."
+    }
+  ],
+  "methodology_caveat": {
+    "publisher": "Oxford University Press",
+    "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+    "observed_on": "2026-12-01",
+    "claim": "Oxford explains that CEFR describes learner language ability rather than grading every individual word; its Oxford 3000/5000 core vocabulary lists are aligned to CEFR. Treat list/topic tags as publisher-specific guidance, not a universal word-level truth."
+  },
+  "approval_state": "NO_REVIEW_OR_APPROVAL_CREATED",
+  "release_state": "EDITORIAL_HOLD_ALL_1000"
+}
