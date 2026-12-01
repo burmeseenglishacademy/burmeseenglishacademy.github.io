@@ -7,6 +7,9 @@ on:
       - 'draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json'
       - 'draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json'
       - 'draft/CEFR-1000-EVIDENCE-*.md'
+      - 'draft/CEFR-1000-EVIDENCE-*.json'
+      - 'tools/audit_cefr1000_c1_racism_spy_treasury.py'
+      - 'tests/test_cefr1000_c1_racism_spy_treasury.py'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-01-C1-INVASION-TERRORISM-B2-CONFLICTS.json'
       - 'tools/audit_cefr1000_c1_invasion_terrorism.py'
       - 'tests/test_cefr1000_c1_invasion_terrorism.py'
@@ -151,6 +154,21 @@ jobs:
         run: |
           python tools/audit_cefr1000_c1_invasion_terrorism.py
           python -m unittest discover -s tests -p 'test_cefr1000_c1_invasion_terrorism.py' -v
+
+  c1-racism-spy-treasury-research-audit:
+    name: C1 racism/spy/treasury exact-sense and CEFR triage (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Validate dated publisher source extracts and frozen task mapping (no approval)
+        run: |
+          python tools/audit_cefr1000_c1_racism_spy_treasury.py
+          python -m unittest discover -s tests -p 'test_cefr1000_c1_racism_spy_treasury.py' -v
 
   release-veto-regression:
     name: Assert staging release remains denied
