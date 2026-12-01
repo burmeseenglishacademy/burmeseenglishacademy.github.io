@@ -46,7 +46,7 @@ Source provenance is explicitly marked author-side automated research only. Camb
 
 Added a read-only fail-closed validator at `scripts/qa/validate_cefr_1000_release.py` and a GitHub Actions workflow at `.github/workflows/cefr-1000-release-readiness.yml`.
 
-The workflow is scoped to pushes on this staging branch and manual dispatch. It defines parallel A1, A2, B1, B2 and C1 structural jobs, a whole-manifest structural job, and a separate release-readiness job. The validator checks exact per-level counts, task-to-entry provenance linkage, unique task IDs, duplicate headword/POS/sense records and required review dimensions. Its release mode requires human task approvals and evidence for every release gate; it does not write or promote any approval.
+The workflow is scoped to pushes on this staging branch and manual dispatch. It defines parallel A1, A2, B1, B2 and C1 structural jobs, a whole-manifest structural job, and a separate release-readiness job. The validator checks exact per-level counts, task-to-entry provenance linkage by headword, POS, source path, source index and source blob SHA, unique task IDs, duplicate headword/POS/sense records and required review dimensions. Its release mode requires human task approvals and evidence for every release gate; it does not write or promote any approval.
 
 A same-run data-shape audit of the fetched repository files found:
 - 1,000 shortlist entries and 1,000 review tasks;
@@ -61,7 +61,9 @@ Implementation commits:
 - Research log: `4e7fe65578a8dbd30b51a69fcba81a21f8b6f3e4`
 - Release-gate evidence manifest: `71b588bfd7dac9bcc1af69672dc43590534f9beb`
 - Review-task provenance/conflict dimensions: `0ee1085c679941fe54c9b260c9a540d1de3a0977`
-- Validator: `dd9483b3a11d38ba9f206de808005d9395921438`
+- Validator initial implementation: `dd9483b3a11d38ba9f206de808005d9395921438`
+- Validator exact-sense/source-key matching: `1a0096b90f4c156dc88e186f443ca61eeaccefb0`
+- Validator SHA-256 manifest and numeric run-ID validation: `dfbe3f7ea0423b2fd18669908970e9040e1f1c4e`
 - GitHub Actions workflow: `72a0369ab144af268d78434829bc1f1b7cb1fba7`
 
 ## Remaining release blockers
