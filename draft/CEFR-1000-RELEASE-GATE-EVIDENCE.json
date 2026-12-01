@@ -118,7 +118,7 @@
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
     "browser_mobile_regression_run_id": 46714598355,
-    "browser_mobile_regression_status": "NOT_VERIFIED_LATEST_RUN_WEBKIT_DEPENDENCY_FAILURE",
+    "browser_mobile_regression_status": "NOT_VERIFIED_DESKTOP_WEBKIT_STILL_INSTALLING_DEPENDENCIES_ON_LATEST_STAGING_RUN",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -169,16 +169,41 @@
       }
     },
     "latest_release_readiness_run": {
-      "run_id": 46727242374,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727242374",
-      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
+      "run_id": 46727717712,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717712",
+      "head_sha": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
       "status": "completed",
       "conclusion": "failure",
       "preflight_jobs_total": 17,
       "preflight_jobs_passed": 17,
       "preflight_jobs_failed": 0,
+      "a2_lexical_conflict_job": {
+        "job_id": 142930574232,
+        "conclusion": "success",
+        "adversarial_tests_passed": 38,
+        "frozen_source_audit": "PASS"
+      },
+      "whole_manifest_job": {
+        "job_id": 142930912462,
+        "conclusion": "success",
+        "counts": {
+          "A1": 200,
+          "A2": 200,
+          "B1": 200,
+          "B2": 200,
+          "C1": 200
+        }
+      },
+      "shared_source_register_and_c1_job": {
+        "job_id": 142930574043,
+        "conclusion": "success",
+        "source_note_validator": "PASS_113_NOTES_456_TASK_IDS",
+        "source_register_tests_passed": 34,
+        "c1_tests_passed": 271,
+        "c1_provenance_audits": "ALL_CONFIGURED_AUDITS_PASS"
+      },
       "final_gate_job": {
-        "job_id": 142929127230,
+        "job_id": 142931136563,
         "conclusion": "failure",
         "disposition": "FAILED_CLOSED_EXPECTED_BLOCKERS"
       }
@@ -189,22 +214,26 @@
       "status": "completed",
       "conclusion": "success",
       "tested_commit": "c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d",
-      "scope": "84-step documentary/report-only audit; protected production paths unchanged; not deployment"
+      "scope": "documentary/report-only; protected production paths unchanged; not deployment"
     },
     "latest_browser_mobile_regression_attempt": {
-      "run_id": 46727242321,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727242321",
-      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
-      "status": "completed",
-      "conclusion": "failure",
+      "run_id": 46727717275,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717275",
+      "head_sha": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
+      "status": "in_progress_at_last_check",
+      "conclusion": null,
       "jobs": {
         "desktop_chromium": "success",
         "mobile_chromium": "success",
-        "desktop_webkit": "failure",
-        "mobile_webkit": "failure"
+        "mobile_webkit": "success",
+        "desktop_webkit": "in_progress"
       },
-      "webkit_failure": "Playwright browserType.launch failed because runner lacks libgtk-4.so.1, libgraphene-1.0.so.0, libwoff2dec.so.1.0.2, libvpx.so.9 and GStreamer dependencies",
-      "release_candidate_commit_match": false
+      "test_logs": {
+        "mobile_webkit": "5 passed",
+        "desktop_webkit": "not_started_dependency_install_still_running"
+      },
+      "release_candidate_commit_match": false,
+      "physical_iphone_safari_review": false
     },
     "browser_dependency_repair": {
       "workflow_path": ".github/workflows/cefr1000-staging-qa.yml",
@@ -215,15 +244,15 @@
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
   "latest_ci_evidence": {
     "checked_on": "2026-12-02",
-    "tested_implementation_commit": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
+    "tested_implementation_commit": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
     "release_readiness": {
-      "run_id": 46727242374,
-      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
+      "run_id": 46727717712,
+      "head_sha": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
       "conclusion": "failure",
       "preflight_jobs_passed": 17,
       "preflight_jobs_failed": 0,
-      "final_gate": "FAILED_CLOSED_EXPECTED_BLOCKERS",
-      "final_gate_job_id": 142929127230
+      "final_gate_job_id": 142931136563,
+      "final_gate": "FAILED_CLOSED_EXPECTED_BLOCKERS"
     },
     "five_level_structural": {
       "run_id": 46714598146,
@@ -247,8 +276,8 @@
       "C1": 200
     },
     "whole_manifest_structural": {
-      "run_id": 46726797075,
-      "job_id": 142927180632,
+      "run_id": 46727717712,
+      "job_id": 142930912462,
       "conclusion": "success",
       "counts": {
         "A1": 200,
@@ -266,8 +295,8 @@
       "frozen_source_audit": "PASS"
     },
     "shared_source_register_and_c1": {
-      "run_id": 46726797075,
-      "job_id": 142926922891,
+      "run_id": 46727717712,
+      "job_id": 142930574043,
       "conclusion": "success",
       "source_note_validator": "PASS_113_NOTES_456_TASK_IDS",
       "source_register_tests_passed": 34,
@@ -282,21 +311,23 @@
       "protected_production_path_diff": "PASS_UNCHANGED"
     },
     "browser_mobile_regression": {
-      "run_id": 46727242321,
-      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
-      "conclusion": "failure",
+      "run_id": 46727717275,
+      "head_sha": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
+      "status": "in_progress_at_last_check",
+      "conclusion": null,
       "jobs": {
         "desktop_chromium": "success",
         "mobile_chromium": "success",
-        "desktop_webkit": "failure",
-        "mobile_webkit": "failure"
+        "mobile_webkit": "success",
+        "desktop_webkit": "in_progress"
       },
-      "failure_reason": "Missing Playwright WebKit host dependencies on Ubuntu 24.04.5; installing with --with-deps in the staging browser workflow",
+      "mobile_webkit_tests_passed": 5,
+      "desktop_webkit_dependency_install": "in_progress",
       "release_candidate_commit_match": false
     },
     "new_a2_lexical_conflict": {
-      "run_id": 46726797075,
-      "job_id": 142926920776,
+      "run_id": 46727717712,
+      "job_id": 142930574232,
       "conclusion": "success",
       "adversarial_tests_passed": 38,
       "frozen_source_audit": "PASS"
