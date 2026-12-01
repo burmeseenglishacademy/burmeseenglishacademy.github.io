@@ -4,7 +4,7 @@
 **Scope:** User-approved 1,000-total A1–C1 project only. This is author-side source research, not independent review, CEFR certification, signoff or permission to publish.  
 **Branch:** cefr-5000-bilingual-qa-staging  
 **Frozen shortlist blob:** 475e68ae17ab97bd937e73e5ce4794e0dcd76551  
-**Frozen review-task blob:** b1272a7a74b885547d7feb7b10574ed3cce7bf0a  
+**Frozen review-task blob:** d9b5dc04b3632ee263a6332b53f9c0d7b5990726  
 **Source batch:** draft/A2-C1-EDITORIAL-STARTER.json (blob b04dd85db5cfae131c25aa4c73109778991b6fdc)
 
 ## Method and limits
