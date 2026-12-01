@@ -42,7 +42,7 @@ def read(path: Path) -> dict:
 
 def blob_sha(path: Path) -> str:
     raw = path.read_bytes()
-    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
 
 def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
     errors: list[str] = []
@@ -171,7 +171,7 @@ def main() -> int:
         raise SystemExit(f"review-task blob SHA mismatch: {actual_tasks}")
     errors = validate_data(read(SHORTLIST_PATH), read(TASKS_PATH), read(PACKET_PATH))
     if errors:
-        print("\\n".join(f"ERROR: {error}" for error in errors))
+        print("\n".join(f"ERROR: {error}" for error in errors))
         return 1
     print("PASS: ten A1 exact-sense research records, frozen source snapshots, official publisher provenance and pending review boundary verified.")
     print("LIMIT: author-side research integrity only; no independent review, approval, WordNet mapping or named-entity signoff.")
