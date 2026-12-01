@@ -169,6 +169,16 @@ class SourceRegisterTests(unittest.TestCase):
         register["summary"]["records"] -= 1
         self.assertTrue(any("summary record count mismatch" in e for e in self.validate(register=register)))
 
+    def test_mixed_observation_dates_are_valid_when_each_task_matches(self):
+        dates = {record["source_observed_on"] for record in SOURCE_REGISTER["records"]}
+        self.assertEqual(dates, {"2026-11-30", "2026-12-01"})
+        self.assertEqual(self.validate(), [])
+
+    def test_record_observation_date_must_match_its_task(self):
+        register = copy.deepcopy(SOURCE_REGISTER)
+        register["records"][-1]["source_observed_on"] = "2026-11-30"
+        self.assertTrue(any("invalid/mismatched observation date" in e for e in self.validate(register=register)))
+
 
 class A1YesNoPacketTests(unittest.TestCase):
     def validate(self, packet=None, shortlist=None, tasks=None):

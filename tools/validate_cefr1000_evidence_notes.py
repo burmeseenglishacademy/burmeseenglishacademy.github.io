@@ -255,7 +255,8 @@ def validate_source_register(register: dict, shortlist: dict, task_by_id: dict) 
             errors.append(f"source register: malformed Cambridge URL for {task_id}")
         if not isinstance(record.get("source_name"), str) or not record.get("source_name", "").strip():
             errors.append(f"source register: source name missing for {task_id}")
-        if not valid_source_date(record.get("source_observed_on"), observed):
+        record_observed = record.get("source_observed_on")
+        if not valid_source_date(record_observed, task.get("source_observed_on")):
             errors.append(f"source register: invalid/mismatched observation date for {task_id}")
         if not isinstance(record.get("exact_sense_summary"), str) or len(record.get("exact_sense_summary", "").strip()) < 10:
             errors.append(f"source register: exact-sense summary missing for {task_id}")
@@ -269,7 +270,7 @@ def validate_source_register(register: dict, shortlist: dict, task_by_id: dict) 
             errors.append(f"source register: editorial observations missing for {task_id}")
 
         urls = task.get("source_evidence_urls")
-        if not isinstance(urls, list) or url not in urls or task.get("source_observed_on") != observed:
+        if not isinstance(urls, list) or url not in urls or task.get("source_observed_on") != record_observed:
             errors.append(f"source register: review-task source lead/date does not match for {task_id}")
         if task.get("review_status") != "PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False:
             errors.append(f"source register: task must remain pending for {task_id}")
