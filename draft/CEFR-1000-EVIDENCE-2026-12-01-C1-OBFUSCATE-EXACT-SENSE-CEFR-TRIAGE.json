@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_PUBLISHER_SOURCE_RESEARCH_ONLY_NOT_INDEPENDENT_SIGNOFF",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-12-01",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "d9b5dc04b3632ee263a6332b53f9c0d7b5990726",
+  "source_batch_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+  "source_batch_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+  "note_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-OBFUSCATE-EXACT-SENSE-CEFR-TRIAGE.md",
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0991",
+      "headword": "obfuscate",
+      "level": "C1",
+      "part_of_speech": "verb",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_index": 45,
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "shortlist_snapshot": {
+        "english_definition": "To make information deliberately difficult to understand.",
+        "burmese_meaning": "သတင်းအချက်အလက်ကို ရည်ရွယ်ချက်ရှိရှိ နားလည်ရခက်အောင် ရှုပ်ထွေးစေသည်",
+        "example_sentence": "Technical jargon can obfuscate the real reasons for a delay."
+      },
+      "exact_sense_summary": "Formal verb: to make something less clear and harder to understand, usually deliberately. The frozen example selects this general communication/clarity sense, not the separate computer-code or online-tracking senses also shown by Cambridge.",
+      "source_evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/obfuscate",
+          "source_name": "Cambridge Learner's Dictionary — obfuscate",
+          "publisher": "Cambridge University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "exact_headword": "obfuscate",
+          "surface_form": "obfuscate",
+          "exact_part_of_speech": "verb",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "sense_summary": "Formal transitive verb; to make something harder to understand or less clear.",
+          "source_search_result_ref": "turn669298search4",
+          "direct_open_result_ref": "turn611172view1",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "direct_page_opened": false,
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "observed_on": "2026-12-01"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/obfuscate",
+          "source_name": "Cambridge Dictionary — obfuscate",
+          "publisher": "Cambridge University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "exact_headword": "obfuscate",
+          "surface_form": "obfuscate",
+          "exact_part_of_speech": "verb",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "sense_summary": "Formal transitive/intransitive verb; to make something less clear and harder to understand, especially intentionally. The entry also has separate online-tracking and computer-code senses.",
+          "source_search_result_ref": "turn669298search1",
+          "direct_open_result_ref": "turn611172view0",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "direct_page_opened": false,
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "observed_on": "2026-12-01"
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/obfuscate",
+          "source_name": "Oxford Advanced Learner's Dictionary — obfuscate",
+          "publisher": "Oxford University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "exact_headword": "obfuscate",
+          "surface_form": "obfuscate",
+          "exact_part_of_speech": "verb",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "sense_summary": "Formal transitive/intransitive verb; sense 1: to make something less clear and more difficult to understand, usually deliberately.",
+          "source_search_result_ref": "turn669298search0",
+          "direct_open_result_ref": "turn611172view2",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "direct_page_opened": false,
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "observed_on": "2026-12-01"
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/obfuscate",
+          "source_name": "Oxford Advanced American Dictionary — obfuscate",
+          "publisher": "Oxford University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "exact_headword": "obfuscate",
+          "surface_form": "obfuscate",
+          "exact_part_of_speech": "verb",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED_ON_DIRECTLY_OPENED_ENTRY",
+          "sense_summary": "Formal transitive/intransitive verb; to make something less clear and more difficult to understand, usually deliberately.",
+          "source_search_result_ref": "turn669298search14",
+          "direct_open_result_ref": "turn611172view3",
+          "direct_open_status": "HTTP_200_OK",
+          "direct_page_opened": true,
+          "direct_page_line_start": 88,
+          "direct_page_line_end": 120,
+          "retrieval_method": "DIRECT_PAGE_INSPECTION",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "task_source_reference": {
+        "urls": [
+          "https://dictionary.cambridge.org/dictionary/english/obfuscate"
+        ],
+        "observed_on": "2026-11-30",
+        "status": "EXISTING_AUTHOR_SIDE_TASK_POINTER_ONLY_NOT_INDEPENDENT"
+      },
+      "editorial_observations": [
+        "The frozen English definition is sense-aligned but narrower than the publisher sense because it limits the object to information. Cambridge examples also use arguments, figures and issues. A broader candidate for independent editorial consideration is: 'To make something less clear or harder to understand, especially deliberately.'",
+        "The frozen Myanmar wording is understandable but long. A possible concise candidate for a fluent reviewer to assess is 'သတင်းအချက်အလက်ကို တမင် နားလည်ရခက်အောင် လုပ်သည်'. This is a prompt only, not an approved translation.",
+        "The original example 'Technical jargon can obfuscate the real reasons for a delay.' is grammatical and natural. The modal 'can' takes the base verb; 'the real reasons for a delay' is a suitable direct object and selects the general clarity sense.",
+        "No source-derived example has been copied into the shortlist. The source dictionary examples are retained only as sense/collocation evidence.",
+        "All consulted dictionary extracts identify the verb as formal. Formal register alone is not a CEFR level and cannot establish C1.",
+        "No explicit CEFR label was observed on the four consulted dictionary entries. The Oxford word-list methodology page is contextual only and does not assign a CEFR level to this headword."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_audit": "NOT_PERFORMED",
+        "headword_form_risk": "COMMON VERB; NO NAMED-ENTITY CLAIM MADE",
+        "project_wide_named_entity_homonym_audit": "NOT_PERFORMED"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    }
+  ],
+  "methodology_sources": [
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+      "source_name": "Oxford 3000 and Oxford 5000 methodology",
+      "publisher": "Oxford University Press",
+      "source_search_result_ref": "turn789553search9",
+      "direct_open_result_ref": "turn611172view4",
+      "direct_open_status": "HTTP_403_FORBIDDEN",
+      "direct_page_opened": false,
+      "observed_on": "2026-12-01",
+      "scope": "General list methodology only: Oxford 3000 is aligned to A1-B2 and Oxford 5000 adds advanced B2-C1 vocabulary. This does not show that obfuscate itself has a CEFR label or appears on a particular list.",
+      "used_to_assign_word_level": false
+    }
+  ],
+  "summary": {
+    "entries": 1,
+    "publisher_dictionary_source_records": 4,
+    "exact_part_of_speech_records": 4,
+    "explicit_exact_sense_cefr_labels": 0,
+    "dictionary_records_without_explicit_cefr_label": 4,
+    "direct_dictionary_page_inspections": 1,
+    "direct_dictionary_page_attempts_returning_http_403": 3,
+    "methodology_source_records": 1,
+    "independent_approvals": 0
+  },
+  "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
+}
