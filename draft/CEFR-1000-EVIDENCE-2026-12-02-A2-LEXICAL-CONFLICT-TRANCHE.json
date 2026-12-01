@@ -1,0 +1,609 @@
+{
+  "schema": 1,
+  "project_scope": "USER_APPROVED_1000_TOTAL_A1_C1_NOT_SUPERSEDED_5000",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW_OR_APPROVAL",
+  "observed_on": "2026-12-02",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+  "review_task_linkage_note": "Task IDs are referenced here. The canonical review-task file was not modified; all tasks remain pending.",
+  "source_access_limitations": {
+    "cambridge": "All eight Cambridge Learner's Dictionary target-page open attempts returned HTTP 403. Evidence is limited to publisher-owned search-result extracts; direct page inspection is not claimed.",
+    "oxford": "Oxford 3000/5000 wordlist page was opened once, but targeted line-level find/open attempts later returned HTTP 403. Target headword/POS CEFR labels are recorded as official search-result extracts, not exact-sense evidence."
+  },
+  "counts_by_level": {
+    "A1": 200,
+    "A2": 200,
+    "B1": 200,
+    "B2": 200,
+    "C1": 200
+  },
+  "independently_approved_by_level": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 0,
+    "B2": 0,
+    "C1": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A2-0256",
+      "headword": "idea",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "frozen_shortlist": {
+        "english_definition": "A thought or plan about what to do.",
+        "burmese_meaning": "အကြံဉာဏ်၊ စိတ်ကူး",
+        "example_sentence": "She had an idea for a new project.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 360,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/idea",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "sense": "SUGGESTION",
+              "summary": "a suggestion or plan"
+            },
+            {
+              "cefr_label": "B1",
+              "sense": "OPINION",
+              "summary": "an opinion or belief"
+            },
+            {
+              "cefr_label": "B2",
+              "sense": "THOUGHT",
+              "summary": "an understanding, thought, or picture in your mind"
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000/",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "headword_pos": "idea noun",
+          "capture_method": "OFFICIAL_WORDLIST_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "PARTIAL_WORDLIST_OPENED_TARGET_LINE_NOT_CAPTURED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A2_SUGGESTION_SENSE_VS_OXFORD_A1_HEADWORD_POS_DIFFERENCE",
+      "myanmar_editorial_note": "အကြံဉာဏ် သည် advice နှင့် နီးစပ်နိုင်သည်။ ဒီ example တွင် အကြံတစ်ခု သို့မဟုတ် စိတ်ကူးတစ်ခု က ပိုသဘာဝကျနိုင်သည်။",
+      "proposed_myanmar_example_translation": "သူမက စီမံကိန်းအသစ်တစ်ခုအတွက် အကြံတစ်ခု ရခဲ့တယ်။",
+      "example_grammar_note": "have an idea for + noun phrase သည် သဘာဝကျသော collocation ဖြစ်သည်။ Current example က Cambridge A2 suggestion/plan sense နှင့် ကိုက်ညီသည်။",
+      "proposed_myanmar_meaning_review_context": "အကြံဉာဏ်၊ စိတ်ကူး"
+    },
+    {
+      "task_id": "CEFR1000-A2-0257",
+      "headword": "community",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "frozen_shortlist": {
+        "english_definition": "People living in the same area or sharing an interest.",
+        "burmese_meaning": "ရပ်ရွာအသိုင်းအဝိုင်း၊ လူမှုအသိုင်းအဝိုင်း",
+        "example_sentence": "The community organised a clean-up day.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 361,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/community",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B2",
+              "sense": "AREA",
+              "summary": "the people living in a particular area"
+            },
+            {
+              "cefr_label": "B2",
+              "sense": "INTERESTS",
+              "summary": "a group of people with the same interests, nationality, job, etc."
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000/",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "headword_pos": "community noun",
+          "capture_method": "OFFICIAL_WORDLIST_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "PARTIAL_WORDLIST_OPENED_TARGET_LINE_NOT_CAPTURED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_B2_AREA_AND_INTEREST_SENSES_VS_OXFORD_A2_HEADWORD_POS_DIFFERENCE",
+      "myanmar_editorial_note": "ရပ်ရွာအသိုင်းအဝိုင်း က local residents ကို ရှင်းလင်းစေသည်။ လူမှုအသိုင်းအဝိုင်း က shared-interest group အတွက် ပိုသင့်တော်နိုင်သည်။",
+      "proposed_myanmar_example_translation": "ရပ်ရွာက သန့်ရှင်းရေးနေ့တစ်နေ့ကို စုပေါင်းစီစဉ်ခဲ့တယ်။",
+      "example_grammar_note": "The community organised ... သည် British spelling နှင့် collective singular agreement ကို သုံးထားသည်။ Current example သည် local community sense ကို ရွေးထားသည်။",
+      "proposed_myanmar_meaning_review_context": "ရပ်ရွာအသိုင်းအဝိုင်း၊ လူမှုအသိုင်းအဝိုင်း"
+    },
+    {
+      "task_id": "CEFR1000-A2-0260",
+      "headword": "general",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "frozen_shortlist": {
+        "english_definition": "Relating to the main features of something rather than specific details.",
+        "burmese_meaning": "ယေဘုယျဖြစ်သော၊ အထွေထွေ",
+        "example_sentence": "This is a general guide to the city.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 425,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/general",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "sense": "NOT_DETAILED",
+              "summary": "not detailed, but including the most basic or necessary information"
+            },
+            {
+              "cefr_label": "B2",
+              "sense": "MOST_PEOPLE",
+              "summary": "relating to or involving all or most people, things, or places"
+            },
+            {
+              "cefr_label": "B2",
+              "sense": "NOT_LIMITED",
+              "summary": "including many things or subjects and not limited to only one or a few"
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000/",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "headword_pos": "general adjective",
+          "capture_method": "OFFICIAL_WORDLIST_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "PARTIAL_WORDLIST_OPENED_TARGET_LINE_NOT_CAPTURED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_B1_NOT_DETAILED_SENSE_VS_OXFORD_A2_HEADWORD_POS_DIFFERENCE",
+      "myanmar_editorial_note": "ယေဘုယျ/အထွေထွေ သည် သင့်တော်သော်လည်း not detailed ဆိုသည့် nuance ကို definition ထဲတွင် ထိန်းထားရန်လိုသည်။",
+      "proposed_myanmar_example_translation": "ဒီလမ်းညွှန်က မြို့အကြောင်း ယေဘုယျအချက်အလက်တွေကို ဖော်ပြထားတယ်။",
+      "example_grammar_note": "general သည် guide ကို ရှေ့မှဖော်ပြသော attributive adjective ဖြစ်ပြီး general information နှင့် collocation ကို စစ်ဆေးရန်။",
+      "proposed_myanmar_meaning_review_context": "ယေဘုယျဖြစ်သော၊ အထွေထွေ"
+    },
+    {
+      "task_id": "CEFR1000-A2-0261",
+      "headword": "history",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "frozen_shortlist": {
+        "english_definition": "Events that happened in the past, especially those studied or recorded.",
+        "burmese_meaning": "သမိုင်း၊ အတိတ်ဖြစ်ရပ်များ",
+        "example_sentence": "She enjoys reading about the history of her town.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 426,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/history",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "sense": "PAST",
+              "summary": "the whole series of events in the past that relate to the development of a country, subject, or person"
+            },
+            {
+              "cefr_label": "A2",
+              "sense": "SUBJECT",
+              "summary": "the study of events in the past"
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000/",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "headword_pos": "history noun",
+          "capture_method": "OFFICIAL_WORDLIST_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "PARTIAL_WORDLIST_OPENED_TARGET_LINE_NOT_CAPTURED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A2_PAST_AND_SUBJECT_SENSE_VS_OXFORD_A1_HEADWORD_POS_DIFFERENCE",
+      "myanmar_editorial_note": "သမိုင်း သည် သဘာဝကျပြီး concise ဖြစ်သည်။ အတိတ်ဖြစ်ရပ်များ သည် definition ရှင်းပြရာတွင်သာ သုံးသင့်သည်။",
+      "proposed_myanmar_example_translation": "သူမက သူမမြို့ရဲ့ သမိုင်းအကြောင်း ဖတ်ရတာကို နှစ်သက်တယ်။",
+      "example_grammar_note": "the history of her town သည် definite noun phrase ဖြစ်ပြီး possessive/of-phrase မှန်ကန်သည်။",
+      "proposed_myanmar_meaning_review_context": "သမိုင်း၊ အတိတ်ဖြစ်ရပ်များ"
+    },
+    {
+      "task_id": "CEFR1000-A2-0267",
+      "headword": "reason",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "frozen_shortlist": {
+        "english_definition": "A fact or explanation that shows why something happened.",
+        "burmese_meaning": "အကြောင်းရင်း",
+        "example_sentence": "What is the reason for the delay?",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 433,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/reason",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "sense": "WHY",
+              "summary": "the facts about why something happens or why someone does something"
+            },
+            {
+              "cefr_label": "B2",
+              "sense": "RIGHT",
+              "summary": "something that makes it right for you to do something"
+            },
+            {
+              "cefr_label": null,
+              "sense": "ABILITY",
+              "summary": "the ability to think and make good decisions"
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A2_EXPLANATION_SENSE_LEAD",
+      "myanmar_editorial_note": "အကြောင်းရင်း သည် explanation/cause sense အတွက် တိကျသည်။",
+      "proposed_myanmar_example_translation": "နှောင့်နှေးရတဲ့ အကြောင်းရင်းက ဘာလဲ။",
+      "example_grammar_note": "reason for + noun phrase သည် သဘာဝကျသော pattern ဖြစ်သည်။ reason of ဟု မသုံးရန်။",
+      "proposed_myanmar_meaning_review_context": "အကြောင်းရင်း"
+    },
+    {
+      "task_id": "CEFR1000-A2-0268",
+      "headword": "within",
+      "level": "A2",
+      "part_of_speech": "preposition",
+      "frozen_shortlist": {
+        "english_definition": "Inside a particular area, period, or limit.",
+        "burmese_meaning": "အတွင်း၊ သတ်မှတ်ထားသော အကန့်အသတ်အတွင်း",
+        "example_sentence": "Please finish the report within two days.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 464,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/within",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "sense": "TIME",
+              "summary": "before a particular period of time has finished"
+            },
+            {
+              "cefr_label": "B1",
+              "sense": "DISTANCE",
+              "summary": "less than a particular distance from something"
+            },
+            {
+              "cefr_label": null,
+              "sense": "INSIDE",
+              "summary": "inside an area, group, or system"
+            },
+            {
+              "cefr_label": "B2",
+              "sense": "LIMIT",
+              "summary": "not outside the limits of something"
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000/",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "headword_pos": "within preposition",
+          "capture_method": "OFFICIAL_WORDLIST_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "PARTIAL_WORDLIST_OPENED_TARGET_LINE_NOT_CAPTURED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_B1_TIME_AND_DISTANCE_SENSES_OXFORD_B1_HEADWORD_POS_ALIGNMENT",
+      "myanmar_editorial_note": "နှစ်ရက်အတွင်း သည် deadline/time sense အတွက် သဘာဝကျသည်။ နေရာအတွင်း နှင့် စည်းမျဉ်း/ဘတ်ဂျက်အတွင်း တို့ကို ခွဲထားရန်လိုသည်။",
+      "proposed_myanmar_example_translation": "ကျေးဇူးပြု၍ အစီရင်ခံစာကို နှစ်ရက်အတွင်း အပြီးသတ်ပေးပါ။",
+      "example_grammar_note": "within two days သည် time-limit prepositional phrase ဖြစ်ပြီး Cambridge B1 time sense ကို ရွေးထားသည်။",
+      "proposed_myanmar_meaning_review_context": "အတွင်း၊ သတ်မှတ်ထားသော အကန့်အသတ်အတွင်း"
+    },
+    {
+      "task_id": "CEFR1000-A2-0273",
+      "headword": "human",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "frozen_shortlist": {
+        "english_definition": "Relating to people rather than animals or machines.",
+        "burmese_meaning": "လူသားနှင့်ဆိုင်သော",
+        "example_sentence": "Human decisions can sometimes be difficult.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 469,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/human",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "sense": "OF_PEOPLE",
+              "summary": "relating to people or their characteristics"
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000/",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "headword_pos": "human adjective",
+          "capture_method": "OFFICIAL_WORDLIST_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "PARTIAL_WORDLIST_OPENED_TARGET_LINE_NOT_CAPTURED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_B1_RELATING_TO_PEOPLE_SENSE_VS_OXFORD_A2_HEADWORD_POS_DIFFERENCE",
+      "myanmar_editorial_note": "လူသားနှင့်ဆိုင်သော သည် adjective အဖြစ် သင့်တော်သည်။ လူသား ကို noun အဖြစ် သုံးသည့် usage နှင့် မရောထွေးရန်။",
+      "proposed_myanmar_example_translation": "လူသားတွေရဲ့ ဆုံးဖြတ်ချက်တွေက တစ်ခါတစ်ရံ ခက်ခဲနိုင်တယ်။",
+      "example_grammar_note": "Human decisions သည် generic plural noun phrase ဖြစ်သည်။ Human သည် decisions ကို ဖော်ပြသော adjective ဖြစ်သည်။",
+      "proposed_myanmar_meaning_review_context": "လူသားနှင့်ဆိုင်သော"
+    },
+    {
+      "task_id": "CEFR1000-A2-0274",
+      "headword": "special",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "frozen_shortlist": {
+        "english_definition": "Different from what is usual and often important.",
+        "burmese_meaning": "ထူးခြားသော၊ အထူးဖြစ်သော",
+        "example_sentence": "The school arranged a special event for parents.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 470,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/special",
+          "observed_on": "2026-12-02",
+          "label_scope": "EXACT_SENSE_LEVEL_LABELS",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "sense": "VERY_GOOD",
+              "summary": "better or more important than usual things"
+            },
+            {
+              "cefr_label": "B1",
+              "sense": "DIFFERENT",
+              "summary": "different from normal things, or used for a particular purpose"
+            },
+            {
+              "cefr_label": "B2",
+              "sense": "SPECIAL_ATTENTION",
+              "summary": "treatment that is better than usual"
+            }
+          ],
+          "capture_method": "PUBLISHER_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_CONFIRMED",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000/",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "headword_pos": "special adjective",
+          "capture_method": "OFFICIAL_WORDLIST_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "PARTIAL_WORDLIST_OPENED_TARGET_LINE_NOT_CAPTURED",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_B1_DIFFERENT_SENSE_VS_A2_VERY_GOOD_SENSE_OXFORD_A2_HEADWORD_POS_DIFFERENCE",
+      "myanmar_editorial_note": "ထူးခြားသော သည် different-from-normal sense ကို ပိုတိကျစေသည်။ အထူး သည် context အလိုက် broad ဖြစ်နိုင်သည်။",
+      "proposed_myanmar_example_translation": "ကျောင်းက မိဘတွေအတွက် အထူးအစီအစဉ်တစ်ခု စီစဉ်ခဲ့တယ်။",
+      "example_grammar_note": "special event သည် attributive adjective + noun collocation ဖြစ်ပြီး Cambridge B1 different/particular-purpose sense ကို ပိုရွေးချယ်စေသည်။",
+      "proposed_myanmar_meaning_review_context": "ထူးခြားသော၊ အထူးဖြစ်သော"
+    }
+  ],
+  "cross_level_risk_summary": [
+    "community: Cambridge B2 area/interest senses versus Oxford A2 headword/POS list lead.",
+    "general: current not-detailed sense is Cambridge B1; Oxford A2 headword/POS lead.",
+    "history: Cambridge A2 past/subject senses versus Oxford A1 headword/POS lead.",
+    "within: current time example is Cambridge B1; Cambridge limit sense is B2; Oxford B1 headword/POS lead.",
+    "human: Cambridge B1 adjective sense versus Oxford A2 headword/POS lead.",
+    "special: current example selects Cambridge B1 different/particular-purpose sense, not Cambridge A2 very-good sense; Oxford A2 headword/POS lead.",
+    "idea: Cambridge A2 suggestion sense aligns, but Oxford A1 headword/POS list lead differs.",
+    "reason: Cambridge A2 explanation sense aligns; B2 right/ability senses must remain separate."
+  ],
+  "historical_wordnet": {
+    "status": "UNRESOLVED",
+    "synset_mapping_performed": false,
+    "note": "No Princeton WordNet synset or historical WordNet CEFR inference was used for this tranche. This does not resolve legacy WordNet provenance elsewhere in the project."
+  },
+  "named_entity_screen": {
+    "status": "NOT_A_COMPREHENSIVE_MANUAL_SCREEN",
+    "note": "These eight current senses are ordinary lexical entries; no named-entity replacement is proposed. Manual named-entity and homonym screening remains required."
+  },
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_modified": false,
+    "review_tasks_modified": false,
+    "audio_generated": false,
+    "audio_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  }
+}

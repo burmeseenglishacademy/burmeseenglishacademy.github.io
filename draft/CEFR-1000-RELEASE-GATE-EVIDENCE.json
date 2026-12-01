@@ -2,7 +2,7 @@
   "schema": 1,
   "scope": "CEFR-1000 ONLY",
   "updated_on": "2026-12-02",
-  "release_status": "STAGING_HOLD_NOT_RELEASE_READY",
+  "release_status": "STAGING_ONLY",
   "release_authorized_only_after_all_gates": true,
   "gates": {
     "independent_human_review": {
@@ -75,51 +75,24 @@
     "unique_source_urls": 183,
     "latest_author_side_research": {
       "observed_on": "2026-12-02",
-      "packet": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
-      "records": 15,
-      "headwords": [
-        "actually",
-        "almost",
-        "able",
-        "available",
-        "company",
-        "someone",
-        "health",
-        "information",
-        "story",
-        "area",
-        "team",
-        "while",
-        "change",
-        "future",
-        "job"
+      "tranche": "A2 lexical-conflict exact-sense research",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-LEXICAL-CONFLICT-TRANCHE.json",
+      "packet_blob_sha": "77ac930e0bc1c2cef985e956664f9180017fda50",
+      "records": 8,
+      "linked_task_ids": [
+        "CEFR1000-A2-0256",
+        "CEFR1000-A2-0257",
+        "CEFR1000-A2-0260",
+        "CEFR1000-A2-0261",
+        "CEFR1000-A2-0267",
+        "CEFR1000-A2-0268",
+        "CEFR1000-A2-0273",
+        "CEFR1000-A2-0274"
       ],
-      "status": "CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_CROSS_PUBLISHER_TRIAGE_ONLY",
-      "direct_cambridge_page_access": "HTTP_403_FOR_ALL_FIFTEEN",
-      "direct_oxford_pdf_access": "CONFIRMED_DIRECT_OPENED",
-      "cambridge_a2_oxford_a2_alignments": [
-        "actually",
-        "almost",
-        "able",
-        "available",
-        "while"
-      ],
-      "cambridge_a2_oxford_a1_headword_pos_differences": [
-        "company",
-        "someone",
-        "health",
-        "information",
-        "story",
-        "area",
-        "team"
-      ],
-      "selected_sense_or_example_challenges": [
-        "change",
-        "future",
-        "job",
-        "area",
-        "team"
-      ]
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": false
     },
     "independently_checked_by_level": {
       "A1": 0,
@@ -146,7 +119,55 @@
     "real_both_voice_listening_signoffs": 0,
     "browser_mobile_regression_run_id": 46714598355,
     "browser_mobile_regression_status": "IN_PROGRESS",
-    "formal_production_preservation_receipt": false
+    "formal_production_preservation_receipt": false,
+    "latest_browser_mobile_regression_recheck": {
+      "run_id": 46714598355,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598355",
+      "conclusion": "success",
+      "tested_commit": "ba8c38557956f7745815c8570621a9f99f2154a1",
+      "jobs_total": 15,
+      "jobs_success": 15,
+      "browser_tests": {
+        "desktop_chromium": 5,
+        "mobile_chromium": 5,
+        "desktop_webkit": 5,
+        "mobile_webkit": 5
+      },
+      "scope": "automated staging simulation on older commit; not physical iPhone Safari and not current approved-manifest release-candidate regression",
+      "physical_iphone_safari_review": false
+    },
+    "level_inventory": {
+      "A1": {
+        "written": 200,
+        "independently_checked": 0,
+        "approved": 0
+      },
+      "A2": {
+        "written": 200,
+        "independently_checked": 0,
+        "approved": 0
+      },
+      "B1": {
+        "written": 200,
+        "independently_checked": 0,
+        "approved": 0
+      },
+      "B2": {
+        "written": 200,
+        "independently_checked": 0,
+        "approved": 0
+      },
+      "C1": {
+        "written": 200,
+        "independently_checked": 0,
+        "approved": 0
+      },
+      "total": {
+        "written": 1000,
+        "independently_checked": 0,
+        "approved": 0
+      }
+    }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
   "latest_ci_evidence": {

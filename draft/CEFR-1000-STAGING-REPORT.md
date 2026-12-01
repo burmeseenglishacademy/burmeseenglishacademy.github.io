@@ -283,7 +283,7 @@ The shared source-evidence register now contains 34 author-side records (A1 2, A
 - In run 46715008188, the parallel A1/A2/B1/B2/C1 structural jobs each logged exactly **200 entries**; the whole-manifest job logged **A1=200, A2=200, B1=200, B2=200, C1=200** and passed.
 - The new A2 cross-publisher job passed **47 adversarial tests** and its frozen-source audit. The shared-source-register job passed the source-note validator (112 author-side notes and 456 canonical task IDs), **34 source-register tests**, **271 C1 tests**, and the configured C1 provenance-audit loop.
 - [Go-live evidence QC run 46714598328](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598328) passed its **documentary/report-only** checks. It is not a deployment or launch approval. Its protected-production-path diff check passed: no protected assets were changed by the staging migration.
-- [Browser/mobile regression run 46714598355](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598355), commit `ba8c38557956f7745815c8570621a9f99f2154a1`, remains **in progress**. Desktop Chromium, desktop WebKit and mobile Chromium passed; mobile WebKit is still installing browser/system dependencies. This run is not on the current workflow commit, and the browser/mobile gate remains NOT_VERIFIED until the full suite passes on the release candidate.
+- [Browser/mobile regression run 46714598355](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598355), commit `ba8c38557956f7745815c8570621a9f99f2154a1`, has now completed **success** (15/15 jobs). Logs confirm 5 Playwright tests passed in each of desktop Chromium, mobile Chromium, desktop WebKit and mobile WebKit (20/20). This is an automated staging simulation on an older commit, not physical iPhone Safari QA and not a current approved-manifest release-candidate regression; the release browser/device gate remains NOT_VERIFIED.
 
 Intermediate failures were repaired rather than hidden: the A2 audit's expected-record mapping and field alignment, two A2 example/risk wording assertions, the source-register's updated A2 dates/count tests, and stale current-task SHA pins in the C1 provenance audits. The latest release-readiness run confirms these preflight repairs pass.
 
@@ -306,3 +306,16 @@ The 15-record packet and review-task/source-register updates are retained at:
 Five Cambridge A2/Oxford A2 headword-POS alignments, seven Cambridge A2/Oxford A1 list differences, and five exact-sense/example challenge words (change, future, job, area, team) are documented. All fifteen Cambridge direct page attempts returned HTTP 403; Oxford's PDF was directly opened. No level or approval was changed. Historical WordNet mapping and project-wide named-entity screening remain incomplete.
 
 **Decision: STAGING ONLY.** No merge, main-branch change, public release or production deployment.
+
+
+### A2 lexical-conflict research added (2026-12-02)
+
+Eight author-side records are linked to pending tasks A2-0256, A2-0257, A2-0260, A2-0261, A2-0267, A2-0268, A2-0273 and A2-0274: idea, community, general, history, reason, within, human and special. See:
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-LEXICAL-CONFLICT-TRANCHE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-LEXICAL-CONFLICT-TRANCHE.md`
+
+Cambridge extracts show exact-sense labels: community B2; general B1/B2; history A2; reason A2/B2 plus an unlabelled ability sense; within B1/B2 plus unlabelled inside sense; human B1; special A2/B1/B2; idea A2/B1/B2. Oxford wordlist search extracts give headword/POS leads for seven words only; these are not exact-sense labels. Cambridge target pages returned HTTP 403; Oxford target line-level extraction was unavailable after one wordlist page open. The evidence limitations are preserved.
+
+Myanmar/example triage covers idea versus advice, local versus interest community, “not detailed” general, history, reason-for collocation, within deadline usage, human adjective/noun distinction, and special's B1 “different/particular purpose” versus A2 “very good” sense. No shortlist or review-task text was changed. These are author proposals, not independent bilingual signoff.
+
+The new workflow adds a dedicated A2 lexical-conflict research-integrity job with 38 adversarial tests and a frozen-source audit. Its fresh Actions run has not yet been observed; do not count these tests as CI-passed until the job log confirms them.
