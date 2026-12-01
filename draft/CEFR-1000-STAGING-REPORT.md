@@ -18,7 +18,7 @@
 | C1 | 200 | 0 | 0 | 42 |
 | **Total** | **1,000** | **0** | **0** | **94** |
 
-The review-task file contains 1,000 tasks, 194 source-URL references (147 unique URLs) across 94 tasks. Per-level source-lead task counts and URL references are A1 12/22, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 194 source-URL references (147 unique URLs) across 94 tasks. Per-level source-lead task counts and URL references are A1 12/22, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -87,24 +87,34 @@ The B2 workflow integration is `f096c711e9ea33420eb1854675af61dd28d02493`. This 
 
 The A1 audit was reviewed after creation: its Python Git blob hash separator was corrected to an actual NUL byte and its error join to a newline in `96a9fd1a5c45228a820501176183df86a70b3d5a`. The A1 adversarial suite contains 26 test methods; a mismatch in the egg B2/embryo assertion was corrected in `9a972e34d27b87d1c860847f98f4bee01ae0b06c`. These are code-review repairs, not executed test results.
 
-A same-turn repository data audit confirms:
+### Previously verified staging CI evidence (1 December 2026)
+
+- [Run 46633015330](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015330): all 8/8 jobs completed successfully. Actual logs for the A1, A2, B1, B2 and C1 structural jobs each report 200 provisional entries and zero structural errors.
+- [Run 46633015452](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015452): all 15/15 jobs completed successfully. The desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit jobs each report 5 Playwright tests passed. The four artifacts are tied to staging commit `dde40989d4307fdbfd93e3de5b3b86254b115bc6`. The desktop Chromium log also reports 1,000 matching PENDING review tasks and zero independently reviewed. These are CI browser simulations on the staging snapshot, not physical iPhone Safari testing and not regression evidence for an approved final manifest.
+- [Run 46633015563](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015563): all 15/15 jobs completed successfully. The Python and Node release-denial jobs both confirmed that the unapproved provisional inventory remains blocked; neither job treats a controlled release denial as approval.
+- [Run 46633739588](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633739588): documentary launch-gate job 1/1 completed successfully as a report-only audit. Its actual log explicitly blocks launch for missing independent approvals, George/Emma real listening receipts, final-manifest desktop/mobile evidence, physical iPhone Safari evidence, measured hosting limits and formal production-asset preservation. The job's success means the blocker report was produced, not that release gates passed.
+
+### New A1 job status
+
+For A1 workflow commit `df83c576da56468c1bbde115ed6d69a827cacef3` and the subsequent test-fix commit `9a972e34d27b87d1c860847f98f4bee01ae0b06c`, the connected commit-status reads returned no status records. The available commit-workflow-run read is limited to pull-request-triggered runs and returned no run for the push commit. Consequently the new A1 push-run ID, job conclusions and logs are **NOT_VERIFIED**. The 26 new tests and audit are not claimed as CI-passed.
+
+The repository data audit for the current shortlist/task snapshot confirms:
 - exactly 1,000 shortlist entries and 1,000 review tasks;
 - exactly 200 entries and tasks at each of A1, A2, B1, B2 and C1;
 - all 1,000 headwords and all 1,000 level/word/POS keys are unique;
 - all 1,000 entries remain on editorial hold; all review flags and release approvals remain false;
 - all 1,000 review tasks remain pending, with 0 task approvals;
 - 94 tasks have author-side source leads, containing 194 URL references and 147 unique URLs;
-- the ten new A1 records link to their intended tasks and shortlist snapshots; their ten tasks remain pending/unapproved;
-- the A1 test file contains 26 adversarial test cases.
+- the ten new A1 records link to their intended tasks and shortlist snapshots; their ten tasks remain pending/unapproved.
 
-These are repository-content checks, not executed Python or Actions test results. For the A1 workflow commit `df83c576da56468c1bbde115ed6d69a827cacef3` and the subsequent test-fix commit `9a972e34d27b87d1c860847f98f4bee01ae0b06c`, the connected commit-status reads returned no status records. The available commit-workflow-run read is limited to pull-request-triggered runs and returned no run for the push commit. Consequently the A1 push-run ID, job conclusions and logs are **NOT_VERIFIED**. The presence of the workflow and repository files is not a CI pass.
+These repository-content checks are not independent review and do not replace a successful Actions run for the new A1 job.
 
 ## Release blockers
 
 | Gate | Evidence state |
 |---|---|
 | Independent English, fluent Myanmar, example grammar, exact-sense/CEFR, named-entity, historical WordNet and cross-level review | **0/1,000 independently checked; 0 approved** |
-| British George + Emma headword and example audio | Not generated for final shortlist; 0 final clips signed off |
+| British George + Emma headword and example audio | 4,000 clips required (2,000 per voice); final-shortlist generation not verified; 0 final clips signed off |
 | Real human listening signoff for both voices | Not performed |
 | Browser and mobile regression on final approved manifest | Existing CI coverage is not release-commit evidence for an approved manifest; current final run not verified |
 | Physical iPhone Safari review | No physical-device evidence |
