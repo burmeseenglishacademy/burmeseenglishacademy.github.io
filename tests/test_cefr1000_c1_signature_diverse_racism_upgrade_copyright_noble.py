@@ -111,15 +111,15 @@ class C1PacketAuditTests(unittest.TestCase):
         self.assertTrue(any("must remain false" in x for x in self.errors(p,s,t)))
 
     def test_22_task_approval_cannot_be_forged(self):
-        p,s,t=self.mutated(); t["tasks"][3]["approval"]=True
+        p,s,t=self.mutated(); next(x for x in t["tasks"] if x["task_id"]=="CEFR1000-C1-0804")["approval"]=True
         self.assertTrue(any("must remain pending and unapproved" in x for x in self.errors(p,s,t)))
 
     def test_23_reviewer_identity_cannot_be_fabricated(self):
-        p,s,t=self.mutated(); t["tasks"][3]["reviewer_identity"]="self"
+        p,s,t=self.mutated(); next(x for x in t["tasks"] if x["task_id"]=="CEFR1000-C1-0804")["reviewer_identity"]="self"
         self.assertTrue(any("identity/signature must remain unset" in x for x in self.errors(p,s,t)))
 
     def test_24_pending_review_dimensions_cannot_be_changed(self):
-        p,s,t=self.mutated(); t["tasks"][3]["myanmar_meaning_review"]="APPROVED"
+        p,s,t=self.mutated(); next(x for x in t["tasks"] if x["task_id"]=="CEFR1000-C1-0804")["myanmar_meaning_review"]="APPROVED"
         self.assertTrue(any("must remain PENDING" in x for x in self.errors(p,s,t)))
 
     def test_25_frozen_example_must_match_shortlist(self):
