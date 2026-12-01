@@ -18,6 +18,7 @@ PACKET = "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.jso
 NOTE = "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-FOUR-UNLABELLED-CEFR-TRIAGE.md"
 SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
+HISTORICAL_TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
 
 EXPECTED = {
     "CEFR1000-C1-0933": {
@@ -83,13 +84,15 @@ def audit(root: Path = ROOT) -> list[str]:
     if packet.get("observed_on") != "2026-12-01":
         errors.append("unexpected or missing observation date")
 
-    for key, path in (("shortlist_blob_sha", SHORTLIST), ("review_tasks_blob_sha", TASKS)):
+    for key, path in (("shortlist_blob_sha", SHORTLIST),):
         try:
             actual = git_blob_sha(root / path)
         except OSError:
             actual = ""
         if packet.get(key) != actual:
             errors.append(f"{key} does not match actual frozen file blob")
+    if packet.get("review_tasks_blob_sha") != HISTORICAL_TASKS_SHA:
+        errors.append("historical review-task snapshot SHA mismatch")
     if tasks_data.get("source_shortlist_blob_sha") != git_blob_sha(root / SHORTLIST):
         errors.append("review-task inventory is not bound to the frozen shortlist")
 

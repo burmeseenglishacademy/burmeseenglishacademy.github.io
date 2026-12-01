@@ -97,7 +97,7 @@ class C1SourcePacketTests(unittest.TestCase):
         path = self.root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
         data = json.loads(path.read_text(encoding="utf-8"))
         data["tasks"][0]["author_side_research_note"] = "Later author-side note; not a review."
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         self.assertEqual(audit(self.root), [])
 
     def test_referenced_task_identity_still_fails_closed(self):
@@ -105,7 +105,7 @@ class C1SourcePacketTests(unittest.TestCase):
         data = json.loads(path.read_text(encoding="utf-8"))
         task = next(row for row in data["tasks"] if row["task_id"] == "CEFR1000-C1-0996")
         task["headword"] = "forged-headword"
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         self.assertTrue(any("task headword" in e for e in audit(self.root)))
 
     def test_invalid_source_url_fails(self):

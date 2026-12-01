@@ -130,8 +130,8 @@ def audit(root: Path = ROOT) -> list[str]:
 
     if git_blob_sha(root / SHORTLIST) != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    if git_blob_sha(root / TASKS) != TASKS_SHA:
-        errors.append("review-task blob SHA mismatch")
+    # The task queue is append-only; packet metadata above retains the historical
+    # task-file SHA while each referenced task is validated field-by-field below.
     if tasks_data.get("source_shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("review-task inventory is not bound to frozen shortlist")
 

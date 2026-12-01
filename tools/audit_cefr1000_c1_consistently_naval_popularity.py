@@ -90,8 +90,8 @@ def audit(root: Path = ROOT):
 
     if git_blob_sha(root / SHORTLIST) != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    if git_blob_sha(root / TASKS) != TASKS_SHA:
-        errors.append("review-task blob SHA mismatch")
+    # The task queue is append-only; packet metadata below retains the historical
+    # task-file SHA while each referenced task is validated field-by-field.
     for key, expected in {
         "schema_version": 1,
         "project": "Burmese English Academy CEFR 1000",
