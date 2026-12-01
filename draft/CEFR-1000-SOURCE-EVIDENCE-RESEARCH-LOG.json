@@ -1,0 +1,428 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-01",
+  "status": "AUTHOR_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Record exact-sense and CEFR observations for a focused C1 risk tranche. These records are research leads for human reviewers, not approvals or independent signoff.",
+  "provenance": {
+    "capture_method": "Publisher search-index extracts were inspected. Cambridge direct-page opens returned 403 for some pages; reviewers must reopen the publisher pages. Oxford's official British-English Oxford 5000 by CEFR PDF was opened and searched directly.",
+    "observed_on": "2026-12-01",
+    "independent_reviewer": "NONE",
+    "independent_signoff": false
+  },
+  "reference_sources": {
+    "oxford_5000_by_cefr_level": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+    "oxford_3000_5000_methodology": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+    "oxford_scope_note": "Oxford describes the Oxford 5000 as the Oxford 3000 plus 2,000 additional B2-C1 words. A headword/POS listing is not a substitute for exact-sense review."
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0803",
+      "headword": "racism",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "Unfair treatment of people because of their race.",
+      "shortlist_myanmar_meaning": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု",
+      "shortlist_example": "The organisation runs programmes to challenge racism.",
+      "dictionary_sense_alignment": "close",
+      "cambridge_cefr_level": "B2",
+      "oxford_5000_cefr_level": "B2",
+      "evidence_note": "The shortlist sense (unfair treatment because of race) matches Cambridge B2; Oxford lists the noun at B2. Candidate C1 conflicts with both sources.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/racism",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0804",
+      "headword": "signature",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "A person's name written in their own handwriting.",
+      "shortlist_myanmar_meaning": "လက်မှတ်ရေးထိုးချက်",
+      "shortlist_example": "Please add your signature at the bottom of the form.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "B1",
+      "oxford_5000_cefr_level": "B2",
+      "evidence_note": "The handwritten-name sense matches Cambridge B1; Oxford lists the noun at B2. Candidate C1 is materially higher than both.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/signature",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0805",
+      "headword": "abortion",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "The intentional ending of a pregnancy.",
+      "shortlist_myanmar_meaning": "ကိုယ်ဝန်ကို ရည်ရွယ်ချက်ရှိရှိ ဖျက်ချခြင်း",
+      "shortlist_example": "The article discussed access to abortion services.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "C1",
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "The intentional-ending-of-pregnancy sense is explicitly C1 in Cambridge; Oxford lists the noun at C1. Strong source support for candidate level; medical spontaneous-abortion and offensive failure senses must remain separate.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/abortion",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0809",
+      "headword": "diverse",
+      "candidate_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_sense": "Including people or things of many different types.",
+      "shortlist_myanmar_meaning": "အမျိုးမျိုးကွဲပြားသော",
+      "shortlist_example": "The conference brought together a diverse group of researchers.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "B2",
+      "oxford_5000_cefr_level": "B2",
+      "evidence_note": "The 'many different types' adjective sense is B2 in Cambridge and Oxford. Candidate C1 conflicts with both.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/diverse",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0811",
+      "headword": "functional",
+      "candidate_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_sense": "Designed to work well for a particular practical purpose.",
+      "shortlist_myanmar_meaning": "အသုံးဝင်စွာ လုပ်ဆောင်နိုင်သော",
+      "shortlist_example": "The prototype is functional, but its appearance needs improvement.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "B2",
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "Cambridge marks the practical/useful adjective sense B2; Oxford lists functional adjective at C1. This is a genuine publisher-level disagreement; do not auto-resolve.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/functional",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0819",
+      "headword": "noble",
+      "candidate_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_sense": "Showing qualities such as honesty, courage and generosity.",
+      "shortlist_myanmar_meaning": "မြင့်မြတ်သော၊ ဂုဏ်သိက္ခာရှိသော",
+      "shortlist_example": "The volunteers worked for a noble cause.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "C1",
+      "oxford_5000_cefr_level": null,
+      "evidence_note": "Cambridge marks the moral adjective sense C1, matching the shortlist meaning. The headword was not found in the Oxford 5000 PDF search; absence is not a level judgement.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/noble"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0818",
+      "headword": "spy",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "A person who secretly collects information for another organisation.",
+      "shortlist_myanmar_meaning": "သူလျှို",
+      "shortlist_example": "The spy passed information to another country.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "B1",
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "Cambridge marks the person secretly seeking information sense B1; Oxford lists spy noun in its C1 section. Strong cross-publisher disagreement; retain hold.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/spy",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0822",
+      "headword": "treasury",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "The department that manages a government's money and finances.",
+      "shortlist_myanmar_meaning": "အစိုးရဘဏ္ဍာရေးဌာန",
+      "shortlist_example": "The treasury released a new budget statement.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": null,
+      "oxford_5000_cefr_level": null,
+      "evidence_note": "Cambridge gives the government-department sense but no CEFR label in the observed entry. Not found in Oxford 5000 PDF search. C1 is unsubstantiated by these sources.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/treasury"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0823",
+      "headword": "upgrade",
+      "candidate_level": "C1",
+      "part_of_speech": "verb",
+      "shortlist_sense": "To improve something by replacing it with a newer or better version.",
+      "shortlist_myanmar_meaning": "အဆင့်မြှင့်တင်သည်",
+      "shortlist_example": "We will upgrade the software next month.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "B2",
+      "oxford_5000_cefr_level": null,
+      "evidence_note": "Cambridge marks the improve-to-a-higher-quality/newer-model verb sense B2. Not found in Oxford 5000 PDF search. Candidate C1 is not supported by this evidence.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/upgrade"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0826",
+      "headword": "asset",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "Something valuable or useful that a person or organisation owns or has.",
+      "shortlist_myanmar_meaning": "ပိုင်ဆိုင်မှု၊ တန်ဖိုးရှိသောအရာ",
+      "shortlist_example": "Reliable staff are an important asset to the company.",
+      "dictionary_sense_alignment": "mixed",
+      "cambridge_cefr_level": "C1",
+      "oxford_5000_cefr_level": "B2",
+      "evidence_note": "Cambridge marks useful quality/skill/person and business property senses C1; Oxford lists asset noun at B2. The shortlist definition combines useful-person/quality and owned-property senses, so it must be split or narrowed before level review.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/asset",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0832",
+      "headword": "discipline",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "The practice of controlling behaviour to follow rules or achieve goals.",
+      "shortlist_myanmar_meaning": "စည်းကမ်းလိုက်နာမှု၊ ကိုယ့်ကိုယ်ကိုထိန်းချုပ်မှု",
+      "shortlist_example": "Learning a language requires patience and discipline.",
+      "dictionary_sense_alignment": "close",
+      "cambridge_cefr_level": "B2",
+      "oxford_5000_cefr_level": null,
+      "evidence_note": "Cambridge marks the training/self-control noun sense B2. The shortlist wording combines rule-following and goal-directed self-control. Not found in Oxford 5000 PDF search; C1 is not supported by this source.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/discipline"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0833",
+      "headword": "dominant",
+      "candidate_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_sense": "More powerful, important, or noticeable than others.",
+      "shortlist_myanmar_meaning": "လွှမ်းမိုးထားသော၊ အဓိကနေရာယူထားသော",
+      "shortlist_example": "One company became dominant in the local market.",
+      "dictionary_sense_alignment": "close",
+      "cambridge_cefr_level": null,
+      "oxford_5000_cefr_level": "B2",
+      "evidence_note": "Cambridge Learner's Dictionary supplies the main/most-important and strongest senses without a displayed CEFR label; Oxford lists dominant adjective at B2. Candidate C1 conflicts with Oxford.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/dominant",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0834",
+      "headword": "furthermore",
+      "candidate_level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_sense": "Used to add another reason or piece of information.",
+      "shortlist_myanmar_meaning": "ထို့အပြင်",
+      "shortlist_example": "The plan is costly; furthermore, it will take months to finish.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "B2",
+      "oxford_5000_cefr_level": null,
+      "evidence_note": "The addition-linking adverb sense is B2 in Cambridge. Not found in Oxford 5000 PDF search. Candidate C1 conflicts with Cambridge.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/furthermore"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0839",
+      "headword": "integration",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "The process of combining separate parts into a connected whole.",
+      "shortlist_myanmar_meaning": "ပေါင်းစည်းခြင်း၊ စနစ်တစ်ခုအဖြစ် ချိတ်ဆက်ပေါင်းစည်းမှု",
+      "shortlist_example": "The integration of the two systems reduced duplicate work.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": "C1",
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "Cambridge marks the combining-things sense C1; Oxford lists integration noun in its C1 section. Strong support for candidate level; distinguish social integration and mathematical integration senses.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/integration",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0841",
+      "headword": "interpretation",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "A particular explanation of the meaning of something.",
+      "shortlist_myanmar_meaning": "အဓိပ္ပါယ်ဖွင့်ဆိုချက်၊ အနက်ကောက်ယူမှု",
+      "shortlist_example": "Her interpretation of the data differed from the manager's.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": null,
+      "oxford_5000_cefr_level": "B2",
+      "evidence_note": "Cambridge defines the explanation/opinion sense but shows no CEFR label in the observed learner entry; Oxford lists interpretation noun at B2. Candidate C1 conflicts with Oxford.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/interpretation",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0843",
+      "headword": "advocate",
+      "candidate_level": "C1",
+      "part_of_speech": "verb",
+      "shortlist_sense": "To publicly support or recommend a particular policy or idea.",
+      "shortlist_myanmar_meaning": "ထောက်ခံအားပေးသည်၊ အဆိုပြုတိုက်တွန်းသည်",
+      "shortlist_example": "The researchers advocate stricter controls on industrial waste.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": null,
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "Cambridge learner entry matches the verb sense 'express support for an idea'; Oxford lists advocate as noun and verb in C1. Supports candidate level via Oxford; noun and verb must remain separate senses.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/advocate",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0844",
+      "headword": "custody",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "The legal responsibility for caring for a child or keeping someone detained.",
+      "shortlist_myanmar_meaning": "အုပ်ထိန်းခွင့်၊ တရားဝင်ထိန်းသိမ်းထားမှု",
+      "shortlist_example": "The court reviewed the arrangements for the child's custody.",
+      "dictionary_sense_alignment": "mixed",
+      "cambridge_cefr_level": null,
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "Cambridge distinguishes child-care legal rights and detention/prison senses; Oxford lists custody noun at C1. The shortlist definition joins two distinct senses with 'or'; reviewer must disambiguate.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/custody",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0845",
+      "headword": "excess",
+      "candidate_level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_sense": "An amount that is greater than what is needed or allowed.",
+      "shortlist_myanmar_meaning": "ပိုလျှံသောပမာဏ၊ လိုအပ်သည်ထက်ပိုမှု",
+      "shortlist_example": "The factory recycled the excess material after production.",
+      "dictionary_sense_alignment": "exact",
+      "cambridge_cefr_level": null,
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "Cambridge learner entry matches more-than-usual-or-needed quantity; Oxford lists excess noun/adjective in C1. Candidate noun sense has useful support; adjective and phrase uses should not be conflated.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/excess",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0846",
+      "headword": "operational",
+      "candidate_level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_sense": "Connected with the practical activities needed to run an organisation or system.",
+      "shortlist_myanmar_meaning": "လုပ်ငန်းလည်ပတ်မှုဆိုင်ရာ",
+      "shortlist_example": "The new schedule reduced operational delays at the warehouse.",
+      "dictionary_sense_alignment": "close",
+      "cambridge_cefr_level": null,
+      "oxford_5000_cefr_level": "C1",
+      "evidence_note": "Cambridge confirms activity-related and working-system senses; Oxford lists operational adjective in C1. The shortlist definition is close to the activity/operations sense; preserve the separate 'working' sense.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/operational",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_AUTOMATED_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "release_approval": false
+    }
+  ]
+}
