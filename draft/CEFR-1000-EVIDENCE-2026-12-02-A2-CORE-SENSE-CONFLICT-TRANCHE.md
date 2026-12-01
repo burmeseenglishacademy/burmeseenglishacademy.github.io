@@ -5,7 +5,7 @@
 ## Frozen provenance
 
 - Shortlist: `draft/CEFR-1000-PROVISIONAL-SHORTLIST.json`, blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
-- Review tasks: `draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json`, blob `61c4eeb74e0a3e514572a586b154404cb9363190`.
+- Review tasks: `draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json`, blob `2a4a098a23910ebdf56d1507fe69e5d822848477`.
 - Branch: `cefr-5000-bilingual-qa-staging`.
 - Observation date: **2026-12-02**.
 - The eight source URLs and 2026-12-02 observation dates are retained in this research packet and linked to the eight pending task IDs. The canonical review-task file remains byte-identical to its frozen baseline; review dimensions remain pending, reviewer identity/signature fields remain empty, and approval remains false. The canonical shortlist is unchanged.
