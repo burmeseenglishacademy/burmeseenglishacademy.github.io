@@ -173,32 +173,35 @@ def audit(root: Path = ROOT):
         # The task keeps dated navigation pointers; this packet is the canonical
         # source record. Require exact URL/date agreement and never treat pointers
         # as independent review or exact-sense approval.
-        if task_id == "CEFR1000-C1-0818":
-            references = [x for x in packet.get("task_source_references", [])
-                          if isinstance(x, dict) and x.get("task_id") == task_id]
-            if len(references) != 1:
-                errors.append(f"{task_id}: task source URL/date fields mismatch; canonical context record missing")
-            else:
-                reference = references[0]
-                source_rows = reference.get("sources", [])
-                reference_urls = [x.get("url") for x in source_rows if isinstance(x, dict)]
-                task_urls = task.get("source_evidence_urls")
-                if (reference.get("observed_on") != OBSERVED
-                        or reference.get("status") != "AUTHOR_SIDE_CONTEXT_ONLY_NOT_INDEPENDENT"
-                        or reference.get("independent_review") is not False
-                        or reference.get("approval") is not False
-                        or not isinstance(task_urls, list)
-                        or set(task_urls) != set(reference_urls)
-                        or task.get("source_observed_on") != reference.get("observed_on")):
-                    errors.append(f"{task_id}: task source URL/date fields mismatch; canonical context record required")
-                for source in source_rows:
-                    if (not isinstance(source, dict)
-                            or source.get("observed_on") != OBSERVED
-                            or source.get("publisher") not in ("Cambridge University Press", "Oxford University Press")
-                            or not isinstance(source.get("scope"), str) or len(source.get("scope", "").strip()) < 20):
-                        errors.append(f"{task_id}: task context source provenance/scope is incomplete")
-                if len(reference_urls) != len(set(reference_urls)) or len(reference_urls) != 3:
-                    errors.append(f"{task_id}: task context source URL coverage is not exact")
+        references = [x for x in packet.get("task_source_references", [])
+                      if isinstance(x, dict) and x.get("task_id") == task_id]
+        if len(references) > 1:
+            errors.append(f"{task_id}: duplicate task source-reference records")
+        elif not references:
+            # No source pointers are assigned to sacred or legendary in the task file.
+            if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
+                errors.append(f"{task_id}: task source URL/date fields mismatch; no source-reference record exists")
+        else:
+            reference = references[0]
+            source_rows = reference.get("sources", [])
+            reference_urls = [x.get("url") for x in source_rows if isinstance(x, dict)]
+            task_urls = task.get("source_evidence_urls")
+            if (reference.get("observed_on") != OBSERVED
+                    or reference.get("status") != "AUTHOR_SIDE_CONTEXT_ONLY_NOT_INDEPENDENT"
+                    or reference.get("independent_review") is not False
+                    or reference.get("approval") is not False
+                    or not isinstance(task_urls, list)
+                    or set(task_urls) != set(reference_urls)
+                    or task.get("source_observed_on") != reference.get("observed_on")):
+                errors.append(f"{task_id}: task source URL/date fields mismatch; canonical context record required")
+            for source in source_rows:
+                if (not isinstance(source, dict)
+                        or source.get("observed_on") != OBSERVED
+                        or source.get("publisher") not in ("Cambridge University Press", "Oxford University Press")
+                        or not isinstance(source.get("scope"), str) or len(source.get("scope", "").strip()) < 20):
+                    errors.append(f"{task_id}: task context source provenance/scope is incomplete")
+            if len(reference_urls) != len(set(reference_urls)) or len(reference_urls) != 3:
+                errors.append(f"{task_id}: task context source URL coverage is not exact")
         if row.get("editorial_hold") is not True or row.get("independent_review_pending") is not True or row.get("independent_approval") is not False:
             errors.append(f"{task_id}: packet must remain held and unapproved")
         wordnet = row.get("wordnet_and_named_entity_provenance", {})
