@@ -22,6 +22,7 @@ GATES_PATH = ROOT / "draft" / "CEFR-1000-RELEASE-GATE-EVIDENCE.json"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 TARGET = 200
 HEX40 = re.compile(r"^[0-9a-f]{40}$")
+HEX64 = re.compile(r"^[0-9a-f]{64}$")
 
 
 def read_json(path: Path) -> dict[str, Any]:
@@ -293,7 +294,7 @@ def release_gate_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
                 voice.get("example_clip_count") == 1000,
                 f"{voice_name}: expected 1,000 headword and 1,000 example clips", errors)
         require(nonempty(voice.get("asset_manifest_url")) and
-                HEX40.fullmatch(str(voice.get("asset_manifest_sha256", ""))) is not None,
+                HEX64.fullmatch(str(voice.get("asset_manifest_sha256", ""))) is not None,
                 f"{voice_name}: audio asset manifest URL/SHA missing", errors)
         listening = voice.get("listening_signoff", {})
         require(listening.get("result") == "PASS" and
@@ -314,7 +315,7 @@ def release_gate_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
         for run in runs:
             suite = run.get("suite")
             seen_suites.add(suite)
-            require(run.get("conclusion") == "success" and nonempty(run.get("run_id")) and
+            require(run.get("conclusion") == "success" and str(run.get("run_id", "")).strip() != "" and
                     HEX40.fullmatch(str(run.get("commit_sha", ""))) is not None and
                     valid_iso_datetime(run.get("completed_at")) and
                     nonempty(run.get("evidence_url")),
@@ -337,6 +338,8 @@ def release_gate_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
     for field in required_hosting:
         require(field in hosting and hosting.get(field) is not None,
                 f"GitHub Pages hosting measurement missing: {field}", errors)
+    require(isinstance(hosting.get("custom_actions_workflow"), bool),
+            "GitHub Pages custom_actions_workflow must be an explicit boolean", errors)
     if all(isinstance(hosting.get(field), (int, float)) for field in
            ("source_repository_bytes", "published_site_bytes",
             "deployment_duration_seconds", "forecast_monthly_bandwidth_bytes",
@@ -360,7 +363,7 @@ def release_gate_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
     deployment = gates.get("production_deployment", {})
     require(deployment.get("environment") == "production" and
             nonempty(deployment.get("production_url")) and
-            nonempty(deployment.get("workflow_run_id")) and
+            str(deployment.get("workflow_run_id", "")).strip() != "" and
             HEX40.fullmatch(str(deployment.get("commit_sha", ""))) is not None and
             deployment.get("verified_http_status") == 200 and
             valid_iso_datetime(deployment.get("verified_at")) and
