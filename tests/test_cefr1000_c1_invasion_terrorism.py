@@ -94,6 +94,22 @@ class InvasionTerrorismPacketTests(unittest.TestCase):
         self.save(data)
         self.assertTrue(any("Oxford topic-page line range mismatch" in e for e in audit(self.root)))
 
+    def test_oxford_5000_pdf_b2_evidence_is_present_for_both_words(self):
+        data = self.packet()
+        for row in data["entries"]:
+            pdf = next(s for s in row["source_evidence"] if s["source_role"] == "PUBLISHER_CEFR_WORD_LIST")
+            self.assertEqual(pdf["cefr_label"], "B2")
+            self.assertEqual(pdf["direct_open_status"], "HTTP_200_OK")
+            self.assertEqual(pdf["direct_open_result_ref"] if "direct_open_result_ref" in pdf else pdf["direct_open_attempt_ref"], "turn197901view0")
+            self.assertIn(pdf["line_range_start"], (294, 449))
+
+    def test_oxford_5000_pdf_line_cannot_be_changed(self):
+        data = self.packet()
+        pdf = next(s for s in data["entries"][1]["source_evidence"] if s["source_role"] == "PUBLISHER_CEFR_WORD_LIST")
+        pdf["line_range_start"] = 450
+        self.save(data)
+        self.assertTrue(any("Oxford 5000 PDF headword line range mismatch" in e for e in audit(self.root)))
+
     def test_shortlist_blob_drift_fails(self):
         path = self.root / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
         path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
