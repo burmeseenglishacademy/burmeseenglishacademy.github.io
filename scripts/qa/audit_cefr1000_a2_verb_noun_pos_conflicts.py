@@ -28,7 +28,7 @@ PDF="https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-30
 LIST="https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
 def blob_sha(path):
  data=path.read_bytes()
- return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\\0"+data).hexdigest()
+ return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
 def load(path): return json.loads(path.read_text(encoding="utf-8"))
 def validate_data(shortlist,tasks_data,packet):
  errors=[]; entries=shortlist.get("entries",[]); tasks=tasks_data.get("tasks",[])
