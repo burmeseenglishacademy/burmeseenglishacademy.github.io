@@ -183,10 +183,13 @@ def audit(root: Path = ROOT) -> list[str]:
             parsed = urlparse(str(url))
             if parsed.scheme != "https" or parsed.hostname not in ALLOWED_HOSTS:
                 errors.append(f"{task_id}: non-allowlisted publisher URL {url}")
-            if source.get("exact_headword") not in (word, "the Treasury"):
-                errors.append(f"{task_id}: source headword mismatch for {url}")
-            if source.get("surface_form") not in (word, "the Treasury"):
-                errors.append(f"{task_id}: source surface-form mismatch for {url}")
+            if url == "https://dictionary.cambridge.org/dictionary/english/treasury":
+                if (source.get("exact_headword") != "treasury"
+                        or source.get("surface_form") != "the Treasury"
+                        or source.get("target_relation") != "RELATED_ARTICLE_PLUS_CAPITALIZED_INSTITUTION_FORM"):
+                    errors.append(f"{task_id}: Cambridge Treasury article/capitalization relation mismatch")
+            elif source.get("exact_headword") != word or source.get("surface_form") != word:
+                errors.append(f"{task_id}: source headword/surface-form mismatch for {url}")
             if expected_label is None:
                 if "TOPIC_TAG" in expected_scope:
                     topic_tags += 1
