@@ -18,6 +18,7 @@ LEVELS = ("A1", "A2", "B1", "B2", "C1")
 FIELDS = ("english", "myanmar", "example", "exact_sense_cefr", "pronunciation")
 VOICES = ("george", "emma")
 KINDS = ("headword", "example")
+ROOT = Path(__file__).resolve().parents[1]
 
 def _valid_date(value):
     if not isinstance(value, str):
@@ -169,10 +170,12 @@ def main():
             from audit_cefr1000_c1_spy_sacred_legendary import audit as audit_c1_pos_senses
             from audit_cefr1000_c1_signature_diverse_neutral import audit as audit_c1_level_conflicts
             from audit_cefr1000_c1_consistently_naval_popularity import audit as audit_c1_consistently_naval_popularity
+            from audit_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble import audit as audit_c1_signature_diverse_racism_upgrade_copyright_noble
             errors.extend(f"C1 morphology research integrity: {item}" for item in audit_c1_morphology(root))
             errors.extend(f"C1 POS/sense research integrity: {item}" for item in audit_c1_pos_senses(root))
             errors.extend(f"C1 level-conflict research integrity: {item}" for item in audit_c1_level_conflicts(root))
             errors.extend(f"C1 consistently/naval/popularity research integrity: {item}" for item in audit_c1_consistently_naval_popularity(root))
+            errors.extend(f"C1 signature/diverse/racism/upgrade/copyright/noble research integrity: {item}" for item in audit_c1_signature_diverse_racism_upgrade_copyright_noble(root))
         except Exception as exc:
             errors.append(f"C1 author-side research integrity auditor unavailable: {exc}")
     if errors:
