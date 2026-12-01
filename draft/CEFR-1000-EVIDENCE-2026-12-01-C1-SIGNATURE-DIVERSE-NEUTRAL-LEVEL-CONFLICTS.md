@@ -67,6 +67,6 @@ Cambridge's help page says A1–C2 symbols show the English Profile level of a w
 
 No WordNet version/synset provenance was supplied for these rows in this batch. No CEFR level was inferred from WordNet. The three headwords are common lexical items, not named entities. POS and sense distinctions remain explicit.
 
-Only `source_evidence_urls` and `source_observed_on` were populated for these three review tasks. Reviewer identity/signature fields remain null, all review dimensions remain pending, all approvals remain false, and all shortlist editorial holds remain true.
+All source URLs and observation dates are retained in this author-side evidence packet. The separate review-task file remains byte-for-byte frozen and unchanged. Reviewer identity/signature fields remain null, all review dimensions remain pending, all approvals remain false, and all shortlist editorial holds remain true.
 
 **Release effect:** no approval, no retiering, no shortlist change, no production change, and no deployment. All three entries remain on editorial hold.

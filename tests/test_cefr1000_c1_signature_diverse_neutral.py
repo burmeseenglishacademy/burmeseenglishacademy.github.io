@@ -23,8 +23,8 @@ def fixtures():
         task={
             "task_id":task_id,"level":"C1","headword":word,"part_of_speech":pos,
             "source_index":idx,"source_blob_sha":exp["source_blob_sha"],
-            "shortlist_blob_sha":SHORTLIST_SHA,"source_evidence_urls":exp["urls"],
-            "source_observed_on":OBSERVED,"review_status":"PENDING_INDEPENDENT_REVIEW",
+            "shortlist_blob_sha":SHORTLIST_SHA,"source_evidence_urls":[],
+            "source_observed_on":None,"review_status":"PENDING_INDEPENDENT_REVIEW",
             "reviewer_assigned":None,"reviewer_identity":None,"reviewer_signed_at":None,
             "approval":False,"english_definition_review":"PENDING","myanmar_meaning_review":"PENDING",
             "original_example_review":"PENDING","exact_sense_cefr_review":"PENDING","pronunciation_review":"PENDING"

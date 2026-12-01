@@ -17,7 +17,7 @@ SHORTLIST_PATH = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 OBSERVED = "2026-12-01"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "d799209ad4b4d739926c84a84c11d8b2d994ae02"
+TASKS_SHA = "1fac127729a151e527369b4e012cb9d5270f4c4b"
 
 EXPECTED = {
     "CEFR1000-C1-0804": {
@@ -125,8 +125,8 @@ def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
                              ("shortlist_blob_sha", SHORTLIST_SHA)):
             if task.get(field) != value:
                 errors.append(f"{task_id}: task {field} mismatch")
-        if task.get("source_evidence_urls") != expected["urls"] or task.get("source_observed_on") != OBSERVED:
-            errors.append(f"{task_id}: dated task source URLs mismatch")
+        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
+            errors.append(f"{task_id}: frozen review-task source fields must remain unchanged; evidence belongs in the separate packet")
         if task.get("review_status") != "PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False:
             errors.append(f"{task_id}: review task must remain pending and unapproved")
         if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None:
