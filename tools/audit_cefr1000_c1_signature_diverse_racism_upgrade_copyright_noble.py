@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "f8bb730fedb04b0611b312a1815fff224cda8bd1"
+TASKS_SHA = "b1ddf387c34b8e0075e85ad87dab8dec099b5989"
 PACKET_PATH = "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SIGNATURE-DIVERSE-RACISM-UPGRADE-COPYRIGHT-NOBLE.json"
 EXPECTED = {
     "CEFR1000-C1-0804": (3, "signature", "noun", "C1"),
