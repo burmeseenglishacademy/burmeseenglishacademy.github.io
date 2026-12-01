@@ -693,3 +693,76 @@ All 1,000 tasks remain pending, unassigned and unapproved. All 1,000 shortlist e
 No audio was generated or listened to; George/Emma both-voice listening remains 0/1,000. No matched desktop/mobile Chromium and WebKit regression, physical iPhone Safari evidence, measured production Pages usage, final human production-preservation signoff or confirmed production deployment was added. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets remain protected.
 
 **Disposition: STAGING ONLY — the new research improves the reviewer queue but does not approve or release any entry.**
+
+
+---
+
+## Automation run 10 — provenance repair and actual CI verification (2026-12-01)
+
+### Provenance repair after the dated source-lead update
+
+The review-task inventory remains bound to the frozen 1,000-row shortlist, but its Git blob changed when four B2 author-side source URL/date fields were added. The resulting current review-task blob is **b1ddf387c34b8e0075e85ad87dab8dec099b5989**. CI correctly rejected older source packets whose recorded task-file blob pins still pointed to the prior snapshot.
+
+The following author-side research packets were re-pinned to the current review-task blob without changing their researched words, source observations, shortlist rows or review decisions:
+- A1 pronouns/determiners (10 records)
+- C1 tenth Oxford topic/C2 conflict (4 records)
+- C1 Cambridge 0801–0810 level conflicts (10 records)
+- C1 morphology conflicts
+- C1 consistently/naval/popularity conflicts
+- C1 naval/treasury exact-sense and named-entity triage
+- C1 four unlabelled CEFR triage
+- C1 invasion/terrorism B2 conflicts
+- C1 signature/diverse/neutral conflicts
+- C1 signature/diverse/racism/upgrade/copyright/noble triage
+- C1 spy/sacred/legendary POS/sense triage
+
+Five audit-script task-blob pins were also updated. The A1 pronoun/determiner auditor's shortlist, task, prior Oxford packet and packet blob pins were separately reconciled; its prior Oxford packet SHA remains 58f3e5f786c86f16979c562249c1688c63f5f2e1 and its current A1 research packet SHA is 15fafd165a5461b518bff4ae3a0f0bc3790c5fdc. This was a provenance-only repair. No reviewer or approval fields were added.
+
+### Verified GitHub Actions runs
+
+All three final verification runs below checked staging commit **cf721bc197c18e5ac52458ad5e68648f80b384fb**:
+
+- [Five-level structural QA — run 46566429700](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46566429700): **success**. Actual A1, A2, B1, B2 and C1 job logs each reported exactly 200 provisional entries and 200 review tasks, with 0 independently verified and release BLOCKED.
+- [Staging structural checks — run 46566429757](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46566429757): **success**. All five level checks, fail-closed provisional provenance and adversarial/default-deny tests passed. The release preflight explicitly remained blocked because the separately approved manifest, independent evidence ledger and release-QA artifact are absent.
+- [Go-live evidence QC, staging only / no deployment — run 46566429677](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46566429677): **success, 85/85 steps**. The 96-note provenance validator passed; the C1 and A1 research-packet audits passed; all configured adversarial research/approval-forgery tests passed; the Pages-limit negative tests passed; and the protected-production-path diff guard passed. This is a successful QC run that records blockers, not a successful release.
+
+The go-live run uploaded artifact **cefr-1000-go-live-blocker-report**, artifact ID **15449180264**, size **1,578 bytes**, SHA-256 **7c5aefaee4f00b563cb06eaae6d3b084ce946c78a778038c63e10b3094a9b0a6**. [Blocker report artifact](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46566429677/artifacts/15449180264).
+
+The launch-readiness audit in that run reported:
+- provisional written: A1/A2/B1/B2/C1 = **200 each**
+- independent English: **0 each**
+- independent Myanmar: **0 each**
+- independent examples: **0 each**
+- independent exact-sense CEFR: **0 each**
+- fully checked: **0 each**
+- both-voice George/Emma listening complete: **0 each**
+- actual production confirmed: **false**
+
+### Current source-lead coverage
+
+The separate review-task inventory now has dated author-side source leads on:
+- A1: 2/200 tasks
+- A2: 2/200 tasks
+- B1: 5/200 tasks
+- B2: 6/200 tasks
+- C1: 18/200 tasks
+- Total: **33/1,000 tasks**, with **65 retained URL entries**.
+
+These remain research leads, not independent approvals. The separate source evidence register remains 16 records. The four new B2 tasks remain PENDING_INDEPENDENT_REVIEW.
+
+### Exact remaining release blockers
+
+The actual launch-readiness audit reported:
+1. No separately independently approved 1,000-entry release manifest.
+2. Only 0/1,000 independent word-review packets.
+3. No complete 200-per-level independent English, fluent Myanmar, original-example and exact-sense/CEFR signoffs.
+4. No real George/Emma headword-and-example listening receipts.
+5. No matched final-manifest desktop/mobile Chromium and WebKit regression evidence.
+6. No verified physical iPhone Safari and British-audio evidence.
+7. No measured GitHub Pages size/bandwidth/deployment-limit receipt.
+8. No final independently signed preservation receipt for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets.
+9. No approved release candidate and no independently confirmed live production deployment.
+
+The separate staging diff guard did pass: protected production paths were untouched by this staging migration. That does not replace the missing final preservation signoff. The current main head observed during this run is **dca0db7aa30118ecc18350db8dc406e6cac91554**; no main-branch write, merge, production publish or deployment was performed.
+
+**Disposition remains STAGING ONLY.** The 1,000-word scope, five 200-word quotas and branch name are unchanged. All 1,000 shortlist entries remain on editorial hold; all 1,000 review tasks remain pending, with 0 independent approvals. No audio was generated or listened to, no physical iPhone test was claimed, no hosting measurement was claimed, and no production deployment was attempted.
