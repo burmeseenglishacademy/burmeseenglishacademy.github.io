@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_PUBLISHER_SOURCE_RESEARCH_ONLY_NOT_INDEPENDENT_SIGNOFF",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-12-01",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "d9b5dc04b3632ee263a6332b53f9c0d7b5990726",
+  "source_batch_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+  "source_batch_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+  "note_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-MISCONSTRUE-OXFORD-B2-EXACT-SENSE-CONFLICT.md",
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0990",
+      "headword": "misconstrue",
+      "level": "C1",
+      "part_of_speech": "verb",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_index": 44,
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "shortlist_snapshot": {
+        "english_definition": "To understand someone's words or actions in the wrong way.",
+        "burmese_meaning": "တစ်စုံတစ်ဦး၏ စကား သို့မဟုတ် လုပ်ရပ်ကို အဓိပ္ပာယ်လွဲမှားစွာ နားလည်သည်",
+        "example_sentence": "Please do not misconstrue my question as criticism of your work."
+      },
+      "exact_sense_summary": "Verb: to understand someone's words, actions or intention wrongly; the frozen example selects the pattern misconstrue X as Y.",
+      "source_evidence": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/misconstrue",
+          "source_name": "Oxford Advanced Learner's Dictionary — misconstrue",
+          "publisher": "Oxford University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "exact_headword": "misconstrue",
+          "surface_form": "misconstrue",
+          "exact_part_of_speech": "verb",
+          "cefr_label": "B2",
+          "cefr_scope": "OXFORD_5000_HEADWORD_LIST_TAG_ON_THE_VERB_ENTRY; PAGE-LEVEL_WORD-LIST EVIDENCE, NOT AN INDEPENDENT SENSE REVIEW OR SIGNOFF",
+          "sense_summary": "Formal verb; to understand somebody's words or actions wrongly. The page displays Oxford 5000 B2 beneath this same headword entry.",
+          "source_search_result_ref": null,
+          "direct_open_result_ref": "turn718114view5",
+          "direct_open_status": "HTTP_200_OK",
+          "direct_page_opened": true,
+          "direct_page_line_start": 88,
+          "direct_page_line_end": 140,
+          "retrieval_method": "DIRECT_PAGE_INSPECTION",
+          "observed_on": "2026-12-01"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/misconstrue",
+          "source_name": "Cambridge Dictionary — misconstrue",
+          "publisher": "Cambridge University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "exact_headword": "misconstrue",
+          "surface_form": "misconstrue",
+          "exact_part_of_speech": "verb",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "sense_summary": "Formal transitive verb; to form a false understanding of the meaning or intention of something someone does or says.",
+          "source_search_result_ref": "turn566519search3",
+          "direct_open_result_ref": "turn9090view0",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "direct_page_opened": false,
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "observed_on": "2026-12-01"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/misconstrue",
+          "source_name": "Cambridge Dictionary — misconstrue (US entry)",
+          "publisher": "Cambridge University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "exact_headword": "misconstrue",
+          "surface_form": "misconstrue",
+          "exact_part_of_speech": "verb",
+          "cefr_label": null,
+          "cefr_scope": "INTERMEDIATE_ENGLISH_DICTIONARY_LABEL_IS_NOT_A_CEFR_LEVEL_AND_MUST_NOT_BE_MAPPED",
+          "sense_summary": "Transitive verb; to form a false understanding of the meaning or intention of something someone does or says. The result also displays an Intermediate English section, which is not a CEFR level.",
+          "source_search_result_ref": "turn566519search12",
+          "direct_open_result_ref": "turn159924view0",
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "direct_page_opened": false,
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "task_source_reference": {
+        "urls": [],
+        "observed_on": null,
+        "status": "NO_TASK_POINTER_CHANGE_PACKET_ONLY; THE SEPARATE REVIEW TASK REMAINS PENDING"
+      },
+      "editorial_observations": [
+        "The frozen English definition aligns with the Oxford and Cambridge verb sense. It can be made slightly more precise by retaining the idea of interpreting words or actions wrongly; no shortlist edit was made.",
+        "The frozen Myanmar wording is understandable. A possible reviewer prompt is 'တစ်စုံတစ်ဦး၏ စကား သို့မဟုတ် လုပ်ရပ်ကို မှားယွင်းစွာ အဓိပ္ပာယ်ကောက်ယူသည်'. This is an unapproved candidate only, not a fluent-Myanmar signoff.",
+        "The original example 'Please do not misconstrue my question as criticism of your work.' is grammatical: the negative imperative uses the base verb after 'do not', and 'misconstrue X as Y' is the appropriate verb pattern. It is not copied from the dictionary examples.",
+        "Oxford directly inspected the headword entry and displays Oxford 5000 B2 on that entry. This is a substantial publisher-list challenge to the provisional C1 placement, but the list tag is page-level word-list evidence rather than a separate human sense adjudication. Do not automatically retier.",
+        "Cambridge search extracts support the same verb sense. The US extract's 'Intermediate English' heading is a dictionary label, not a CEFR label; it must not be translated into B1 or B2.",
+        "The source packet does not independently verify the CEFR placement. The cross-level conflict and unsubstantiated-CEFR risk remain open for independent adjudication."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_audit": "NOT_PERFORMED",
+        "headword_form_risk": "COMMON VERB; NO NAMED-ENTITY CLAIM; PROJECT-WIDE SCREEN NOT PERFORMED",
+        "project_wide_named_entity_homonym_audit": "NOT_PERFORMED"
+      },
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    }
+  ],
+  "summary": {
+    "entries": 1,
+    "publisher_dictionary_source_records": 3,
+    "exact_headword_pos_records": 3,
+    "publisher_word_list_tags": 1,
+    "records_without_explicit_cefr_label": 2,
+    "direct_dictionary_page_inspections": 1,
+    "direct_dictionary_page_attempts_returning_http_403": 2,
+    "review_task_source_pointer_updates": 0,
+    "independent_approvals": 0
+  },
+  "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
+}

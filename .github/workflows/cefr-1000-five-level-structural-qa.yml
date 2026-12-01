@@ -11,6 +11,10 @@ on:
       - 'tools/audit_cefr1000_c1_racism_spy_treasury.py'
       - 'tools/audit_cefr1000_c1_obfuscate.py'
       - 'tests/test_cefr1000_c1_obfuscate.py'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-01-C1-MISCONSTRUE-OXFORD-B2-EXACT-SENSE-CONFLICT.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-01-C1-MISCONSTRUE-OXFORD-B2-EXACT-SENSE-CONFLICT.md'
+      - 'tools/audit_cefr1000_c1_misconstrue.py'
+      - 'tests/test_cefr1000_c1_misconstrue.py'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-01-C1-OBFUSCATE-EXACT-SENSE-CEFR-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-01-C1-OBFUSCATE-EXACT-SENSE-CEFR-TRIAGE.md'
       - 'tests/test_cefr1000_c1_racism_spy_treasury.py'
@@ -188,6 +192,21 @@ jobs:
         run: |
           python tools/audit_cefr1000_c1_obfuscate.py
           python -m unittest discover -s tests -p 'test_cefr1000_c1_obfuscate.py' -v
+
+  c1-misconstrue-research-audit:
+    name: C1 misconstrue Oxford B2 conflict audit (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Validate dated publisher evidence and frozen task mapping (no approval)
+        run: |
+          python tools/audit_cefr1000_c1_misconstrue.py
+          python -m unittest discover -s tests -p 'test_cefr1000_c1_misconstrue.py' -v
 
   release-veto-regression:
     name: Assert staging release remains denied
