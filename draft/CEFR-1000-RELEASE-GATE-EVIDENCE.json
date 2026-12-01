@@ -140,7 +140,95 @@
     "source_register_explicit_label_matches": 23,
     "source_register_explicit_label_mismatches": 7,
     "source_register_unlabelled": 4,
-    "source_register_independently_approved": 0
+    "source_register_independently_approved": 0,
+    "final_shortlist_audio_verified_clips": 0,
+    "final_shortlist_audio_expected_clips": 4000,
+    "real_both_voice_listening_signoffs": 0,
+    "browser_mobile_regression_run_id": 46714598355,
+    "browser_mobile_regression_status": "IN_PROGRESS",
+    "formal_production_preservation_receipt": false
   },
-  "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked."
+  "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
+  "latest_ci_evidence": {
+    "checked_on": "2026-12-02",
+    "tested_implementation_commit": "e8de695b374bd0db4153c92898d7b481c6b20d76",
+    "release_readiness": {
+      "run_id": 46715008188,
+      "head_sha": "e8de695b374bd0db4153c92898d7b481c6b20d76",
+      "conclusion": "failure",
+      "preflight_jobs_passed": 16,
+      "preflight_jobs_failed": 0,
+      "final_gate_job_id": 142884947742,
+      "final_gate": "FAILED_CLOSED_EXPECTED_BLOCKERS"
+    },
+    "five_level_structural": {
+      "run_id": 46714598146,
+      "head_sha": "ba8c38557956f7745815c8570621a9f99f2154a1",
+      "conclusion": "success",
+      "jobs_passed": 13,
+      "jobs_failed": 0
+    },
+    "staging_structural": {
+      "run_id": 46714598322,
+      "head_sha": "ba8c38557956f7745815c8570621a9f99f2154a1",
+      "conclusion": "success",
+      "jobs_passed": 15,
+      "jobs_failed": 0
+    },
+    "per_level_structural_counts": {
+      "A1": 200,
+      "A2": 200,
+      "B1": 200,
+      "B2": 200,
+      "C1": 200
+    },
+    "whole_manifest_structural": {
+      "run_id": 46715008188,
+      "job_id": 142884819143,
+      "conclusion": "success",
+      "counts": {
+        "A1": 200,
+        "A2": 200,
+        "B1": 200,
+        "B2": 200,
+        "C1": 200
+      }
+    },
+    "a2_cross_publisher": {
+      "run_id": 46715008188,
+      "job_id": 142884577786,
+      "conclusion": "success",
+      "adversarial_tests_passed": 47,
+      "frozen_source_audit": "PASS"
+    },
+    "shared_source_register_and_c1": {
+      "run_id": 46715008188,
+      "job_id": 142884577448,
+      "conclusion": "success",
+      "source_note_validator": "PASS_112_NOTES_456_TASK_IDS",
+      "source_register_tests_passed": 34,
+      "c1_tests_passed": 271,
+      "c1_provenance_audits": "ALL_CONFIGURED_AUDITS_PASS"
+    },
+    "go_live_evidence_qc": {
+      "run_id": 46714598328,
+      "job_id": 142883095688,
+      "conclusion": "success",
+      "scope": "DOCUMENTARY_REPORT_ONLY_NOT_DEPLOYMENT",
+      "protected_production_path_diff": "PASS_UNCHANGED"
+    },
+    "browser_mobile_regression": {
+      "run_id": 46714598355,
+      "head_sha": "ba8c38557956f7745815c8570621a9f99f2154a1",
+      "status": "IN_PROGRESS",
+      "conclusion": null,
+      "jobs": {
+        "desktop_chromium": "success",
+        "desktop_webkit": "success",
+        "mobile_chromium": "success",
+        "mobile_webkit": "in_progress"
+      },
+      "release_candidate_commit_match": false
+    }
+  }
 }

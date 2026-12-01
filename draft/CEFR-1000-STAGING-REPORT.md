@@ -252,3 +252,57 @@ Current author-side evidence totals are **127 tasks**, **254 URL references**, *
 The first Actions execution of the new A2 job exposed an implementation defect in the audit harness: its expected-record JSON list was treated as a word-keyed mapping, and the record builder had shifted Myanmar, example-grammar and risk observations by one field. The initial run executed 47 tests but ended with 9 failures and 27 errors. The packet fields and audit mapping are corrected in the follow-up commit; no shortlist, reviewer, approval or release flags were changed.
 
 The first documentary evidence-note check also found that the new note lacked the required explicit observation-date/SHA line and that the two pre-existing A2 source-register rows for actually and available retained 2026-11-30 while their task rows were refreshed to 2026-12-02. The note and shared source register are being corrected together. The register now carries 34 Cambridge author-side leads: A1 2, A2 15, B1 5, B2 2, C1 10; 30 have explicit publisher CEFR labels (23 matching shortlist levels, 7 differing), 4 are unlabelled, and 0 are independently approved. Cambridge direct-page access remains unverified/HTTP 403; these remain search-index leads only.
+
+
+## Latest verified staging CI and release-gate evidence — 2 December 2026
+
+**Tested implementation commit:** `e8de695b374bd0db4153c92898d7b481c6b20d76`  
+**Branch:** `cefr-5000-bilingual-qa-staging`  
+**Main remains:** `dca0db7aa30118ecc18350db8dc406e6cac91554`
+
+### Written and independent-review inventory
+
+| Level | Written | Independent English | Independent Myanmar | Independent example | Independent exact-sense/CEFR | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 0 | 0 | 0 | 0 | 0 |
+| A2 | 200 | 0 | 0 | 0 | 0 | 0 |
+| B1 | 200 | 0 | 0 | 0 | 0 | 0 |
+| B2 | 200 | 0 | 0 | 0 | 0 | 0 |
+| C1 | 200 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** | **0** | **0** | **0** |
+
+All 1,000 remain on editorial hold. The 127 source-lead review tasks are author-side evidence only, not independent checks: A1 32, A2 15, B1 15, B2 23 and C1 42. There are 254 source-URL references and 183 unique URLs.
+
+The shared source-evidence register now contains 34 author-side records (A1 2, A2 15, B1 5, B2 2, C1 10): 30 explicit publisher CEFR labels, 23 matching the provisional level, 7 differing, 4 unlabelled, and 0 independently approved. These counts are source leads, not reviewer approvals.
+
+### Verified GitHub Actions runs
+
+- [Release-readiness run 46715008188](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46715008188), commit `e8de695b374bd0db4153c92898d7b481c6b20d76`: all **16 preflight jobs passed**. The final “Human evidence and production release gates” job **failed closed**, as required, because independent review, audio/listening, physical iPhone, hosting measurements, deployment and formal production-preservation evidence are still missing.
+- [Five-level structural QA run 46714598146](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598146): **13/13 jobs passed**.
+- [Staging structural QA run 46714598322](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598322): **15/15 jobs passed**.
+- In run 46715008188, the parallel A1/A2/B1/B2/C1 structural jobs each logged exactly **200 entries**; the whole-manifest job logged **A1=200, A2=200, B1=200, B2=200, C1=200** and passed.
+- The new A2 cross-publisher job passed **47 adversarial tests** and its frozen-source audit. The shared-source-register job passed the source-note validator (112 author-side notes and 456 canonical task IDs), **34 source-register tests**, **271 C1 tests**, and the configured C1 provenance-audit loop.
+- [Go-live evidence QC run 46714598328](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598328) passed its **documentary/report-only** checks. It is not a deployment or launch approval. Its protected-production-path diff check passed: no protected assets were changed by the staging migration.
+- [Browser/mobile regression run 46714598355](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598355), commit `ba8c38557956f7745815c8570621a9f99f2154a1`, remains **in progress**. Desktop Chromium, desktop WebKit and mobile Chromium passed; mobile WebKit is still installing browser/system dependencies. This run is not on the current workflow commit, and the browser/mobile gate remains NOT_VERIFIED until the full suite passes on the release candidate.
+
+Intermediate failures were repaired rather than hidden: the A2 audit's expected-record mapping and field alignment, two A2 example/risk wording assertions, the source-register's updated A2 dates/count tests, and stale current-task SHA pins in the C1 provenance audits. The latest release-readiness run confirms these preflight repairs pass.
+
+### Audio, device, hosting and deployment blockers
+
+- George: **2,000 required clips** (1,000 headwords + 1,000 examples); final-shortlist generation/listening evidence is not verified.
+- Emma: **2,000 required clips** (1,000 headwords + 1,000 examples); final-shortlist generation/listening evidence is not verified.
+- Both-voice real listening signoffs verified: **0/4,000**. British-accent asset manifests and checksums are missing.
+- Physical iPhone Safari: no attested real-device review evidence.
+- GitHub Pages guardrail self-tests cover the documented 1 GB source/published size, 600-second deployment, 100 GB soft monthly bandwidth and 10-builds/hour soft limit (with the custom Actions workflow exception). Actual repository/site bytes, deployment duration, bandwidth forecast and build-rate measurements are still missing.
+- Production deployment: not confirmed; no production publish or merge was performed.
+- Production preservation: the staging diff check found protected production paths untouched, but the required formal before/after evidence covering exactly 54 lessons, the separate IELTS 1,000-word bank and established George/Emma production audio is still incomplete.
+
+### A2 exact-sense research added
+
+The 15-record packet and review-task/source-register updates are retained at:
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md`
+
+Five Cambridge A2/Oxford A2 headword-POS alignments, seven Cambridge A2/Oxford A1 list differences, and five exact-sense/example challenge words (change, future, job, area, team) are documented. All fifteen Cambridge direct page attempts returned HTTP 403; Oxford's PDF was directly opened. No level or approval was changed. Historical WordNet mapping and project-wide named-entity screening remain incomplete.
+
+**Decision: STAGING ONLY.** No merge, main-branch change, public release or production deployment.
