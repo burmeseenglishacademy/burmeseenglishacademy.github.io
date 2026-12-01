@@ -50,6 +50,10 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a2_cross_publisher.py"
       - "tests/test_cefr1000_a2_cross_publisher.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-LEXICAL-CONFLICT-TRANCHE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-LEXICAL-CONFLICT-TRANCHE.md"
+      - "scripts/qa/audit_cefr1000_a2_lexical_conflict_tranche.py"
+      - "tests/test_cefr1000_a2_lexical_conflict_tranche.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
   workflow_dispatch:
 

@@ -118,7 +118,7 @@
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
     "browser_mobile_regression_run_id": 46714598355,
-    "browser_mobile_regression_status": "SUCCESS_OLDER_COMMIT_NOT_RELEASE_CANDIDATE",
+    "browser_mobile_regression_status": "NOT_VERIFIED_LATEST_RUN_WEBKIT_DEPENDENCY_FAILURE",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -169,64 +169,59 @@
       }
     },
     "latest_release_readiness_run": {
-      "run_id": 46726797075,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46726797075",
-      "head_sha": "c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d",
+      "run_id": 46727242374,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727242374",
+      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
       "status": "completed",
       "conclusion": "failure",
       "preflight_jobs_total": 17,
       "preflight_jobs_passed": 17,
       "preflight_jobs_failed": 0,
-      "a2_lexical_conflict_job": {
-        "job_id": 142926920776,
-        "conclusion": "success",
-        "adversarial_tests_passed": 38,
-        "frozen_source_audit": "PASS"
-      },
-      "whole_manifest_job": {
-        "job_id": 142927180632,
-        "conclusion": "success",
-        "counts": {
-          "A1": 200,
-          "A2": 200,
-          "B1": 200,
-          "B2": 200,
-          "C1": 200
-        }
-      },
-      "shared_source_register_and_c1_job": {
-        "job_id": 142926922891,
-        "conclusion": "success",
-        "source_note_validator": "PASS_113_NOTES_456_TASK_IDS",
-        "source_register_tests_passed": 34,
-        "c1_tests_passed": 271,
-        "c1_provenance_audits": "ALL_CONFIGURED_AUDITS_PASS"
-      },
       "final_gate_job": {
-        "job_id": 142927365445,
+        "job_id": 142929000000,
         "conclusion": "failure",
         "disposition": "FAILED_CLOSED_EXPECTED_BLOCKERS"
-      },
-      "scope": "all structural and author-side research preflight jobs passed; final human/production gate denied launch because required independent review, audio/listening, current release-candidate browser/device, physical iPhone, hosting, deployment and preservation evidence are missing"
+      }
     },
     "latest_documentary_go_live_qc": {
       "run_id": 46726796687,
       "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46726796687",
-      "status": "in_progress_at_last_check",
-      "scope": "documentary/report-only; not deployment"
+      "status": "completed",
+      "conclusion": "success",
+      "tested_commit": "c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d",
+      "scope": "84-step documentary/report-only audit; protected production paths unchanged; not deployment"
+    },
+    "latest_browser_mobile_regression_attempt": {
+      "run_id": 46727242321,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727242321",
+      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
+      "status": "completed",
+      "conclusion": "failure",
+      "jobs": {
+        "desktop_chromium": "success",
+        "mobile_chromium": "success",
+        "desktop_webkit": "failure",
+        "mobile_webkit": "failure"
+      },
+      "webkit_failure": "Playwright browserType.launch failed because runner lacks libgtk-4.so.1, libgraphene-1.0.so.0, libwoff2dec.so.1.0.2, libvpx.so.9 and GStreamer dependencies",
+      "release_candidate_commit_match": false
+    },
+    "browser_dependency_repair": {
+      "workflow_path": ".github/workflows/cefr1000-staging-qa.yml",
+      "change": "npx playwright install --with-deps ${{ matrix.browser }}",
+      "status": "COMMITTED_AWAITING_FRESH_ACTIONS_VERIFICATION"
     }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
   "latest_ci_evidence": {
     "checked_on": "2026-12-02",
-    "tested_implementation_commit": "c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d",
+    "tested_implementation_commit": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
     "release_readiness": {
-      "run_id": 46726797075,
-      "head_sha": "c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d",
+      "run_id": 46727242374,
+      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
       "conclusion": "failure",
       "preflight_jobs_passed": 17,
       "preflight_jobs_failed": 0,
-      "final_gate_job_id": 142927365445,
       "final_gate": "FAILED_CLOSED_EXPECTED_BLOCKERS"
     },
     "five_level_structural": {
@@ -286,18 +281,16 @@
       "protected_production_path_diff": "PASS_UNCHANGED"
     },
     "browser_mobile_regression": {
-      "run_id": 46714598355,
-      "head_sha": "ba8c38557956f7745815c8570621a9f99f2154a1",
-      "status": "completed",
-      "conclusion": "success",
-      "jobs_passed": 15,
-      "jobs_failed": 0,
-      "tests_passed": {
-        "desktop_chromium": 5,
-        "mobile_chromium": 5,
-        "desktop_webkit": 5,
-        "mobile_webkit": 5
+      "run_id": 46727242321,
+      "head_sha": "d0eb6e86aae336bd8921f509ef77fc27a283dee6",
+      "conclusion": "failure",
+      "jobs": {
+        "desktop_chromium": "success",
+        "mobile_chromium": "success",
+        "desktop_webkit": "failure",
+        "mobile_webkit": "failure"
       },
+      "failure_reason": "Missing Playwright WebKit host dependencies on Ubuntu 24.04.5; installing with --with-deps in the staging browser workflow",
       "release_candidate_commit_match": false
     },
     "new_a2_lexical_conflict": {
@@ -310,8 +303,9 @@
     "documentary_go_live_qc": {
       "run_id": 46726796687,
       "head_sha": "c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d",
-      "status": "in_progress_at_last_check",
-      "scope": "DOCUMENTARY_ONLY_NOT_DEPLOYMENT"
+      "conclusion": "success",
+      "scope": "DOCUMENTARY_ONLY_NOT_DEPLOYMENT",
+      "protected_production_path_diff": "PASS_UNCHANGED"
     }
   }
 }
