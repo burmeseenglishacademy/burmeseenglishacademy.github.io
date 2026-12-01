@@ -39,6 +39,18 @@ EXPECTED_SOURCE_LABELS = {
     "basic": {"Cambridge University Press": "B1"},
     "grow": {"Cambridge University Press": "A2"},
 }
+EXPECTED_SOURCE_URLS = {
+    "weekend": {"Cambridge University Press": "https://dictionary.cambridge.org/dictionary/english/weekend", "Oxford University Press": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"},
+    "rich": {"Cambridge University Press": "https://dictionary.cambridge.org/dictionary/english/rich"},
+    "machine": {"Cambridge University Press": "https://dictionary.cambridge.org/us/dictionary/learner-english/machine"},
+    "band": {"Cambridge University Press": "https://dictionary.cambridge.org/us/dictionary/learner-english/band"},
+    "worst": {"Cambridge University Press": "https://dictionary.cambridge.org/dictionary/learner-english/worst", "Oxford University Press": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"},
+    "cash": {"Cambridge University Press": "https://dictionary.cambridge.org/dictionary/learner-english/cash"},
+    "trip": {"Cambridge University Press": "https://dictionary.cambridge.org/dictionary/english/trip"},
+    "ship": {"Cambridge University Press": "https://dictionary.cambridge.org/uk/dictionary/english/ship"},
+    "basic": {"Cambridge University Press": "https://dictionary.cambridge.org/dictionary/learner-english/basic"},
+    "grow": {"Cambridge University Press": "https://dictionary.cambridge.org/dictionary/learner-english/grow"},
+}
 REVIEW_FLAGS = ("reviewed_english", "reviewed_burmese", "reviewed_example",
                 "reviewed_level", "reviewed_pronunciation", "release_approved")
 TASK_REVIEW_FIELDS = ("english_definition_review", "myanmar_meaning_review",
@@ -182,6 +194,9 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any],
             expected_label = EXPECTED_SOURCE_LABELS.get(word, {}).get(publisher)
             if expected_label != source.get("cefr_label"):
                 errors.append(f"{word}: publisher CEFR label differs from the captured research record")
+            expected_url = EXPECTED_SOURCE_URLS.get(word, {}).get(publisher)
+            if expected_url != url:
+                errors.append(f"{word}: publisher URL differs from the captured research record")
             if not source.get("exact_sense_summary") or not source.get("capture_method"):
                 errors.append(f"{word}: exact-sense summary or capture provenance missing")
             if "search-index" not in source.get("capture_method", "").lower():
