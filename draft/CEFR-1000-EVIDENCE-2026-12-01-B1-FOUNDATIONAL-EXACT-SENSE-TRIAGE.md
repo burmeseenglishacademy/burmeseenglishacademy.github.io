@@ -49,7 +49,7 @@ Cambridge publisher search-index extracts were observed on **2026-12-01**. The e
 - [Cambridge — ship](https://dictionary.cambridge.org/uk/dictionary/english/ship)
 - [Cambridge — basic](https://dictionary.cambridge.org/dictionary/learner-english/basic)
 - [Cambridge — grow](https://dictionary.cambridge.org/dictionary/learner-english/grow)
-- [Oxford 3000 by CEFR level](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000.)
+- [Oxford 3000 by CEFR level](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000)
 
 The Oxford search-index excerpt showed **weekend noun A1** and **worst adjective A2**, alongside different levels for other POS uses of *worst*. Oxford’s wordlist is a headword/POS band list, not a definition-level sense classification. It is corroborating evidence only for the two matching POS observations, not a substitute for exact-sense review.
 
