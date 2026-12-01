@@ -22,12 +22,12 @@ test('main navigation remains usable at desktop and mobile breakpoints', async (
     await menu.click();
     await expect(menu).toHaveAttribute('aria-expanded', 'true');
     await expect(nav).toHaveClass(/open/);
-    await page.getByRole('link', { name: 'Lessons' }).click();
+    await nav.getByRole('link', { name: 'Lessons', exact: true }).click();
     await expect(page).toHaveURL(/#courses/);
     await expect(menu).toHaveAttribute('aria-expanded', 'false');
   } else {
     await expect(nav).toBeVisible();
-    await expect(page.getByRole('link', { name: 'Lessons' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'Lessons', exact: true })).toBeVisible();
   }
   expect(pageErrors).toEqual([]);
 });
