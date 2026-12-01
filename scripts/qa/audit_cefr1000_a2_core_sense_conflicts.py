@@ -59,7 +59,8 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
   if word not in EXPECTED or word in seen: errors.append(f"unexpected or duplicate headword: {word!r}"); continue
   seen.add(word)
   task_id,pos,expected_labels,expected_assessment=EXPECTED[word]
-  if record.get("task_id")!=task_id or record.get("level")!="A2" or record.get("part_of_speech")!=pos: errors.append(f"task/level/POS mismatch for {word}")\n  if record.get("candidate_level_assessment")!=expected_assessment: errors.append(f"candidate assessment mismatch for {word}")
+  if record.get("task_id")!=task_id or record.get("level")!="A2" or record.get("part_of_speech")!=pos: errors.append(f"task/level/POS mismatch for {word}")
+  if record.get("candidate_level_assessment")!=expected_assessment: errors.append(f"candidate assessment mismatch for {word}")
   frozen=by_key.get(("A2",word,pos))
   snap=record.get("frozen_shortlist",{})
   if not frozen: errors.append(f"shortlist row missing for {word}")
@@ -74,7 +75,9 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
   if not task or task.get("level")!="A2" or task.get("headword")!=word or task.get("part_of_speech")!=pos: errors.append(f"review task linkage mismatch for {word}")
   else:
    if task.get("review_status")!="PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False: errors.append(f"task must remain pending/unapproved for {word}")
-   if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None: errors.append(f"reviewer assignment/signature must remain absent for {word}")\n   for review_field in ("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review"):\n    if task.get(review_field)!="PENDING": errors.append(f"{review_field} must remain PENDING for {word}")
+   if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None: errors.append(f"reviewer assignment/signature must remain absent for {word}")
+   for review_field in ("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review"):
+    if task.get(review_field)!="PENDING": errors.append(f"{review_field} must remain PENDING for {word}")
    if task.get("source_observed_on")!=DATE: errors.append(f"task observation date missing for {word}")
   if state.get("review_status")!="PENDING_INDEPENDENT_REVIEW" or state.get("approval") is not False or state.get("reviewer_identity") is not None or state.get("reviewer_signed_at") is not None: errors.append(f"packet review state must remain pending for {word}")
   if not record.get("myanmar_editorial_note") or not record.get("proposed_myanmar_example_translation") or not record.get("example_grammar_note"): errors.append(f"bilingual/example QA notes missing for {word}")
