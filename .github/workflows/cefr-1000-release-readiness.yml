@@ -12,6 +12,9 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CROSS-PUBLISHER-TRIAGE-02.json"
       - "scripts/qa/audit_cefr1000_c1_second_pass.py"
       - "tests/test_cefr1000_c1_second_pass.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-01-A2-EXACT-SENSE-TRIAGE.json"
+      - "scripts/qa/audit_cefr1000_a2_exact_sense.py"
+      - "tests/test_cefr1000_a2_exact_sense.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
   workflow_dispatch:
 
@@ -70,9 +73,24 @@ jobs:
       - name: Validate frozen source pointers and publisher evidence
         run: python scripts/qa/audit_cefr1000_c1_second_pass.py
 
+  a2-second-pass-research-integrity:
+    name: A2 exact-sense research integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run A2 source-provenance and tamper regressions
+        run: python tests/test_cefr1000_a2_exact_sense.py
+      - name: Validate frozen A2 source pointers and CEFR labels
+        run: python scripts/qa/audit_cefr1000_a2_exact_sense.py
+
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:
