@@ -77,7 +77,9 @@ class C1SecondPassResearchTests(unittest.TestCase):
 
     def test_frozen_shortlist_approval_flag_must_remain_false(self):
         shortlist, tasks, packet = self.fresh()
-        shortlist["entries"][0]["release_approved"] = True
+        headword = packet["records"][0]["headword"]
+        entry = next(x for x in shortlist["entries"] if x["level"] == "C1" and x["word"] == headword)
+        entry["release_approved"] = True
         self.assertTrue(any("release_approved is not false" in x for x in validate_data(shortlist, tasks, packet)))
 
 
