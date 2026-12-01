@@ -1,0 +1,989 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Cross-publisher A2 exact-sense evidence and editorial triage for fifteen existing provisional A2 entries. Adds evidence and reviewer prompts only; no shortlist wording, level, hold or approval changes.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge Learner's Dictionary search-result extracts captured 2026-12-02; direct opens of all fifteen Cambridge URLs returned HTTP 403. Official Oxford 3000 by CEFR level PDF directly opened and inspected as text.",
+    "direct_cambridge_page_access": "NOT_CONFIRMED_HTTP_403_FOR_ALL_FIFTEEN",
+    "direct_oxford_pdf_access": "CONFIRMED_DIRECT_OPENED",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "interpretation": {
+    "cefr": "Cambridge labels are publisher-specific exact-sense evidence leads. Oxford 3000 labels are headword/POS list placements, not exact-sense labels. Oxford explains that CEFR grades language skills rather than individual vocabulary items; its aligned word lists are learner guidance, not universal certification.",
+    "scope": "Each Cambridge label applies only to the POS and sense described. Other senses and constructions may have different CEFR labels.",
+    "counts": {
+      "records": 15,
+      "cambridge_a2_oxford_a2_alignments": 5,
+      "cambridge_a2_oxford_a1_headword_pos_differences": 7,
+      "selected_sense_or_example_challenges": 3,
+      "independent_approvals": 0
+    },
+    "cross_publisher_differences": [
+      "company",
+      "someone",
+      "health",
+      "information",
+      "story",
+      "area",
+      "team"
+    ],
+    "selected_sense_or_example_challenges": [
+      "change",
+      "future",
+      "job"
+    ],
+    "limitations": [
+      "All fifteen Cambridge page opens returned HTTP 403; Cambridge evidence is search-index extracts, not direct page inspection.",
+      "Oxford PDF was directly opened; its labels are headword/POS list placements only.",
+      "Five Oxford A2 placements align with Cambridge A2 selected senses; seven Oxford A1 placements differ from Cambridge A2 exact-sense labels. These require independent interpretation, not automatic level changes.",
+      "Current examples for area and team select Cambridge B1 senses; change and job examples select Cambridge A1 senses; future selects the Cambridge B1 time noun rather than the A2 grammar term.",
+      "No Princeton WordNet synset mapping was performed.",
+      "No comprehensive named-entity/canonical-form screening was performed.",
+      "No independent human review, reviewer assignment, decision or approval was performed."
+    ]
+  },
+  "reference_sources": {
+    "cambridge_learner_dictionary": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "oxford_3000_cefr_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "oxford_cefr_explanation": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+    "cefr_context": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from historical WordNet synset order, sense frequency or version-specific sense ordering."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "This fifteen-word tranche is not a project-wide named-entity or canonical-form screen."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "conflicts": [
+      "company",
+      "someone",
+      "health",
+      "information",
+      "story",
+      "area",
+      "team",
+      "change",
+      "future",
+      "job"
+    ],
+    "rule": "Only documented publisher and sense contrasts are identified; no project-wide cross-level duplicate/conflict audit is claimed."
+  },
+  "records": [
+    {
+      "headword": "actually",
+      "task_id": "CEFR1000-A2-0233",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "truth of a situation",
+      "candidate_level_assessment": "ALIGNS_A2_TRUTH_SENSE_AND_OXFORD_A2_HEADWORD_POS",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/actually",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "truth of a situation",
+          "search_extract": "used when you are saying what is the truth of a situation",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "actually adv. is listed under Oxford A2; headword/POS evidence only.",
+          "search_extract": "actually adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 4,
+          "pdf_line": 929,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တကယ်တော့၊ အမှန်တကယ်",
+        "observation": "တကယ်တော့၊ အမှန်တကယ်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I thought it was Tuesday, but it is actually Wednesday.",
+        "grammar": "တကယ်တော့ is natural for clarifying what is true; do not imply every use is surprise or disagreement.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Actually modifies the clause and corrects the earlier belief. This is the A2 truth sense, not B1 surprise or B2 disagreement."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Used to say what is true, especially when it differs from what someone expected.",
+        "burmese_meaning": "တကယ်တော့၊ အမှန်တကယ်",
+        "example_sentence": "I thought it was Tuesday, but it is actually Wednesday."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "almost",
+      "task_id": "CEFR1000-A2-0254",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "very nearly; close to happening or being the case, but not quite",
+      "candidate_level_assessment": "ALIGNS_A2_NEAR_COMPLETION_SENSE_AND_OXFORD_A2_HEADWORD_POS",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/almost",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "very nearly; close to happening or being the case, but not quite",
+          "search_extract": "If something almost happens, it does not happen but it is very close to happening",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "almost adv. is listed under Oxford A2; headword/POS evidence only.",
+          "search_extract": "almost adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 4,
+          "pdf_line": 945,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "နီးပါး၊ လုနီးပါး",
+        "observation": "နီးပါး၊ လုနီးပါး",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The classroom was almost empty.",
+        "grammar": "နီးပါး is concise; လုနီးပါး often foregrounds an event nearly happening. Review the broader degree use in almost empty.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Almost modifies the adjective empty; it is a degree adverb, not an adjective. The sentence is grammatical."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Very nearly, but not completely.",
+        "burmese_meaning": "နီးပါး၊ လုနီးပါး",
+        "example_sentence": "The classroom was almost empty."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "able",
+      "task_id": "CEFR1000-A2-0269",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "having the ability or possibility to do something, in the be able to construction",
+      "candidate_level_assessment": "ALIGNS_A2_ABILITY_CONSTRUCTION_AND_OXFORD_A2_HEADWORD_POS",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/able",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "having the ability or possibility to do something, in the be able to construction",
+          "search_extract": "to have the ability to do something or the possibility of doing something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "able adj. is listed under Oxford A2; headword/POS evidence only.",
+          "search_extract": "able adj.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 4,
+          "pdf_line": 921,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "လုပ်နိုင်စွမ်းရှိသော",
+        "observation": "လုပ်နိုင်စွမ်းရှိသော",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "She is able to explain the problem clearly.",
+        "grammar": "Accurate but formal. A fluent reviewer should assess whether လုပ်နိုင်တယ် better fits everyday usage.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "The example uses be able to + bare infinitive; clearly modifies explain. This selects the ability sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Having the skill or opportunity to do something.",
+        "burmese_meaning": "လုပ်နိုင်စွမ်းရှိသော",
+        "example_sentence": "She is able to explain the problem clearly."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "available",
+      "task_id": "CEFR1000-A2-0298",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "ready to be used or obtained",
+      "candidate_level_assessment": "ALIGNS_A2_READY_TO_USE_SENSE_AND_OXFORD_A2_HEADWORD_POS",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/available",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "ready to be used or obtained",
+          "search_extract": "If something is available, you can use it or get it",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "available adj. is listed under Oxford A2; headword/POS evidence only.",
+          "search_extract": "available adj.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 4,
+          "pdf_line": 981,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော",
+        "observation": "ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The meeting room is available after lunch.",
+        "grammar": "For a meeting room, အသုံးပြုနိုင်သော is closer than the broader ရရှိနိုင်သော.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Available is a predicative adjective after is. After lunch identifies when the room can be used."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Able to be used, bought, or reached at a particular time.",
+        "burmese_meaning": "ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော",
+        "example_sentence": "The meeting room is available after lunch."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "company",
+      "task_id": "CEFR1000-A2-0211",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "an organisation that sells goods or services",
+      "candidate_level_assessment": "CAMBRIDGE_A2_BUSINESS_SENSE_VS_OXFORD_A1_HEADWORD_POS_CONFLICT",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/company",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "an organisation that sells goods or services",
+          "search_extract": "an organization that sells goods or services",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "company n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "company n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 164,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကုမ္ပဏီ၊ လုပ်ငန်း",
+        "observation": "ကုမ္ပဏီ၊ လုပ်ငန်း",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "She works for a small company.",
+        "grammar": "ကုမ္ပဏီ is precise for a business; လုပ်ငန်း is broader. The example selects business organisation, not companionship.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Works for a small company is natural. A is required because company is a singular count noun."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A business that sells goods or services.",
+        "burmese_meaning": "ကုမ္ပဏီ၊ လုပ်ငန်း",
+        "example_sentence": "She works for a small company."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "someone",
+      "task_id": "CEFR1000-A2-0208",
+      "part_of_speech": "pronoun",
+      "exact_sense_summary": "an unspecified person whose identity is unknown or unimportant",
+      "candidate_level_assessment": "CAMBRIDGE_A2_INDEFINITE_PRONOUN_VS_OXFORD_A1_HEADWORD_POS_CONFLICT",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/someone",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "an unspecified person whose identity is unknown or unimportant",
+          "search_extract": "used to refer to a person when you do not know who they are or when it is not important who they are",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "someone pron. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "someone pron.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 724,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တစ်စုံတစ်ယောက်",
+        "observation": "တစ်စုံတစ်ယောက်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Someone left an umbrella on the bus.",
+        "grammar": "Natural neutral equivalent; identity is unspecified, not a particular known person.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Someone is an indefinite pronoun and takes a singular verb: Someone left an umbrella on the bus."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A person whose name or identity is not known or stated.",
+        "burmese_meaning": "တစ်စုံတစ်ယောက်",
+        "example_sentence": "Someone left an umbrella on the bus."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "health",
+      "task_id": "CEFR1000-A2-0239",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "the condition of a person's body",
+      "candidate_level_assessment": "CAMBRIDGE_A2_BODY_CONDITION_VS_OXFORD_A1_HEADWORD_POS_CONFLICT",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/health",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "the condition of a person's body",
+          "search_extract": "the condition of your body",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "health n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "health n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 362,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကျန်းမာရေး၊ ကိုယ်စိတ်ကျန်းမာမှုအခြေအနေ",
+        "observation": "ကျန်းမာရေး၊ ကိုယ်စိတ်ကျန်းမာမှုအခြေအနေ",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Regular sleep is important for good health.",
+        "grammar": "ကျန်းမာရေး is the concise natural gloss. The longer gloss adds mind and broadens the English definition.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Health is uncountable in good health; no indefinite article is used."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The condition of a person's body and mind.",
+        "burmese_meaning": "ကျန်းမာရေး၊ ကိုယ်စိတ်ကျန်းမာမှုအခြေအနေ",
+        "example_sentence": "Regular sleep is important for good health."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "information",
+      "task_id": "CEFR1000-A2-0242",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "facts about a situation, person or event",
+      "candidate_level_assessment": "CAMBRIDGE_A2_INFORMATION_SENSE_VS_OXFORD_A1_HEADWORD_POS_CONFLICT",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/information",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "facts about a situation, person or event",
+          "search_extract": "facts about a situation, person, event, etc",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "information n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "information n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 401,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သတင်းအချက်အလက်၊ သိရှိရန်အချက်အလက်",
+        "observation": "သတင်းအချက်အလက်၊ သိရှိရန်အချက်အလက်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The notice gives information about the new bus route.",
+        "grammar": "အချက်အလက် may be more concise for facts/details. Keep information uncountable in English explanations.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Gives information is correct; not gives an information. Give information about something is natural."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Facts or details that help someone understand something.",
+        "burmese_meaning": "သတင်းအချက်အလက်၊ သိရှိရန်အချက်အလက်",
+        "example_sentence": "The notice gives information about the new bus route."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "story",
+      "task_id": "CEFR1000-A2-0238",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a description of a series of real or imaginary events intended to entertain",
+      "candidate_level_assessment": "CAMBRIDGE_A2_NARRATIVE_SENSE_VS_OXFORD_A1_HEADWORD_POS_CONFLICT",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/story",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a description of a series of real or imaginary events intended to entertain",
+          "search_extract": "a description of a series of real or imaginary events which is intended to entertain people",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "story n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "story n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 750,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပုံပြင်၊ ဇာတ်လမ်း",
+        "observation": "ပုံပြင်၊ ဇာတ်လမ်း",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "My grandmother told us a funny story.",
+        "grammar": "ပုံပြင် can imply fiction; ဇာတ်လမ်း is broader and can include real events.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Told us a funny story uses tell + indirect object + direct object; story is a singular count noun."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A description of events, real or imagined, told or written for others.",
+        "burmese_meaning": "ပုံပြင်၊ ဇာတ်လမ်း",
+        "example_sentence": "My grandmother told us a funny story."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "area",
+      "task_id": "CEFR1000-A2-0229",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a region of a country or city",
+      "candidate_level_assessment": "CAMBRIDGE_A2_REGION_VS_OXFORD_A1_AND_EXAMPLE_B1_PART_SENSE",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/area",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a region of a country or city",
+          "search_extract": "a region of a country or city",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "area n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "area n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 41,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "နေရာဒေသ၊ ဧရိယာ",
+        "observation": "နေရာဒေသ၊ ဧရိယာ",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "This area is reserved for visitors.",
+        "grammar": "နေရာဒေသ fits a region; ဧရိယာ is common in measured/technical contexts. Current example describes a designated visitor space.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Is reserved for visitors is a present-simple passive; the example selects a designated part of a building/land, not clearly a region."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A particular part of a place or region.",
+        "burmese_meaning": "နေရာဒေသ၊ ဧရိယာ",
+        "example_sentence": "This area is reserved for visitors."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "team",
+      "task_id": "CEFR1000-A2-0207",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "a group of people who play a sport or game together against another group",
+      "candidate_level_assessment": "CAMBRIDGE_A2_SPORT_VS_B1_WORK_TEAM_AND_OXFORD_A1",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/team",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a group of people who play a sport or game together against another group",
+          "search_extract": "a group of people who play a sport or game together against another group of players",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "team n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "team n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 775,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အသင်း၊ အဖွဲ့",
+        "observation": "အသင်း၊ အဖွဲ့",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Our team meets every Monday morning.",
+        "grammar": "အသင်း often fits sport; အဖွဲ့ is broader and fits a work group. The example selects a work team.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Our team meets every Monday uses a singular collective noun and verb in standard British English when treated as one unit."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A group of people who work or play together.",
+        "burmese_meaning": "အသင်း၊ အဖွဲ့",
+        "example_sentence": "Our team meets every Monday morning."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "while",
+      "task_id": "CEFR1000-A2-0204",
+      "part_of_speech": "conjunction",
+      "exact_sense_summary": "during the time that another action is happening",
+      "candidate_level_assessment": "ALIGNS_A2_TIME_CONJUNCTION_AND_OXFORD_A2_HEADWORD_POS",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/while",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "during the time that another action is happening",
+          "search_extract": "during the time that",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "while conj. is listed under Oxford A2; headword/POS evidence only.",
+          "search_extract": "while conj.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 6,
+          "pdf_line": 1780,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "နေစဉ်၊ အချိန်အတွင်း",
+        "observation": "နေစဉ်၊ အချိန်အတွင်း",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I listened to music while I cooked dinner.",
+        "grammar": "နေစဉ် is the more natural concise conjunction; အချိန်အတွင်း can suggest a time limit.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "The while-clause gives the time of the main past-simple action. With the clause at the end, no comma is normally needed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "During the time that something else is happening.",
+        "burmese_meaning": "နေစဉ်၊ အချိန်အတွင်း",
+        "example_sentence": "I listened to music while I cooked dinner."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "change",
+      "task_id": "CEFR1000-A2-0217",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "to become different or make someone or something become different",
+      "candidate_level_assessment": "CAMBRIDGE_A2_DIFFERENT_SENSE_BUT_EXAMPLE_SELECTS_A1_SWITCH_SENSE",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/change",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "to become different or make someone or something become different",
+          "search_extract": "to become different, or to make someone or something become different",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "change v., n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "change v., n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 138,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပြောင်းလဲသည်",
+        "observation": "ပြောင်းလဲသည်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "We need to change the meeting time.",
+        "grammar": "ပြောင်းလဲသည် suits become different; in change the meeting time, အချိန်ကို ပြောင်းသည် is more natural.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Need to + base verb is correct; change takes the object the meeting time. This can mean replacing one scheduled time with another."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To make or become different.",
+        "burmese_meaning": "ပြောင်းလဲသည်",
+        "example_sentence": "We need to change the meeting time."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "future",
+      "task_id": "CEFR1000-A2-0265",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "the time that is to come",
+      "candidate_level_assessment": "CAMBRIDGE_B1_TIME_SENSE_NOT_A2_GRAMMAR_SENSE",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/future",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "the time that is to come",
+          "search_extract": "the time that is to come",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "future n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "future n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 327,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အနာဂတ်",
+        "observation": "အနာဂတ်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "He hopes to start his own business in the future.",
+        "grammar": "အနာဂတ် is accurate for time to come. Cambridge A2 refers to the grammatical future form, not this noun sense.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "In the future is a time expression; hopes to start is not teaching the grammatical future form."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The time that will come after the present.",
+        "burmese_meaning": "အနာဂတ်",
+        "example_sentence": "He hopes to start his own business in the future."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "job",
+      "task_id": "CEFR1000-A2-0222",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "regular work done to earn money",
+      "candidate_level_assessment": "CAMBRIDGE_A1_PAID_EMPLOYMENT_SENSE_NOT_A2_TASK_SENSE",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/job",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "regular work done to earn money",
+          "search_extract": "the regular work that you do in order to earn money",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "job n. is listed under Oxford A1; headword/POS evidence only.",
+          "search_extract": "job n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 415,
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အလုပ်အကိုင်",
+        "observation": "အလုပ်အကိုင်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "She found a new job in a factory.",
+        "grammar": "အလုပ်အကိုင် fits paid employment. Cambridge A2 piece-of-work sense is closer to လုပ်စရာအလုပ် or တာဝန်.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Found a new job in a factory selects paid employment; job is a singular count noun and takes a."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Paid work that someone does regularly.",
+        "burmese_meaning": "အလုပ်အကိုင်",
+        "example_sentence": "She found a new job in a factory."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}

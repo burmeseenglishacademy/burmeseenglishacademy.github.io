@@ -63,43 +63,62 @@
     "final_shortlist_audio_listened": false,
     "physical_iphone_safari_evidence": false,
     "production_deployment_confirmed": false,
-    "source_lead_tasks": 114,
+    "source_lead_tasks": 127,
     "source_lead_tasks_by_level": {
       "A1": 32,
-      "A2": 2,
+      "A2": 15,
       "B1": 15,
       "B2": 23,
       "C1": 42
     },
-    "source_url_references": 224,
-    "unique_source_urls": 168,
+    "source_url_references": 254,
+    "unique_source_urls": 183,
     "latest_author_side_research": {
       "observed_on": "2026-12-02",
-      "packet": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-LOCOMOTION-AND-DAILY-VERB-CROSS-PUBLISHER-TRIAGE.json",
-      "records": 10,
+      "packet": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+      "records": 15,
       "headwords": [
-        "come",
-        "eat",
-        "drink",
-        "look",
-        "sleep",
-        "wake",
-        "speak",
-        "walk",
-        "run",
-        "stand"
+        "actually",
+        "almost",
+        "able",
+        "available",
+        "company",
+        "someone",
+        "health",
+        "information",
+        "story",
+        "area",
+        "team",
+        "while",
+        "change",
+        "future",
+        "job"
       ],
-      "status": "CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_CONFLICT_TRIAGE_ONLY",
-      "direct_cambridge_page_access": "HTTP_403_FOR_ALL_TEN",
-      "direct_oxford_pdf_access": "CONFIRMED",
-      "cross_publisher_conflicts": [
-        "wake",
-        "walk",
-        "stand"
+      "status": "CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_CROSS_PUBLISHER_TRIAGE_ONLY",
+      "direct_cambridge_page_access": "HTTP_403_FOR_ALL_FIFTEEN",
+      "direct_oxford_pdf_access": "CONFIRMED_DIRECT_OPENED",
+      "cambridge_a2_oxford_a2_alignments": [
+        "actually",
+        "almost",
+        "able",
+        "available",
+        "while"
       ],
-      "definition_example_sense_mismatches": [
-        "eat",
-        "speak"
+      "cambridge_a2_oxford_a1_headword_pos_differences": [
+        "company",
+        "someone",
+        "health",
+        "information",
+        "story",
+        "area",
+        "team"
+      ],
+      "selected_sense_or_example_challenges": [
+        "change",
+        "future",
+        "job",
+        "area",
+        "team"
       ]
     },
     "independently_checked_by_level": {

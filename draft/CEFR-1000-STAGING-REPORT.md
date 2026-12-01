@@ -12,13 +12,13 @@
 | Level | Written shortlist entries | Independent checks completed | Independently approved | Tasks with author-side source leads |
 |---|---:|---:|---:|---:|
 | A1 | 200 | 0 | 0 | 32 |
-| A2 | 200 | 0 | 0 | 2 |
+| A2 | 200 | 0 | 0 | 15 |
 | B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **114** |
+| **Total** | **1,000** | **0** | **0** | **127** |
 
-The review-task file contains 1,000 tasks, 224 source-URL references (168 unique URLs) across 114 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 254 source-URL references (183 unique URLs) across 127 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -220,3 +220,28 @@ Updated author-side evidence totals: **114 tasks**, **224 URL references**, **16
 - The same run exposed a stale task-blob pin in the earlier A1 common-verb audit (job `142859621698`): its 32 tests passed, but the audit rejected the updated task manifest SHA. The packet and audit pin are corrected in the follow-up commit; this is a provenance repair, not an approval change.
 - Whole-manifest structural check job `142859883437` in run `46708066202` passed with A1=200, A2=200, B1=200, B2=200 and C1=200.
 - The release workflow remained fail-closed while human/audio/mobile/iPhone/hosting/deployment gates are absent. Its final post-repair run must be checked separately; no release readiness is inferred from the successful research/structural jobs.
+
+
+## Additional A2 cross-publisher exact-sense research — 2 December 2026
+
+A fifteen-record evidence packet now covers **actually, almost, able, available, company, someone, health, information, story, area, team, while, change, future and job**.
+
+Files:
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md`
+- `scripts/qa/audit_cefr1000_a2_cross_publisher.py`
+- `tests/test_cefr1000_a2_cross_publisher.py`
+
+The packet records Cambridge exact-sense search-result evidence and direct-opened Oxford 3000 headword/POS list observations, with per-source URLs, 2026-12-02 observation dates, PDF page/line locations, shortlist snapshots and author-side Myanmar/example notes. All fifteen Cambridge direct page opens returned HTTP 403; no direct Cambridge inspection is claimed. Oxford evidence is explicitly HEADWORD_POS_ONLY, not exact-sense certification.
+
+Key results:
+- Five Cambridge A2 exact-sense leads align with Oxford A2 headword/POS placements: **actually, almost, able, available, while**.
+- Seven Cambridge A2 selected-sense leads differ from Oxford A1 headword/POS placements: **company, someone, health, information, story, area, team**. These are source differences, not automatic corrections.
+- Three strong current-entry challenges: **change** (example can select Cambridge A1 switch sense), **future** (current time noun is Cambridge B1; Cambridge A2 is a grammar term), and **job** (current paid-employment sense is Cambridge A1; A2 is a separate piece-of-work sense).
+- Two further example mismatches: **area** and **team** use examples that select Cambridge B1 senses rather than the intended A2 senses.
+
+The fifteen corresponding A2 review tasks now contain Cambridge and Oxford source URLs and observation date 2026-12-02. Two already had source leads; thirteen are newly source-linked. All remain PENDING, with no reviewer identity/signature or approval. No shortlist wording, CEFR level, editorial hold or review flag was changed.
+
+A new parallel Actions job, `a2-cross-publisher-exact-sense-research-integrity`, runs the adversarial suite and frozen-source audit before the release-readiness gate. Existing A1 common-verb, A1 locomotion and A1 pronoun audit pins were refreshed to the new append-only review-task blob SHA; their frozen research snapshots were re-bound to that updated shared task inventory.
+
+Current author-side evidence totals are **127 tasks**, **254 URL references**, **183 unique URLs**; per-level source-lead tasks A1 32, A2 15, B1 15, B2 23, C1 42. Written counts remain 200 per level; independently checked and approved counts remain 0 in every level. Historical WordNet mapping and project-wide named-entity screening remain NOT PERFORMED.
