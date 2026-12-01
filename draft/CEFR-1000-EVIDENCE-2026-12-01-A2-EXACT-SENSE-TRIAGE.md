@@ -31,6 +31,20 @@
 - **must:** မဖြစ်မနေ လုပ်ရမည် matches obligation; do not mix this with inference (“must be”) or advice.
 - **however:** သို့သော် is concise and written; ဒါပေမဲ့ is more conversational. The semicolon + however + comma construction is grammatical.
 
+
+## Publisher source URLs
+
+- [world — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/dictionary/learner-english/world)
+- [team — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/dictionary/learner-english/team)
+- [actually — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/dictionary/learner-english/actually)
+- [public — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/us/dictionary/learner-english/public)
+- [system — Cambridge Essential British English Dictionary](https://dictionary.cambridge.org/dictionary/essential-british-english/system)
+- [power — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/us/dictionary/learner-english/power)
+- [life — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/dictionary/learner-english/life)
+- [company — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/us/dictionary/learner-english/company)
+- [must — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/dictionary/learner-english/must)
+- [however — Cambridge Learner's Dictionary](https://dictionary.cambridge.org/us/dictionary/learner-english/however)
+
 ## Source limitations and review boundary
 
 All publisher evidence in this packet is from Cambridge search-index extracts observed on 2026-12-01. Direct page inspection was not performed in this pass. Source URLs, per-sense CEFR labels, capture methods and sense-alignment notes are preserved in the JSON packet.
