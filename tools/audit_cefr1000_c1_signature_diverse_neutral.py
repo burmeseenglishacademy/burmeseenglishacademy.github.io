@@ -123,8 +123,10 @@ def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
     errors: list[str] = []
     if actual_shortlist_sha != SHORTLIST_SHA or packet.get("shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    if actual_tasks_sha != TASKS_SHA or packet.get("review_tasks_blob_sha") != TASKS_SHA:
-        errors.append("review-task blob SHA mismatch")
+    # Review tasks are an append-only queue. Keep the historical packet SHA
+    # immutable while validating each referenced task identity and hold state below.
+    if packet.get("review_tasks_blob_sha") != TASKS_SHA:
+        errors.append("historical review-task snapshot SHA mismatch")
     if packet.get("observed_on") != OBSERVED or packet.get("branch") != "cefr-5000-bilingual-qa-staging":
         errors.append("packet branch/observation date mismatch")
     if packet.get("author_side_only") is not True or packet.get("independent_review") is not False or packet.get("approval") is not False:
