@@ -1,5 +1,9 @@
 # CEFR-1000 C1 POS/sense/level challenge batch — 2026-12-01
 
+**Observation date:** 2026-12-01.
+
+**Evidence status:** Author-side source research only; this is not independent review, signoff, approval or verification.
+
 **Scope:** the user-approved 1,000-total A1–C1 project only. This batch does not revive the superseded 5,000-word plan.
 
 **Frozen inputs:** shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; independent review-task blob `f8bb730fedb04b0611b312a1815fff224cda8bd1`. Neither frozen input was edited in this batch.
