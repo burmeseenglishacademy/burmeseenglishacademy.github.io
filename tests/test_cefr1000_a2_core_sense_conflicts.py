@@ -2,7 +2,7 @@
 """Adversarial tests for the A2 core-sense research and no-approval boundary."""
 from pathlib import Path
 import copy, json, sys, unittest
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"/"qa"))
 from audit_cefr1000_a2_core_sense_conflicts import validate_data
 SHORTLIST=json.loads((ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json").read_text(encoding="utf-8"))
