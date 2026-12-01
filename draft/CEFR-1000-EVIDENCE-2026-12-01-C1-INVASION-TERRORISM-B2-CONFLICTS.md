@@ -9,6 +9,8 @@
 
 ## Method and limits
 
+The review-task SHA above is a capture-time provenance pointer, not a permanent hash lock on the shared task inventory. The audit verifies the exact two target task rows, their pending review state and their empty task-level source fields. New author-side evidence added to unrelated tasks must not invalidate this packet.
+
 Seven publisher source records were observed on 2026-12-01: three Cambridge dictionary extracts, two Oxford War and conflict topic-list entries, and two Oxford 5000 by CEFR level PDF entries. Direct attempts to open the Cambridge pages returned HTTP 403. The Oxford War and conflict topic page opened successfully; the relevant entries were found at lines 2424–2426 (invasion) and 4199–4201 (terrorism). The Oxford 5000 PDF also opened successfully: its B2 heading is at lines 3–5, with invasion at line 294 and terrorism at line 449. The Oxford CEFR methodology page direct-open attempt returned HTTP 403; its search result states that CEFR describes learner abilities and that Oxford's core word lists are aligned to CEFR as learner guidance.
 
 The Cambridge extracts give explicit B2 labels for the exact selected noun senses. Oxford's War and conflict topic list also tags both nouns B2. These observations challenge the provisional C1 placements, but they do not authorize automatic re-tiering. Oxford itself frames CEFR as a description of learner abilities, not an absolute level assigned to every individual word; topic-list tags are useful publisher evidence, not a universal lexical test.
