@@ -12,7 +12,7 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-01-B1-FOUNDATIONAL-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "1cd50b9f17259d663b02cfabc3a863564dda7da7"
+TASKS_SHA = "d359cbe47e4ea334fa931efe3fbdde0fa1214928"
 SOURCE_SHA = "b04dd85db5cfae131c25aa4c73109778991b6fdc"
 OBSERVED = "2026-12-01"
 EXPECTED = {
@@ -161,7 +161,7 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any],
                 if not url.startswith("https://dictionary.cambridge.org/"):
                     errors.append(f"{word}: Cambridge source must use official Cambridge domain")
             elif publisher == "Oxford University Press":
-                if url != "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000.":
+                if url != "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000":
                     errors.append(f"{word}: Oxford source must use the official Oxford 3000 wordlist")
             else:
                 errors.append(f"{word}: unexpected publisher")
