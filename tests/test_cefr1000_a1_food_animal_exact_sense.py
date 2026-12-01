@@ -82,7 +82,7 @@ class A1FoodAnimalExactSenseTests(unittest.TestCase):
     def test_milk_definition_scope_risk_is_flagged(self):
         _, _, packet = self.fresh()
         milk = next(r for r in packet["records"] if r["headword"] == "milk")
-        self.assertTrue(any("human milk" in risk for risk in milk["unresolved_risks"]))
+        self.assertTrue(any("only animals" in risk for risk in milk["unresolved_risks"]))
 
     def test_shortlist_snapshot_tampering_rejected(self):
         s, t, p = self.fresh()
