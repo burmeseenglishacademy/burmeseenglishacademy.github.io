@@ -112,7 +112,8 @@ def task_source_fields_match(packet, task_id, task):
         except ValueError:
             return False
         if parsed.scheme != "https" or parsed.hostname not in (
-                "dictionary.cambridge.org", "www.oxfordlearnersdictionaries.co.uk"):
+                "dictionary.cambridge.org", "www.oxfordlearnersdictionaries.co.uk",
+                "www.oxfordlearnersdictionaries.com"):
             return False
     return True
 
