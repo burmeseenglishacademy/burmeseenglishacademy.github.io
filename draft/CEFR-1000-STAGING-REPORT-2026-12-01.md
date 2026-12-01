@@ -1040,3 +1040,15 @@ The first misconstrue audit commit `160877f964c875b8df233c8be165d3167a32efb8` ha
 - No approved release candidate, production deployment run, live-site HTTP 200 confirmation or production manifest verification exists.
 
 **Disposition remains STAGING ONLY.** No shortlist retiering, task approval, merge, main-branch write, publication or deployment was performed. All 1,000 words remain on editorial hold.
+
+
+## Partial GitHub Pages size measurement — 2026-12-01
+
+A fresh GitHub API snapshot of the staging branch at `f17d88fe8cc7fc2f7b7cda7099611af22088f3d0` measured:
+
+- Recursive staging Git-tree blob sum: **157,214,760 bytes (149.93 MiB)** across 6,227 blobs. This is a source-tree snapshot only; it excludes Git history and is not the published Pages artifact.
+- Repository API metadata: **127,163 KiB (approximately 124.18 MiB)**. The repository's default branch is `main`; this repository-level figure is not a branch-specific staging measurement.
+- These partial values are below the documented 1 GiB repository/site size figures, but they do **not** verify the total source repository including history or the final published artifact.
+- Published CEFR-1000 artifact bytes, real monthly bandwidth, Pages build/deployment duration and production build rate remain unmeasured. No final production deployment exists from which to obtain those measurements.
+
+Therefore the `github_pages_hosting` gate remains `NOT_VERIFIED`; this partial measurement is recorded as context only and is not a hosting signoff.
