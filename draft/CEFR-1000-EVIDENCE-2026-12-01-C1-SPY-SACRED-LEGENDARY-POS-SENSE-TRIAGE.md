@@ -5,7 +5,7 @@
 - Branch: `cefr-5000-bilingual-qa-staging`
 - Observation date: 2026-12-01
 - Frozen shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
-- Updated review-task blob after adding only source URLs/date for these three rows: `1fac127729a151e527369b4e012cb9d5270f4c4b`
+- Updated review-task blob after adding only source URLs/date for these three rows: `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`
 - Packet: `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SPY-SACRED-LEGENDARY-POS-SENSE-TRIAGE.json`
 - Publisher source records: 13; direct publisher page inspections: 2; independent approvals: 0.
 
@@ -68,7 +68,7 @@ The English definition and example select the famous/admired sense, not the “f
 
 All source URLs, search-result references, direct-open attempts/statuses, exact POS, observed labels and date are retained in the JSON packet. The two direct inspections are Oxford's War and conflict topic list and Oxford's sacred entry. Cambridge and most Oxford entry-page attempts were blocked with HTTP 403; this is disclosed rather than silently treated as direct access.
 
-No CEFR level, shortlist definition, Myanmar meaning or example was changed. Only `source_evidence_urls` and `source_observed_on` were populated for the three matching review tasks. All reviewer identities/signatures remain null, all review dimensions remain pending, and all approvals remain false.
+No CEFR level, shortlist definition, Myanmar meaning or example was changed. Only `source_evidence_urls` and `source_observed_on` were populated for the three matching review tasks. For `spy`, the task's Cambridge learner-entry URL is also represented in the main source evidence; the Oxford 5000 PDF and Oxford core-list methodology URL are now separately classified in the JSON packet as contextual word/POS and methodology references, not exact-sense CEFR proof. All reviewer identities/signatures remain null, all review dimensions remain pending, and all approvals remain false.
 
 No WordNet version or synset was supplied; no CEFR level was inferred from WordNet. Historical WordNet/synset provenance and the project-wide named-entity/homonym audit remain **NOT PERFORMED**. These three target forms are ordinary common lexical items; proper names occurring in publisher examples are not project vocabulary candidates.
 

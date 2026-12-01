@@ -176,7 +176,7 @@ class SourceRegisterTests(unittest.TestCase):
 
     def test_record_observation_date_must_match_its_task(self):
         register = copy.deepcopy(SOURCE_REGISTER)
-        register["records"][-1]["source_observed_on"] = "2026-11-30"
+        register["records"][-1]["source_observed_on"] = "2026-11-29"
         self.assertTrue(any("invalid/mismatched observation date" in e for e in self.validate(register=register)))
 
 

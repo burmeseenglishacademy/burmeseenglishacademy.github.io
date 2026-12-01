@@ -4,7 +4,7 @@
 **Scope:** User-approved CEFR-1000 only; five existing C1 shortlist tasks.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
-**Review-task blob:** `55d893c5ca5eb597e88264ce9b682349e046d7cc`  
+**Review-task blob:** `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`  
 **Status:** Author-side publisher search-result research only; this is not an independent review, approval or release. No approval is claimed or recorded.
 
 ## Findings

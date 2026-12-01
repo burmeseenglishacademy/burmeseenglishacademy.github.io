@@ -57,8 +57,10 @@ class C1DignityHarassmentTests(unittest.TestCase):
   self.assertTrue(any("review-task blob SHA mismatch" in e for e in self.errors()))
  def test_note_must_retain_source_urls(self):
   p=self.root/audit.NOTE; s=p.read_text(encoding="utf-8")
-  p.write_text(s.replace("https://dictionary.cambridge.org/dictionary/english/harassment","https://example.invalid/harassment"),encoding="utf-8")
-  self.assertTrue(any("source URL missing" in e for e in self.errors()))
+  source_url=next(iter(audit.EXPECTED["CEFR1000-C1-0896"]["sources"]))
+  self.assertIn(source_url,s)
+  p.write_text(s.replace(source_url,"https://example.invalid/harassment",1),encoding="utf-8")
+  self.assertTrue(any("source URL missing from note" in e for e in self.errors()))
  def test_task_identity_cannot_be_reassigned(self):
   d=self.packet(); d["entries"][0]["task_id"]="CEFR1000-C1-0999"; self.save(d)
   self.assertTrue(any("unexpected task ID" in e for e in self.errors()))

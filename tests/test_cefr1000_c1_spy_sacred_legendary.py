@@ -163,6 +163,12 @@ class C1SpySacredLegendaryTests(unittest.TestCase):
         self.save_tasks(data)
         self.assertTrue(any("task source URL/date fields mismatch" in e for e in self.errors()))
 
+    def test_task_context_sources_cannot_claim_independent_review(self):
+        data = self.packet()
+        data["task_source_references"][0]["independent_review"] = True
+        self.save_packet(data)
+        self.assertTrue(any("task source URL/date fields mismatch" in e for e in self.errors()))
+
     def test_review_status_cannot_be_advanced(self):
         data = self.tasks()
         row = next(x for x in data["tasks"] if x["headword"] == "sacred" and x["level"] == "C1")
