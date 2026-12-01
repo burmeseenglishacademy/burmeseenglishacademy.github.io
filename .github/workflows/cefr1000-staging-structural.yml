@@ -28,6 +28,8 @@ on:
       - 'tests/test_cefr1000_c1_signature_diverse_neutral.py'
       - 'tools/audit_cefr1000_c1_consistently_naval_popularity.py'
       - 'tests/test_cefr1000_c1_consistently_naval_popularity.py'
+      - 'tools/audit_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble.py'
+      - 'tests/test_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -85,6 +87,8 @@ jobs:
           python -m unittest discover -s tests -p 'test_cefr1000_c1_signature_diverse_neutral.py' -v
           python tools/audit_cefr1000_c1_consistently_naval_popularity.py
           python -m unittest discover -s tests -p 'test_cefr1000_c1_consistently_naval_popularity.py' -v
+          python tools/audit_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble.py
+          python -m unittest discover -s tests -p 'test_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble.py' -v
           python tests/test_cefr1000_evidence_notes.py
       - name: Exercise adversarial provenance regressions
         run: python -m unittest discover -s tests -p 'test_cefr1000_review_intake_provenance.py' -v
