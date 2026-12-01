@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "observed_on": "2026-12-01",
+  "status": "AUTHOR_SIDE_PUBLISHER_RESEARCH_ONLY_NOT_INDEPENDENT_SIGNOFF",
+  "provenance": {
+    "branch": "cefr-5000-bilingual-qa-staging",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "b1ddf387c34b8e0075e85ad87dab8dec099b5989",
+    "task_inventory_unchanged": true,
+    "source_batch_blob_shas": {
+      "batch58": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "batch59": "228c772697e4879f6b8a30f85709d188a1df266c"
+    }
+  },
+  "access_limitations": [
+    "Cambridge Dictionary entries were retrieved as publisher search-indexed extracts; direct opens returned HTTP 403.",
+    "Several Oxford entries were search-indexed only; arbitrariness and culpability entries were directly opened.",
+    "Oxford 5000 PDF was directly opened and exact-text searched; no exact match for the eight headwords. Absence from this curated list is not proof of non-C1.",
+    "Oxford C2 topic metadata is a publisher signal requiring independent adjudication, not an automatic CEFR decision.",
+    "No CEFR label is inferred from dictionary formality, advanced-resource inclusion, nearby unrelated widgets, WordNet, frequency alone, or curated-list omission."
+  ],
+  "records": [
+    {
+      "word": "abstruse",
+      "task_id": "CEFR1000-C1-0996",
+      "pos": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+      "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+      "english": "Difficult to understand because the ideas are unusually complex.",
+      "myanmar": "အယူအဆများ အလွန်ရှုပ်ထွေး၍ နားလည်ရခက်သော",
+      "example": "The lecturer explained the abstruse theory with a simple diagram.",
+      "exact_sense": "Difficult to understand; Oxford marks the entry formal and often disapproving.",
+      "cefr": "No explicit CEFR band in the retrieved entry extract. Cambridge Advanced index inclusion is not a CEFR band. Not found by exact-text search in the Oxford 5000 PDF; omission is not proof of non-C1.",
+      "english_triage": "The frozen gloss adds a cause ('because the ideas are unusually complex') not required by the dictionary definition. Consider 'Difficult to understand, especially because it is complex or highly technical.'",
+      "myanmar_triage": "Understandable for a theory/idea sense; a shorter alternative is 'နားလည်ရခက်သော၊ အလွန်ရှုပ်ထွေးသော'.",
+      "example_triage": "Grammatical and contextually plausible; 'abstruse theory' is suitable.",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/abstruse",
+        "https://assets.cambridge.org/97813166/30068/index/9781316630068_index.pdf",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    },
+    {
+      "word": "acrimonious",
+      "task_id": "CEFR1000-C1-0997",
+      "pos": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+      "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+      "english": "Marked by bitter anger in speech or disagreement.",
+      "myanmar": "အငြင်းပွားရာတွင် ခါးသီးသော ဒေါသစကားများ ပါဝင်သော",
+      "example": "The meeting ended after an acrimonious argument about funding.",
+      "exact_sense": "Of an argument or similar exchange: angry and full of strong bitter feelings and words.",
+      "cefr": "Oxford topic metadata shows C2 (Feelings), challenging provisional C1. Cambridge entry has no explicit CEFR label in the retrieved extract. Not found in the Oxford 5000 PDF.",
+      "english_triage": "Current gloss is close; consider including unpleasant feelings beyond speech: 'Involving strong anger, bitter disagreement and unpleasant feelings.'",
+      "myanmar_triage": "Current Burmese may over-focus on angry words. Consider 'ဒေါသ၊ အငြင်းပွားမှုနှင့် ခါးသီးသော ခံစားချက်များ ပြင်းထန်စွာ ပါဝင်သော'.",
+      "example_triage": "Grammatical and natural; Cambridge/Oxford collocations support acrimonious dispute/debate/divorce.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/acrimonious",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/acrimonious",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    },
+    {
+      "word": "adulation",
+      "task_id": "CEFR1000-C1-0998",
+      "pos": "noun",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+      "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+      "english": "Excessive praise or admiration directed towards someone.",
+      "myanmar": "တစ်စုံတစ်ဦးကို အလွန်အကျွံ ချီးမွမ်းလေးစားခြင်း",
+      "example": "The singer found the constant adulation difficult to handle.",
+      "exact_sense": "Very great admiration or praise for someone, especially more than is deserved or necessary.",
+      "cefr": "No explicit CEFR band in the retrieved entries. Not found in the Oxford 5000 PDF; C1 remains unsubstantiated, not disproved.",
+      "english_triage": "Current definition captures the excessive-praise sense well.",
+      "myanmar_triage": "Current wording is semantically aligned; fluent Myanmar review should check register and naturalness.",
+      "example_triage": "Grammatical; 'constant adulation' is natural.",
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/adulation",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/adulation",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    },
+    {
+      "word": "acquiescence",
+      "task_id": "CEFR1000-C1-0968",
+      "pos": "noun",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "english": "Acceptance of a situation without open protest, often unwillingly.",
+      "myanmar": "မနှစ်သက်သော်လည်း ပွင့်လင်းစွာ မကန့်ကွက်ဘဲ လက်ခံလိုက်ခြင်း",
+      "example": "Her silence was mistaken for acquiescence to the new policy.",
+      "exact_sense": "Willing acceptance or agreement with a request, opinion or plan, often reluctantly or without open protest.",
+      "cefr": "Oxford topic metadata shows C2 (Discussion and agreement), challenging provisional C1. Cambridge entry has no explicit CEFR label in the retrieved extract. Not found in Oxford 5000 PDF.",
+      "english_triage": "Current gloss is plausible but may be too limited to 'a situation'; consider another person's request, opinion or plan.",
+      "myanmar_triage": "Current meaning captures reluctance. Consider including the object of acceptance: 'တစ်စုံတစ်ဦး၏ ဆန္ဒ၊ အယူအဆ သို့မဟုတ် အစီအစဉ်ကို မနှစ်သက်သော်လည်း လက်ခံလိုက်ခြင်း'.",
+      "example_triage": "Grammatical. 'Acquiescence to the new policy' is supported by Cambridge's 'acquiescence to the plan'; Cambridge also records 'acquiescence in a policy'.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/acquiescence",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/acquiescence",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    },
+    {
+      "word": "assiduous",
+      "task_id": "CEFR1000-C1-0972",
+      "pos": "adjective",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "english": "Showing steady and careful effort over a long period.",
+      "myanmar": "အချိန်ကြာမြင့်စွာ ဇွဲရှိရှိနှင့် ဂရုတစိုက် ကြိုးစားလုပ်ဆောင်သော",
+      "example": "Her assiduous preparation helped the research team avoid errors.",
+      "exact_sense": "Working very hard and taking great care that everything is done as well as possible.",
+      "cefr": "Oxford topic metadata shows C2 (Personal qualities), challenging provisional C1. Cambridge entry has no explicit CEFR label in the retrieved extract. Not found in Oxford 5000 PDF.",
+      "english_triage": "Current gloss adds duration and underplays attention to detail. Consider 'Working very hard and carefully, with close attention to detail.'",
+      "myanmar_triage": "Consider emphasising care over details rather than duration: 'အသေးစိတ်အချက်များကို ဂရုစိုက်ပြီး အလွန်ကြိုးစားလုပ်ဆောင်သော'.",
+      "example_triage": "Grammatical, but 'assiduous preparation' is less directly supported than 'assiduous research/efforts'. Consider 'Her assiduous attention to detail helped the research team avoid errors.'",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/assiduous",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/assiduous",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    },
+    {
+      "word": "arbitrariness",
+      "task_id": "CEFR1000-C1-0971",
+      "pos": "noun",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "english": "The quality of being based on personal choice rather than a fair rule.",
+      "myanmar": "တရားမျှတသော စည်းမျဉ်းအစား ကိုယ်ပိုင်သဘောအတိုင်း ဆုံးဖြတ်ခြင်း၏ သဘောသဘာဝ",
+      "example": "Workers criticised the arbitrariness of the promotion decisions.",
+      "exact_sense": "(1) Not seeming based on a reason, system or plan and sometimes unfair; (2) formal use of power without limits or consideration for others.",
+      "cefr": "No CEFR label on the directly opened headword entry. The separate word-of-day widget's C1 label belongs to 'mobilize', not arbitrariness. Not found in Oxford 5000 PDF.",
+      "english_triage": "Current gloss is narrower than sense 1. Consider 'The quality of seeming to have no clear reason, system or plan, and sometimes being unfair.'",
+      "myanmar_triage": "Current gloss focuses on personal choice versus fairness. Consider adding absence of a clear reason/system: 'ရှင်းလင်းသော အကြောင်းပြချက် သို့မဟုတ် စနစ်မရှိဘဲ ကိုယ်ပိုင်သဘောအတိုင်း ဆုံးဖြတ်နေသည့် သဘောသဘာဝ (တစ်ခါတစ်ရံ မမျှတမှု)'.",
+      "example_triage": "Grammatical and aligned with sense 1. Keep sense 2 separate if it is intentionally taught.",
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/arbitrariness",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    },
+    {
+      "word": "culpability",
+      "task_id": "CEFR1000-C1-0978",
+      "pos": "noun",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "english": "Responsibility for a mistake or harmful action.",
+      "myanmar": "အမှား သို့မဟုတ် ထိခိုက်နစ်နာစေသော လုပ်ရပ်အတွက် အပြစ်တာဝန်ရှိမှု",
+      "example": "The investigation examined each manager's culpability in the incident.",
+      "exact_sense": "The fact of being responsible and deserving blame for having done something wrong.",
+      "cefr": "No CEFR label on the directly opened headword entry. The separate word-of-day widget's B1 label belongs to 'moonlight', not culpability. Not found in Oxford 5000 PDF.",
+      "english_triage": "Current gloss is close but should preserve deserving blame: 'The fact of being responsible and deserving blame for something wrong.'",
+      "myanmar_triage": "Consider 'အမှားပြုလုပ်မှုအတွက် တာဝန်ရှိပြီး အပြစ်တင်ခံထိုက်မှု' to retain the blame component.",
+      "example_triage": "Grammatical and natural; 'culpability for the safety failures' is an alternative.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/culpability",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/culpability",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    },
+    {
+      "word": "salience",
+      "task_id": "CEFR1000-C1-0995",
+      "pos": "noun",
+      "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+      "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+      "english": "The quality of being especially noticeable or important in a particular situation.",
+      "myanmar": "အခြေအနေတစ်ခုတွင် အထူးထင်ရှားပြီး အရေးပါနေမှု",
+      "example": "The salience of safety concerns increased after the accident.",
+      "exact_sense": "The quality of being particularly important or easy to notice; relevance to what is happening or being discussed.",
+      "cefr": "No explicit CEFR band in the retrieved entries. Not found in Oxford 5000 PDF; C1 remains unsubstantiated, not disproved.",
+      "english_triage": "Current gloss is close; consider retaining contextual relevance as well as noticeability/importance.",
+      "myanmar_triage": "Understandable; a fluent reviewer may consider 'အထူးထင်ရှားခြင်း သို့မဟုတ် ဆွေးနွေးနေသည့်အကြောင်းအရာနှင့် အရေးပါစွာ ဆက်စပ်နေခြင်း'.",
+      "example_triage": "Grammatical and natural; 'salience of safety concerns' is a suitable noun phrase.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/salience",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/salience",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+      ]
+    }
+  ],
+  "global_risks": {
+    "wordnet": "No WordNet version, synset or WordNet-derived CEFR assignment was used. Historical source ancestry for batches 58/59 and the project-wide legacy WordNet audit remain unresolved.",
+    "named_entities": "The eight frozen forms are treated as lowercase common lexical headwords in the selected senses. No proper-name sense is selected here; this is not a project-wide named-entity/homonym audit.",
+    "approval": "No shortlist or task review flag, reviewer identity, signature, CEFR level or approval field was changed. All eight remain pending and held."
+  }
+}
