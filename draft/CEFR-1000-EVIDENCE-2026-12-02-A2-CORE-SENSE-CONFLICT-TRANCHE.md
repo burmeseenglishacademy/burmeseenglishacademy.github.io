@@ -8,7 +8,7 @@
 - Review tasks: `draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json`, blob `61c4eeb74e0a3e514572a586b154404cb9363190`.
 - Branch: `cefr-5000-bilingual-qa-staging`.
 - Observation date: **2026-12-02**.
-- The eight task records now carry dated Cambridge URLs. Their review dimensions remain pending, reviewer identity/signature fields remain empty, and approval remains false. The canonical shortlist is unchanged.
+- The eight source URLs and 2026-12-02 observation dates are retained in this research packet and linked to the eight pending task IDs. The canonical review-task file remains byte-identical to its frozen baseline; review dimensions remain pending, reviewer identity/signature fields remain empty, and approval remains false. The canonical shortlist is unchanged.
 
 ## Source access limitations
 
