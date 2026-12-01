@@ -78,6 +78,11 @@ def audit_data(packet: dict, shortlist: dict, tasks: dict) -> list[str]:
         return errors + ["frozen shortlist must contain exactly 1000 entries"]
     if not isinstance(task_rows, list) or len(task_rows) != 1000:
         return errors + ["independent review task file must contain exactly 1000 tasks"]
+    # Packet shortlist_index is zero-based within the C1 200-entry slice, not
+    # the global 1,000-entry array. Resolve against that level-specific slice.
+    c1_entries = [row for row in entries if isinstance(row, dict) and row.get("level") == "C1"]
+    if len(c1_entries) != 200:
+        return errors + ["frozen C1 shortlist slice must contain exactly 200 entries"]
 
     by_task = {row.get("task_id"): row for row in task_rows if isinstance(row, dict)}
     records = packet.get("records")
@@ -111,7 +116,7 @@ def audit_data(packet: dict, shortlist: dict, tasks: dict) -> list[str]:
             errors.append(f"duplicate headword in packet: {expected_word}")
         seen_words.add(expected_word)
 
-        entry = entries[expected_index]
+        entry = c1_entries[expected_index]
         if (entry.get("word"), entry.get("part_of_speech"), entry.get("level")) != (
             expected_word, expected_pos, expected_level
         ):
