@@ -171,7 +171,7 @@ class InvasionTerrorismPacketTests(unittest.TestCase):
         row["source_evidence_urls"] = ["https://dictionary.cambridge.org/dictionary/learner-english/terrorism"]
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
         errors = audit(self.root)
-        self.assertTrue(any("review_tasks_blob_sha" in e for e in errors) or any("task-level source evidence fields changed" in e for e in errors))
+        self.assertTrue(any("task-level source fields changed" in e for e in errors))
 
 
 if __name__ == "__main__":
