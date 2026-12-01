@@ -152,9 +152,13 @@ class SourceRegisterTests(unittest.TestCase):
         tasks[task_id] = dict(tasks[task_id], approval=True)
         self.assertTrue(any("task must remain pending" in e for e in self.validate(tasks=tasks)))
 
-    def test_register_inventory_is_not_hard_coded_to_sixteen_records(self):
-        self.assertEqual(len(SOURCE_REGISTER["records"]), 21)
-        self.assertEqual(SOURCE_REGISTER["summary"]["records"], 21)
+    def test_register_inventory_includes_appended_a2_source_leads(self):
+        self.assertEqual(len(SOURCE_REGISTER["records"]), 34)
+        self.assertEqual(SOURCE_REGISTER["summary"]["records"], 34)
+        self.assertEqual(SOURCE_REGISTER["summary"]["records_by_shortlist_level"]["A2"], 15)
+        self.assertEqual(SOURCE_REGISTER["summary"]["explicit_label_matches"], 23)
+        self.assertEqual(SOURCE_REGISTER["summary"]["explicit_label_mismatches"], 7)
+        self.assertEqual(SOURCE_REGISTER["summary"]["independently_approved"], 0)
         self.assertEqual(self.validate(), [])
 
     def test_c2_publisher_label_is_a_valid_explicit_cefr_conflict(self):
@@ -171,7 +175,7 @@ class SourceRegisterTests(unittest.TestCase):
 
     def test_mixed_observation_dates_are_valid_when_each_task_matches(self):
         dates = {record["source_observed_on"] for record in SOURCE_REGISTER["records"]}
-        self.assertEqual(dates, {"2026-11-30", "2026-12-01"})
+        self.assertEqual(dates, {"2026-11-30", "2026-12-01", "2026-12-02"})
         self.assertEqual(self.validate(), [])
 
     def test_record_observation_date_must_match_its_task(self):
