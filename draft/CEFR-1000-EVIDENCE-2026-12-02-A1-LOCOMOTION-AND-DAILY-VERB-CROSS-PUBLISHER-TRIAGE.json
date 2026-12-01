@@ -1,0 +1,684 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "A1 exact-sense evidence and cross-publisher level-conflict triage for ten existing provisional verb entries. The shortlist is not changed and no entry is approved.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "83f03b8586f633df3a7252695d97b05ad354e47e"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Cambridge official dictionary search-result extracts; Oxford 3000 official publisher PDF opened directly and inspected as text.",
+    "direct_cambridge_page_access": "NOT_CONFIRMED_HTTP_403_FOR_ALL_TEN",
+    "direct_oxford_pdf_access": "CONFIRMED_DIRECT_OPENED",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "interpretation": {
+    "cefr": "Cambridge labels are exact-sense evidence leads. Oxford 3000 entries are headword/POS list placements only and must not be described as exact-sense labels. These sources do not constitute universal CEFR certification.",
+    "scope": "Evidence applies only to the POS and sense stated in each observation. Other senses and constructions may have different levels.",
+    "cross_publisher_conflicts": [
+      "wake: Cambridge A1 exact verb sense versus Oxford A2 headword/POS listing.",
+      "walk: Cambridge A1 exact movement sense versus Oxford A2 headword/POS listing.",
+      "stand: Cambridge A2 exact posture sense versus Oxford A1 headword/POS listing."
+    ],
+    "limitations": [
+      "All ten Cambridge dictionary page opens returned HTTP 403 on 2026-12-02; Cambridge evidence is retained as official search-result extracts, not direct page inspection.",
+      "Oxford PDF was directly opened; its level labels are headword/POS list evidence, not exact-sense evidence.",
+      "The eat definition and example select different A1 senses; the speak definition and example also select different A1 senses.",
+      "No Princeton WordNet synset mapping was performed.",
+      "No comprehensive named-entity or canonical-form screening was performed.",
+      "No independent human review, reviewer assignment, decision or approval was performed."
+    ]
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/dictionary/english/",
+    "oxford_3000_cefr_pdf": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+    "cefr_context": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from WordNet synset ordering, sense frequency or historical WordNet data."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "This ten-word tranche is not a project-wide named-entity or canonical-form screen."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "conflicts": [
+      "wake",
+      "walk",
+      "stand"
+    ],
+    "rule": "Only the explicitly documented source conflicts are identified; no project-wide conflict audit is claimed."
+  },
+  "records": [
+    {
+      "headword": "come",
+      "task_id": "CEFR1000-A1-0058",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "move or travel towards the speaker/listener or the place being discussed",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/come",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "move or travel towards the speaker/listener or the place being discussed",
+          "search_extract": "A1 movement towards the speaker or listener; arriving at a place and accompanying the speaker are also shown as A1 senses.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "come is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "come v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 162,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_ALIGN_AUTHOR_SIDE_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "လာသည်",
+        "observation": "လာသည် is a natural core gloss. In this directive, 'ဒီကို လာပါ' is more idiomatic than a bare dictionary gloss.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Please come here.",
+        "grammar": "'Please come here.' is a natural imperative. Here is a place adverb, so no preposition is needed.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The current example 'Please come here.' selects movement towards the speaker/listener and is a good match for the A1 movement sense.",
+        "Use come here, not come to here: here is a place adverb and does not normally take to in this construction.",
+        "Come can also mean arrive; do not treat every phrasal or idiomatic use of come as A1."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To move towards the speaker or a place.",
+        "burmese_meaning": "လာသည်",
+        "example_sentence": "Please come here."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "eat",
+      "task_id": "CEFR1000-A1-0074",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "put food into the mouth and swallow it",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/eat",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "put food into the mouth and swallow it",
+          "search_extract": "A1 food-swallowing sense; the same learner entry also labels the separate eat-a-meal sense A1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "eat is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "eat v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 234,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_ALIGN_BUT_DEFINITION_EXAMPLE_SENSE_MISMATCH",
+      "myanmar_qa": {
+        "current_gloss": "စားသည်",
+        "observation": "စားသည် is the natural core verb. For the existing example, 'အိမ်မှာ မနက်စာစားတယ်' is fluent and ordinary.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I eat breakfast at home.",
+        "grammar": "The sentence is grammatical. Eat breakfast is a normal meal collocation without an article; it selects the meal sense rather than the narrower swallow-food definition.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The definition selects the food-swallowing sense, but 'I eat breakfast at home.' selects the separate eat-a-meal sense; Cambridge labels both senses A1, yet the definition and example do not illustrate exactly the same sense.",
+        "A clearer example for the current definition could use a named food, but no shortlist wording is changed in this research packet.",
+        "Do not infer that every idiom or extended eat sense is A1."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To put food in your mouth and swallow it.",
+        "burmese_meaning": "စားသည်",
+        "example_sentence": "I eat breakfast at home."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "drink",
+      "task_id": "CEFR1000-A1-0075",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "put liquid into the mouth and swallow it",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/drink",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "put liquid into the mouth and swallow it",
+          "search_extract": "A1 liquid-taking sense; the separate habitual alcohol sense is labelled A2.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "drink is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "drink v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 224,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_ALIGN_A2_ALCOHOL_SENSE_SEPARATE",
+      "myanmar_qa": {
+        "current_gloss": "သောက်သည်",
+        "observation": "သောက်သည် is the natural general verb. 'လက်ဖက်ရည်သောက်ကြတယ်' fits the example.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "They drink tea every morning.",
+        "grammar": "Drink tea is grammatical with no article before the uncountable liquid noun. Every morning marks a habitual routine.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The example 'They drink tea every morning.' selects the A1 liquid sense and is aligned with the definition.",
+        "Cambridge distinguishes an A2 sense meaning to drink alcohol regularly; do not collapse that sense into the A1 liquid definition.",
+        "Drink is also a noun, with its own sense and level; this record concerns the verb only."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To take a liquid into your mouth and swallow it.",
+        "burmese_meaning": "သောက်သည်",
+        "example_sentence": "They drink tea every morning."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "look",
+      "task_id": "CEFR1000-A1-0067",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "direct the eyes in order to see",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/look",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "direct the eyes in order to see",
+          "search_extract": "A1 eye-direction sense; the direction-facing sense is separately labelled B2.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "look is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "look v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 454,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_ALIGN_B2_DIRECTION_SENSE_SEPARATE",
+      "myanmar_qa": {
+        "current_gloss": "ကြည့်သည်",
+        "observation": "ကြည့်သည် is the natural core gloss. 'ဘုတ်ကို ကြည့်ပါ' is a natural imperative translation.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Look at the board.",
+        "grammar": "Look at + noun phrase is the expected pattern. The imperative is grammatical and the sentence selects the eye-direction sense.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "'Look at the board.' selects the A1 eye-direction sense and is a strong example for the current definition.",
+        "The verb takes at before a noun object in this sense: look at the board, not look the board.",
+        "Cambridge also lists a B2 sense meaning to face a particular direction and linking-verb uses such as look happy; keep them separate."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To direct your eyes towards something.",
+        "burmese_meaning": "ကြည့်သည်",
+        "example_sentence": "Look at the board."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "sleep",
+      "task_id": "CEFR1000-A1-0198",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "be in the resting state while the body is inactive and the mind unconscious",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/sleep",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "be in the resting state while the body is inactive and the mind unconscious",
+          "search_extract": "A1 intransitive state-of-rest verb sense.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "sleep is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "sleep v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 714,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_ALIGN_AUTHOR_SIDE_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "အိပ်သည်",
+        "observation": "အိပ်သည် is accurate. In a full sentence, 'တစ်ညကို ရှစ်နာရီ အိပ်တယ်' sounds more natural when the duration is intended.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I sleep eight hours.",
+        "grammar": "Sleep is intransitive here. A duration phrase can appear directly ('sleep eight hours') or with for ('sleep for eight hours'); the latter is more explicit.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The example is grammatical; 'I sleep for eight hours.' is a slightly more explicit duration phrasing, but the omission of for is also possible with a duration expression.",
+        "Do not confuse the verb's A1 rest-state sense with idioms and phrasal verbs such as sleep on it or sleep over.",
+        "The separate construction 'a room sleeps four' is not the target sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To rest with your eyes closed and be unaware of your surroundings.",
+        "burmese_meaning": "အိပ်သည်",
+        "example_sentence": "I sleep eight hours."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "wake",
+      "task_id": "CEFR1000-A1-0199",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "become awake and conscious after sleeping, or cause someone to become awake",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/wake",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "become awake and conscious after sleeping, or cause someone to become awake",
+          "search_extract": "A1 verb sense for becoming awake or causing someone to wake; the page also gives wake up as a related everyday form.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "wake is listed as a verb under A2 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "wake v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 4,
+          "pdf_line": 864,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_VS_OXFORD_A2_HEADWORD_POS_CONFLICT_REQUIRES_INDEPENDENT_RESOLUTION",
+      "myanmar_qa": {
+        "current_gloss": "အိပ်ရာနိုးသည်",
+        "observation": "အိပ်ရာနိုးသည် is clear. In this context, 'ကျွန်တော် ခုနစ်နာရီမှာ နိုးတယ်' is natural.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I wake at seven.",
+        "grammar": "The intransitive present simple is grammatical for a routine. Wake up is the more common everyday phrasal form, but wake alone is valid.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Material cross-publisher conflict: Cambridge labels the selected wake verb sense A1, while the Oxford 3000 list places the headword wake v. under A2. Oxford is headword/POS list evidence, not a sense-specific label; a reviewer must resolve the discrepancy rather than automatically moving the entry.",
+        "'I wake at seven.' is grammatical, but 'I wake up at seven.' is more common in everyday conversation.",
+        "Wake has an A1 verb sense in Cambridge, while wake as a noun has unrelated water and funeral senses; keep POS separate."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To stop sleeping.",
+        "burmese_meaning": "အိပ်ရာနိုးသည်",
+        "example_sentence": "I wake at seven."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "speak",
+      "task_id": "CEFR1000-A1-0200",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "say something using the voice",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/speak",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "say something using the voice",
+          "search_extract": "A1 speaking-with-the-voice sense; Cambridge also labels speaking a language and speaking to someone as A1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "speak is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "speak v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 733,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_ALIGN_BUT_DEFINITION_EXAMPLE_SENSE_MISMATCH",
+      "myanmar_qa": {
+        "current_gloss": "စကားပြောသည်",
+        "observation": "စကားပြောသည် is natural. For the example, 'ကျောင်းမှာ အင်္ဂလိပ်လို ပြောတယ်' is fluent and more concise.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I speak English at school.",
+        "grammar": "Speak + language is grammatical without in. The sentence is a habitual present-simple statement.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The definition 'To say words aloud.' is narrower than the example 'I speak English at school.', which selects the separate A1 language-use sense; both are A1 in Cambridge but the definition and example should be aligned by an independent reviewer.",
+        "Speak a language is the natural pattern: 'speak English'; do not require 'speak in English' in this example.",
+        "Formal public-speaking and other extended uses must not be treated as automatically A1."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To say words aloud.",
+        "burmese_meaning": "စကားပြောသည်",
+        "example_sentence": "I speak English at school."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "walk",
+      "task_id": "CEFR1000-A1-0194",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "move on foot by putting one foot in front of the other",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/walk",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "move on foot by putting one foot in front of the other",
+          "search_extract": "A1 basic movement-on-foot sense; walking someone to a place and walking an animal are separately labelled B1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "walk is listed as a verb under A2 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "walk v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 4,
+          "pdf_line": 865,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_VS_OXFORD_A2_HEADWORD_POS_CONFLICT_REQUIRES_INDEPENDENT_RESOLUTION",
+      "myanmar_qa": {
+        "current_gloss": "လမ်းလျှောက်သည်",
+        "observation": "လမ်းလျှောက်သည် is the standard gloss. 'ကျောင်းကို လမ်းလျှောက်သွားကြတယ်' is natural for the example.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "We walk to school.",
+        "grammar": "Walk to school is a natural movement + destination pattern. No article is needed before school when it means the normal institution/activity.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Material cross-publisher conflict: Cambridge labels basic movement on foot A1, while the Oxford 3000 list places walk v. under A2. Oxford is a headword/POS list, not an exact-sense label; independent reviewers must compare scope and evidence before deciding.",
+        "The example 'We walk to school.' selects the basic movement sense and is grammatically natural.",
+        "Do not confuse the A1 movement sense with B1 walk someone to a place or walk a dog."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To move on foot at a normal speed.",
+        "burmese_meaning": "လမ်းလျှောက်သည်",
+        "example_sentence": "We walk to school."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "run",
+      "task_id": "CEFR1000-A1-0195",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "move on the feet at a faster speed than walking",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/run?q=run_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "move on the feet at a faster speed than walking",
+          "search_extract": "A1 basic fast-movement verb sense; separate senses for organizing, operating, flowing and other uses occur at higher or different levels.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "run is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "run v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 668,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_ALIGN_POLYSEMY_REQUIRES_SENSE_CONTROL",
+      "myanmar_qa": {
+        "current_gloss": "ပြေးသည်",
+        "observation": "ပြေးသည် is the natural movement verb. 'ပန်းခြံထဲမှာ ပြေးတယ်' is suitable for this example.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I run in the park.",
+        "grammar": "The present simple describes a routine or habit. In the park is a natural place phrase.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The example 'I run in the park.' selects the A1 physical-movement sense and is grammatical.",
+        "Run has many unrelated senses, including organize or manage, operate machinery, liquid flow and election candidacy; the A1 movement label must not be generalized to the whole polysemous headword.",
+        "British pronunciation and past forms run/ran/run should be checked in later audio production."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To move on foot faster than walking.",
+        "burmese_meaning": "ပြေးသည်",
+        "example_sentence": "I run in the park."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "stand",
+      "task_id": "CEFR1000-A1-0197",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "be in a vertical position on one's feet",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/stand",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "be in a vertical position on one's feet",
+          "search_extract": "A2 on-feet posture sense; the rise-to-feet sense is also labelled A2, while can't stand meaning hate is B1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "stand is listed as a verb under A1 in the Oxford 3000 by CEFR level list.",
+          "search_extract": "stand v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 740,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A2_EXACT_SENSE_VS_OXFORD_A1_HEADWORD_POS_CONFLICT_REQUIRES_INDEPENDENT_RESOLUTION",
+      "myanmar_qa": {
+        "current_gloss": "မတ်တတ်ရပ်သည်",
+        "observation": "မတ်တတ်ရပ်သည် is accurate for the posture sense. 'တံခါးနားမှာ မတ်တတ်ရပ်နေတယ်' is natural for the example.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess sense accuracy, register, naturalness and fit with the English example. This author-side note is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I stand near the door.",
+        "grammar": "Stand + place phrase is grammatical. The present simple can describe a position, though the progressive ('I am standing near the door') may be more natural for a temporary current posture.",
+        "review_prompt": "An independent English reviewer must check grammar, idiomaticity, CEFR appropriateness and whether the example unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Material cross-publisher conflict: Cambridge labels the selected upright-on-feet verb sense A2, while the Oxford 3000 list places stand v. under A1. Oxford is a headword/POS list and does not label this exact sense; a reviewer must resolve the conflict.",
+        "The example 'I stand near the door.' selects the posture sense and is grammatical, but it does not itself establish A1 difficulty.",
+        "The separate B1 can't stand sense meaning hate and other extended uses must not be merged with the posture sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To be upright on your feet.",
+        "burmese_meaning": "မတ်တတ်ရပ်သည်",
+        "example_sentence": "I stand near the door."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}

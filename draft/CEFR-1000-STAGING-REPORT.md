@@ -16,7 +16,7 @@
 | B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **94** |
+| **Total** | **1,000** | **0** | **0** | **114** |
 
 The review-task file contains 1,000 tasks, 204 source-URL references (157 unique URLs) across 104 tasks. Per-level source-lead task counts and URL references are A1 22/32, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
@@ -104,7 +104,7 @@ The repository data audit for the current shortlist/task snapshot confirms:
 - all 1,000 headwords and all 1,000 level/word/POS keys are unique;
 - all 1,000 entries remain on editorial hold; all review flags and release approvals remain false;
 - all 1,000 review tasks remain pending, with 0 task approvals;
-- 94 tasks have author-side source leads, containing 194 URL references and 147 unique URLs;
+- 114 tasks have author-side source leads, containing 224 URL references and 168 unique URLs;
 - the ten new A1 records link to their intended tasks and shortlist snapshots; their ten tasks remain pending/unapproved.
 
 These repository-content checks are not independent review and do not replace a successful Actions run for the new A1 job.
@@ -142,7 +142,7 @@ The audit pins the frozen shortlist and updated task blobs, exact task IDs, sour
 
 Workflow integration commit \`15b268f24cd5d021e182d4fec5c6e7832b05c96c\` includes the new job and path filters. The connected commit-status read returned no status records; the available workflow-run reader is limited to pull-request-triggered runs and returned no run for this push commit. The public Actions-run query was not accessible through the available read path. Consequently, the new job's run ID, job conclusion and logs are **NOT_VERIFIED**. The 32 tests and audit are not claimed as CI-passed.
 
-The repository-content audit after these changes still confirms 1,000 entries and 1,000 tasks, 200 per level, globally unique headwords and word/POS/level keys, all 1,000 editorial holds intact, and zero independently checked or approved entries. Source leads now total 104 tasks, 204 URL references and 157 unique URLs; per-level source-lead task/URL counts are A1 22/32, A2 2/2, B1 15/17, B2 23/54 and C1 42/99.
+The repository-content audit after these changes still confirms 1,000 entries and 1,000 tasks, 200 per level, globally unique headwords and word/POS/level keys, all 1,000 editorial holds intact, and zero independently checked or approved entries. Source leads now total 114 tasks, 224 URL references and 168 unique URLs; per-level source-lead task/URL counts are A1 32/52, A2 2/2, B1 15/17, B2 23/54 and C1 42/99.
 
 ## Release blockers
 
@@ -186,3 +186,29 @@ All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publis
 - Workflow integration: `f096c711e9ea33420eb1854675af61dd28d02493`
 
 All new evidence is dated 2026-12-01. This report is staging-only and does not claim independent verification or release readiness.
+
+
+## Additional A1 locomotion, sleep and communication verb research (2 December 2026)
+
+A ten-record research packet was added for **come, eat, drink, look, sleep, wake, speak, walk, run and stand**. Cambridge official search-result extracts provide exact-sense CEFR labels; the Oxford 3000 PDF was directly opened and provides headword/POS-level list placements only.
+
+Files:
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A1-LOCOMOTION-AND-DAILY-VERB-CROSS-PUBLISHER-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A1-LOCOMOTION-AND-DAILY-VERB-CROSS-PUBLISHER-TRIAGE.md`
+- `scripts/qa/audit_cefr1000_a1_locomotion_sense_conflicts.py`
+- `tests/test_cefr1000_a1_locomotion_sense_conflicts.py`
+
+The most important new finding is a three-word cross-publisher level conflict:
+- **wake:** Cambridge A1 exact verb sense; Oxford 3000 A2 headword/POS listing.
+- **walk:** Cambridge A1 exact movement sense; Oxford 3000 A2 headword/POS listing.
+- **stand:** Cambridge A2 exact posture sense; Oxford 3000 A1 headword/POS listing.
+
+The Oxford list is not sense-specific, so these are reviewer challenges, not automatic level changes. Two further exact-sense alignment issues are flagged: the **eat** example selects the meal sense while its definition selects the swallow-food sense; the **speak** example selects language use while the definition describes saying words aloud. No shortlist text or CEFR level was changed.
+
+Cambridge pages for all ten terms returned HTTP 403 on direct opens; Cambridge evidence is therefore explicitly marked as official search-result extracts with direct access unconfirmed. The Oxford PDF was directly opened and inspected; page/line provenance is recorded for each headword. The Oxford labels are expressly recorded as HEADWORD_POS_ONLY, never exact-sense labels.
+
+The ten A1 review tasks now contain two source URLs and observation date 2026-12-02. All review dimensions remain PENDING; reviewer identity/signature remain empty; all ten tasks remain unapproved. The shortlist remains frozen and all 1,000 entries remain on editorial hold.
+
+The new GitHub Actions job `a1-locomotion-sense-conflict-research-integrity` runs **35 adversarial tests** and a frozen-source/pending-state audit in parallel with the five CEFR structural matrix jobs. Tests are authored; execution is not claimed until the actual Actions run and logs are checked.
+
+Updated author-side evidence totals: **114 tasks**, **224 URL references**, **168 unique URLs**; per-level source-lead tasks A1 32, A2 2, B1 15, B2 23, C1 42. Independently checked and approved counts remain 0 in every level.
