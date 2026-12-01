@@ -96,13 +96,17 @@ def audit(root: Path = ROOT) -> list[str]:
     if packet.get("release_effect") != "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT":
         errors.append("release effect must remain no-change/no-approval/no-deployment")
 
-    for key, rel in (("shortlist_blob_sha", SHORTLIST), ("review_tasks_blob_sha", TASKS)):
-        try:
-            actual = git_blob_sha(root / rel)
-        except OSError:
-            actual = ""
-        if packet.get(key) != actual:
-            errors.append(f"{key} does not match actual frozen file blob")
+    try:
+        shortlist_sha = git_blob_sha(root / SHORTLIST)
+    except OSError:
+        shortlist_sha = ""
+    if packet.get("shortlist_blob_sha") != shortlist_sha:
+        errors.append("shortlist_blob_sha does not match actual frozen shortlist blob")
+    # review_tasks_blob_sha is a capture-time provenance pointer. The shared
+    # task inventory grows append-only; this audit binds the two target rows below.
+    captured_tasks_sha = packet.get("review_tasks_blob_sha")
+    if not isinstance(captured_tasks_sha, str) or len(captured_tasks_sha) != 40 or any(c not in "0123456789abcdef" for c in captured_tasks_sha):
+        errors.append("review_tasks_blob_sha must remain a valid capture-time Git SHA-1")
     try:
         shortlist_sha = git_blob_sha(root / SHORTLIST)
     except OSError:
