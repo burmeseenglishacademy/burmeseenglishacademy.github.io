@@ -249,3 +249,13 @@ main{padding:clamp(22px,3vw,47px) clamp(19px,3.5vw,64px) 94px}
 .voice-advanced[open] .voice-field{padding-top:13px}
 .voice-advanced .note-small{margin:7px 0 0}
 .voice-status{overflow-wrap:anywhere}
+
+/* Staging browser regression: keep the full desktop navigation inside common laptop widths. */
+@media(min-width:1101px) and (max-width:1500px){
+ .topbar{padding-inline:24px;gap:10px}
+ .toplinks{gap:0}
+ .toplinks a{padding-inline:8px;font-size:.8rem}
+ .brand-text strong{font-size:.98rem}
+ .topbar-actions{gap:5px}
+ .voice-open-btn{padding:8px 12px;font-size:.8rem}
+}
