@@ -15,6 +15,11 @@ SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d359cbe47e4ea334fa931efe3fbdde0fa1214928"
 SOURCE_SHA = "b04dd85db5cfae131c25aa4c73109778991b6fdc"
 OBSERVED = "2026-12-01"
+WORDNET_URLS = {
+    "https://wordnet.princeton.edu/",
+    "https://wordnet.princeton.edu/documentation/wnintro3wn",
+    "https://wordnet.princeton.edu/documentation/wn1wn",
+}
 EXPECTED = {
     "weekend": ("CEFR1000-B1-0403", "noun"),
     "rich": ("CEFR1000-B1-0435", "adjective"),
@@ -89,6 +94,29 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any],
         errors.append("author-side packet must not name an independent reviewer")
     if provenance.get("independent_signoff") is not False or provenance.get("author_side_only") is not True:
         errors.append("author-side packet must explicitly deny independent signoff")
+
+    legacy = packet.get("legacy_wordnet_context", {})
+    if legacy.get("status") != "OFFICIAL_REFERENCE_CONTEXT_ONLY_NO_HEADWORD_SYNSET_MAPPING_CLAIMED":
+        errors.append("WordNet context must remain reference-only with no headword mapping claim")
+    if legacy.get("observed_on") != OBSERVED or legacy.get("headword_synset_mapping_performed") is not False:
+        errors.append("WordNet observation date or no-mapping boundary is invalid")
+    if legacy.get("independent_review_status") != "NOT_REVIEWED":
+        errors.append("WordNet context must not imply independent review")
+    wordnet_sources = legacy.get("source_observations", [])
+    if len(wordnet_sources) != len(WORDNET_URLS):
+        errors.append("expected three official WordNet reference observations")
+    observed_wordnet_urls = set()
+    for source in wordnet_sources:
+        url = source.get("source_url")
+        if source.get("publisher") != "Princeton WordNet" or url not in WORDNET_URLS:
+            errors.append("WordNet source must be one of the pinned official Princeton references")
+        observed_wordnet_urls.add(url)
+        if source.get("direct_page_access") != "CONFIRMED":
+            errors.append("WordNet reference must preserve its direct-page inspection status")
+        if not source.get("observation") or not source.get("locator"):
+            errors.append("WordNet reference observation/locator is missing")
+    if observed_wordnet_urls != WORDNET_URLS:
+        errors.append("WordNet reference URL set does not match the pinned official sources")
 
     entries = shortlist.get("entries", [])
     task_list = tasks.get("tasks", [])
@@ -217,6 +245,9 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any],
             challenged += 1
         else:
             errors.append(f"{word}: unrecognised editorial assessment")
+
+        if "No historical WordNet mapping was inspected" not in rec.get("editorial_qa_observations", {}).get("legacy_wordnet_provenance", ""):
+            errors.append(f"{word}: headword-specific WordNet mapping must remain explicitly unclaimed")
 
         editorial = rec.get("editorial_qa_observations", {})
         for field in ("english_definition_prompt", "myanmar_meaning_prompt",
