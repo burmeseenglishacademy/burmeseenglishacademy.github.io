@@ -62,7 +62,7 @@ class C1ObfuscateEvidenceTests(unittest.TestCase):
 
     def test_task_approval_cannot_be_forged(self):
         shortlist, tasks, packet, note = self.fresh()
-        tasks["tasks"][-1]["approval"] = True
+        next(x for x in tasks["tasks"] if x["task_id"] == "CEFR1000-C1-0991")["approval"] = True
         self.assertTrue(self.validate(shortlist, tasks, packet, note))
 
     def test_editorial_hold_cannot_be_removed(self):
@@ -82,7 +82,7 @@ class C1ObfuscateEvidenceTests(unittest.TestCase):
 
     def test_task_source_pointer_and_date_are_frozen(self):
         shortlist, tasks, packet, note = self.fresh()
-        tasks["tasks"][-1]["source_observed_on"] = "2026-12-01"
+        next(x for x in tasks["tasks"] if x["task_id"] == "CEFR1000-C1-0991")["source_observed_on"] = "2026-12-01"
         self.assertTrue(self.validate(shortlist, tasks, packet, note))
 
     def test_missing_note_source_url_fails(self):

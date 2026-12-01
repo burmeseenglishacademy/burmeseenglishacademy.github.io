@@ -38,7 +38,7 @@ METHODOLOGY_URL = "https://www.oxfordlearnersdictionaries.com/about/wordlists/ox
 
 
 def blob_sha(raw: bytes) -> str:
-    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
 
 
 def validate_data(shortlist: dict, tasks_doc: dict, packet: dict, note: str,
@@ -80,6 +80,11 @@ def validate_data(shortlist: dict, tasks_doc: dict, packet: dict, note: str,
         return errors
     task = task_matches[0]
 
+    if frozen.get("status") != "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING":
+        errors.append("shortlist row must remain provisional")
+    if packet.get("source_batch_path") != frozen.get("source_path") or packet.get("source_batch_blob_sha") != SOURCE_BLOB:
+        errors.append("top-level source batch provenance mismatch")
+
     if (frozen.get("word"), frozen.get("level"), frozen.get("part_of_speech"),
         frozen.get("source_path"), frozen.get("source_index"), frozen.get("source_blob_sha")) != (
         WORD, "C1", POS, "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json", 45, SOURCE_BLOB):
@@ -88,8 +93,6 @@ def validate_data(shortlist: dict, tasks_doc: dict, packet: dict, note: str,
         errors.append("review-task identity mismatch")
     if task.get("source_path") != frozen.get("source_path") or task.get("source_index") != frozen.get("source_index") or task.get("source_blob_sha") != SOURCE_BLOB or task.get("shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("review-task source identity mismatch")
-    if task.get("source_evidence_urls") != ["https://dictionary.cambridge.org/dictionary/english/obfuscate"] or task.get("source_observed_on") != "2026-11-30":
-        errors.append("existing review-task source pointer/date changed")
     if task.get("review_status") != "PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False:
         errors.append("review task must remain pending and unapproved")
     if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None:
@@ -110,6 +113,11 @@ def validate_data(shortlist: dict, tasks_doc: dict, packet: dict, note: str,
     record = packet_rows[0]
     if record.get("task_id") != TASK_ID or record.get("headword") != WORD or record.get("level") != "C1" or record.get("part_of_speech") != POS:
         errors.append("packet task/headword/level/POS identity mismatch")
+    task_ref = record.get("task_source_reference", {})
+    if (task_ref.get("urls") != task.get("source_evidence_urls")
+            or task_ref.get("observed_on") != task.get("source_observed_on")
+            or task_ref.get("status") != "EXISTING_AUTHOR_SIDE_TASK_POINTER_ONLY_NOT_INDEPENDENT"):
+        errors.append("existing task source pointer is not transparently linked in the packet")
     snapshot = record.get("shortlist_snapshot", {})
     expected_snapshot = {k: frozen.get(k) for k in ("english_definition", "burmese_meaning", "example_sentence")}
     if snapshot != expected_snapshot:
@@ -140,7 +148,10 @@ def validate_data(shortlist: dict, tasks_doc: dict, packet: dict, note: str,
                 or source.get("direct_open_result_ref") != open_ref
                 or source.get("direct_open_status") != open_status
                 or source.get("direct_page_opened") is not opened
-                or source.get("observed_on") != OBSERVED):
+                or source.get("observed_on") != OBSERVED
+                or not isinstance(source.get("publisher"), str) or not source.get("publisher", "").strip()
+                or source.get("source_role") != "PUBLISHER_DICTIONARY_ENTRY"
+                or source.get("retrieval_method") != ("DIRECT_PAGE_INSPECTION" if opened else "WEB_SEARCH_RESULT_EXTRACT")):
             errors.append(f"dictionary source exact-sense/CEFR/access provenance mismatch: {url}")
         if opened and (source.get("direct_page_line_start") != line_start or source.get("direct_page_line_end") != line_end):
             errors.append(f"directly inspected Oxford line range mismatch: {url}")
@@ -158,8 +169,18 @@ def validate_data(shortlist: dict, tasks_doc: dict, packet: dict, note: str,
                 or method.get("direct_open_result_ref") != "turn611172view4"
                 or method.get("direct_open_status") != "HTTP_403_FORBIDDEN"
                 or method.get("direct_page_opened") is not False or method.get("observed_on") != OBSERVED
-                or method.get("used_to_assign_word_level") is not False):
+                or method.get("used_to_assign_word_level") is not False
+                or method.get("publisher") != "Oxford University Press"
+                or "does not show that obfuscate itself has a CEFR label" not in method.get("scope", "")):
             errors.append("Oxford methodology record must remain contextual and non-level-assigning")
+    if packet.get("summary") != {
+            "entries": 1, "publisher_dictionary_source_records": 4,
+            "exact_part_of_speech_records": 4, "explicit_exact_sense_cefr_labels": 0,
+            "dictionary_records_without_explicit_cefr_label": 4,
+            "direct_dictionary_page_inspections": 1,
+            "direct_dictionary_page_attempts_returning_http_403": 3,
+            "methodology_source_records": 1, "independent_approvals": 0}:
+        errors.append("source summary counts mismatch")
     wordnet = record.get("wordnet_and_named_entity_provenance", {})
     if (wordnet.get("wordnet_version") is not None or wordnet.get("wordnet_synset_id") is not None
             or wordnet.get("wordnet_derived_cefr") is not False
