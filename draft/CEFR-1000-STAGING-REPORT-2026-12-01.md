@@ -573,3 +573,60 @@ All 1,000 remain on editorial hold. British George/Emma CEFR headword/example au
 All writes in this batch used only cefr-5000-bilingual-qa-staging. No merge, publication, deployment or main modification occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not changed.
 
 **Disposition: STAGING ONLY — no public release until all independent review, full audio/listening, browser/mobile, physical iPhone Safari, hosting, production-preservation and confirmed-live deployment gates are genuinely evidenced.**
+
+
+---
+
+## Automation run 9 — CI repair and verified staging checks (2026-12-01, 10:31–10:42 Singapore time)
+
+### Source and fail-closed repairs
+
+The current staging branch was inspected before editing. The frozen shortlist and review-task files remain unchanged at blob SHAs `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `f8bb730fedb04b0611b312a1815fff224cda8bd1`.
+
+Repairs made after reading actual failed GitHub Actions job logs:
+
+- `a33f0c680c9188f097e9f9cb5bc1efd4d1ec8de9`: added an explicit observation date and explicit non-independent research disclaimer to the C1 six-word note. This resolved the evidence-note validator failures seen in runs `46555904495` and `46561951788`.
+- `fc208d84dbed8664368311d937026e8ecb48263b`: re-pinned the A1 pronoun/determiner auditor to the verified current packet blob `9a27f28d73f09f042ef099a678002368867e173f`, after the prior task-provenance repair commit `5b8a43845214ebb7b1e43ae4e4365ce8a4ecdad8`.
+- `e217ed853a17792058ae831f3bd6ea3ca6a93687`: added the A1 pronoun/determiner auditor and its test file to the parallel staging structural workflow's path filters and provenance job.
+- `cd7c6bcdb54c68dd7f3f4c21fa8f194059a28ea0` and `e173004840c7768ea0df6ad028408a0cdb33c34b`: corrected C1 auditors so author-side publisher receipts remain in their separate evidence packets and are not copied into pending independent-review task records.
+- `c826acbdbed0cae52749aa9cca0f710244cbccef`: moved the full 1,000-row requirement to the repository-level audit while allowing deliberately small unit-test fixtures; the production audit still fails closed unless both frozen files contain exactly 1,000 rows.
+- `a83eb63303558eea00bd1c0c9d3080bb79d145e8` and `bf53e30fc785d883cd8af1c53e4409dc5168d854`: made the three C1 records' “no WordNet / no named-entity inference” boundary explicit and added a negative test.
+- `a41cae0305f48e48971833cc479543c68ad6e10b`: repaired the new adversarial test to mutate a copied packet rather than a helper method.
+- `62e3e61f308a066c542197ae8328f2858c582eea`: corrected C1 packet indexing. Its `shortlist_index` is zero-based within the 200-entry C1 slice, not the global 1,000-row array; the auditor now checks the C1 slice and enforces exactly 200 C1 rows.
+- `09c6f3617a2b8276a37fb1470ae7d4d61b144848`: corrected the corresponding adversarial fixtures to mutate the C1 row at its global offset.
+
+No reviewer identity, signature, reviewed flag, approval, audio signoff, device signoff or deployment field was created by these repairs.
+
+### Actual GitHub Actions verification
+
+**Current code-under-test commit:** `09c6f3617a2b8276a37fb1470ae7d4d61b144848`.
+
+- [Run 46562972887 — CEFR-1000 staging structural checks](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46562972887): **success, 8/8 jobs**. A1, A2, B1, B2 and C1 structural jobs each reported exactly 200 provisional entries and zero structural errors. The provisional-review provenance job passed, reporting 95 dated author-side evidence notes and 443 canonical task IDs referenced; the A1 and C1 packet auditors and their adversarial tests passed. The fail-closed staging tests and release-preflight adversarial tests passed. The preflight still correctly blocked release because the independently signed release manifest, independent evidence file and release-QA evidence file are absent.
+- [Run 46562972861 — CEFR-1000 five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46562972861): **success, 11/11 jobs**. All five level-specific structural jobs passed, all five level-specific adversarial regression jobs passed (455 tests in each level job), and the provisional corruption/release-refusal regression passed.
+- [Run 46561955602 — go-live evidence QC, staging only](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46561955602): **success as a documentary QC run only**, on earlier commit `fc208d84dbed8664368311d937026e8ecb48263b`; this does not mean the release passed. Its actual log reported 0/1,000 independent review packets, 0 fully checked, 0 George/Emma both-voice listening signoffs and production confirmation false. It explicitly blocked the missing independent manifest/evidence/QA files, missing real physical-iPhone and British-audio evidence, and missing measured Pages usage. It also passed the production-preservation check. The blocker artifact is [artifact 15446565742](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46561955602/artifacts/15446565742), SHA-256 `04fcea7a8b523dbf548fee8e84611e4c19c1112dda80612dbce4d4ee0da5acf0`.
+
+Earlier failed runs were not hidden: `46562118275`, `46562287197`, `46562410004`, `46562500929`, `46562666257` and `46562765356` exposed the successive provenance, task-source separation, WordNet-disclosure, fixture and C1-indexing defects above. Each was inspected at job-log level and repaired before the two current structural workflows passed.
+
+### Exact inventory and release status
+
+A fresh read of both frozen JSON files confirms 1,000 shortlist rows and 1,000 unique task IDs; 1,000 unique headwords; exactly 200 entries and 200 tasks at each of A1, A2, B1, B2 and C1; all 1,000 tasks still pending, unapproved and unassigned; and zero true English, Myanmar, example, CEFR, pronunciation or release-reviewed flags.
+
+| CEFR | Written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+- George/Emma British headword/example audio: 0 generated; 0 real listening signoffs.
+- Browser/mobile regression: no current-branch full regression run evidenced; the go-live QC checked browser UI syntax only.
+- Physical iPhone Safari review: no evidence.
+- GitHub Pages: policy limits were checked mechanically (1 GB site size, 100 GB monthly bandwidth, 600-second deployment and native 10 builds/hour); actual measured production usage remains absent.
+- Final human production-preservation signoff: absent.
+- Confirmed production deployment: false.
+
+The current `main` head remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; staging head at this verification point is `09c6f3617a2b8276a37fb1470ae7d4d61b144848`. No merge, publication, production deployment or main-branch edit occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets remain protected.
+
+**Disposition: STAGING ONLY.** Structural CI is now green on the current code-under-test commit, but that is not independent linguistic approval or release readiness. All 1,000 remain on editorial hold.
