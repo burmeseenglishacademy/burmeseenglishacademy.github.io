@@ -63,36 +63,37 @@
     "final_shortlist_audio_listened": false,
     "physical_iphone_safari_evidence": false,
     "production_deployment_confirmed": false,
-    "source_lead_tasks": 127,
+    "source_lead_tasks": 135,
     "source_lead_tasks_by_level": {
       "A1": 32,
-      "A2": 15,
+      "A2": 23,
       "B1": 15,
       "B2": 23,
       "C1": 42
     },
-    "source_url_references": 254,
-    "unique_source_urls": 183,
+    "source_url_references": 263,
+    "unique_source_urls": 192,
     "latest_author_side_research": {
       "observed_on": "2026-12-02",
-      "tranche": "A2 lexical-conflict exact-sense research",
-      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-LEXICAL-CONFLICT-TRANCHE.json",
-      "packet_blob_sha": "77ac930e0bc1c2cef985e956664f9180017fda50",
+      "tranche": "A2 core-sense exact-sense conflict research",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.json",
+      "packet_blob_sha": "004b543bf5935eddb454a52322f0fef399eea653",
       "records": 8,
       "linked_task_ids": [
-        "CEFR1000-A2-0256",
-        "CEFR1000-A2-0257",
-        "CEFR1000-A2-0260",
-        "CEFR1000-A2-0261",
-        "CEFR1000-A2-0267",
-        "CEFR1000-A2-0268",
-        "CEFR1000-A2-0273",
-        "CEFR1000-A2-0274"
+        "CEFR1000-A2-0201",
+        "CEFR1000-A2-0203",
+        "CEFR1000-A2-0205",
+        "CEFR1000-A2-0206",
+        "CEFR1000-A2-0209",
+        "CEFR1000-A2-0210",
+        "CEFR1000-A2-0223",
+        "CEFR1000-A2-0225"
       ],
       "independent_review": false,
       "approval_count": 0,
       "canonical_shortlist_modified": false,
-      "canonical_review_tasks_modified": false
+      "canonical_review_tasks_modified": true,
+      "canonical_review_task_changes": "Only source_evidence_urls and source_observed_on metadata added for eight tasks; all review dimensions, reviewer assignment, identity, signatures and approvals remain pending/empty/false."
     },
     "independently_checked_by_level": {
       "A1": 0,
@@ -117,8 +118,8 @@
     "final_shortlist_audio_verified_clips": 0,
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
-    "browser_mobile_regression_run_id": 46714598355,
-    "browser_mobile_regression_status": "NOT_VERIFIED_DESKTOP_WEBKIT_STILL_INSTALLING_DEPENDENCIES_ON_LATEST_STAGING_RUN",
+    "browser_mobile_regression_run_id": 46727717275,
+    "browser_mobile_regression_status": "INCOMPLETE_DESKTOP_WEBKIT_JOB_CANCELLED_DURING_PLAYWRIGHT_INSTALL_WITH_DEPS; three browser matrix jobs passed, desktop WebKit test did not start; new workflow removes repeated apt dependency installation and awaits fresh verification.",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -220,20 +221,21 @@
       "run_id": 46727717275,
       "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717275",
       "head_sha": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
-      "status": "in_progress_at_last_check",
+      "status": "PARTIAL_JOB_MATRIX_WITH_CANCELLED_DESKTOP_WEBKIT",
       "conclusion": null,
       "jobs": {
         "desktop_chromium": "success",
         "mobile_chromium": "success",
         "mobile_webkit": "success",
-        "desktop_webkit": "in_progress"
+        "desktop_webkit": "cancelled"
       },
       "test_logs": {
         "mobile_webkit": "5 passed",
-        "desktop_webkit": "not_started_dependency_install_still_running"
+        "desktop_webkit": "dependency installation cancelled before test step"
       },
       "release_candidate_commit_match": false,
-      "physical_iphone_safari_review": false
+      "physical_iphone_safari_review": false,
+      "observed_failure_mode": "The desktop WebKit step ran `npx playwright install --with-deps webkit`, which began installing a large apt dependency set and was cancelled before browser tests. Workflow now uses `npx playwright install webkit` without `--with-deps`."
     },
     "browser_dependency_repair": {
       "workflow_path": ".github/workflows/cefr1000-staging-qa.yml",
@@ -338,6 +340,27 @@
       "conclusion": "success",
       "scope": "DOCUMENTARY_ONLY_NOT_DEPLOYMENT",
       "protected_production_path_diff": "PASS_UNCHANGED"
+    },
+    "new_a2_core_sense_conflict": {
+      "workflow_path": ".github/workflows/cefr-1000-release-readiness.yml",
+      "job_name": "A2 core-sense conflict research integrity (author-side only)",
+      "audit_path": "scripts/qa/audit_cefr1000_a2_core_sense_conflicts.py",
+      "test_path": "tests/test_cefr1000_a2_core_sense_conflicts.py",
+      "adversarial_test_methods": 37,
+      "code_commits": [
+        "9137a3461d73a5b76115ddd507b003e2b222f5fc",
+        "617ac9bc998e7dd6203a0e00581a826d07af5a96",
+        "5d39da0ef232b850b6e6e9e7e35f2788d0882b22"
+      ],
+      "status": "AWAITING_GITHUB_ACTIONS_VERIFICATION",
+      "independent_review": false,
+      "approvals": 0
+    },
+    "browser_workflow_repair": {
+      "workflow_path": ".github/workflows/cefr1000-staging-qa.yml",
+      "commit": "95f3b01d626affb4a432430b436c8ff16a052d10",
+      "change": "Removed --with-deps from Playwright browser installation because Ubuntu 24.04 runners already provide the system libraries; avoid repeated apt dependency installation.",
+      "status": "AWAITING_FRESH_ACTIONS_VERIFICATION"
     }
   }
 }
