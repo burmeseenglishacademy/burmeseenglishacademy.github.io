@@ -51,9 +51,21 @@ The prior C1, A2, B1 and B2 research packets remain author-side leads only. They
 
 The structural workflow retains parallel A1/A2/B1/B2/C1 level jobs, whole-manifest structural checks and the fail-closed human/production release gate. This run added a second B2 author-side integrity job; no review/approval field was promoted.
 
-## CI execution state
+## CI execution state and code review
 
-The workflow file was updated to include the new B2 second-tranche test/audit and the job is configured to run in parallel with the other research-integrity jobs. A successful workflow run, every job conclusion and the corresponding logs have **not yet been verified for the final workflow commit**. Do not infer a pass from the presence of the workflow or local/static inspection.
+The workflow definition was updated in commit `f096c711e9ea33420eb1854675af61dd28d02493` to include the B2 second-tranche test/audit in parallel with the existing research-integrity jobs. The subsequent audit code fix is `24e527e6ecafc698cfe211e509e306f614f67475`.
+
+A post-write code review found that the new audit's Git blob hash separator was escaped as a literal backslash-plus-zero rather than the required NUL byte. This was repaired in `24e527e6ecafc698cfe211e509e306f614f67475`. Comparing the prior report commit `bb87e8d509654ea8cd7944d95d758862a9b649b8` with the fix commit confirms exactly one file changed: `scripts/qa/audit_cefr1000_b2_second_tranche.py` (one line added, one removed).
+
+A same-turn repository data audit confirms:
+- exactly 1,000 shortlist entries and 1,000 review tasks;
+- exactly 200 entries and tasks at each of A1, A2, B1, B2 and C1;
+- ten new B2 research records each link to exactly the intended task and shortlist entry;
+- every packet source URL is present in the corresponding author-side task lead list;
+- all ten task records remain pending/unapproved and all ten shortlist entries remain on editorial hold;
+- the new test file contains 20 adversarial test cases.
+
+These are repository-content checks, not executed Python or Actions test results. The connected commit-status read returned no status records for the audit fix. The available commit-workflow-run read is limited to pull-request-triggered runs and returned no run for the push commit. Consequently the final push-run ID, job conclusions and logs are **NOT_VERIFIED**. The presence of the workflow and static repository checks are not a CI pass.
 
 ## Release blockers
 
