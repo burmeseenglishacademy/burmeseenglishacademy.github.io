@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Observed:** 2026-12-01  
+**Observed:** 2026-12-02  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -18,7 +18,7 @@
 | C1 | 200 | 0 | 0 | 42 |
 | **Total** | **1,000** | **0** | **0** | **94** |
 
-The review-task file contains 1,000 tasks, 194 source-URL references (147 unique URLs) across 94 tasks. Per-level source-lead task counts and URL references are A1 12/22, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 204 source-URL references (157 unique URLs) across 104 tasks. Per-level source-lead task counts and URL references are A1 22/32, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -109,6 +109,41 @@ The repository data audit for the current shortlist/task snapshot confirms:
 
 These repository-content checks are not independent review and do not replace a successful Actions run for the new A1 job.
 
+## Additional substantive A1 common-verb research (2 December 2026)
+
+A dated ten-record exact-sense packet was added for the existing A1 verbs **read, want, need, work, see, go, have, know, like and love**:
+
+- \`draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json\`
+- \`draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.md\`
+
+Official Cambridge Dictionary search-result extracts show A1 for the selected verb senses. Direct page opens for all ten official Cambridge URLs returned HTTP 403 on 2026-12-02; the evidence is therefore explicitly recorded as search-result extracts with direct page access NOT_CONFIRMED. No Oxford cross-check is claimed for this tranche.
+
+Important sense, bilingual and example findings:
+- **work:** the provisional definition adds “activity that needs effort” to the Cambridge A1 job sense. The example “I work in a shop.” selects the paid-job meaning; the definition may be too broad and needs independent exact-sense review.
+- **know:** “information or understanding” may blend the A1 information-in-the-mind sense with separate A2/B1 uses; “I know the answer.” selects the information sense.
+- **have:** the example “I have two sisters.” is natural for the relationship/possession pattern, but Myanmar ပိုင်ဆိုင်သည် may imply literal ownership; ရှိသည် is more natural in this context.
+- **see:** the example selects the A1 eyesight sense (မြင်သည်); တွေ့သည် can select meet/find/encounter senses. Cambridge also shows an A1 meet/visit sense and a B1 understand sense.
+- **like:** the current example selects A1 enjoyment; distinguish A1 would like for polite wanting and the B1 preposition meaning similar to.
+- **love:** the example selects family affection; keep it separate from romantic attraction, liking things and A2 would love patterns.
+- **read:** base/present read is pronounced /riːd/ while the past form is /red/; the headword and current present-tense example require the base-form reading.
+- **want, need, go:** the current examples use the expected A1 noun-object, necessity and destination-movement patterns respectively; Cambridge notes that want is not the normal polite-request form.
+- All ten existing examples are grammatically sound in their stated contexts; Myanmar register and sense alignment still require fluent independent review.
+
+The review-task JSON now carries ten additional dated Cambridge source leads. It remains administrative intake only: all ten task records still have every review dimension PENDING, reviewer identity/signature empty and approval false. The shortlist itself was not changed.
+
+New safeguards:
+- \`scripts/qa/audit_cefr1000_a1_common_verb_exact_sense.py\`
+- \`tests/test_cefr1000_a1_common_verb_exact_sense.py\` — 32 adversarial test methods
+- A parallel \`a1-common-verb-exact-sense-research-integrity\` job was added to \`.github/workflows/cefr-1000-release-readiness.yml\` and included in the release-readiness job dependencies.
+
+The audit pins the frozen shortlist and updated task blobs, exact task IDs, source URLs, source observations, bilingual/example snapshots and pending review state. It rejects invented independent reviewers, signoffs, approvals, direct-page access, WordNet mapping, named-entity completion and project-wide cross-level claims. The tests are authored but are not claimed as executed until a real Actions run and logs are verified.
+
+## Updated CI status for the 2 December A1 common-verb job
+
+Workflow integration commit \`15b268f24cd5d021e182d4fec5c6e7832b05c96c\` includes the new job and path filters. The connected commit-status read returned no status records; the available workflow-run reader is limited to pull-request-triggered runs and returned no run for this push commit. The public Actions-run query was not accessible through the available read path. Consequently, the new job's run ID, job conclusion and logs are **NOT_VERIFIED**. The 32 tests and audit are not claimed as CI-passed.
+
+The repository-content audit after these changes still confirms 1,000 entries and 1,000 tasks, 200 per level, globally unique headwords and word/POS/level keys, all 1,000 editorial holds intact, and zero independently checked or approved entries. Source leads now total 104 tasks, 204 URL references and 157 unique URLs; per-level source-lead task/URL counts are A1 22/32, A2 2/2, B1 15/17, B2 23/54 and C1 42/99.
+
 ## Release blockers
 
 | Gate | Evidence state |
@@ -130,7 +165,14 @@ All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publis
 
 ## Implementation commits
 
-- A1 task source leads: `2aaa2bbb0e90b7dd63bb8188eaf010e1d05709fb`
+- A1 food/animal task source leads: `2aaa2bbb0e90b7dd63bb8188eaf010e1d05709fb`
+- A1 common-verb task source leads: `ccc1f5aa5f80ced716b01f6d9c23f871107931bf`
+- A1 common-verb research JSON: `64c3ebdd5837197d15cff8431f1ea7727b09a571`
+- A1 common-verb research note: `97201e38ed992ffe028771eb7319d9a7556f8a0a`
+- A1 common-verb fail-closed audit: `c56e9bd5b444c441561508045283b9050303b19a`
+- A1 common-verb adversarial tests: `6c1deb67e7eda7d05eef93e5aa175b6ac8e274bb`
+- A1 common-verb parallel workflow integration: `15b268f24cd5d021e182d4fec5c6e7832b05c96c`
+- Release-gate observation refresh: `7f39fbe0f8de29ccd819544dfca8c12991cd3cdc`
 - A1 research JSON: `ab100b2fa7a5e63ae2559824f8938f661138396e`
 - A1 research note: `40413d852511be748650309d97311a61b868c7d6`
 - A1 audit initial creation: `a8f1c9112d93f8f21cf1e682da5ae0823c9583df`; corrected audit: `96a9fd1a5c45228a820501176183df86a70b3d5a`
