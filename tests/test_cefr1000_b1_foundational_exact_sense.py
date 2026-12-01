@@ -67,6 +67,12 @@ class B1FoundationalExactSenseTests(unittest.TestCase):
         p["records"][0]["source_observations"][0]["source_url"] = "https://example.invalid/weekend"
         self.assertTrue(any("official Cambridge domain" in e for e in validate_data(s, t, p)))
 
+    def test_wrong_official_url_is_rejected(self):
+        s, t, p = self.fresh()
+        p["records"][0]["source_observations"][0]["source_url"] = "https://dictionary.cambridge.org/dictionary/english/weekday"
+        self.assertTrue(any("publisher URL differs from the captured research record" in e
+                            for e in validate_data(s, t, p)))
+
     def test_unconfirmed_direct_access_cannot_be_promoted(self):
         s, t, p = self.fresh()
         p["records"][0]["source_observations"][0]["direct_page_access"] = "CONFIRMED"
