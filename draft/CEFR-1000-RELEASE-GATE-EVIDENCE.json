@@ -356,11 +356,14 @@
     },
     "a2_contextual_nouns_quantifiers": {
       "workflow_commit": "c5015c20788677f8280fffaf6c54ff069a9427ee",
-      "audit_commit": "265c62fc7d1f8dac9c122c5715f2233bce4a6e18",
-      "tests_commit": "1c42a26e6c210e282accc8839948be659c4d9092",
-      "packet_blob_sha": "dd8e1d0d6f83a16d6adb6820381ea4fde22b9fd7",
-      "adversarial_test_methods": 55,
+      "audit_commit": "6aa72ca82e1f3089debd9595179bd180141d6a69",
+      "audit_blob_sha": "6c57dcf64321a63f7aac8fd9b362a4f6b79aa3c2",
+      "tests_commit": "3631af129a0db14ed1478c067ca4c1aac6cb6311",
+      "tests_blob_sha": "824551e15136d755c6f55a841886f5454233294f",
+      "packet_blob_sha": "c3d0f103f5a2e73ba56412666a258060ce14b1b8",
+      "adversarial_test_methods": 61,
       "status": "AWAITING_PUSH_WORKFLOW_RUN_AND_LOG_VERIFICATION",
+      "commit_status_records": 0,
       "independent_review": false,
       "approvals": 0
     }
@@ -370,7 +373,7 @@
       "observed_on": "2026-12-02",
       "tranche": "A2 contextual nouns and quantifiers exact-sense triage",
       "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.json",
-      "packet_blob_sha": "dd8e1d0d6f83a16d6adb6820381ea4fde22b9fd7",
+      "packet_blob_sha": "c3d0f103f5a2e73ba56412666a258060ce14b1b8",
       "records": 8,
       "task_ids": [
         "CEFR1000-A2-0212",
@@ -395,6 +398,16 @@
         "enough": "Cambridge A2 necessary quantifier; Oxford A1 determiner/A2 adverb POS distinction",
         "support": "Cambridge B1 practical-help verb; Oxford A2 verb headword/POS lead",
         "power": "Definition selects B2 control sense but example selects official-right sense without explicit label in the consulted extract"
+      },
+      "pos_scope_refinement_commits": [
+        "e5695fe9221bc917884733aec9bd5a7aed37a609",
+        "9491374a3f662cf1191c15f92b9878adcf2e52ea"
+      ],
+      "candidate_findings": {
+        "same_pos_level_conflicts": 6,
+        "publisher_pos_taxonomy_conflict": 1,
+        "definition_example_sense_mismatch": 1,
+        "independent_approvals": 0
       }
     }
   ],
