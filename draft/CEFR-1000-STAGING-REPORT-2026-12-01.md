@@ -988,3 +988,55 @@ The protected-production-path diff guard passed; the existing production asset p
 
 **Disposition: STAGING ONLY.** The browser/structural test improvements and the new publisher research packet are useful author-side progress, but they do not constitute independent word approval, real audio listening, physical-device QA, measured hosting signoff or a production release. All 1,000 words remain on editorial hold.
 
+
+
+## Latest source conflict, exact counts and CI revalidation — 2026-12-01 (current staging snapshot)
+
+This addendum supersedes earlier source-pointer totals in this report. It was recalculated from the current shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and review-task blob `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`.
+
+### New C1 exact-sense / CEFR conflict: misconstrue
+
+Added the author-side packet and note:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-MISCONSTRUE-OXFORD-B2-EXACT-SENSE-CONFLICT.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-MISCONSTRUE-OXFORD-B2-EXACT-SENSE-CONFLICT.md`
+
+Task `CEFR1000-C1-0990`, source batch 58 index 44, remains provisional C1. Oxford's directly inspected [Advanced Learner's Dictionary entry](https://www.oxfordlearnersdictionaries.com/definition/english/misconstrue) identifies the verb sense as understanding someone's words or actions wrongly and displays an **Oxford 5000 B2** tag on that same headword entry (observation 2026-12-01; direct page lines 88–140; HTTP 200). This is a strong publisher-list challenge to the provisional C1 placement, but the word-list tag is page-level evidence, not a separate independent sense adjudication; no automatic retiering was made.
+
+Cambridge's two search extracts corroborate the same transitive verb sense, but both direct page opens returned HTTP 403. The US extract's “Intermediate English” heading is **not a CEFR label** and was not mapped to B1 or B2. The frozen English meaning is sense-aligned. The Myanmar candidate `တစ်စုံတစ်ဦး၏ စကား သို့မဟုတ် လုပ်ရပ်ကို မှားယွင်းစွာ အဓိပ္ပာယ်ကောက်ယူသည်` is only a prompt for a fluent reviewer. The original example “Please do not misconstrue my question as criticism of your work.” is grammatical: negative imperative + base verb, with the pattern `misconstrue X as Y`. No shortlist field was changed.
+
+A fail-closed auditor and 15 adversarial tests were added to the five-level workflow. The audit binds the source packet to the frozen shortlist/task/source blobs, exact task/headword/POS, direct-page line range, Oxford B2 tag, Cambridge 403 provenance, and the still-pending review row. It rejects mapping “Intermediate English” to CEFR, forged page access, changed task/source pointers, reviewer identities, approvals, WordNet-derived CEFR and altered frozen examples.
+
+**Important task boundary:** the separate review-task row was not modified. Its `source_evidence_urls` remains empty and `source_observed_on` remains null. The new URLs and observation date are retained in the separate evidence packet; they are not counted as task-level source pointers and do not constitute an independent review. The historical WordNet audit and project-wide named-entity/homonym audit remain NOT PERFORMED.
+
+### Recomputed exact inventory and independent review counts
+
+| CEFR level | Written shortlist | Editorial hold | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved | Review tasks with dated source pointers | Task-level source URLs |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 | 2 | 2 |
+| A2 | 200/200 | 200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 | 2 | 2 |
+| B1 | 200/200 | 200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 | 5 | 5 |
+| B2 | 200/200 | 200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 | 6 | 21 |
+| C1 | 200/200 | 200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 | 42 | 99 |
+| **Total** | **1,000/1,000** | **1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **57** | **129** |
+
+The 1,000 shortlist entries have 1,000 unique lowercase headwords and 1,000 unique level/POS/English-sense keys. All 1,000 remain on editorial hold; all review dimensions remain pending; all task approvals are false; all shortlist review/release flags remain false. The 129 task-level URLs above exclude the separate misconstrue packet, which intentionally does not alter the task blob.
+
+### CI runs, actual conclusions and repair history
+
+- [46613388413 — five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46613388413), commit `c8e9ae5ff50888f87a5ca2a949a6f4510189faf6`: **13/13 jobs succeeded**. All A1/A2/B1/B2/C1 structural lanes passed; the new C1 misconstrue research job passed and its log reports **15 tests passed**. The log explicitly says the B2 conflict audit passed while editorial hold and zero approval were preserved.
+- [46613388933 — staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46613388933), the same commit: **15/15 jobs succeeded**. All five provisional structural lanes and five adversarial lanes passed. Desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit each ran five Playwright tests successfully. The mobile-WebKit log confirms the provisional CEFR route stays fail-closed, navigation works at mobile/desktop breakpoints, there is no horizontal overflow, skip navigation is keyboard reachable, and the page makes no third-party requests. This is browser emulation on staging, not physical iPhone Safari and not final-release-candidate signoff.
+- [46613206711 — go-live documentary QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46613206711), commit `160877f964c875b8df233c8be165d3167a32efb8`: **1/1 job succeeded as a report-only blocker audit**. Its log reports 200 written per level; 0 independent English, Myanmar, example, exact-sense/CEFR or fully checked entries; 0 both-voice listening signoffs; and actual production confirmation `False`. It explicitly blocks the missing approved manifest, 0/1,000 independent review packets, real George/Emma listening, matched release browser/mobile evidence, physical iPhone Safari, measured Pages limits, final 54-lesson/IELTS/audio/privacy preservation receipt and formal release approval. It confirms protected production paths were untouched. It did not deploy.
+- [46613206751 — independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46613206751): **1/1 job succeeded as a controlled denial**; the log verifies 1,000 provisional, zero independently approved and no release permission.
+
+The first misconstrue audit commit `160877f964c875b8df233c8be165d3167a32efb8` had a genuine implementation error: its Git blob hash helper used an incorrectly escaped separator, so the new audit reported shortlist, task and source SHA mismatches. This was not treated as a pass. Runs [46613206862](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46613206862) and [46613206775](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46613206775) failed on that defect; their logs show the new baseline audit test failing on the three SHA checks. Commit `c8e9ae5ff50888f87a5ca2a949a6f4510189faf6` corrected the Git blob NUL separator and added a dedicated regression test; the subsequent five-level and staging runs above passed. The failed runs remain visible in Actions history.
+
+### Audio, device, hosting and production gates — still blocked
+
+- `cefr-audio-manifest.js` remains `UNVERIFIED_DRAFT_DO_NOT_PUBLISH` with an empty `clips` object: **0 CEFR-1000 headword clips and 0 example clips** in that manifest. There are no George or Emma final-shortlist listening receipts and no real listening signoffs. The protected production `audio-manifest.js` and existing audio remain untouched.
+- The passing Playwright desktop/mobile matrix is staging regression only. It does not replace testing against an independently approved release manifest or a real physical iPhone Safari review. No physical-device evidence is recorded.
+- `draft/CEFR-1000-RELEASE-GATE-EVIDENCE.json` still records every mandatory gate as `NOT_VERIFIED`. GitHub Pages documented limits are recorded, but actual repository/published artifact size, monthly bandwidth, build rate and deployment duration have not been measured and signed off.
+- No final preservation receipt is supplied for all 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets. The staging go-live diff check did pass and reported that protected production paths were untouched; this is not a final signed preservation receipt.
+- No approved release candidate, production deployment run, live-site HTTP 200 confirmation or production manifest verification exists.
+
+**Disposition remains STAGING ONLY.** No shortlist retiering, task approval, merge, main-branch write, publication or deployment was performed. All 1,000 words remain on editorial hold.
