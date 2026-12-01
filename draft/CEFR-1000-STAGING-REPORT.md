@@ -11,14 +11,14 @@
 
 | Level | Written shortlist entries | Independent checks completed | Independently approved | Tasks with author-side source leads |
 |---|---:|---:|---:|---:|
-| A1 | 200 | 0 | 0 | 12 |
+| A1 | 200 | 0 | 0 | 32 |
 | A2 | 200 | 0 | 0 | 2 |
 | B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
 | **Total** | **1,000** | **0** | **0** | **114** |
 
-The review-task file contains 1,000 tasks, 204 source-URL references (157 unique URLs) across 104 tasks. Per-level source-lead task counts and URL references are A1 22/32, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 224 source-URL references (168 unique URLs) across 114 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -212,3 +212,11 @@ The ten A1 review tasks now contain two source URLs and observation date 2026-12
 The new GitHub Actions job `a1-locomotion-sense-conflict-research-integrity` runs **35 adversarial tests** and a frozen-source/pending-state audit in parallel with the five CEFR structural matrix jobs. Tests are authored; execution is not claimed until the actual Actions run and logs are checked.
 
 Updated author-side evidence totals: **114 tasks**, **224 URL references**, **168 unique URLs**; per-level source-lead tasks A1 32, A2 2, B1 15, B2 23, C1 42. Independently checked and approved counts remain 0 in every level.
+
+
+### Verified Actions evidence for this tranche
+
+- Workflow run [46708066202](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46708066202), commit `e99131e6cc14a543d7c5f02444ed51a8736f8f1a`: the new `a1-locomotion-sense-conflict-research-integrity` job (job `142859622084`) completed **successfully**; all 35 adversarial tests and the source/pending-state audit passed.
+- The same run exposed a stale task-blob pin in the earlier A1 common-verb audit (job `142859621698`): its 32 tests passed, but the audit rejected the updated task manifest SHA. The packet and audit pin are corrected in the follow-up commit; this is a provenance repair, not an approval change.
+- Whole-manifest structural check job `142859883437` in run `46708066202` passed with A1=200, A2=200, B1=200, B2=200 and C1=200.
+- The release workflow remained fail-closed while human/audio/mobile/iPhone/hosting/deployment gates are absent. Its final post-repair run must be checked separately; no release readiness is inferred from the successful research/structural jobs.

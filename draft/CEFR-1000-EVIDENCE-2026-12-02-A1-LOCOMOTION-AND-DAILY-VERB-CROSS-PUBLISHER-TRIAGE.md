@@ -63,3 +63,10 @@ These are author-side observations and review prompts, not Myanmar approvals.
 - The provisional shortlist is frozen and unchanged; all 1,000 entries remain on editorial hold.
 - No WordNet synset mapping or comprehensive named-entity screening was performed.
 - Independent human review is still required for English, Myanmar, original examples, exact-sense CEFR, pronunciation, named entities, historical WordNet provenance, cross-level conflicts and unsubstantiated CEFR risks.
+
+
+## Frozen input provenance
+
+- Shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Review-task Git blob SHA observed after the 2 December source-lead additions: `83f03b8586f633df3a7252695d97b05ad354e47e`
+- These are repository content hashes, not reviewer signatures or approval evidence.
