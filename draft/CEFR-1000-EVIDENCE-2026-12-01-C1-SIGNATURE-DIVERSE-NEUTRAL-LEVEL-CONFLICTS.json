@@ -292,5 +292,75 @@
       ],
       "wordnet_and_entity_risks": "No WordNet version or synset ID was supplied in this batch; no CEFR inference is made from WordNet. Neutral is a common adjective, not a named entity."
     }
+  ],
+  "task_source_references": [
+    {
+      "task_id": "CEFR1000-C1-0804",
+      "observed_on": "2026-12-01",
+      "status": "AUTHOR_SIDE_REFERENCE_ONLY_NOT_INDEPENDENT",
+      "provenance": "These three URLs and their date were already present in the separate review-task row. They are retained as navigation/context pointers only; this record does not claim new direct source inspection or independent CEFR verification.",
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/signature",
+          "publisher": "Cambridge University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_POINTER",
+          "observed_on": "2026-12-01",
+          "observation_method": "TASK_FILE_REFERENCE_ONLY",
+          "scope": "Navigation pointer retained from the review task; not an additional verified exact-sense CEFR decision."
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "publisher": "Oxford University Press",
+          "source_role": "PUBLISHER_CEFR_WORDLIST_PDF_POINTER",
+          "observed_on": "2026-12-01",
+          "observation_method": "TASK_FILE_REFERENCE_ONLY",
+          "scope": "General word/POS list pointer only; not an exact-sense CEFR label for this frozen entry."
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+          "publisher": "Oxford University Press",
+          "source_role": "PUBLISHER_CORE_LIST_METHODOLOGY_POINTER",
+          "observed_on": "2026-12-01",
+          "observation_method": "TASK_FILE_REFERENCE_ONLY",
+          "scope": "General list methodology pointer only; not a headword- or sense-specific CEFR label."
+        }
+      ],
+      "independent_review": false,
+      "approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0809",
+      "observed_on": "2026-12-01",
+      "status": "AUTHOR_SIDE_REFERENCE_ONLY_NOT_INDEPENDENT",
+      "provenance": "These three URLs and their date were already present in the separate review-task row. They are retained as navigation/context pointers only; this record does not claim new direct source inspection or independent CEFR verification.",
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/diverse",
+          "publisher": "Cambridge University Press",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_POINTER",
+          "observed_on": "2026-12-01",
+          "observation_method": "TASK_FILE_REFERENCE_ONLY",
+          "scope": "Navigation pointer retained from the review task; not an additional verified exact-sense CEFR decision."
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "publisher": "Oxford University Press",
+          "source_role": "PUBLISHER_CEFR_WORDLIST_PDF_POINTER",
+          "observed_on": "2026-12-01",
+          "observation_method": "TASK_FILE_REFERENCE_ONLY",
+          "scope": "General word/POS list pointer only; not an exact-sense CEFR label for this frozen entry."
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+          "publisher": "Oxford University Press",
+          "source_role": "PUBLISHER_CORE_LIST_METHODOLOGY_POINTER",
+          "observed_on": "2026-12-01",
+          "observation_method": "TASK_FILE_REFERENCE_ONLY",
+          "scope": "General list methodology pointer only; not a headword- or sense-specific CEFR label."
+        }
+      ],
+      "independent_review": false,
+      "approval": false
+    }
   ]
 }

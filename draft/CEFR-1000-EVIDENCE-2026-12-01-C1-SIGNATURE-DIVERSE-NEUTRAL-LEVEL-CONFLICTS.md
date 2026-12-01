@@ -5,9 +5,9 @@
 - Branch: `cefr-5000-bilingual-qa-staging`
 - Observation date: 2026-12-01
 - Frozen shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
-- Updated review-task blob: `d799209ad4b4d739926c84a84c11d8b2d994ae02`
+- Updated review-task blob: `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`
 - Packet: `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SIGNATURE-DIVERSE-NEUTRAL-LEVEL-CONFLICTS.json`
-- Publisher source records: 10; explicit exact-target CEFR labels: 5; Oxford wordlist headword/POS labels: 3; direct publisher-page inspections: 0; direct page attempts returning HTTP 403: 8; independent approvals: 0.
+- Publisher source records: 10; explicit exact-target CEFR labels: 5; Oxford wordlist headword/POS labels: 3; direct publisher-page inspections: 0; direct page attempts returning HTTP 403: 8; independent approvals: 0. The dated source pointers retained in the `signature` and `diverse` review-task rows are separately classified in the JSON as navigation/context-only (Cambridge learner-entry, Oxford list-PDF and methodology pointers), not as additional exact-sense CEFR signoff.
 
 ## 1. signature — noun, C1 provisional; B1 evidence strongly challenges placement
 

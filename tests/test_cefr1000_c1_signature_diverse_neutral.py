@@ -114,5 +114,33 @@ class C1LevelConflictAuditTests(unittest.TestCase):
         self.packet["entries"][0]["source_evidence"][0]["source_search_result_ref"]=""
         self.assertTrue(self.run_audit())
 
+    def test_context_reference_cannot_claim_independent_review(self):
+        self.packet["task_source_references"] = [{
+            "task_id": "CEFR1000-C1-0804",
+            "observed_on": OBSERVED,
+            "status": "AUTHOR_SIDE_REFERENCE_ONLY_NOT_INDEPENDENT",
+            "sources": [
+                {"url": "https://dictionary.cambridge.org/dictionary/learner-english/signature",
+                 "publisher": "Cambridge University Press", "observed_on": OBSERVED,
+                 "observation_method": "TASK_FILE_REFERENCE_ONLY",
+                 "scope": "Navigation pointer retained from the review task; not an exact-sense approval."},
+                {"url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+                 "publisher": "Oxford University Press", "observed_on": OBSERVED,
+                 "observation_method": "TASK_FILE_REFERENCE_ONLY",
+                 "scope": "Word/POS list context only; not an exact-sense CEFR label."},
+                {"url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+                 "publisher": "Oxford University Press", "observed_on": OBSERVED,
+                 "observation_method": "TASK_FILE_REFERENCE_ONLY",
+                 "scope": "General methodology only; not a headword-specific CEFR label."}
+            ],
+            "independent_review": True,
+            "approval": False
+        }]
+        self.tasks["tasks"][0]["source_evidence_urls"] = [
+            x["url"] for x in self.packet["task_source_references"][0]["sources"]
+        ]
+        self.tasks["tasks"][0]["source_observed_on"] = OBSERVED
+        self.assertTrue(self.run_audit())
+
 if __name__ == "__main__":
     unittest.main()

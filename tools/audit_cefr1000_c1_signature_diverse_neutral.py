@@ -77,6 +77,46 @@ def valid_https(url: object) -> bool:
     host = (parsed.hostname or "").lower()
     return parsed.scheme == "https" and bool(host) and not parsed.username and not parsed.password
 
+def task_source_fields_match(packet, task_id, task):
+    """Check task navigation pointers against the separately retained author-side packet."""
+    references = [x for x in packet.get("task_source_references", [])
+                  if isinstance(x, dict) and x.get("task_id") == task_id]
+    if len(references) > 1:
+        return False
+    if not references:
+        return task.get("source_evidence_urls") == [] and task.get("source_observed_on") is None
+    reference = references[0]
+    sources = reference.get("sources", [])
+    urls = [x.get("url") for x in sources if isinstance(x, dict)]
+    task_urls = task.get("source_evidence_urls")
+    if (reference.get("observed_on") != OBSERVED
+            or reference.get("status") != "AUTHOR_SIDE_REFERENCE_ONLY_NOT_INDEPENDENT"
+            or reference.get("independent_review") is not False
+            or reference.get("approval") is not False
+            or not isinstance(task_urls, list)
+            or set(task_urls) != set(urls)
+            or task.get("source_observed_on") != OBSERVED
+            or len(urls) != 3
+            or len(set(urls)) != 3):
+        return False
+    for source in sources:
+        if (not isinstance(source, dict)
+                or source.get("observed_on") != OBSERVED
+                or source.get("observation_method") != "TASK_FILE_REFERENCE_ONLY"
+                or source.get("publisher") not in ("Cambridge University Press", "Oxford University Press")
+                or not isinstance(source.get("scope"), str)
+                or len(source.get("scope", "").strip()) < 20):
+            return False
+        try:
+            parsed = urlparse(source.get("url", ""))
+        except ValueError:
+            return False
+        if parsed.scheme != "https" or parsed.hostname not in (
+                "dictionary.cambridge.org", "www.oxfordlearnersdictionaries.co.uk"):
+            return False
+    return True
+
+
 def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
                actual_shortlist_sha: str, actual_tasks_sha: str) -> list[str]:
     errors: list[str] = []
@@ -125,8 +165,8 @@ def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
                              ("shortlist_blob_sha", SHORTLIST_SHA)):
             if task.get(field) != value:
                 errors.append(f"{task_id}: task {field} mismatch")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            errors.append(f"{task_id}: frozen review-task source fields must remain unchanged; evidence belongs in the separate packet")
+        if not task_source_fields_match(packet, task_id, task):
+            errors.append(f"{task_id}: review-task source pointers must match the dated non-independent packet context")
         if task.get("review_status") != "PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False:
             errors.append(f"{task_id}: review task must remain pending and unapproved")
         if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None:
@@ -172,8 +212,7 @@ def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
                 errors.append(f"{task_id}: source publisher missing")
         if observed_urls != expected["urls"]:
             errors.append(f"{task_id}: packet source URL order/coverage mismatch")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            errors.append(f"{task_id}: task-level source fields must remain empty; evidence belongs in the separate packet")
+
     if tasks_doc.get("independently_approved_by_level") != dict.fromkeys(("A1","A2","B1","B2","C1"),0):
         errors.append("review task independent approval counts must remain zero")
     if shortlist.get("independently_approved_by_level") != dict.fromkeys(("A1","A2","B1","B2","C1"),0):
