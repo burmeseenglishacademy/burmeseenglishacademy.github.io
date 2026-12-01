@@ -84,7 +84,7 @@ class C1RacismSpyTreasuryTests(unittest.TestCase):
         cambridge = next(x for x in row["source_evidence"] if x["url"].endswith("/dictionary/english/treasury"))
         cambridge["surface_form"] = "treasury"
         self.save_packet(value)
-        self.assertTrue(any("source surface-form mismatch" in x for x in self.errors()))
+        self.assertTrue(any("Cambridge Treasury article/capitalization relation mismatch" in x for x in self.errors()))
 
     def test_noble_exact_moral_sense_label_is_retained(self):
         value = self.packet()
