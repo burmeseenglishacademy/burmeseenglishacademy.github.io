@@ -168,9 +168,11 @@ def main():
             from audit_cefr1000_c1_cefr_morphology_conflicts import audit as audit_c1_morphology
             from audit_cefr1000_c1_spy_sacred_legendary import audit as audit_c1_pos_senses
             from audit_cefr1000_c1_signature_diverse_neutral import audit as audit_c1_level_conflicts
+            from audit_cefr1000_c1_consistently_naval_popularity import audit as audit_c1_consistently_naval_popularity
             errors.extend(f"C1 morphology research integrity: {item}" for item in audit_c1_morphology(root))
             errors.extend(f"C1 POS/sense research integrity: {item}" for item in audit_c1_pos_senses(root))
             errors.extend(f"C1 level-conflict research integrity: {item}" for item in audit_c1_level_conflicts(root))
+            errors.extend(f"C1 consistently/naval/popularity research integrity: {item}" for item in audit_c1_consistently_naval_popularity(root))
         except Exception as exc:
             errors.append(f"C1 author-side research integrity auditor unavailable: {exc}")
     if errors:
