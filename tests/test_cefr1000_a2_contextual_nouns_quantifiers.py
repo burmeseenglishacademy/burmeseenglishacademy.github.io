@@ -253,5 +253,32 @@ class ContextualNounQuantifierTests(unittest.TestCase):
         p = copy.deepcopy(PACKET); p["release_boundary"]["production_deployment"] = True
         self.assertTrue(self.errors(p=p))
 
+    def test_group_c1_verb_is_not_group_noun_evidence(self):
+        p = copy.deepcopy(PACKET); p["records"][0]["related_pos_uses"][0]["part_of_speech"] = "noun"
+        self.assertTrue(self.errors(p=p))
+
+    def test_public_b2_adjective_is_not_public_noun_evidence(self):
+        p = copy.deepcopy(PACKET); self.record(p, "public")["related_pos_uses"][0]["part_of_speech"] = "noun"
+        self.assertTrue(self.errors(p=p))
+
+    def test_person_b2_phrase_is_not_person_noun_evidence(self):
+        p = copy.deepcopy(PACKET); self.record(p, "person")["related_pos_uses"][0]["part_of_speech"] = "noun"
+        self.assertTrue(self.errors(p=p))
+
+    def test_enough_a2_adverb_is_separate_from_determiner(self):
+        p = copy.deepcopy(PACKET); self.record(p, "enough")["related_pos_uses"][0]["part_of_speech"] = "determiner"
+        self.assertTrue(self.errors(p=p))
+
+    def test_enough_cambridge_quantifier_pos_label_is_frozen(self):
+        p = copy.deepcopy(PACKET)
+        obs = self.observation(p, "enough")
+        obs["sense_level_observations"][0]["part_of_speech"] = "determiner"
+        self.assertTrue(self.errors(p=p))
+
+    def test_same_pos_use_cannot_be_hidden_as_related(self):
+        p = copy.deepcopy(PACKET)
+        self.record(p, "group")["related_pos_uses"][0]["part_of_speech"] = "noun"
+        self.assertTrue(self.errors(p=p))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
