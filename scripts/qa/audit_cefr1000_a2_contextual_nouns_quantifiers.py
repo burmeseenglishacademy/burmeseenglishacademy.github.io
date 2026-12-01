@@ -17,18 +17,24 @@ TASKS_PATH = DRAFT / "CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = DRAFT / "CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
-PACKET_SHA = "dd8e1d0d6f83a16d6adb6820381ea4fde22b9fd7"
+PACKET_SHA = "c3d0f103f5a2e73ba56412666a258060ce14b1b8"
 DATE = "2026-12-02"
 
 EXPECTED = {
-    "group": ("CEFR1000-A2-0212", "noun", "CURRENT_A2_ENTRY_MATCHES_CAMBRIDGE_A1_GROUP_NOUN_SENSE; OXFORD_A1_NOUN_CORROBORATES_HEADWORD_POS", {"cambridge": {"A1", "C1"}, "oxford": {"A1"}}),
-    "public": ("CEFR1000-A2-0213", "noun", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_THE_PUBLIC_NOUN_SENSE", {"cambridge": {"B1", "B2"}, "oxford": set()}),
-    "system": ("CEFR1000-A2-0214", "noun", "CURRENT_EXAMPLE_SELECTS_CAMBRIDGE_B1_EQUIPMENT_SYSTEM_SENSE; CAMBRIDGE_B2_METHOD_SENSE_IS_DISTINCT", {"cambridge": {"B1", "B2", "C2"}, "oxford": set()}),
-    "case": ("CEFR1000-A2-0215", "noun", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_SITUATION_SENSE; CAMBRIDGE_A2_CONTAINER_AND_BAG_SENSES_ARE_DIFFERENT", {"cambridge": {"A2", "B1", "B2"}, "oxford": {"A2"}}),
-    "person": ("CEFR1000-A2-0216", "noun", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_A1_HUMAN_BEING_SENSE; OXFORD_A1_NOUN_CORROBORATES", {"cambridge": {"A1", "B2"}, "oxford": {"A1"}}),
-    "enough": ("CEFR1000-A2-0218", "determiner", "CAMBRIDGE_A2_NECESSARY_QUANTIFIER_SENSE; OXFORD_LISTS_ENOUGH_DETERMINER_A1_AND_ADVERB_A2; POS_TAXONOMY_REQUIRES_ADJUDICATION", {"cambridge": {"A2", "B2"}, "oxford": {"A1", "A2"}}),
-    "support": ("CEFR1000-A2-0219", "verb", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_HELP_VERB_SENSE; OXFORD_WORDLIST_A2_VERB_HEADWORD_POS_LEAD_CONFLICTS", {"cambridge": {"B1", "B2"}, "oxford": {"A2"}}),
-    "power": ("CEFR1000-A2-0220", "noun", "CURRENT_DEFINITION_SELECTS_CAMBRIDGE_B2_CONTROL_SENSE_BUT_EXAMPLE_SELECTS_OFFICIAL_RIGHT_SENSE_WITH_NO_EXPLICIT_CEFR_LABEL_IN_EXTRACT", {"cambridge": {"B1", "B2", "C1"}, "oxford": set()}),
+    "group": ("CEFR1000-A2-0212", "noun", "CURRENT_A2_ENTRY_MATCHES_CAMBRIDGE_A1_GROUP_NOUN_SENSE; OXFORD_A1_NOUN_CORROBORATES_HEADWORD_POS", {"cambridge": {("A1", "noun")}, "oxford": {("A1", "noun")}}),
+    "public": ("CEFR1000-A2-0213", "noun", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_THE_PUBLIC_NOUN_SENSE", {"cambridge": {("B1", "noun")}, "oxford": set()}),
+    "system": ("CEFR1000-A2-0214", "noun", "CURRENT_EXAMPLE_SELECTS_CAMBRIDGE_B1_EQUIPMENT_SYSTEM_SENSE; CAMBRIDGE_B2_METHOD_SENSE_IS_DISTINCT", {"cambridge": {("B1", "noun"), ("B2", "noun"), ("C2", "noun")}, "oxford": set()}),
+    "case": ("CEFR1000-A2-0215", "noun", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_SITUATION_SENSE; CAMBRIDGE_A2_CONTAINER_AND_BAG_SENSES_ARE_DIFFERENT", {"cambridge": {("A2", "noun"), ("B1", "noun"), ("B2", "noun")}, "oxford": {("A2", "noun")}}),
+    "person": ("CEFR1000-A2-0216", "noun", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_A1_HUMAN_BEING_SENSE; OXFORD_A1_NOUN_CORROBORATES", {"cambridge": {("A1", "noun")}, "oxford": {("A1", "noun")}}),
+    "enough": ("CEFR1000-A2-0218", "determiner", "CAMBRIDGE_A2_NECESSARY_QUANTIFIER_SENSE; OXFORD_LISTS_ENOUGH_DETERMINER_A1_AND_ADVERB_A2; POS_TAXONOMY_REQUIRES_ADJUDICATION", {"cambridge": {("A2", "pronoun/quantifier"), ("B2", "pronoun/quantifier")}, "oxford": {("A1", "determiner"), ("A1", "pronoun"), ("A2", "adverb")}}),
+    "support": ("CEFR1000-A2-0219", "verb", "CURRENT_A2_ENTRY_AND_EXAMPLE_MATCH_CAMBRIDGE_B1_HELP_VERB_SENSE; OXFORD_WORDLIST_A2_VERB_HEADWORD_POS_LEAD_CONFLICTS", {"cambridge": {("B1", "verb"), ("B2", "verb")}, "oxford": {("A2", "verb")}}),
+    "power": ("CEFR1000-A2-0220", "noun", "CURRENT_DEFINITION_SELECTS_CAMBRIDGE_B2_CONTROL_SENSE_BUT_EXAMPLE_SELECTS_OFFICIAL_RIGHT_SENSE_WITH_NO_EXPLICIT_CEFR_LABEL_IN_EXTRACT", {"cambridge": {("B1", "noun"), ("B2", "noun"), ("C1", "noun")}, "oxford": set()}),
+}
+EXPECTED_RELATED_POS = {
+    "group": {("verb", "C1")},
+    "public": {("adjective", "B2")},
+    "person": {("multiword phrase", "B2")},
+    "enough": {("adverb", "A2")},
 }
 SNAPSHOT_FIELDS = (
     "english_definition", "burmese_meaning", "example_sentence", "source_path",
@@ -144,12 +150,18 @@ def validate_data(shortlist: dict, tasks_data: dict, packet: dict) -> list[str]:
         risks = record.get("cross_level_and_sense_risks", [])
         if not isinstance(risks, list) or len(risks) < 2:
             errors.append(f"cross-level/sense risk notes missing for {word}")
+        related = record.get("related_pos_uses", [])
+        related_pairs = {(x.get("part_of_speech"), x.get("cefr_label")) for x in related if isinstance(x, dict)}
+        if related_pairs != EXPECTED_RELATED_POS.get(word, set()):
+            errors.append(f"separate-POS/phrase uses mismatch for {word}: {related_pairs}")
+        if any(x.get("part_of_speech") == pos for x in related if isinstance(x, dict)):
+            errors.append(f"related POS evidence must not be merged into the selected {pos} sense for {word}")
 
         observations = record.get("source_observations", [])
         if not isinstance(observations, list) or not observations:
             errors.append(f"source observations missing for {word}")
             continue
-        labels_by_publisher: dict[str, set[str]] = {"cambridge": set(), "oxford": set()}
+        pairs_by_publisher: dict[str, set[tuple[str, str]]] = {"cambridge": set(), "oxford": set()}
         for observation in observations:
             if not isinstance(observation, dict):
                 errors.append(f"malformed source observation for {word}")
@@ -165,7 +177,7 @@ def validate_data(shortlist: dict, tasks_data: dict, packet: dict) -> list[str]:
                     errors.append(f"Cambridge HTTP 403 limitation must remain explicit for {word}")
                 if observation.get("label_scope") != "PUBLISHER_EXACT_SENSE_CEFR_LABELS":
                     errors.append(f"Cambridge exact-sense label scope mismatch for {word}")
-                labels_by_publisher["cambridge"].update(x.get("cefr_label") for x in observation.get("sense_level_observations", []) if x.get("cefr_label"))
+                pairs_by_publisher["cambridge"].update((x.get("cefr_label"), x.get("part_of_speech")) for x in observation.get("sense_level_observations", []) if x.get("cefr_label") and x.get("part_of_speech"))
             elif publisher == "Oxford University Press":
                 if url.hostname != "www.oxfordlearnersdictionaries.com" or "wordlists/oxford3000-5000" not in url.path:
                     errors.append(f"Oxford word-list URL mismatch for {word}")
@@ -173,7 +185,7 @@ def validate_data(shortlist: dict, tasks_data: dict, packet: dict) -> list[str]:
                     errors.append(f"Oxford direct-access limitation must remain explicit for {word}")
                 if observation.get("label_scope") != "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE":
                     errors.append(f"Oxford headword/POS-only label scope mismatch for {word}")
-                labels_by_publisher["oxford"].update(x.get("cefr_label") for x in observation.get("sense_level_observations", []) if x.get("cefr_label"))
+                pairs_by_publisher["oxford"].update((x.get("cefr_label"), x.get("part_of_speech")) for x in observation.get("sense_level_observations", []) if x.get("cefr_label") and x.get("part_of_speech"))
             else:
                 errors.append(f"unrecognised publisher for {word}")
             if observation.get("observed_on") != DATE or observation.get("independent_review") is not False:
@@ -183,8 +195,8 @@ def validate_data(shortlist: dict, tasks_data: dict, packet: dict) -> list[str]:
             if not observation.get("search_extract") or not observation.get("sense_level_observations"):
                 errors.append(f"source extract or sense/POS labels missing for {word}")
         for publisher, expected_labels in expected_sources.items():
-            if labels_by_publisher[publisher] != expected_labels:
-                errors.append(f"{publisher} label set mismatch for {word}: {labels_by_publisher[publisher]}")
+            if pairs_by_publisher[publisher] != expected_labels:
+                errors.append(f"{publisher} CEFR/POS pair mismatch for {word}: {pairs_by_publisher[publisher]}")
 
         if record.get("independent_review_status") != "NOT_REVIEWED" or record.get("independent_reviewer") is not None:
             errors.append(f"independent review must not be claimed for {word}")
