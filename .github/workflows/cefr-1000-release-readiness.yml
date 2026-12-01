@@ -58,6 +58,10 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.md"
       - "scripts/qa/audit_cefr1000_a2_core_sense_conflicts.py"
       - "tests/test_cefr1000_a2_core_sense_conflicts.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_a2_contextual_nouns_quantifiers.py"
+      - "tests/test_cefr1000_a2_contextual_nouns_quantifiers.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
   workflow_dispatch:
 
@@ -290,9 +294,24 @@ jobs:
       - name: Validate frozen A2 core-sense source pointers and pending review state
         run: python scripts/qa/audit_cefr1000_a2_core_sense_conflicts.py
 
+  a2-contextual-nouns-quantifiers-research-integrity:
+    name: A2 contextual nouns and quantifiers research integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run A2 publisher-source and approval-boundary adversarial tests
+        run: python tests/test_cefr1000_a2_contextual_nouns_quantifiers.py
+      - name: Validate exact-sense labels, publisher scope and pending review state
+        run: python scripts/qa/audit_cefr1000_a2_contextual_nouns_quantifiers.py
+
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:
