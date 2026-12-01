@@ -5,7 +5,7 @@
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Review-task blob:** `55d893c5ca5eb597e88264ce9b682349e046d7cc`  
-**Status:** Author-side publisher search-result research only. No independent review, no approval and no release.
+**Status:** Author-side publisher search-result research only; this is not an independent review, approval or release.
 
 ## Findings
 
@@ -97,7 +97,7 @@ Sources:
 
 ## CEFR methodology, retrieval and release boundary
 
-- Oxford's CEFR explanation says CEFR describes what learners can do and does not grade specific grammar points or vocabulary items; Oxford 3000/5000 core vocabulary lists are aligned to CEFR as a learning guide. A dictionary topic tag is therefore retained as topic metadata, not silently promoted to a universal word-level label.
+- [Oxford's CEFR explanation](https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr) says CEFR describes what learners can do and does not grade specific grammar points or vocabulary items; Oxford 3000/5000 core vocabulary lists are aligned to CEFR as a learning guide. A dictionary topic tag is therefore retained as topic metadata, not silently promoted to a universal word-level label.
 - All 12 publisher entry extracts above were observed on **2026-12-01**. Direct open attempts on all listed publisher entry URLs returned HTTP 403; the packet records search-result extracts only. No direct publisher-page inspection is claimed.
 - The Oxford methodology source was captured from a search-result extract on 2026-12-01; no direct page open was attempted for that methodology URL.
 - The five records are pinned to shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`, review-task blob `55d893c5ca5eb597e88264ce9b682349e046d7cc`, and starter blob `b04dd85db5cfae131c25aa4c73109778991b6fdc`. The first-pass shortlist and review-task files were not edited by this packet.
