@@ -1,0 +1,599 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-01",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Second B2 tranche exact-sense, CEFR provenance, Myanmar gloss and original-example grammar triage for ten existing provisional shortlist entries. This packet records official publisher search-index observations and one directly opened Oxford 5000 PDF observation only; it changes no level, wording, review decision or approval.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "ef4ae8b6008b84c5565e2c5c16565a330f7c65a4"
+  },
+  "provenance": {
+    "observed_on": "2026-12-01",
+    "capture_method": "Official Cambridge Learner's/English Dictionary and Oxford Learner's Dictionaries search-index extracts observed on 2026-12-01. Cambridge and Oxford dictionary-page opens returned HTTP 403; the Oxford 5000 PDF was opened directly and its B2 expansion noun entry inspected. No third-party CEFR labels were used.",
+    "direct_page_access": "MIXED_PER_OBSERVATION",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "reference_sources": {
+    "cambridge_learner": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "cambridge_english": "https://dictionary.cambridge.org/dictionary/english/",
+    "oxford_wordlists": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_5000_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+    "oxford_dictionary": "https://www.oxfordlearnersdictionaries.com/definition/english/",
+    "interpretation_note": "Cambridge sense-specific labels are kept separate from Oxford headword/POS list labels and Oxford topic-linked CEFR markers. A label on a different sense is not evidence for the selected example sense. Search-index extracts are leads only where direct page access was not confirmed."
+  },
+  "counts": {
+    "records": 10,
+    "provisional_b2_entries": 10,
+    "cambridge_exact_sense_b2_alignments": 5,
+    "lower_level_or_sense_conflict_challenges": 5,
+    "oxford_headword_pos_b2_corroborations": 2,
+    "oxford_headword_pos_b1_corroborations": 2,
+    "independent_approvals": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-B2-0613",
+      "headword": "client",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A person or organisation that receives professional services or advice, usually from a qualified provider.",
+      "example_selected_sense": "The consultant's customer or service recipient; not a computer client or an ordinary retail customer.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/client",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Someone who pays someone else for services or advice.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ဖောက်သည်",
+        "observation": "Common and understandable, but it can sound like a general buyer. The selected sense is specifically a recipient of professional services or advice.",
+        "suggested_scope": "ဝန်ဆောင်မှု သို့မဟုတ် အကြံဉာဏ်ရယူသူ",
+        "review_prompt": "A fluent Myanmar reviewer should decide whether ဖောက်သည် alone is sufficiently precise for a lawyer, consultant or other professional service recipient."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: meet + a + singular count noun; 'new' is an attributive adjective.",
+        "naturalness": "Natural and concise.",
+        "review_prompt": "Check that the example context makes the professional-service sense clear rather than a shop customer."
+      },
+      "unresolved_risks": [
+        "Cambridge B2 is an exact-sense label, but the direct publisher page returned HTTP 403 when opened in this run.",
+        "No Oxford CEFR label for this exact noun sense was confirmed.",
+        "Client also has computing and other technical senses; no WordNet synset or named-entity mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A person or organisation that pays for professional services.",
+        "burmese_meaning": "ဖောက်သည်",
+        "example_sentence": "The consultant met a new client."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0616",
+      "headword": "incident",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "An event that is unpleasant or unusual, often one that needs to be reported or investigated.",
+      "example_selected_sense": "A safety-related event entered into a report.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/incident",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "An event, especially one that is bad or unusual.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "မမျှော်လင့်ထားသော သို့မဟုတ် မနှစ်မြို့ဖွယ် ဖြစ်ရပ်",
+        "observation": "မမျှော်လင့်ထားသော means unexpected; Cambridge's sense is bad or unusual. ထူးခြားသော သို့မဟုတ် မနှစ်မြို့ဖွယ် ဖြစ်ရပ် may be closer, depending on context.",
+        "suggested_scope": "ထူးခြားသော သို့မဟုတ် မနှစ်မြို့ဖွယ် ဖြစ်ရပ်",
+        "review_prompt": "A fluent Myanmar reviewer should distinguish unusual from merely unexpected and check whether the wording also covers unpleasant events."
+      },
+      "example_grammar_qa": {
+        "grammar": "'recorded the incident' is grammatical; the definite article presupposes an already identifiable event.",
+        "naturalness": "The sentence is natural in a report-writing context, but 'the incident' needs a shared/known incident in discourse.",
+        "review_prompt": "For a standalone first-mention example, consider whether 'an incident' is grammatically more self-contained; do not change the shortlist without independent review."
+      },
+      "unresolved_risks": [
+        "Cambridge B2 exact-sense evidence matches the event sense.",
+        "The noun must be distinguished from the physics adjective incident ('striking a surface'), which is unrelated.",
+        "No independent Myanmar review, named-entity screen or WordNet synset mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An event that is unusual or unpleasant.",
+        "burmese_meaning": "မမျှော်လင့်ထားသော သို့မဟုတ် မနှစ်မြို့ဖွယ် ဖြစ်ရပ်",
+        "example_sentence": "The supervisor recorded the incident in the safety report."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0614",
+      "headword": "expansion",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "An increase in size, amount or importance, or the process by which something becomes larger.",
+      "example_selected_sense": "A company enlarging or extending its factory.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/expansion",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "An increase in the size or amount of something.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "expansion is listed as a B2 noun in the Oxford 5000 B2 section; this is headword/POS evidence, not a tag for each individual sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 5000 PDF opened directly on 2026-12-01; headword/POS entry observed in the B2 section.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 5000 PDF, B2 section, extracted line 236"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "တိုးချဲ့မှု",
+        "observation": "Accurate and concise for business/facility growth. Depending on the subject, တိုးပွားလာမှု or ချဲ့ထွင်မှု may be more idiomatic.",
+        "suggested_scope": "ကုမ္ပဏီ၊ လုပ်ငန်း၊ စက်ရုံ သို့မဟုတ် ပမာဏ တိုးချဲ့လာခြင်း",
+        "review_prompt": "A fluent Myanmar reviewer should check noun usage and distinguish expansion from a one-off physical extension."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: announce + a + singular count noun; 'of its factory' is a grammatical prepositional complement.",
+        "naturalness": "Natural business-context example.",
+        "review_prompt": "Check whether 'an expansion of its factory' is the intended meaning (enlarging the factory) rather than expanding the company by adding a factory."
+      },
+      "unresolved_risks": [
+        "Oxford evidence is headword/POS-level, not sense-specific.",
+        "Expansion has mathematical, economic, business and physical senses; no WordNet synset mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The process of becoming larger or extending.",
+        "burmese_meaning": "တိုးချဲ့မှု",
+        "example_sentence": "The company announced an expansion of its factory."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0620",
+      "headword": "significantly",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "By a large or clearly noticeable amount or degree.",
+      "example_selected_sense": "A measurable decrease in production costs.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/significantly",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "In a way that is easy to see or by a large amount.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b2&list=ox3000",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "significantly adverb is shown at B2 in the official Oxford word-list search-index extract; not a separate sense-level definition tag.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "သိသိသာသာ၊ အရေးပါသော အတိုင်းအတာဖြင့်",
+        "observation": "သိသိသာသာ is natural for the large/noticeable degree sense. အရေးပါသော အတိုင်းအတာဖြင့် can sound like 'to an important extent' rather than 'by a large amount'.",
+        "suggested_scope": "သိသိသာသာ",
+        "review_prompt": "A fluent Myanmar reviewer should verify the degree/amount meaning and whether the second gloss fragment adds an unintended importance sense."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: adverb significantly modifies the intransitive verb fell.",
+        "naturalness": "Natural and useful for workplace/production contexts.",
+        "review_prompt": "Check that the example communicates a measurable amount of change and not merely importance."
+      },
+      "unresolved_risks": [
+        "Cambridge B2 is exact-sense evidence; Oxford B2 is headword/POS corroboration only.",
+        "Significantly can also be used in the sense 'importantly' in discourse; that use is not the selected example sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "By a large or noticeable amount or degree.",
+        "burmese_meaning": "သိသိသာသာ၊ အရေးပါသော အတိုင်းအတာဖြင့်",
+        "example_sentence": "Production costs fell significantly after the redesign."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0621",
+      "headword": "widely",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "Across many people, places or contexts; to a large extent of distribution or use.",
+      "example_selected_sense": "A teaching method used by many schools or teachers.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/widely",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Including a lot of different places, people or subjects; the entry also labels 'differ/vary widely' B2.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ကျယ်ကျယ်ပြန့်ပြန့်",
+        "observation": "Natural for distribution and broad use. In this passive construction it can refer to wide adoption across institutions or people.",
+        "suggested_scope": "ကျယ်ကျယ်ပြန့်ပြန့် / နေရာအနှံ့အပြားတွင်",
+        "review_prompt": "A fluent Myanmar reviewer should select the most natural wording for widespread use rather than physical width."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct passive construction: is + widely + past participle used.",
+        "naturalness": "Natural and idiomatic.",
+        "review_prompt": "Check whether the subject 'teaching method' and plural 'schools' make the distribution sense clear."
+      },
+      "unresolved_risks": [
+        "Cambridge B2 exact-sense evidence matches the distribution sense.",
+        "No Oxford CEFR tag for this exact adverb was confirmed in this tranche.",
+        "The adverb is polysemous in collocations such as widely known, widely used and vary widely; no separate WordNet mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "By many people or across many places.",
+        "burmese_meaning": "ကျယ်ကျယ်ပြန့်ပြန့်",
+        "example_sentence": "This teaching method is widely used in schools."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0619",
+      "headword": "sight",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "The ability to use the eyes to see.",
+      "example_selected_sense": "Visual ability that improves after receiving new glasses.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/sight",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "The ability to use your eyes to see.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "sight noun appears at B1 in the official Oxford word-list search-index extract; headword/POS-level evidence.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_EXACT_SENSE_B1_AND_OXFORD_HEADWORD_POS_B1",
+      "myanmar_qa": {
+        "current_gloss": "အမြင်အာရုံ",
+        "observation": "Accurate for the ability-to-see sense. It should not be used for a view, a sight/attraction or the phrase at first sight.",
+        "suggested_scope": "အမြင်အာရုံ",
+        "review_prompt": "A fluent Myanmar reviewer should confirm that the gloss is specific to visual ability and distinguish it from မျက်စိမြင်ကွင်း or လှပသောရှုခင်း."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: possessive determiner + noun subject + intransitive improved; after-clause uses simple past.",
+        "naturalness": "Natural, though 'sight improved' is a health-related use.",
+        "review_prompt": "Check whether the example teaches the ability sense clearly and whether the B2 placement is challenged by B1 evidence."
+      },
+      "unresolved_risks": [
+        "Strong cross-level challenge: Cambridge exact sense B1 and Oxford headword/POS B1, while the shortlist is B2.",
+        "Other senses of sight have different CEFR profiles; do not transfer this B1 evidence to all senses."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The ability to see things with your eyes.",
+        "burmese_meaning": "အမြင်အာရုံ",
+        "example_sentence": "Her sight improved after she received new glasses."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0617",
+      "headword": "manage",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "To succeed in doing or dealing with something, especially something difficult.",
+      "example_selected_sense": "Successfully completing work before a deadline.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/manage",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "To succeed in doing or dealing with something, especially something difficult; the entry shows the + to-infinitive pattern.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_EXACT_SENSE_B1",
+      "myanmar_qa": {
+        "current_gloss": "အခက်အခဲရှိသော်လည်း အောင်မြင်စွာ လုပ်နိုင်သည်",
+        "observation": "Meaning is accurate but verbose. It can be shortened while retaining the idea of succeeding despite difficulty.",
+        "suggested_scope": "အခက်အခဲရှိသော်လည်း လုပ်နိုင်သည် / အောင်မြင်စွာ ဆောင်ရွက်နိုင်သည်",
+        "review_prompt": "A fluent Myanmar reviewer should check whether the wording expresses success rather than managing or controlling people."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct verb pattern: manage + to-infinitive; managed is the past form.",
+        "naturalness": "Natural and grammatical.",
+        "review_prompt": "Check the intended sense is succeed in doing something difficult, not manage a team or business."
+      },
+      "unresolved_risks": [
+        "Cambridge exact-sense label is B1, conflicting with provisional B2.",
+        "Manage has separate control/organisation and succeed senses; this evidence applies only to the succeed sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To succeed in doing something difficult.",
+        "burmese_meaning": "အခက်အခဲရှိသော်လည်း အောင်မြင်စွာ လုပ်နိုင်သည်",
+        "example_sentence": "We managed to finish the work before the deadline."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0618",
+      "headword": "quit",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "To stop doing an activity or leave a job permanently.",
+      "example_selected_sense": "Leaving one's job and returning to university.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/quit",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "To leave a job or school permanently; also to stop doing something.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "quit verb is shown at B1 in the official Oxford word-list search-index extract; headword/POS-level evidence.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_EXACT_SENSE_B1_AND_OXFORD_HEADWORD_POS_B1",
+      "myanmar_qa": {
+        "current_gloss": "ရပ်တန့်သည်၊ အလုပ်မှထွက်သည်",
+        "observation": "The gloss joins two senses. The example uses only leaving a job; the activity-stopping sense should be taught separately if retained.",
+        "suggested_scope": "အလုပ်မှထွက်သည် (selected example)",
+        "review_prompt": "A fluent Myanmar reviewer should check the distinction between quitting a job and quitting an activity such as smoking."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: decide + to-infinitive; quit + direct object ('his job') with no preposition.",
+        "naturalness": "Natural and grammatical.",
+        "review_prompt": "Check whether the definition should separate the job-leaving and activity-stopping senses rather than combine them."
+      },
+      "unresolved_risks": [
+        "Strong cross-level challenge: Cambridge exact sense B1 and Oxford headword/POS B1, while provisional level is B2.",
+        "Quit has multiple complements and senses; the current gloss merges them."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To stop doing an activity or leave a job.",
+        "burmese_meaning": "ရပ်တန့်သည်၊ အလုပ်မှထွက်သည်",
+        "example_sentence": "He decided to quit his job and return to university."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0624",
+      "headword": "attractive",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "Pleasant to look at or appealing; the current example points to visual appearance/design rather than an offer that is interesting or useful.",
+      "example_selected_sense": "A packaging design that is pleasant to look at.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/attractive",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_VISUAL_SENSE",
+          "exact_sense_summary": "Beautiful or pleasant to look at.",
+          "sense_alignment": "MATCHES_EXAMPLE_SENSE_BUT_CHALLENGES_B2",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/attractive",
+          "cefr_label": "B2",
+          "label_scope": "SEPARATE_SENSE_CEFR_NOT_SELECTED_EXAMPLE",
+          "exact_sense_summary": "Interesting or useful; illustrated by an attractive offer or making a club attractive to a wider range of people.",
+          "sense_alignment": "DOES_NOT_MATCH_CURRENT_VISUAL_EXAMPLE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/attractive",
+          "cefr_label": "A2",
+          "label_scope": "TOPIC_CEFR_TAG_ON_APPEARANCE_SENSE",
+          "exact_sense_summary": "Oxford search-index extract places the appearance sense under Appearance A2; this is a topic-linked marker, not the Oxford 3000/5000 headword/POS list.",
+          "sense_alignment": "SUPPORTS_A2_VISUAL_SENSE_ONLY",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01; direct page returned HTTP 403.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_SELECTED_VISUAL_SENSE_A2_ALTERNATE_INTERESTING_USEFUL_SENSE_B2",
+      "myanmar_qa": {
+        "current_gloss": "ဆွဲဆောင်မှုရှိသော",
+        "observation": "This can cover visual and general appeal but is broad. The example is specifically about appearance/design; the B2 'interesting or useful' sense is different.",
+        "suggested_scope": "ကြည့်ကောင်းသော / လှပပြီး ဆွဲဆောင်မှုရှိသော (visual design sense)",
+        "review_prompt": "A fluent Myanmar reviewer should distinguish visual attractiveness from an attractive offer or proposal that is useful/interesting."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct adjective + singular count noun ('an attractive design'); article is required.",
+        "naturalness": "Natural and original.",
+        "review_prompt": "The example selects the visual sense, so verify that the B2 label is not being borrowed from the separate interesting/useful sense."
+      },
+      "unresolved_risks": [
+        "Major sense-level split: Cambridge labels the visual sense A2 and a separate interesting/useful sense B2.",
+        "Oxford's Appearance A2 topic marker is not a general headword/POS CEFR tag.",
+        "The current English definition combines the two senses and needs independent editorial disambiguation."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Pleasant to look at or appealing.",
+        "burmese_meaning": "ဆွဲဆောင်မှုရှိသော",
+        "example_sentence": "The new packaging has an attractive design."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0634",
+      "headword": "height",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "The measurement of how tall or high a person or object is.",
+      "example_selected_sense": "The measured vertical dimension of a box.",
+      "source_observations": [
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/height",
+          "cefr_label": "A2",
+          "label_scope": "TOPIC_CEFR_TAG_ON_MEASUREMENT_SENSE",
+          "exact_sense_summary": "The measurement of how tall a person or thing is; the Oxford entry search-index extract tags the measurement sense under Maths and measurement A2 and Appearance A2.",
+          "sense_alignment": "SUPPORTS_A2_MEASUREMENT_SENSE_BUT_NOT_HEADWORD_POS_WORDLIST_PROOF",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01; direct page returned HTTP 403.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_OXFORD_A2_TOPIC_MARKER_ON_BASIC_MEASUREMENT_SENSE",
+      "myanmar_qa": {
+        "current_gloss": "အမြင့်",
+        "observation": "Accurate and natural for the measurement sense. The word also refers to a high point or peak in figurative uses, which is not shown by this example.",
+        "suggested_scope": "အမြင့် / အမြင့်တိုင်းတာချက်",
+        "review_prompt": "A fluent Myanmar reviewer should confirm the simple measurement sense and distinguish it from အထွတ်အထိပ် or အမြင့်ဆုံးအဆင့်."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct imperative 'Please measure'; 'the height of the box' is a natural noun phrase.",
+        "naturalness": "Natural and grammatically correct.",
+        "review_prompt": "Check that the example is appropriate for the intended CEFR band; the simple measurement sense is likely much more elementary than B2."
+      },
+      "unresolved_risks": [
+        "Oxford dictionary search-index extract tags the measurement topic A2; this is not a confirmed Oxford 3000/5000 headword/POS entry.",
+        "The B2 provisional placement is challenged by the basic measurement sense.",
+        "No separate high-point/figurative sense is selected in the shortlist."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The distance from the bottom to the top of something.",
+        "burmese_meaning": "အမြင့်",
+        "example_sentence": "Please measure the height of the box."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ],
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED_REFERENCE_ONLY",
+    "reference_url": "https://wordnet.princeton.edu/",
+    "observed_on": "2026-12-01",
+    "headword_synset_mapping_performed": false,
+    "synset_ids": [],
+    "note": "No Princeton WordNet synset mapping was performed for this tranche. Do not infer CEFR from WordNet sense order or historical synset frequency. If WordNet is later used, record the exact version, synset ID, lexical sense, mapping method and date; require independent review."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED_INDEPENDENT_REVIEW_REQUIRED",
+    "note": "No claim is made that these strings have been screened for proper-name, brand, organisation, place or named-instance use. Review canonical common-noun/verb/adjective status separately from named entities."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PENDING_INDEPENDENT_REVIEW",
+    "note": "Five records have explicit lower-level or sense-split evidence against the provisional B2 example sense. Do not move entries automatically; obtain independent curriculum and source review."
+  },
+  "unsubstantiated_cefr_risk_screening": {
+    "status": "PENDING_INDEPENDENT_REVIEW",
+    "note": "Publisher labels are not uniform in scope. Cambridge exact-sense labels, Oxford headword/POS wordlist labels and Oxford topic-linked CEFR markers are deliberately represented separately."
+  },
+  "global_review_boundary": {
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "all_records_not_reviewed": true,
+    "all_release_approvals_false": true,
+    "editorial_hold_must_remain": true
+  }
+}
