@@ -49,7 +49,7 @@ EXPECTED_SOURCES = {
 
 
 def blob_sha(raw: bytes) -> str:
-    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
 
 
 def validate_data(shortlist: dict, tasks_doc: dict, source_doc: dict, packet: dict,

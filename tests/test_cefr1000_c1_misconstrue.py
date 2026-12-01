@@ -9,7 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from tools.audit_cefr1000_c1_misconstrue import (
-    audit, validate_data, SHORTLIST, TASKS, SOURCE_BATCH, PACKET, NOTE,
+    audit, validate_data, blob_sha, SHORTLIST, TASKS, SOURCE_BATCH, PACKET, NOTE,
     SHORTLIST_SHA, TASKS_SHA, SOURCE_BLOB
 )
 
@@ -40,6 +40,10 @@ class C1MisconstrueEvidenceTests(unittest.TestCase):
 
     def test_baseline_author_side_packet_passes(self):
         self.assertEqual(audit(), [])
+
+    def test_git_blob_hash_uses_the_repository_nul_separator(self):
+        raw = (ROOT / SHORTLIST).read_bytes()
+        self.assertEqual(blob_sha(raw), SHORTLIST_SHA)
 
     def test_oxford_b2_word_list_tag_cannot_be_changed_to_c1(self):
         shortlist, tasks, source, packet, note = self.fresh()
