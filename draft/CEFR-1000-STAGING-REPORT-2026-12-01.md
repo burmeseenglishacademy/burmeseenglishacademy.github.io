@@ -901,3 +901,10 @@ The go-live job explicitly reported:
 The same go-live job's protected-production-path diff guard passed: protected production assets were untouched by the staging work. This is not a substitute for the missing final preservation receipt. The current main head remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; no main write, merge, publish or deployment was performed.
 
 **Current disposition remains STAGING ONLY.** The 1,000-word scope, branch name and five 200-word quotas remain unchanged. All 1,000 entries remain on editorial hold and all 1,000 review tasks remain pending, with **0 independently approved**. No audio was generated or listened to, no physical iPhone QA was claimed, no production hosting usage was measured, and no production deployment was attempted.
+
+
+### GitHub Pages limits — official documentation rechecked 2026-12-01
+
+The official [GitHub Pages limits documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) was opened directly on 2026-12-01. It states: source repositories have a **recommended 1 GB** limit; the published site may be no larger than **1 GB**; a deployment times out after **10 minutes**; bandwidth has a **soft 100 GB/month** limit; and builds have a **soft 10/hour** limit, with the 10/hour limit not applying when a custom GitHub Actions workflow builds and publishes the site. GitHub also notes that rate limits may apply.
+
+The automated Pages negative-test step checked the documented thresholds and custom-Actions exception. **Actual site artifact size, bandwidth consumption, build/deployment usage and production usage were not measured in this run.** Hosting readiness therefore remains blocked pending measured evidence; the documentation check is not a hosting-capacity signoff.
