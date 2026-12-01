@@ -44,7 +44,7 @@ REVIEW_FIELDS = (
 
 def git_blob_sha(path: Path) -> str:
     data = path.read_bytes()
-    return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\\0" + data).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
 
 def load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
