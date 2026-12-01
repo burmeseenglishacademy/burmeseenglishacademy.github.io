@@ -170,9 +170,10 @@ def audit(root: Path = ROOT):
             if source.get(flag) is not False:
                 errors.append(f"{task_id}: shortlist review flag changed: {flag}")
 
-        expected_urls = spec["urls"]
-        if task.get("source_evidence_urls") != expected_urls or task.get("source_observed_on") != OBSERVED:
-            errors.append(f"{task_id}: task source URL/date fields mismatch")
+        # Author-side publisher receipts live only in this separate research packet.
+        # Keep the independent-review task itself untouched and pending.
+        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
+            errors.append(f"{task_id}: task source URL/date fields mismatch; author-side sources must remain separate")
         if row.get("editorial_hold") is not True or row.get("independent_review_pending") is not True or row.get("independent_approval") is not False:
             errors.append(f"{task_id}: packet must remain held and unapproved")
         wordnet = row.get("wordnet_and_named_entity_provenance", {})
