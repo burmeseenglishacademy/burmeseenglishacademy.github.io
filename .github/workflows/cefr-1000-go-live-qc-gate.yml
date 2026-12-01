@@ -1,4 +1,5 @@
 # Automated staging QC requested: source, exact-sense, bilingual, cross-level and fail-closed evidence checks; no human approval inferred and no deployment.
+# 2026-12-02 provenance-pin refresh: rerun staging-only launch-evidence audits; deployment remains disabled.
 name: CEFR 1000 go-live evidence QC (staging only; NO deployment)
 on:
   push:

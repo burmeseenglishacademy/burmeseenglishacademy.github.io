@@ -1,4 +1,5 @@
 name: CEFR-1000 five-level structural QA (staging only)
+# 2026-12-02 provenance-pin refresh: rerun staging-only structural and evidence audits.
 on:
   push:
     branches: [cefr-5000-bilingual-qa-staging]
