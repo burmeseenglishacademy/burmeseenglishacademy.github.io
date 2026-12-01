@@ -318,4 +318,20 @@ Cambridge extracts show exact-sense labels: community B2; general B1/B2; history
 
 Myanmar/example triage covers idea versus advice, local versus interest community, “not detailed” general, history, reason-for collocation, within deadline usage, human adjective/noun distinction, and special's B1 “different/particular purpose” versus A2 “very good” sense. No shortlist or review-task text was changed. These are author proposals, not independent bilingual signoff.
 
-The new workflow adds a dedicated A2 lexical-conflict research-integrity job with 38 adversarial tests and a frozen-source audit. Its fresh Actions run has not yet been observed; do not count these tests as CI-passed until the job log confirms them.
+The new workflow adds a dedicated A2 lexical-conflict research-integrity job. On run [46726797075](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46726797075), job 142926920776 completed **success**: all 38 adversarial tests passed and the frozen-source audit logged PASS on commit `c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d`.
+
+
+### Latest verified CI on staging commit `c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d`
+
+[Fail-closed release-readiness run 46726797075](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46726797075) completed with **failure by design**: all **17/17 preflight jobs passed**, while the final Human evidence and production release gates job 142927365445 **failed closed** because mandatory human/production evidence is missing. This is not a structural or research-audit failure.
+
+Verified jobs and logs:
+- A1, A2, B1, B2 and C1 structural jobs all passed.
+- Whole-manifest job 142927180632 passed and logged exactly A1=200, A2=200, B1=200, B2=200, C1=200.
+- New A2 lexical-conflict job 142926920776 passed **38/38 adversarial tests** and the frozen-source audit.
+- Shared source-register/C1 job 142926922891 passed: 113 author-side notes and 456 task IDs validated; 34 source-register tests and 271 C1 tests passed; all configured C1 audits passed.
+- The final gate job 142927365445 explicitly denied release because 1,000 independent approvals/reviewer roster, 4,000 George/Emma British headword/example clips and real listening receipts, release-candidate browser/mobile test-run evidence, physical iPhone Safari attestation, actual GitHub Pages measurements, confirmed production deployment and formal preservation hashes for 54 lessons, the IELTS bank and established George/Emma production audio are still missing.
+
+[Documentary go-live QC run 46726796687](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46726796687) was still in progress at the latest check; it is report-only and is not a deployment. The previously completed browser run 46714598355 is 20/20 automated tests on older commit `ba8c38557956f7745815c8570621a9f99f2154a1`, so it does not satisfy the release-candidate or physical-device gate.
+
+The new commit changed only the workflow, research packet/note, audit/tests, release-gate evidence and staging report. Main remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; protected production paths were not changed.
