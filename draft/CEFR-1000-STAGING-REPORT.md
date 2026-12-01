@@ -40,7 +40,7 @@ High-priority C1 conflicts or cautions identified:
 
 Other findings: Cambridge supports C1 for the moral adjective sense of **noble** and for the pregnancy-ending sense of **abortion**; Cambridge and Oxford support C1 for **integration**; Oxford lists **advocate**, **custody**, **excess**, and **operational** in its C1 section. The current **custody** definition joins child-custody and detention senses and needs disambiguation. **Treasury** has an exact Cambridge learner-dictionary definition but no displayed CEFR label in the observed entry and was not found in the Oxford 5000 search; no level is inferred from absence.
 
-Source provenance is explicitly marked author-side automated research only. Cambridge direct-page opens returned 403 for some pages, so reviewers must reopen publisher pages themselves. Oxford's official British-English Oxford 5000 by CEFR PDF was opened and searched directly. None of these observations changes any reviewed or approved flag.
+Source provenance is explicitly marked author-side automated research only. All 19 records also now include Myanmar-meaning prompts, example-grammar observations and sense-disambiguation notes; these are explicitly marked `AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED`. Cambridge direct-page opens returned 403 for some pages, so reviewers must reopen publisher pages themselves. Oxford's official British-English Oxford 5000 by CEFR PDF was opened and searched directly. None of these observations changes any reviewed or approved flag.
 
 ## Structural and release safeguards
 
@@ -58,7 +58,8 @@ A same-run data-shape audit of the fetched repository files found:
 This is a data-shape audit, not a GitHub Actions pass. No push-run ID, job conclusion or job log was available through the connected workflow-run read action in this run; the available commit-run read returned no PR-triggered runs for the workflow commit. Therefore CI execution remains **NOT VERIFIED** and no Actions pass is claimed.
 
 Implementation commits:
-- Research log: `4e7fe65578a8dbd30b51a69fcba81a21f8b6f3e4`
+- Initial research log: `4e7fe65578a8dbd30b51a69fcba81a21f8b6f3e4`
+- Myanmar/example editorial prompts added to research log: `1c301495fb27a4dc59241c1c6b78464b3d06cbdb`
 - Release-gate evidence manifest: `71b588bfd7dac9bcc1af69672dc43590534f9beb`
 - Review-task provenance/conflict dimensions: `0ee1085c679941fe54c9b260c9a540d1de3a0977`
 - Validator initial implementation: `dd9483b3a11d38ba9f206de808005d9395921438`
