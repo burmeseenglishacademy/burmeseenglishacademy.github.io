@@ -1,4 +1,5 @@
 name: CEFR-1000 staging structural checks
+# 2026-12-02 task-manifest SHA refresh: keep source audits rerunnable on staging.
 # 2026-12-02 provenance-pin refresh: rerun staging-only structural and evidence audits.
 on:
   push:
@@ -20,6 +21,12 @@ on:
       - 'tools/validate_cefr1000_evidence_notes.py'
       - 'tests/test_cefr1000_evidence_notes.py'
       - 'tools/audit_cefr1000_a1_pronouns_determiners.py'
+      - 'tools/audit_cefr1000_c1_cambridge_0801_0810.py'
+      - 'tools/audit_cefr1000_c1_dignity_harassment.py'
+      - 'tools/audit_cefr1000_c1_naval_treasury.py'
+      - 'tools/audit_cefr1000_c1_obfuscate.py'
+      - 'tools/audit_cefr1000_c1_misconstrue.py'
+      - 'tools/audit_cefr1000_c1_tenth_four_oxford_topic_conflicts.py'
       - 'tests/test_cefr1000_a1_pronouns_determiners.py'
       - 'tools/audit_cefr1000_c1_four_unlabelled.py'
       - 'tests/test_cefr1000_c1_four_unlabelled.py'
