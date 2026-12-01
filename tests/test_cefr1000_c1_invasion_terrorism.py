@@ -123,10 +123,10 @@ class InvasionTerrorismPacketTests(unittest.TestCase):
         path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
         self.assertTrue(any("shortlist_blob_sha" in e for e in audit(self.root)))
 
-    def test_review_task_blob_drift_fails(self):
+    def test_unrelated_review_task_inventory_drift_does_not_invalidate_packet(self):
         path = self.root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
         path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
-        self.assertTrue(any("review_tasks_blob_sha" in e for e in audit(self.root)))
+        self.assertEqual(audit(self.root), [])
 
     def test_editorial_hold_cannot_be_cleared(self):
         shortlist_path = self.root / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
