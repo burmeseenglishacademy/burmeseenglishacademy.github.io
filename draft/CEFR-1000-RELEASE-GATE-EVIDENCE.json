@@ -320,7 +320,13 @@
       "mobile_webkit": "failure",
       "five_level_adversarial_jobs": "failure_due_to_frozen_review_task_blob_sha_mismatch",
       "release_candidate_commit_match": false,
-      "physical_iphone_safari_review": false
+      "physical_iphone_safari_review": false,
+      "review_task_blob": {
+        "tested": "03134501097a336007b88b4196aff3e87c88ab20",
+        "expected_and_current": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+        "current_branch_matches_pin": true,
+        "fresh_run": "NOT_VERIFIED"
+      }
     },
     "new_a2_lexical_conflict": {
       "run_id": 46727717712,
@@ -467,7 +473,7 @@
     },
     "failure_analysis": {
       "webkit": "Both WebKit jobs failed to launch because Ubuntu runner system dependencies were missing after the prior install-without-deps change.",
-      "adversarial": "Five level-specific adversarial suites failed because pinned review-task blob SHA expectations did not match the checked-out canonical task file.",
+      "adversarial": "Five level-specific adversarial suites and the C1 structural audit failed on tested commit 95f3b01d626affb4a432430b436c8ff16a052d10 because that snapshot's review-task blob was 03134501097a336007b88b4196aff3e87c88ab20, while the C1 audits pinned current task blob 2a4a098a23910ebdf56d1507fe69e5d822848477. At the browser-repair base commit fd052d52efa2c6d8b80034eebbbc31c801b75730, and on the current staging branch, the canonical review-task blob is 2a4a098a23910ebdf56d1507fe69e5d822848477. This resolves the snapshot mismatch in current branch content; a fresh Actions run is still required to verify the C1 tests.",
       "c1_structure": "C1 provisional structural audit also failed on the frozen review-task blob SHA."
     },
     "repair": {
@@ -476,6 +482,16 @@
       "change": "Install WebKit system dependencies only in WebKit matrix jobs; Chromium jobs install browser binaries only; timeout raised to 30 minutes.",
       "status": "COMMITTED; fresh run after this repair is not yet verified"
     },
-    "physical_iphone_safari_review": false
+    "physical_iphone_safari_review": false,
+    "review_task_blob_snapshot": {
+      "tested_commit": "95f3b01d626affb4a432430b436c8ff16a052d10",
+      "tested_blob_sha": "03134501097a336007b88b4196aff3e87c88ab20",
+      "expected_current_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+      "repair_base_commit": "fd052d52efa2c6d8b80034eebbbc31c801b75730",
+      "repair_base_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+      "current_branch_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+      "current_content_matches_audit_pin": true,
+      "fresh_actions_verification": "NOT_VERIFIED"
+    }
   }
 }
