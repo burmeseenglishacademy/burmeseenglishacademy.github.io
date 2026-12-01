@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Latest staging code commit:** `28848c3da4e8df22c6e77a1e835fbd0c59dc4fd3`. **Latest verified structural CI on that commit:** runs `46574768933`, `46574769020` and `46574769032` all succeeded. **Latest five-level and go-live QC:** runs `46574424750` and `46574424847` succeeded on commit `585030dcef845f76c5fd8c04364996a75bd8a5be`; the go-live run is a documentary blocker audit only and did not deploy.  
+**Latest fully verified staging snapshot (before this report-only addendum):** `ffa31a6e2b4ec12bea235b28bfaa2e493e882ea1`. **Staging structural QA:** [run 46614501103 — 14/14 jobs succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501103). **Five-level structural QA:** [run 46614501447 — 13/13 jobs succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501447). **Independent evidence gate:** [run 46614501275 — 1/1 job succeeded as controlled denial](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501275). **Go-live documentary QC:** [run 46614501163 — 1/1 job succeeded as blocker audit only](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501163); no deployment occurred.
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -1052,3 +1052,15 @@ A fresh GitHub API snapshot of the staging branch at `f17d88fe8cc7fc2f7b7cda7099
 - Published CEFR-1000 artifact bytes, real monthly bandwidth, Pages build/deployment duration and production build rate remain unmeasured. No final production deployment exists from which to obtain those measurements.
 
 Therefore the `github_pages_hosting` gate remains `NOT_VERIFIED`; this partial measurement is recorded as context only and is not a hosting signoff.
+
+
+## Latest fail-closed CI revalidation — 2026-12-01
+
+The report-only snapshot `ffa31a6e2b4ec12bea235b28bfaa2e493e882ea1` was rechecked by the following actual Actions runs, all with successful overall conclusions:
+
+- [46614501103 — staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501103): **14/14 jobs succeeded**, including A1/A2/B1/B2/C1 structural integrity, Node cross-level structural checks, corrupt-data rejection, audio-evidence adversarial checks and explicit unverified-release denial.
+- [46614501447 — five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501447): **13/13 jobs succeeded**, including all five CEFR lanes and the C1 misconstrue audit. Its job log reports **15 tests passed** and preserves the editorial hold / zero-approval boundary.
+- [46614501275 — independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501275): **1/1 job succeeded** by confirming that authenticated independent evidence is still missing.
+- [46614501163 — go-live documentary QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501163): **1/1 job succeeded as a report-only blocker audit**. Its actual log again reports 200 written per level, zero independent English/Myanmar/example/exact-sense/CEFR checks, zero fully checked, zero both-voice listening signoffs and production confirmation false. It blocks release for the missing approved manifest, independent reviews, real George/Emma listening, final-manifest browser/mobile evidence, physical iPhone Safari, measured Pages limits, final production-preservation receipt and formal approval. It also confirms protected production paths remain untouched. This successful job is not a deployment.
+
+The staging browser matrix on the preceding code commit `c8e9ae5ff50888f87a5ca2a949a6f4510189faf6` remains [46613388933](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46613388933), **15/15 jobs succeeded** with four browser projects (desktop Chromium/WebKit and mobile Chromium/WebKit), five tests each. It is still staging emulation, not physical iPhone Safari or final-release-candidate signoff.
