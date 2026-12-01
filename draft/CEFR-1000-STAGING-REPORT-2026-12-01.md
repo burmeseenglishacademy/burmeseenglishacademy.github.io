@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Latest previously inspected successful CI evidence:** commit `9607567fdf15cf9d82c3a8f8913f82e6f897e7b8` (historical runs below; they do not validate newer changes). **Latest code/evidence commit in this update:** `48c6e2c89cf269f438efab96a6f903a0f0b6a981`; actual push-run conclusion is not retrievable through the available run/status queries and is not claimed.  
+**Latest previously inspected successful CI evidence:** commit `9607567fdf15cf9d82c3a8f8913f82e6f897e7b8` (historical runs below; they do not validate newer changes). **Latest C1 evidence/guard commit before this report update:** `346dda5dc2e0310ad946a30f3e3e8a8565e8e21b`; combined-status queries returned no status contexts for the new packet/auditor/workflow/preflight commits, so no new successful run is claimed.  
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -497,3 +497,79 @@ British George/Emma headword/example audio remains 0 generated and 0 real listen
 The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not changed. No main-branch change, merge, publication or deployment occurred.
 
 **Disposition: STAGING ONLY — no public release until every independent review, audio/listening, browser/mobile, physical iPhone Safari, hosting, production-preservation and confirmed-live deployment gate is genuinely evidenced.**
+
+
+## C1 POS/sense and cross-level challenge batch — 2026-12-01
+
+This batch adds six source-bound records for existing C1 provisional entries. It does not alter the frozen shortlist, any bilingual field, example, provisional CEFR level, editorial hold, review status, reviewer identity or approval.
+
+### Publisher evidence
+
+| Task | Headword / intended lexical unit | Evidence observed | Editorial disposition |
+|---|---|---|---|
+| CEFR1000-C1-0804 | **signature — noun**, handwritten name | Cambridge Learner's Dictionary B1; Oxford confirms the same noun sense but no CEFR label was visible in the captured extract | Strong C1 challenge; do not confuse the noun with signature adjective/style |
+| CEFR1000-C1-0809 | **diverse — adjective**, including many different types | Cambridge Advanced Learner's Dictionary B2; Oxford 3000/5000 wordlist B2 | Strong C1 challenge |
+| CEFR1000-C1-0803 | **racism — noun**, unfair treatment / belief in racial superiority | Cambridge Learner's Dictionary B2; directly inspected Oxford noun entry has Social issues B2 and People in society B2 topic tags | Strong C1 challenge; frozen English definition omits the belief component |
+| CEFR1000-C1-0823 | **upgrade — verb**, software/technology improvement | Cambridge B2; Oxford technology verb sense has Computers C1 topic tag | Publisher tension; similar but not identical scope, retain hold |
+| CEFR1000-C1-0808 | **copyright — noun**, legal right over use of a work | Cambridge confirms noun meaning without a visible band; Oxford Law and justice topic list gives noun C2 and adjective C1 | C1 challenged; noun/adjective label must not be transferred |
+| CEFR1000-C1-0819 | **noble — adjective**, admirable moral qualities | Cambridge C1 and Oxford Personal qualities C1 | Positive alignment control, still not approval |
+
+Source URLs (all observed 2026-12-01):
+- Cambridge signature noun: https://dictionary.cambridge.org/us/dictionary/learner-english/signature — B1 search extract; direct open HTTP 403.
+- Oxford signature noun: https://www.oxfordlearnersdictionaries.com/definition/english/signature — matching definition, no CEFR band observed; direct open HTTP 403.
+- Cambridge diverse adjective: https://dictionary.cambridge.org/dictionary/english/diverse — B2 search extract; direct open HTTP 403.
+- Oxford diverse wordlist: https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b2&list=ox3000 — B2 headword/POS list evidence, not a numbered-sense mapping.
+- Cambridge racism noun: https://dictionary.cambridge.org/dictionary/learner-english/racism — B2 search extract; direct open HTTP 403.
+- Oxford racism noun: https://www.oxfordlearnersdictionaries.com/definition/english/racism?q=racism — direct HTTP 200 inspection, lines 88–144; exact noun meanings and B2 topic tags.
+- Cambridge upgrade verb: https://dictionary.cambridge.org/us/dictionary/english/upgrade — B2 search extract; direct open HTTP 403.
+- Oxford upgrade verb: https://www.oxfordlearnersdictionaries.com/definition/english/upgrade_1 — technology sense and Computers C1 topic tag in search extract; direct open HTTP 403.
+- Cambridge copyright noun: https://dictionary.cambridge.org/dictionary/learner-english/copyright — noun meaning, no visible band; direct open HTTP 403.
+- Oxford Law and justice list: https://www.oxfordlearnersdictionaries.com/topic/law-and-justice — noun C2, adjective C1; search extract only.
+- Cambridge noble adjective: https://dictionary.cambridge.org/dictionary/english/noble — moral adjective C1 search extract; direct page not attempted.
+- Oxford noble adjective: https://www.oxfordlearnersdictionaries.com/definition/english/noble_1 — moral adjective / Personal qualities C1 search extract; direct open HTTP 403.
+- Oxford CEFR methodology: https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr — observed note that CEFR describes learner ability and Oxford's core lists are aligned to CEFR.
+
+The evidence packet stores publisher, URL, observation date, retrieval method, direct-open status, line range where directly inspected, CEFR label and POS/sense relation. Oxford topic and wordlist tags remain publisher-specific guidance, not universal lexical truth. Cambridge/Oxford search extracts are not represented as direct inspection.
+
+### English, Myanmar and example triage — not approval
+
+- **signature:** “Please add your signature at the bottom of the form.” is grammatical and idiomatic. “လက်မှတ်” is the simpler everyday gloss; “လက်မှတ်ရေးထိုးချက်” is more formal. Cambridge B1 is a strong level challenge.
+- **diverse:** “The conference brought together a diverse group of researchers.” is natural; “အမျိုးမျိုးကွဲပြားသော” is understandable, but a context-specific Myanmar phrase may read more fluently. Both publishers point to B2.
+- **racism:** “challenge racism” is a natural collocation. The frozen definition omits the belief component present in both publishers' definitions. “လူမျိုးရေးခွဲခြားဆက်ဆံမှု” captures discriminatory treatment but may not cover the belief sense.
+- **upgrade:** the frozen software example is natural. The broad definition combines technology improvement with wider improvement/replacement senses; Cambridge B2 and Oxford Computers C1 tags disagree.
+- **copyright:** the frozen noun definition and “owns the copyright to” example are sound. “မူပိုင်ခွင့်” is concise. Oxford's C1 adjective label must not be borrowed for the noun.
+- **noble:** “noble cause” is idiomatic. “မြင့်မြတ်သော” may sound elevated or religious; “မွန်မြတ်သော” or “ဂုဏ်သိက္ခာရှိသော” may fit different contexts and need fluent Myanmar review.
+
+These are author-side triage notes only. No independent English, Myanmar or example signoff was created.
+
+### Safeguards and commits
+
+- Evidence JSON: draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SIGNATURE-DIVERSE-RACISM-UPGRADE-COPYRIGHT-NOBLE.json — af31028b1b678f5288df58b0df922717f1c7faf6.
+- Research note: matching .md — 77aa094a69ff17ef12fd9e7625a078f8e52558e8.
+- Read-only evidence auditor: tools/audit_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble.py — 0d89f343454eb245df387b6296c9ffb953056506.
+- Adversarial test suite: tests/test_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble.py — initial 90e6ef286bdc11af0692dfa6e92cbf8c00052d21, then corrected targeted-task mutations in 346dda5dc2e0310ad946a30f3e3e8a8565e8e21b; 30 test methods.
+- Parallel A1–C1 structural workflow integration: .github/workflows/cefr1000-staging-structural.yml — 36b6ffedbccf4472a404dbe60d280349afa4a5f9. The five-level parallel matrix remains; new auditor/test paths and commands are included.
+- Release preflight integration: scripts/cefr1000_release_preflight.py — d5a3d253ae752257960f5b07c7c502cdf56b7abf. Added the new auditor and fixed the missing ROOT repository-path constant so author-side research auditors are actually invoked rather than caught as an unavailable-auditor error.
+
+A compare from prior report commit e362b430e23625bb7d8b93b8eff6334e8a29112b to latest C1 guard/test commit 346dda5dc2e0310ad946a30f3e3e8a8565e8e21b reports **7 commits ahead, 0 behind**, with only the new evidence/note/auditor/tests and the staging workflow/preflight changed.
+
+### CI freshness boundary
+
+Combined-status queries for the evidence JSON, evidence note, auditor, corrected test commit, workflow and preflight commits returned **no status contexts**. The available commit-workflow-run connector only exposes PR-triggered runs and did not return push-triggered staging runs. Therefore the new 30-test suite and updated workflow/preflight execution are **not yet verified by an actual Actions run**. Historical successful run IDs in earlier sections validate earlier commits only and are not reused here.
+
+### Exact inventory and release gates unchanged
+
+| CEFR | Written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+All 1,000 remain on editorial hold. British George/Emma CEFR headword/example audio remains 0 generated and 0 real listening signoffs. Browser/mobile regression, physical iPhone Safari evidence, actual GitHub Pages hosting measurements, final human production-preservation signoff and confirmed production deployment remain missing. Historical WordNet/synset and project-wide named-entity/homonym audits remain open.
+
+All writes in this batch used only cefr-5000-bilingual-qa-staging. No merge, publication, deployment or main modification occurred. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not changed.
+
+**Disposition: STAGING ONLY — no public release until all independent review, full audio/listening, browser/mobile, physical iPhone Safari, hosting, production-preservation and confirmed-live deployment gates are genuinely evidenced.**
