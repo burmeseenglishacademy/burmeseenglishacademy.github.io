@@ -46,8 +46,10 @@ def validate_data(shortlist: dict, tasks_doc: dict, packet: dict, note: str,
     errors: list[str] = []
     if actual_shortlist_sha != SHORTLIST_SHA or packet.get("shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    if actual_tasks_sha != TASKS_SHA or packet.get("review_tasks_blob_sha") != TASKS_SHA:
-        errors.append("review-task blob SHA mismatch")
+    # Review tasks are append-only; preserve the historical packet SHA and validate
+    # this referenced task's canonical identity, source pointer and pending state below.
+    if packet.get("review_tasks_blob_sha") != TASKS_SHA:
+        errors.append("historical review-task snapshot SHA mismatch")
     if packet.get("branch") != "cefr-5000-bilingual-qa-staging" or packet.get("observed_on") != OBSERVED:
         errors.append("packet branch/observation date mismatch")
     if packet.get("status") != "AUTHOR_SIDE_PUBLISHER_SOURCE_RESEARCH_ONLY_NOT_INDEPENDENT_SIGNOFF":

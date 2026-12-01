@@ -89,8 +89,8 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"packet metadata mismatch: {key}")
     if blob_sha(root / SHORTLIST) != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    if blob_sha(root / TASKS) != TASKS_SHA:
-        errors.append("review-task blob SHA mismatch")
+    # Do not hash-pin the mutable append-only queue. expected_meta above preserves
+    # the packet's historical SHA; each referenced task is validated field-by-field.
     if tasks_data.get("source_shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("review tasks are not bound to frozen shortlist")
 

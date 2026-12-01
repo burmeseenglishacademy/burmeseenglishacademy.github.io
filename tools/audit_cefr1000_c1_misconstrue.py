@@ -58,8 +58,10 @@ def validate_data(shortlist: dict, tasks_doc: dict, source_doc: dict, packet: di
     errors: list[str] = []
     if actual_shortlist_sha != SHORTLIST_SHA or packet.get("shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    if actual_tasks_sha != TASKS_SHA or packet.get("review_tasks_blob_sha") != TASKS_SHA:
-        errors.append("frozen review-task blob SHA mismatch")
+    # The review-task inventory is append-only. Preserve its historical SHA in the
+    # packet and validate this referenced task's immutable identity/pending state below.
+    if packet.get("review_tasks_blob_sha") != TASKS_SHA:
+        errors.append("historical review-task snapshot SHA mismatch")
     if actual_source_sha != SOURCE_BLOB or packet.get("source_batch_blob_sha") != SOURCE_BLOB:
         errors.append("source batch blob SHA mismatch")
     if packet.get("branch") != "cefr-5000-bilingual-qa-staging" or packet.get("observed_on") != OBSERVED:

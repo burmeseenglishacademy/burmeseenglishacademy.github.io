@@ -106,8 +106,10 @@ class C1MisconstrueEvidenceTests(unittest.TestCase):
         note = note.replace("https://www.oxfordlearnersdictionaries.com/definition/english/misconstrue", "")
         self.assertTrue(self.validate(shortlist, tasks, source, packet, note))
 
-    def test_frozen_task_blob_pin_is_checked(self):
-        self.assertTrue(self.validate(tasks_sha="0" * 40))
+    def test_historical_task_snapshot_pin_is_checked(self):
+        shortlist, tasks, source, packet, note = self.fresh()
+        packet["review_tasks_blob_sha"] = "0" * 40
+        self.assertTrue(self.validate(shortlist, tasks, source, packet, note))
 
     def test_source_blob_pin_is_checked(self):
         self.assertTrue(self.validate(source_sha="0" * 40))

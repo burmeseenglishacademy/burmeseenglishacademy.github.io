@@ -90,9 +90,10 @@ class C1ObfuscateEvidenceTests(unittest.TestCase):
         note = note.replace("https://dictionary.cambridge.org/us/dictionary/english/obfuscate", "")
         self.assertTrue(self.validate(shortlist, tasks, packet, note))
 
-    def test_review_task_blob_pin_is_frozen(self):
+    def test_historical_review_task_snapshot_pin_is_frozen(self):
         shortlist, tasks, packet, note = self.fresh()
-        self.assertTrue(self.validate(shortlist, tasks, packet, note, tasks_sha="0" * 40))
+        packet["review_tasks_blob_sha"] = "0" * 40
+        self.assertTrue(self.validate(shortlist, tasks, packet, note))
 
 
 if __name__ == "__main__":
