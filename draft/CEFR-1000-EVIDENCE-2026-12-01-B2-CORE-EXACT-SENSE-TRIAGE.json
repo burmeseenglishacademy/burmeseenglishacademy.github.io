@@ -1,0 +1,673 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-01",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "B2 exact-sense, CEFR provenance, Myanmar gloss and original-example grammar triage for ten existing provisional shortlist entries. This packet records publisher search-index observations and editorial prompts only; it changes no level, wording, review decision or approval.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "bc21f1d56331bc6bd691a91c36e87336333b4e95"
+  },
+  "provenance": {
+    "observed_on": "2026-12-01",
+    "capture_method": "Official Cambridge and Oxford publisher search-index extracts and indexed dictionary-entry extracts observed on 2026-12-01. Direct publisher-page access was attempted but not confirmed (HTTP 403 for Cambridge and Oxford word-list pages). The Oxford dictionary result snippets are not treated as a substitute for opening the publisher pages. No third-party CEFR labels are used.",
+    "direct_page_access": "NOT_CONFIRMED",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/",
+    "oxford_wordlists": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_wordlist_methodology": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+    "interpretation_note": "Oxford word-list tags are headword/POS-level evidence and do not independently prove the CEFR level of every dictionary sense. Cambridge sense-specific labels are kept separate from Cambridge dictionary entries with no explicit CEFR label. 'Intermediate English', Oxford topic labels such as 'Preferences and decisions C1', and OPAL tags are not CEFR labels."
+  },
+  "counts": {
+    "records": 10,
+    "provisional_b2_entries": 10,
+    "cambridge_exact_sense_b2_leads": 5,
+    "cambridge_exact_sense_c1_or_c2_challenges": 3,
+    "oxford_headword_pos_conflicts": 3,
+    "unsubstantiated_or_sense_mixed": 2,
+    "independent_approvals": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-B2-0601",
+      "headword": "personality",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The qualities of character that make a person different from others.",
+        "burmese_meaning": "ကိုယ်ရည်ကိုယ်သွေး",
+        "example_sentence": "Her friendly personality helps her make new friends."
+      },
+      "exact_sense_summary": "The characteristic qualities of a person, shown by how they behave, feel and think.",
+      "example_selected_sense": "A person's character qualities; 'friendly personality' is the relevant collocation.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/personality",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "The way a person is as a person; the character qualities shown in behaviour, feeling and thought.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/personality",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_ON_DICTIONARY_ENTRY",
+          "exact_sense_summary": "The various aspects of a person's character that combine to make them different from other people.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01; no CEFR band was visible in the extract.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_ALIGNMENT_OXFORD_LEVEL_UNOBSERVED",
+      "myanmar_qa": {
+        "current_gloss": "ကိုယ်ရည်ကိုယ်သွေး",
+        "observation": "Concise and appropriate for the character-traits sense. Avoid translating this as a single temporary mood or friendliness alone.",
+        "review_prompt": "A fluent Myanmar reviewer should check whether the gloss naturally covers both positive and negative character traits."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: possessive determiner + adjective + noun; 'helps her make' uses help + object + bare infinitive.",
+        "naturalness": "Natural, clear and appropriately original.",
+        "review_prompt": "Check that the sentence teaches the target sense rather than only a positive personality trait."
+      },
+      "unresolved_risks": [
+        "Oxford exact-sense dictionary entry does not display a CEFR label in the observed extract.",
+        "No named-entity, WordNet synset or independent bilingual review was performed."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0602",
+      "headword": "relief",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The pleasant feeling when worry, pain or difficulty ends.",
+        "burmese_meaning": "စိတ်သက်သာရာရမှု",
+        "example_sentence": "He felt relief when the missing bag was found."
+      },
+      "exact_sense_summary": "The good feeling experienced when something unpleasant stops or does not happen.",
+      "example_selected_sense": "Emotional relief after the missing bag is found.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/relief",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "The good feeling you have when something unpleasant stops or does not happen.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b2&list=ox3000",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "relief noun appears at B2 in the Oxford word-list search-index extract; the list entry is not a sense-specific definition tag.",
+          "sense_alignment": "HEADWORD_POS_MATCH_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "စိတ်သက်သာရာရမှု",
+        "observation": "Natural for emotional relief. Do not use it alone for relief aid, pain relief or landform relief.",
+        "review_prompt": "Check that the Myanmar wording is clearly the feeling sense and not physical pain relief or humanitarian assistance."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: feel + uncountable noun; when-clause uses passive 'was found'.",
+        "naturalness": "Natural and concise.",
+        "review_prompt": "Check the sequence of events and whether 'felt relief' is idiomatic for the intended learner context."
+      },
+      "unresolved_risks": [
+        "Oxford B2 evidence is headword/POS-level, not a direct sense-level CEFR tag.",
+        "Other noun senses of relief require separate bilingual treatment."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0603",
+      "headword": "resistance",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "Refusal to accept or support a change or action.",
+        "burmese_meaning": "ခုခံဆန့်ကျင်မှု",
+        "example_sentence": "The proposal met resistance from local residents."
+      },
+      "exact_sense_summary": "Opposition to a plan, idea or change; people disagree and refuse to accept it.",
+      "example_selected_sense": "Opposition from local residents to a proposal.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/resistance",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL",
+          "exact_sense_summary": "If there is resistance to a change or idea, people disagree with it and refuse to accept it.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Learner's Dictionary search-index extract observed 2026-12-01; no CEFR band displayed in the observed entry.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/resistance",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_TOPIC_TAG_IS_NOT_CEFR",
+          "exact_sense_summary": "Dislike of or opposition to a plan or idea; refusal to obey. The entry also displays a topic taxonomy label 'Preferences and decisions C1', which is not a CEFR level.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "non_cefr_topic_tag": "Preferences and decisions C1",
+          "non_cefr_tag_type": "TOPIC_TAXONOMY_NOT_CEFR"
+        }
+      ],
+      "candidate_level_assessment": "PROVISIONAL_B2_LEVEL_UNSUBSTANTIATED_BY_OBSERVED_CEFR_LABELS",
+      "myanmar_qa": {
+        "current_gloss": "ခုခံဆန့်ကျင်မှု",
+        "observation": "Understandable but combines resistance as physical defence and opposition to a plan. For this sense, 'ဆန့်ကျင်မှု' or 'လက်မခံဘဲ ကန့်ကွက်မှု' may be more precise.",
+        "review_prompt": "A fluent Myanmar reviewer should choose a natural gloss for social/political opposition without implying physical fighting."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct collocation: meet resistance from + people/group.",
+        "naturalness": "Natural and grammatical.",
+        "review_prompt": "Check whether the example clearly identifies opposition to a proposal and not physical resistance."
+      },
+      "unresolved_risks": [
+        "Neither observed entry extract supplied an explicit CEFR band for this exact sense.",
+        "Oxford's 'Preferences and decisions C1' is a topic taxonomy label, not a CEFR level; it must not be misread as C1 evidence.",
+        "The provisional B2 assignment is unsubstantiated by the observed CEFR evidence and needs independent source research."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0604",
+      "headword": "retail",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The business of selling goods directly to customers.",
+        "burmese_meaning": "လက်လီရောင်းချမှု",
+        "example_sentence": "She has worked in retail for five years."
+      },
+      "exact_sense_summary": "The activity or business of selling goods to the public, usually in small quantities for personal use, rather than selling to other businesses.",
+      "example_selected_sense": "Working in the retail trade/sector.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Business English / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/retail",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL",
+          "exact_sense_summary": "The activity of selling goods to the public in stores or online rather than selling to stores or other businesses.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge dictionary search-index extract observed 2026-12-01. The page uses a Business English section; no CEFR label was displayed. A separate 'Intermediate English' heading is not a CEFR tag.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "non_cefr_label": "Intermediate English",
+          "non_cefr_tag_type": "DICTIONARY_SECTION_LABEL_NOT_CEFR"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "retail noun appears at B2 in the Oxford word-list search-index extract; this is headword/POS-level evidence.",
+          "sense_alignment": "HEADWORD_POS_MATCH_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_OXFORD_HEADWORD_POS_ALIGNMENT_CAMBRIDGE_SENSE_LABEL_UNOBSERVED",
+      "myanmar_qa": {
+        "current_gloss": "လက်လီရောင်းချမှု",
+        "observation": "Precise for the activity of selling directly to end customers. Keep distinct from wholesale (လက်ကားရောင်းချမှု).",
+        "review_prompt": "Check whether the Myanmar term sounds natural as a sector/activity noun, not just the act of selling one item."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct present perfect construction: has worked + in + sector + for + duration.",
+        "naturalness": "Natural; 'work in retail' is idiomatic.",
+        "review_prompt": "Check whether the example demonstrates retail as an industry rather than the adjective/adverb use."
+      },
+      "unresolved_risks": [
+        "Cambridge's 'Intermediate English' section label is not a CEFR level.",
+        "Oxford evidence is headword/POS-level only.",
+        "No direct Cambridge CEFR label was observed for this noun sense."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0605",
+      "headword": "shame",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A painful feeling of embarrassment or guilt.",
+        "burmese_meaning": "အရှက်ကွဲမှု၊ အရှက်ရမှု",
+        "example_sentence": "He felt shame after lying to his friend."
+      },
+      "exact_sense_summary": "An uncomfortable feeling of guilt or being ashamed because of one's own or another person's bad behaviour.",
+      "example_selected_sense": "Guilt/shame after the speaker has lied to a friend; not the separate 'a shame' sense meaning a disappointing situation.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/shame",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "The uncomfortable feeling of guilt or being ashamed because of one's own or someone else's bad behaviour.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01; the separate 'a shame' disappointment sense is labelled A2.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a2&list=ox3000",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "shame noun appears at B2 in the Oxford word-list search-index extract; no separate sense-specific tag is shown.",
+          "sense_alignment": "HEADWORD_POS_CONFLICT_WITH_CAMBRIDGE_EXACT_SENSE",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/shame",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_FOR_GUILT_SENSE_IN_OBSERVED_EXTRACT",
+          "exact_sense_summary": "The learner entry distinguishes 'a shame' (disappointment) from the feeling of embarrassment/guilt; no CEFR label for the guilt sense was visible in this extract.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Learner's Dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "CROSS_PUBLISHER_TENSION_CAMBRIDGE_C1_EXACT_SENSE_VS_OXFORD_B2_HEADWORD_POS",
+      "myanmar_qa": {
+        "current_gloss": "အရှက်ကွဲမှု၊ အရှက်ရမှု",
+        "observation": "The current gloss may understate the guilt component. A candidate wording such as 'အရှက်ရမှု၊ မိမိအပြုအမူအတွက် အပြစ်ရှိသလို ခံစားရမှု' is more explicit but needs a fluent reviewer.",
+        "review_prompt": "Check register, naturalness and whether shame should be distinguished from embarrassment and guilt in Myanmar."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: feel + uncountable noun; 'after + gerund clause' is grammatical.",
+        "naturalness": "Natural and clear; the example selects the guilt/shame sense.",
+        "review_prompt": "Check whether the sentence is an appropriate original example and whether 'felt ashamed' would shift the teaching target to the adjective."
+      },
+      "unresolved_risks": [
+        "Cambridge exact-sense C1 and Oxford noun B2 are not equivalent evidence scopes; do not resolve by majority vote.",
+        "Cambridge separately labels 'a shame' A2; that label must not be transferred to the guilt sense.",
+        "Human adjudication must preserve the exact noun sense."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0606",
+      "headword": "somewhat",
+      "part_of_speech": "adverb",
+      "shortlist_snapshot": {
+        "english_definition": "To a limited degree; rather than completely.",
+        "burmese_meaning": "အတော်အသင့်၊ တစ်စိတ်တစ်ပိုင်း",
+        "example_sentence": "The second proposal is somewhat more practical."
+      },
+      "exact_sense_summary": "To some degree; slightly or rather. The word is formal in the cited Cambridge and Oxford dictionary entries.",
+      "example_selected_sense": "Degree adverb modifying the comparative adjective 'more practical'.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/somewhat",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Formal adverb meaning 'to some degree'; example includes 'somewhat more confident'.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/somewhat",
+          "cefr_label": "A2",
+          "label_scope": "WORDLIST_NEARBY_HEADWORD_POS_LABEL",
+          "exact_sense_summary": "The dictionary entry defines 'to some degree' and its nearby-word metadata identifies the Oxford 3000 word-list level as A2; this is headword/POS-level evidence, not a sense-specific CEFR tag.",
+          "sense_alignment": "HEADWORD_POS_CONFLICT_WITH_CAMBRIDGE_EXACT_SENSE",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list search-index extract",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "cefr_label": "B2",
+          "label_scope": "UNRESOLVED_CONTRADICTORY_SEARCH_INDEX_SNIPPET",
+          "exact_sense_summary": "A separate Oxford word-list search-index extract surfaced 'somewhat adverb B2'; its list context could not be reconciled with the Oxford dictionary entry's nearby-word A2 label.",
+          "sense_alignment": "UNRESOLVED",
+          "capture_method": "Official Oxford word-list search-index snippet observed 2026-12-01; no direct page inspection or stable item locator.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "MAJOR_CROSS_PUBLISHER_AND_OXFORD_INDEX_CONFLICT_CAMBRIDGE_C1_OXFORD_A2_OR_B2",
+      "myanmar_qa": {
+        "current_gloss": "အတော်အသင့်၊ တစ်စိတ်တစ်ပိုင်း",
+        "observation": "'တစ်စိတ်တစ်ပိုင်း' means partly/in part and may be misleading. 'အတိုင်းအတာတစ်ခုအထိ' or 'အနည်းငယ်' may fit depending on sentence.",
+        "review_prompt": "A fluent Myanmar reviewer should select a concise natural degree adverb and distinguish somewhat from partly."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: somewhat modifies the comparative adjective phrase 'more practical'.",
+        "naturalness": "Natural and grammatically sound; register is moderately formal.",
+        "review_prompt": "Check whether the example makes the degree function clear and remains original."
+      },
+      "unresolved_risks": [
+        "Cambridge C1 conflicts with Oxford's A2 nearby-word label; a second Oxford search-index extract surfaced B2 and remains unresolved.",
+        "Do not silently choose A2 or B2 from conflicting Oxford snippets.",
+        "Current Myanmar gloss risks conflating degree ('somewhat') with partial completion ('partly')."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0607",
+      "headword": "surely",
+      "part_of_speech": "adverb",
+      "shortlist_snapshot": {
+        "english_definition": "Used to express strong belief that something is true.",
+        "burmese_meaning": "သေချာပေါက်၊ ဧကန်မုချ",
+        "example_sentence": "Surely there must be a better solution."
+      },
+      "exact_sense_summary": "An adverb expressing that the speaker is almost certain and expects the listener to agree; it may also signal surprise in negative questions.",
+      "example_selected_sense": "A speaker invites agreement that a better solution must exist; it is not a simple factual equivalent of 'definitely'.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/surely",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Used to express certainty or near-certainty; a separate use expresses surprise.",
+          "sense_alignment": "CLOSE_MATCH_BUT_PRAGMATIC_NUANCE_NEEDED",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/surely",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_TOPIC_TAG_IS_NOT_CEFR",
+          "exact_sense_summary": "The entry distinguishes inviting agreement, surprise with a negative, and formal 'without doubt'. It displays topic labels such as 'Doubt, guessing and certainty B1', which are taxonomy labels rather than CEFR bands.",
+          "sense_alignment": "MATCHES_PRAGMATIC_SENSE",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "non_cefr_topic_tag": "Doubt, guessing and certainty B1",
+          "non_cefr_tag_type": "TOPIC_TAXONOMY_NOT_CEFR"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_ALIGNMENT_WITH_PRAGMATIC_MYANMAR_GLOSS_RISK",
+      "myanmar_qa": {
+        "current_gloss": "သေချာပေါက်၊ ဧကန်မုချ",
+        "observation": "These glosses can sound more absolute than the British pragmatic use. In this example the speaker expects agreement; a sentence-level rendering such as 'ပိုကောင်းတဲ့ ဖြေရှင်းနည်းတစ်ခုတော့ ရှိရမယ် မဟုတ်လား' may better preserve the force.",
+        "review_prompt": "A fluent Myanmar reviewer should check the pragmatic force and avoid treating surely as always interchangeable with certainly/definitely."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct sentence-initial stance adverb; modal 'must' expresses strong inference/expectation.",
+        "naturalness": "Natural and idiomatic rhetorical statement.",
+        "review_prompt": "Check whether the example communicates the agreement-seeking use rather than a purely objective certainty."
+      },
+      "unresolved_risks": [
+        "Oxford topic label B1 is not CEFR evidence.",
+        "The standalone Myanmar gloss may overstate certainty and miss the invitation-to-agree nuance."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0608",
+      "headword": "absolute",
+      "part_of_speech": "adjective",
+      "shortlist_snapshot": {
+        "english_definition": "Complete or total, without any limitation.",
+        "burmese_meaning": "လုံးဝပြည့်စုံသော၊ အကြွင်းမဲ့",
+        "example_sentence": "The manager demanded absolute silence during the test."
+      },
+      "exact_sense_summary": "Complete or total; in the example it intensifies the noun 'silence'.",
+      "example_selected_sense": "The complete absence of sound; the fixed collocation 'absolute silence'.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/absolute",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Complete; includes collocations such as absolute power/control and absolute disaster.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "absolute adjective appears at B2 in the Oxford word-list search-index extract.",
+          "sense_alignment": "HEADWORD_POS_MATCH_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "လုံးဝပြည့်စုံသော၊ အကြွင်းမဲ့",
+        "observation": "The gloss is broadly accurate but the first phrase may sound like 'perfectly complete'. For 'absolute silence', 'လုံးဝတိတ်ဆိတ်မှု' is more natural as a phrase.",
+        "review_prompt": "Check adjective placement and whether a single concise gloss can cover the intended sense without overloading unrelated meanings."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct adjective + uncountable noun collocation; demand + noun phrase is grammatical.",
+        "naturalness": "Natural and idiomatic.",
+        "review_prompt": "Check that the example remains distinct from absolute power, absolute proof and absolute truth senses."
+      },
+      "unresolved_risks": [
+        "Oxford B2 is headword/POS-level, not exact-sense evidence.",
+        "Myanmar gloss needs context-sensitive phrasing for 'absolute silence'."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0609",
+      "headword": "advertising",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The activity of promoting products or services to customers.",
+        "burmese_meaning": "ကြော်ငြာလုပ်ငန်း",
+        "example_sentence": "Online advertising helped the shop attract customers."
+      },
+      "exact_sense_summary": "The business or activity of trying to persuade people to buy products or services.",
+      "example_selected_sense": "Online advertising as a commercial activity; uncountable noun.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/advertising",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "The business of trying to persuade people to buy products or services.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a2&list=ox3000",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "advertising noun appears at A2 in the Oxford 3000 word-list search-index extract; this is not a sense-specific tag.",
+          "sense_alignment": "HEADWORD_POS_CONFLICT_WITH_CAMBRIDGE_EXACT_SENSE",
+          "capture_method": "Official Oxford word-list search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/advertising",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_ON_DICTIONARY_ENTRY",
+          "exact_sense_summary": "The activity and industry of advertising things on television, in newspapers and online.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "candidate_level_assessment": "CROSS_PUBLISHER_TENSION_CAMBRIDGE_B2_EXACT_SENSE_VS_OXFORD_A2_HEADWORD_POS",
+      "myanmar_qa": {
+        "current_gloss": "ကြော်ငြာလုပ်ငန်း",
+        "observation": "Natural and concise for advertising as an industry/activity. Keep distinct from advertisement (ကြော်ငြာတစ်ခု) and advertise (ကြော်ငြာသည်).",
+        "review_prompt": "Check that the gloss denotes the overall activity/industry rather than one advertisement."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct: uncountable noun phrase 'online advertising' + help + object + bare infinitive 'attract'.",
+        "naturalness": "Natural and grammatical.",
+        "review_prompt": "Check that the example teaches the noun and is not confused with an advertisement as a countable item."
+      },
+      "unresolved_risks": [
+        "Cambridge exact-sense B2 and Oxford headword/POS A2 conflict; evidence scopes differ.",
+        "Oxford dictionary entry itself did not display a CEFR label in the observed extract.",
+        "Do not transfer the A2 tag to every possible advertising-related sense."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B2-0610",
+      "headword": "constant",
+      "part_of_speech": "adjective",
+      "shortlist_snapshot": {
+        "english_definition": "Continuing without stopping or changing.",
+        "burmese_meaning": "အဆက်မပြတ်ဖြစ်သော၊ တည်မြဲသော",
+        "example_sentence": "The constant noise made it hard to study."
+      },
+      "exact_sense_summary": "Happening all the time or repeatedly (frequency/continuity sense); distinct from the separate 'staying at the same level/not changing' sense.",
+      "example_selected_sense": "Frequent or persistent noise; the sentence selects the B2 frequency sense, not the C2 unchanged-level sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/constant",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Happening a lot or all the time; example includes machines in constant use and constant pain.",
+          "sense_alignment": "MATCHES_EXAMPLE_SENSE",
+          "capture_method": "Official Cambridge Learner's Dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/constant",
+          "cefr_label": "C2",
+          "label_scope": "SEPARATE_SENSE_CEFR",
+          "exact_sense_summary": "The separate adjective sense 'staying at the same level, not getting less or more' is labelled C2.",
+          "sense_alignment": "DOES_NOT_MATCH_FROZEN_EXAMPLE_SENSE",
+          "capture_method": "Official Cambridge English Dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/constant_1",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_ON_DICTIONARY_ENTRY",
+          "exact_sense_summary": "Happening all the time or repeatedly; a separate sense means not changing. The entry also displays OPAL W, an academic-list tag rather than a CEFR level.",
+          "sense_alignment": "MATCHES_EXAMPLE_SENSE_AND_EXPOSES_SENSE_SPLIT",
+          "capture_method": "Official Oxford dictionary search-index extract observed 2026-12-01.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "non_cefr_topic_tag": "OPAL W",
+          "non_cefr_tag_type": "ACADEMIC_WORDLIST_TAG_NOT_CEFR"
+        }
+      ],
+      "candidate_level_assessment": "B2_FREQUENCY_SENSE_SUPPORTED_BUT_FROZEN_DEFINITION_CONFLATES_SEPARATE_C2_SENSE",
+      "myanmar_qa": {
+        "current_gloss": "အဆက်မပြတ်ဖြစ်သော၊ တည်မြဲသော",
+        "observation": "The two phrases conflate frequency/continuity with stability. For the example, 'အဆက်မပြတ်ဖြစ်နေသော' or 'မကြာခဏဖြစ်နေသော' is closer; 'တည်မြဲသော' belongs to the separate unchanged sense.",
+        "review_prompt": "A fluent Myanmar reviewer should choose one gloss for the frequency sense and keep the stable/unchanging sense separate."
+      },
+      "example_grammar_qa": {
+        "grammar": "Correct adjective before uncountable noun 'noise'; make + object + adjective complement ('made it hard') is correct.",
+        "naturalness": "Natural and clear.",
+        "review_prompt": "The example is sound, but the definition must not combine the frequency and unchanged-level senses."
+      },
+      "unresolved_risks": [
+        "Cambridge labels the frequent/persistent sense B2 and the unchanged-level sense C2; the frozen definition blends them.",
+        "Oxford's OPAL W tag is not a CEFR label.",
+        "The Myanmar gloss also blends the two senses; retain the example's B2 frequency sense only for this task."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ],
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED_REFERENCE_ONLY",
+    "headword_synset_mapping_performed": false,
+    "synset_ids": [],
+    "note": "No WordNet synset IDs, sense numbers or historical mappings were assigned. A future independent reviewer must identify versioned POS-specific senses and distinguish lexical headwords from named entities/instances. WordNet sense order must not be used as a CEFR scale."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED_INDEPENDENT_REVIEW_REQUIRED",
+    "note": "These are ordinary lexical candidates in the shortlist, but no complete independent named-entity, proper-name, homonym or canonical-form screening is claimed."
+  },
+  "global_review_boundary": {
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "all_records_not_reviewed": true,
+    "all_release_approvals_false": true,
+    "editorial_hold_must_remain": true
+  }
+}
