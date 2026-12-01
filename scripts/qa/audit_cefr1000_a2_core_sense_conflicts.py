@@ -15,8 +15,8 @@ SHORTLIST_PATH=DRAFT/"CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH=DRAFT/"CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH=DRAFT/"CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.json"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="61c4eeb74e0a3e514572a586b154404cb9363190"
-PACKET_SHA="004b543bf5935eddb454a52322f0fef399eea653"
+TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+PACKET_SHA="598000941751efbd5882ff7e5ad7ef65c42dabf7"
 DATE="2026-12-02"
 EXPECTED={
  "world":("CEFR1000-A2-0201","noun",{"A1","A2","B1"},"CURRENT_A2_ENTRY_USES_CAMBRIDGE_A1_EARTH_SENSE; CAMBRIDGE_A2_LIFE_EXPERIENCE_SENSE_IS_DIFFERENT"),
@@ -47,6 +47,7 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
  if packet.get("status")!="AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW_OR_APPROVAL": errors.append("packet must remain author-side only")
  if packet.get("observed_on")!=DATE: errors.append("observation date mismatch")
  if packet.get("shortlist_blob_sha")!=SHORTLIST_SHA or packet.get("review_tasks_blob_sha")!=TASKS_SHA: errors.append("frozen source blob SHA mismatch")
+ if "canonical review-task file remains byte-identical" not in packet.get("review_task_linkage_note",""): errors.append("canonical review-task file immutability must be disclosed")
  if packet.get("counts_by_level")!={l:200 for l in ("A1","A2","B1","B2","C1")}: errors.append("packet counts must remain 200 per level")
  if packet.get("independently_approved_by_level")!={l:0 for l in ("A1","A2","B1","B2","C1")}: errors.append("packet approvals must remain zero")
  records=packet.get("records",[])
@@ -78,7 +79,6 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
    if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None: errors.append(f"reviewer assignment/signature must remain absent for {word}")
    for review_field in ("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review"):
     if task.get(review_field)!="PENDING": errors.append(f"{review_field} must remain PENDING for {word}")
-   if task.get("source_observed_on")!=DATE: errors.append(f"task observation date missing for {word}")
   if state.get("review_status")!="PENDING_INDEPENDENT_REVIEW" or state.get("approval") is not False or state.get("reviewer_identity") is not None or state.get("reviewer_signed_at") is not None: errors.append(f"packet review state must remain pending for {word}")
   if not record.get("myanmar_editorial_note") or not record.get("proposed_myanmar_example_translation") or not record.get("example_grammar_note"): errors.append(f"bilingual/example QA notes missing for {word}")
   observations=record.get("source_observations",[])
@@ -95,10 +95,6 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
     labels.add(sense.get("cefr_label"))
    urls.add(obs.get("source_url"))
   if labels!=expected_labels: errors.append(f"CEFR sense-label set mismatch for {word}: {labels}")
-  if task:
-   task_urls=set(task.get("source_evidence_urls",[]))
-   if not urls.issubset(task_urls): errors.append(f"task URLs do not cover packet observations for {word}")
-   if not task_urls: errors.append(f"task source URLs missing for {word}")
   if record.get("independent_review_status")!="NOT_REVIEWED" or record.get("independent_reviewer") is not None or record.get("independent_signoff") is not False or record.get("release_approval") is not False: errors.append(f"independent review must not be claimed for {word}")
  if seen!=set(EXPECTED): errors.append("packet does not cover exact expected eight headwords")
  limitations=packet.get("source_access_limitations",{})
