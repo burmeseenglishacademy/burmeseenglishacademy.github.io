@@ -57,7 +57,12 @@ The machine-readable packet preserves each task ID, shortlist source path/index/
 
 ## Review boundary and open risks
 
-- No historical WordNet mapping or synset provenance was inspected. The legacy WordNet review remains pending for all ten.
+- No headword-specific WordNet synset mapping was performed. The legacy WordNet review remains pending for all ten, but official historical-method context was checked directly on 2026-12-01:
+  - [Princeton WordNet homepage](https://wordnet.princeton.edu/) states that Princeton WordNet is no longer developed, while the database and tools remain available. It distinguishes POS-specific synsets and represents distinct word meanings in distinct synsets; it also distinguishes common-noun types from named instances (persons, countries and geographic entities).
+  - [WordNet library reference](https://wordnet.princeton.edu/documentation/wnintro3wn) documents noun/verb/adjective/adverb POS codes and uses WordNet 3.0 as the default installation path.
+  - [WordNet CLI reference](https://wordnet.princeton.edu/documentation/wn1wn) explains POS-specific sense searches and that sense ordering is only an estimate based on frequency tags in a small corpus.
+  - **Risk control:** do not treat a legacy WordNet sense number as a CEFR level, frequency guarantee or difficulty ranking. A historical mapping must record the exact WordNet version, POS, synset offset/sense key and matching gloss/example; no such mapping is claimed for these ten entries.
+  - The named-entity/type-instance distinction is relevant to screening, but these ten common-word examples have not received a formal instance/homonym audit.
 - No entry was screened as finally clear of named-entity or homonym risks; the named-entity review remains pending.
 - No CEFR level, definition, Myanmar meaning or example was changed in the shortlist.
 - Publisher disagreements and sense-specific distinctions must be adjudicated by an independent reviewer; no majority-vote or author-side approval is implied.
