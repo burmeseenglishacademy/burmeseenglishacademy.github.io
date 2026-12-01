@@ -79,7 +79,7 @@ The audit pins shortlist/task blob SHAs, exact task IDs, Cambridge/Oxford source
 
 The prior C1, A2, B1 and B2 research packets remain author-side leads only. They do not alter the provisional CEFR levels or independent-review status. Historical WordNet synset mapping and full named-entity screening remain unperformed; exact version/synset provenance must be recorded if WordNet is later used.
 
-The structural workflow retains parallel A1/A2/B1/B2/C1 level jobs, whole-manifest structural checks and the fail-closed human/production release gate. This run added a second B2 author-side integrity job; no review/approval field was promoted.
+The structural workflow retains parallel A1/A2/B1/B2/C1 level jobs, whole-manifest structural checks and the fail-closed human/production release gate. This run added A1 and B2 author-side research-integrity jobs; no review/approval field was promoted.
 
 ## CI execution state and code review
 
@@ -110,13 +110,13 @@ These are repository-content checks, not executed Python or Actions test results
 | Physical iPhone Safari review | No physical-device evidence |
 | GitHub Pages hosting capacity | Official limits recorded; actual published artifact, build duration, bandwidth and headroom not measured |
 | Confirmed production deployment | Not performed; no production release |
-| Production asset preservation | No production assets changed by staging research; formal before/after checksums and preservation receipt still required for 54 lessons, separate IELTS 1,000-word bank and established George/Emma audio |
+| Production asset preservation | This run's changes were limited to CEFR research/task/report, QA scripts/tests and the staging workflow; no formal before/after checksums or preservation receipt yet for 54 lessons, separate IELTS 1,000-word bank and established George/Emma audio |
 
 The official GitHub Pages limits reference is https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits. Actual repository/published artifact size, deployment duration and traffic headroom remain unmeasured.
 
 ## Protected production and branch policy
 
-All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publish, production deploy or main-branch write was requested or performed. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets were not intentionally edited. A formal before/after checksum receipt is still required before any eventual launch.
+All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publish, production deploy or main-branch write was requested or performed. This run did not intentionally edit the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio or privacy assets; the formal before/after checksum receipt remains outstanding. A formal before/after checksum receipt is still required before any eventual launch.
 
 ## Implementation commits
 
