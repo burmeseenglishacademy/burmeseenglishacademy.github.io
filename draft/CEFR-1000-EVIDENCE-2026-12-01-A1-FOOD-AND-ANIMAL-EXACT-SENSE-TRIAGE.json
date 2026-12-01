@@ -1,0 +1,650 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-01",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "A1 exact-sense evidence, Oxford headword/POS corroboration, Myanmar gloss accuracy and original-example grammar triage for ten existing provisional shortlist entries. No shortlist wording, level, review decision or approval is changed.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "c58d1509e507ba5ccc4bf45968811512f164f59a"
+  },
+  "provenance": {
+    "observed_on": "2026-12-01",
+    "capture_method": "Official Cambridge dictionary search-result extracts observed 2026-12-01; all ten Cambridge direct-page opens returned HTTP 403. The official Oxford 3000 by CEFR level PDF was opened directly and each A1 noun entry was inspected at the recorded extracted line.",
+    "direct_page_access": "MIXED_PER_OBSERVATION",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "oxford_3000_by_cefr": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "oxford_cefr_explanation": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+    "oxford_wordlists_methodology": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+    "princeton_wordnet_home": "https://wordnet.princeton.edu/",
+    "wordnet_3wn_reference": "https://wordnet.princeton.edu/documentation/wnintro3wn",
+    "wordnet_1wn_reference": "https://wordnet.princeton.edu/documentation/wn1wn",
+    "interpretation_note": "Cambridge labels are attached to the displayed exact sense. Oxford is headword/POS corroboration only. Oxford explains that CEFR grades language skills rather than individual words; its Oxford 3000 is aligned to CEFR to guide vocabulary learning, not a universal CEFR certification of each sense."
+  },
+  "counts": {
+    "records": 10,
+    "cambridge_exact_sense_a1_alignments": 10,
+    "oxford_a1_headword_pos_corroborations": 10,
+    "same_headword_or_register_sense_risks": 5,
+    "author_side_myanmar_example_prompts": 10,
+    "independent_approvals": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0181",
+      "headword": "bird",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A creature with feathers and wings, usually able to fly; flightless birds remain within the same broad animal category.",
+      "example_selected_sense": "A creature with feathers and wings, usually able to fly; flightless birds remain within the same broad animal category.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary / Advanced Learner's Dictionary & Thesaurus",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/bird",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A creature with feathers and wings, usually able to fly; flightless birds remain within the same broad animal category.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "bird is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 86."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ငှက်",
+        "observation": "ငှက် is the standard broad Myanmar equivalent. Cambridge also shows informal person senses and UK slang use for a young woman; these are separate, register-marked meanings and must not leak into the A1 animal gloss.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm ငှက် is the natural general label and that the definition/example clearly selects the animal sense."
+      },
+      "example_grammar_qa": {
+        "current_example": "The bird is in the tree.",
+        "grammar": "The definite article is grammatical when a particular bird is identifiable in context. The locative phrase in the tree is natural; the example is simple and grammatical.",
+        "review_prompt": "Check whether a standalone learner example should introduce the bird first with a/an, or whether the intended picture/context supplies the referent."
+      },
+      "unresolved_risks": [
+        "Cambridge also records informal person and UK slang senses; those are not the selected A1 animal sense.",
+        "Cambridge page open returned HTTP 403; the A1 label is retained from the official search extract only.",
+        "No WordNet synset mapping or comprehensive named-entity screening was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An animal with feathers and wings.",
+        "burmese_meaning": "ငှက်",
+        "example_sentence": "The bird is in the tree."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0184",
+      "headword": "cow",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A large farm animal kept for milk or meat; the selected sense is the animal noun, not the offensive insult sense.",
+      "example_selected_sense": "A large farm animal kept for milk or meat; the selected sense is the animal noun, not the offensive insult sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/cow",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A large farm animal kept for milk or meat; the selected sense is the animal noun, not the offensive insult sense.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "cow is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 179."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "နွား",
+        "observation": "နွား is natural in ordinary Myanmar, but it can refer broadly to cattle; a strictly female-animal gloss may require နွားမ. The Cambridge entry's animal sense is distinct from the offensive insult sense.",
+        "review_prompt": "A fluent Myanmar reviewer should decide whether နွား is sufficient for beginner vocabulary or whether နွားမ is needed for the lexical distinction between cow and bull."
+      },
+      "example_grammar_qa": {
+        "current_example": "The cow eats grass.",
+        "grammar": "The present simple third-person singular verb eats agrees with the singular subject cow. The definite article is natural when a known farm animal is intended.",
+        "review_prompt": "Check whether the sentence has enough context to license the definite article, and whether the entry definition should explicitly say adult female."
+      },
+      "unresolved_risks": [
+        "The current English definition may be too broad because it does not explicitly distinguish a cow from a bull or other cattle.",
+        "Cambridge lists an offensive insult sense for a woman; it is not the selected A1 animal sense.",
+        "No WordNet synset mapping or comprehensive named-entity screening was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A large farm animal often kept for milk.",
+        "burmese_meaning": "နွား",
+        "example_sentence": "The cow eats grass."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0182",
+      "headword": "fish",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "An animal that lives in water; Cambridge separately labels the food noun A1 and the fishing verb B1. The selected shortlist POS is noun and its definition selects the animal sense.",
+      "example_selected_sense": "An animal that lives in water; Cambridge separately labels the food noun A1 and the fishing verb B1. The selected shortlist POS is noun and its definition selects the animal sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/fish",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "An animal that lives in water; Cambridge separately labels the food noun A1 and the fishing verb B1. The selected shortlist POS is noun and its definition selects the animal sense.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "fish is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 299."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ငါး",
+        "observation": "ငါး is the ordinary Myanmar equivalent for the animal and also the food sense. The current definition/example select the living animal, not fish as food.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm that the entry's gloss and example select the animal sense, and that the food sense is not accidentally conflated."
+      },
+      "example_grammar_qa": {
+        "current_example": "The fish swims in the river.",
+        "grammar": "The singular count noun takes the; swims is correctly inflected for a third-person singular subject. In the river is grammatical.",
+        "review_prompt": "Check whether the context makes the definite fish identifiable; the source also records the food sense and B1 verb, so POS and sense boundaries must remain explicit."
+      },
+      "unresolved_risks": [
+        "The same headword has an A1 food noun sense and a B1 verb sense in Cambridge; the selected record is the A1 animal noun only.",
+        "Cambridge page open returned HTTP 403; the A1 labels are search-index evidence only.",
+        "No WordNet synset mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An animal that lives in water and has gills.",
+        "burmese_meaning": "ငါး",
+        "example_sentence": "The fish swims in the river."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0187",
+      "headword": "bread",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A basic food made by mixing flour and baking it; an uncountable food noun.",
+      "example_selected_sense": "A basic food made by mixing flour and baking it; an uncountable food noun.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/bread",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A basic food made by mixing flour and baking it; an uncountable food noun.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "bread is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 104."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ပေါင်မုန့်",
+        "observation": "ပေါင်မုန့် is natural for bread. English bread is normally uncountable in this general food sense; Myanmar does not need an article-like marker in the gloss.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm the everyday meaning and avoid suggesting that bread is a countable single item in English."
+      },
+      "example_grammar_qa": {
+        "current_example": "I eat bread for breakfast.",
+        "grammar": "Bread is correctly used as an uncountable noun without a/an. The present simple eat and the time phrase for breakfast are natural.",
+        "review_prompt": "Check the definition for sufficient accuracy without adding unnecessary technical detail; ensure learners are not encouraged to say a bread for the general food sense."
+      },
+      "unresolved_risks": [
+        "The Cambridge A1 label applies to the basic food noun; idiomatic/slang uses such as daily bread are separate.",
+        "Oxford corroborates A1 noun status at headword/POS level only, not every possible sense.",
+        "No WordNet synset mapping or named-entity screening was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Food made from flour and baked.",
+        "burmese_meaning": "ပေါင်မုန့်",
+        "example_sentence": "I eat bread for breakfast."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0188",
+      "headword": "egg",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "An oval object produced by a female chicken and eaten as food; the selected A1 food noun, not the separate biological egg/embryo sense.",
+      "example_selected_sense": "An oval object produced by a female chicken and eaten as food; the selected A1 food noun, not the separate biological egg/embryo sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/egg",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "An oval object produced by a female chicken and eaten as food; the selected A1 food noun, not the separate biological egg/embryo sense.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "egg is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 235."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ဥ၊ ကြက်ဥ",
+        "observation": "ဥ is broad; ကြက်ဥ specifically identifies the common chicken-egg food sense and is appropriate to the example. Cambridge's learner entry distinguishes the A1 food sense from a B2 egg containing a developing animal.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm whether both ဥ and ကြက်ဥ are useful, and whether the selected sense should be explicitly restricted to the food meaning."
+      },
+      "example_grammar_qa": {
+        "current_example": "I eat an egg every day.",
+        "grammar": "Egg is a singular count noun and correctly takes an. Every day is a natural frequency phrase with the present simple.",
+        "review_prompt": "Check whether the English definition should say oval and food more directly, and keep the A1 food sense distinct from the B2 biological sense."
+      },
+      "unresolved_risks": [
+        "Cambridge explicitly labels a separate egg/embryo sense B2; this is a same-headword, same-POS sense conflict, not evidence that the A1 food sense is B2.",
+        "Cambridge page open returned HTTP 403; the sense labels come from the official search extract.",
+        "No WordNet synset mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Food with a shell laid by a bird such as a chicken.",
+        "burmese_meaning": "ဥ၊ ကြက်ဥ",
+        "example_sentence": "I eat an egg every day."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0189",
+      "headword": "milk",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A white liquid produced by women and other female animals to feed their babies; the common uncountable noun sense.",
+      "example_selected_sense": "A white liquid produced by women and other female animals to feed their babies; the common uncountable noun sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/milk",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A white liquid produced by women and other female animals to feed their babies; the common uncountable noun sense.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "milk is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 487."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "နို့",
+        "observation": "နို့ is the natural general Myanmar equivalent. The English source definition includes human milk as well as animal milk; the current wording 'some animals' is narrower than that broad source sense.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm that နို့ covers human and animal milk in ordinary usage and decide whether the English definition should avoid implying only animal milk."
+      },
+      "example_grammar_qa": {
+        "current_example": "She drinks milk in the morning.",
+        "grammar": "Milk is an uncountable noun and correctly appears without an article. Drinks agrees with the third-person singular subject; in the morning is idiomatic.",
+        "review_prompt": "Check uncountability and whether the current definition is sufficiently broad for the selected common noun sense."
+      },
+      "unresolved_risks": [
+        "Cambridge also has separate verb senses (obtaining milk and exploiting a person or situation); they are not part of the selected A1 noun.",
+        "The current English definition may be narrower than Cambridge's A1 noun definition because it mentions only animals.",
+        "No WordNet synset mapping or named-entity screening was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A white drink produced by some animals.",
+        "burmese_meaning": "နို့",
+        "example_sentence": "She drinks milk in the morning."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0192",
+      "headword": "potato",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A round vegetable that grows in the ground; the ordinary food noun.",
+      "example_selected_sense": "A round vegetable that grows in the ground; the ordinary food noun.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/potato",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A round vegetable that grows in the ground; the ordinary food noun.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "potato is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 622."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "အာလူး",
+        "observation": "အာလူး is the standard Myanmar equivalent. The definition is clear for a beginner; Cambridge describes the vegetable and its skin, while Oxford lists the noun at A1.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm အာလူး and whether the example clearly describes a known potato rather than a general food fact."
+      },
+      "example_grammar_qa": {
+        "current_example": "The potato is hot.",
+        "grammar": "The sentence is grammatical. The definite article suggests a particular potato already known in the context; hot is a predicative adjective after be.",
+        "review_prompt": "Consider whether a more self-contained original example would be clearer, such as a simple sentence about eating or cooking potatoes; do not silently replace the shortlist example."
+      },
+      "unresolved_risks": [
+        "The current example is grammatical but context-dependent and slightly unnatural as an isolated vocabulary example.",
+        "Cambridge page open returned HTTP 403; the A1 label is search-index evidence only.",
+        "No WordNet synset mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A round vegetable that grows under the ground.",
+        "burmese_meaning": "အာလူး",
+        "example_sentence": "The potato is hot."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0193",
+      "headword": "soup",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A hot liquid food made from vegetables, meat or fish; a normally uncountable food noun.",
+      "example_selected_sense": "A hot liquid food made from vegetables, meat or fish; a normally uncountable food noun.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/soup",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A hot liquid food made from vegetables, meat or fish; a normally uncountable food noun.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "soup is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 732."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ဟင်းချို၊ စွပ်ပြုတ်",
+        "observation": "ဟင်းချို and စွပ်ပြုတ် are both understandable; preference may vary by dish and regional usage. The selected sense is ordinary food, not technical or figurative soup.",
+        "review_prompt": "A fluent Myanmar reviewer should choose the most natural general beginner equivalent and distinguish soup from a clear broth if needed."
+      },
+      "example_grammar_qa": {
+        "current_example": "The soup is warm.",
+        "grammar": "Soup is generally uncountable in this sense. The definite article is grammatical for a particular known serving; warm is a predicative adjective.",
+        "review_prompt": "Check whether the example's definite article is supported by context and whether the definition should include the usual hot-food feature."
+      },
+      "unresolved_risks": [
+        "Cambridge labels the food noun A1; the shortlist definition omits the common 'hot' feature but remains broadly descriptive.",
+        "The Cambridge dictionary page open returned HTTP 403; the label is an official search-index extract.",
+        "No WordNet synset mapping or named-entity screening was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A liquid food made by cooking vegetables, meat or other ingredients.",
+        "burmese_meaning": "ဟင်းချို၊ စွပ်ပြုတ်",
+        "example_sentence": "The soup is warm."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0191",
+      "headword": "banana",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A long, curved fruit with a yellow skin; the common countable food noun.",
+      "example_selected_sense": "A long, curved fruit with a yellow skin; the common countable food noun.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/banana",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A long, curved fruit with a yellow skin; the common countable food noun.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "banana is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 60."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ငှက်ပျောသီး",
+        "observation": "ငှက်ပျောသီး is the natural Myanmar equivalent. The current definition's 'when ripe' is a useful qualifier but the Cambridge A1 definition is simply a long curved fruit with yellow skin.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm the everyday fruit sense and the naturalness of the example in Myanmar translation."
+      },
+      "example_grammar_qa": {
+        "current_example": "I eat a banana after lunch.",
+        "grammar": "Banana is a singular count noun and correctly takes a. The present simple eat and after lunch are natural.",
+        "review_prompt": "Check article/countability and whether the definition's ripe qualifier helps or distracts at A1."
+      },
+      "unresolved_risks": [
+        "Cambridge and Oxford A1 noun evidence aligns with the ordinary fruit sense; no separate sense conflict was observed in this source sample.",
+        "Cambridge page open returned HTTP 403; its label is search-index evidence only.",
+        "No WordNet synset mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A long curved fruit with yellow skin when ripe.",
+        "burmese_meaning": "ငှက်ပျောသီး",
+        "example_sentence": "I eat a banana after lunch."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0186",
+      "headword": "rice",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "Small grains from a plant that are cooked and eaten as food; an uncountable noun.",
+      "example_selected_sense": "Small grains from a plant that are cooked and eaten as food; an uncountable noun.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/rice",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Small grains from a plant that are cooked and eaten as food; an uncountable noun.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge search result observed 2026-12-01; a subsequent direct open returned HTTP 403 Forbidden.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level (official PDF)",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "rice is listed as an A1 noun in the Oxford 3000 by CEFR level; this is headword/POS corroboration, not a CEFR label for every sense.",
+          "sense_alignment": "HEADWORD_POS_CORROBORATION_NOT_EXACT_SENSE_PROOF",
+          "capture_method": "Official Oxford 3000 by CEFR level PDF opened directly on 2026-12-01; A1 noun entry inspected.",
+          "direct_page_access": "CONFIRMED",
+          "evidence_location": "Oxford 3000 by CEFR level PDF, A1 section, extracted line 661."
+        }
+      ],
+      "candidate_level_assessment": "A1_CAMBRIDGE_EXACT_SENSE_AND_OXFORD_HEADWORD_POS_ALIGNMENT",
+      "myanmar_qa": {
+        "current_gloss": "ဆန်၊ ထမင်း",
+        "observation": "ဆန် means uncooked rice grains; ထမင်း means cooked rice. The current two-part gloss is useful but the example clearly uses the cooked-food meaning, so ထမင်း is the closer contextual equivalent.",
+        "review_prompt": "A fluent Myanmar reviewer should decide how to present the raw-grain versus cooked-rice distinction without overloading an A1 entry."
+      },
+      "example_grammar_qa": {
+        "current_example": "We eat rice for lunch.",
+        "grammar": "Rice is an uncountable noun and correctly has no article. We eat ... for lunch is natural.",
+        "review_prompt": "Check the definition for the plant/grain source detail and ensure the Myanmar gloss distinguishes ဆန် from ထမင်း contextually."
+      },
+      "unresolved_risks": [
+        "The current English definition omits that the grains come from a plant.",
+        "The Myanmar gloss combines raw rice (ဆန်) and cooked rice (ထမင်း); the example selects the cooked sense.",
+        "Cambridge page open returned HTTP 403; the A1 label is search-index evidence only.",
+        "No WordNet synset mapping was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Small grains of food that are cooked and eaten.",
+        "burmese_meaning": "ဆန်၊ ထမင်း",
+        "example_sentence": "We eat rice for lunch."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ],
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED_REFERENCE_ONLY",
+    "reference_url": "https://wordnet.princeton.edu/",
+    "observed_on": "2026-12-01",
+    "headword_synset_mapping_performed": false,
+    "synset_ids": [],
+    "note": "No Princeton WordNet synset mapping was performed for this tranche. Do not infer CEFR from WordNet sense order, synset frequency or historical lexical relations. Any later mapping must record exact WordNet version, synset ID, lexical sense, mapping method and date, and receive independent review."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED_INDEPENDENT_REVIEW_REQUIRED",
+    "note": "These selected records are ordinary common-noun candidates in their shortlist contexts, but no comprehensive proper-name, brand, organisation, place or named-instance screening was performed. Capitalization in an example sentence is not itself a named entity."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_RISKS_IDENTIFIED_NOT_PROJECT_WIDE",
+    "findings": [
+      "bird has separate informal person and UK slang senses not selected here.",
+      "cow has a separate offensive insult sense not selected here.",
+      "fish has A1 animal/food noun senses and a B1 fishing verb sense; selected POS is noun.",
+      "egg has an A1 food noun sense and a separate B2 biological/embryo noun sense.",
+      "milk has an A1 noun sense and separate verb senses; selected POS is noun."
+    ],
+    "note": "This is a ten-entry local sense screen, not an exhaustive scan of all 1,000 entries or all cross-level homographs."
+  },
+  "unsubstantiated_cefr_risk_screening": {
+    "status": "PUBLISHER_CORROBORATION_LEADS_ONLY_NOT_CEFR_CERTIFICATION",
+    "note": "Cambridge search extracts provide A1 labels for the selected senses. Oxford's directly opened Oxford 3000 by CEFR level PDF lists all ten headwords as A1 nouns. Oxford's CEFR explanation states that CEFR grades language skills, not individual vocabulary items; its lists are aligned to CEFR as learner guidance. No third-party CEFR scale or automated frequency score is used."
+  },
+  "global_review_boundary": "All shortlist entries and tasks remain editorially pending. Author-side source research, bilingual observations and grammar prompts cannot be treated as independent review or approval."
+}
