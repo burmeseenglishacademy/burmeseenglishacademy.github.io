@@ -2,6 +2,7 @@
 
 **Scope:** Ten provisional B1 entries in the user-approved 1,000-word CEFR A1–C1 project only.  
 **Status:** AUTHOR-SIDE RESEARCH ONLY — NOT INDEPENDENTLY REVIEWED. All ten remain on editorial hold.  
+**Review boundary:** This is not an independent signoff. No reviewer decision or approval is claimed.  
 **Frozen shortlist:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Frozen review tasks after dated source URLs were added:** `1cd50b9f17259d663b02cfabc3a863564dda7da7`
 

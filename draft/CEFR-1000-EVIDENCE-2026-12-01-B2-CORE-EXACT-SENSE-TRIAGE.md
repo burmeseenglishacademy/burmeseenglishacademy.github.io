@@ -1,5 +1,6 @@
 # CEFR-1000 B2 core exact-sense and bilingual triage — 2026-12-01
 
+**Observation date:** 2026-12-01  
 **Scope:** Ten existing B2 provisional entries in the user-approved 1,000-word A1–C1 project only.  
 **Status:** AUTHOR-SIDE RESEARCH ONLY — NOT INDEPENDENTLY REVIEWED. All ten remain on editorial hold.  
 **Frozen shortlist:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
@@ -53,3 +54,11 @@ No WordNet synset IDs or historical mappings were assigned. Named-entity/canonic
 - No CEFR level, English definition, Myanmar meaning or example was changed.
 
 This packet is an evidence lead for independent reviewers, not an independent review, release manifest or approval.
+
+
+## Retained publisher source URLs
+
+- Cambridge Learner's Dictionary — personality: https://dictionary.cambridge.org/dictionary/learner-english/personality
+- Oxford 3000/5000 word lists: https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
+
+These are author-side source leads only. Direct page inspection was not confirmed; no independent signoff is implied.
