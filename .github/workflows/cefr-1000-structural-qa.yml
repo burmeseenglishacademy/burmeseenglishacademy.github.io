@@ -6,11 +6,14 @@ on:
     paths:
       - 'draft/CEFR-1000-*.json'
       - 'draft/CEFR-1000-*.md'
+      - '!draft/CEFR-1000-STAGING-REPORT-*.md'
       - 'scripts/cefr1000_staging_gate.py'
       - 'scripts/cefr1000_negative_tests.py'
       - 'scripts/cefr-1000-level-structural-qa.cjs'
       - 'scripts/cefr-1000-release-readiness-gate.cjs'
       - 'scripts/cefr1000_release_gate_negative_tests.cjs'
+      - 'tools/audit_cefr1000_c1_invasion_terrorism.py'
+      - 'tests/test_cefr1000_c1_invasion_terrorism.py'
       - '.github/workflows/cefr-1000-structural-qa.yml'
   workflow_dispatch:
 permissions:
@@ -233,3 +236,25 @@ jobs:
           package-manager-cache: false
       - name: Reject mismatched, cross-content reused or invalid audio assets
         run: node scripts/cefr1000_release_gate_negative_tests.cjs
+
+  c1-invasion-terrorism-source-audit:
+    name: C1 invasion/terrorism B2 source audit (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Record exact staging commit under test
+        shell: bash
+        run: |
+          echo "checked_out_commit=$(git rev-parse HEAD)"
+          echo "event_ref=$GITHUB_REF"
+          test "$GITHUB_REF_TYPE" = "branch"
+          test "$GITHUB_REF_NAME" = "cefr-5000-bilingual-qa-staging"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Verify dated publisher evidence and frozen editorial holds
+        run: python tools/audit_cefr1000_c1_invasion_terrorism.py
+      - name: Run adversarial packet-integrity tests
+        run: python -m unittest discover -s tests -p 'test_cefr1000_c1_invasion_terrorism.py' -v
