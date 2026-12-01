@@ -16,12 +16,12 @@ permissions:
   contents: read
 
 concurrency:
-  group: cefr-1000-staging-\${{ github.ref }}
+  group: cefr-1000-staging-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   level-structure:
-    name: \${{ matrix.level }} structural checks
+    name: ${{ matrix.level }} structural checks
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -35,7 +35,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate exact level count, unique senses and task linkage
-        run: python scripts/qa/validate_cefr_1000_release.py --level "\${{ matrix.level }}"
+        run: python scripts/qa/validate_cefr_1000_release.py --level "${{ matrix.level }}"
 
   manifest-structure:
     name: Whole-manifest structural checks
