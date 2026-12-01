@@ -12,13 +12,13 @@
 | Level | Written shortlist entries | Independent checks completed | Independently approved | Tasks with author-side source leads |
 |---|---:|---:|---:|---:|
 | A1 | 200 | 0 | 0 | 32 |
-| A2 | 200 | 0 | 0 | 15 |
+| A2 | 200 | 0 | 0 | 23 |
 | B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **127** |
+| **Total** | **1,000** | **0** | **0** | **135** |
 
-The review-task file contains 1,000 tasks, 254 source-URL references (183 unique URLs) across 127 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 263 source-URL references (192 unique URLs) across 135 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 23/41, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -352,3 +352,70 @@ The new commit changed only the workflow, research packet/note, audit/tests, rel
 [Browser/mobile run 46727717275](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717275) is still in progress at the last check. Desktop Chromium, mobile Chromium and mobile WebKit are successful; mobile WebKit's log confirms 5 tests passed after the `--with-deps` repair. Desktop WebKit is still on the system-dependency installation step; no pass is claimed until its test job completes. This is staging browser automation, not physical iPhone Safari or approved-release-manifest evidence.
 
 The final release gate remains blocked: no independent 1,000-word human signoffs/reviewer roster, no complete 4,000 George/Emma British clips with real listening receipts, no completed approved-manifest browser/mobile evidence, no physical iPhone Safari attestation, no actual Pages hosting measurements, no confirmed production deployment, and no formal unchanged-hash receipt for the 54 lessons, IELTS bank and established production audio. Main remains `dca0db7aa30118ecc18350db8dc406e6cac91554`; all work remains staging-only.
+
+
+## Additional substantive A2 core-sense conflict research (2 December 2026)
+
+A dated eight-record Cambridge exact-sense packet was added:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.md`
+
+The words are **world, through, part, better, must, show, line and side**. Cambridge publisher-owned search-result extracts provide sense-level evidence for each selected POS/sense. Direct opens of all eight target pages returned HTTP 403; the packet explicitly records search-index extracts only and does not claim direct page inspection. No Oxford evidence was collected for this tranche.
+
+Four records present material challenges to the current A2 entry:
+- **world:** the shortlist definition and example select Cambridge's A1 Earth/world sense, while Cambridge's A2 sense is a person's life and experiences. The Myanmar `ကမ္ဘာကြီး` also matches the A1 sense.
+- **part:** Cambridge distinguishes an A1 component-of-a-whole sense from an A2 “some but not all” sense. “The final part of the lesson” may select the A1 component sense; A2 would need clearer portion wording and example.
+- **better:** the current adjective quality/comparison sense is Cambridge A1. The A2 “had better” label is a fixed advice construction, not this standalone adjective POS.
+- **show:** “let someone look at something” is Cambridge A1; the current definition and “show me the picture” example select that A1 sense.
+
+Four entries align with an A2 Cambridge sense:
+- **through:** A2 place sense; “walk through the park” fits.
+- **must:** A2 necessity/requirement sense; keep B1 suggestion and B2 deduction uses separate.
+- **line:** A2 long-thin-mark sense; keep B1 poem/text and B2 telephone uses separate.
+- **side:** A2 surface and edge senses; the current example selects the surface/face sense, while the Myanmar gloss may blur surface and edge.
+
+The packet includes reviewer prompts for Burmese precision and original example grammar. Proposed Myanmar translations are explicitly review prompts, not accepted copy. Examples include `တစ်စိတ်တစ်ပိုင်း` rather than generic `အစိတ်အပိုင်း` for the A2 “some but not all” sense of **part**, and `စာရွက်ရဲ့ ဒီဘက်ခြမ်း` as a candidate for the paper-surface sense of **side**.
+
+Eight A2 review tasks now carry dated Cambridge URLs (nine new URL references after de-duplication) and observation date 2026-12-02. Their review dimensions remain `PENDING`; reviewer assignment, identity, signatures and approvals remain absent/false. The canonical shortlist is unchanged and all 1,000 editorial holds remain in place.
+
+New safeguards:
+- `scripts/qa/audit_cefr1000_a2_core_sense_conflicts.py` — frozen blob, task linkage, exact-sense label set, source-host/path/date, HTTP-403 provenance, review-pending and release-boundary checks.
+- `tests/test_cefr1000_a2_core_sense_conflicts.py` — 37 adversarial test methods.
+- Parallel `a2-core-sense-conflict-research-integrity` job added to `.github/workflows/cefr-1000-release-readiness.yml` and made a dependency of the fail-closed release gate.
+
+These checks are author-side provenance safeguards, not independent linguistic review. Their fresh Actions run and logs are not yet verified.
+
+## Browser regression dependency repair and verified workflow evidence
+
+The latest browser matrix attempt, [run 46727717275](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717275), tested staging commit `eda56ccdbbe18ee4893dd829a53c8b19643b3279`. Desktop Chromium, mobile Chromium and mobile WebKit jobs succeeded; mobile WebKit logged five passing tests. Desktop WebKit was cancelled during `npx playwright install --with-deps webkit`, while apt was installing a large set of system packages. Its browser test step never started. This is a cancelled dependency-install step, not a failing WebKit assertion.
+
+The workflow `.github/workflows/cefr1000-staging-qa.yml` was repaired to use `npx playwright install ${{ matrix.browser }}` without `--with-deps`; Ubuntu 24.04 hosted runners already provide the browser system libraries. Commit: `95f3b01d626affb4a432430b436c8ff16a052d10`. A fresh full desktop/mobile browser matrix on the current release candidate is still required.
+
+The last verified release-readiness run before this tranche is [run 46727717712](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717712), tested commit `eda56ccdbbe18ee4893dd829a53c8b19643b3279`. All 17 preflight jobs passed, including five-level structure, whole-manifest 200-per-level counts, A2 lexical-conflict research (38 adversarial tests), and the shared source/C1 integrity job. The final human-evidence/production gate failed closed as expected. Its log explicitly reports missing independent approvals/signatures for the 1,000 entries, 4,000 George/Emma clips and real listening signoffs, current-release browser regression, physical iPhone evidence, hosting measurements, production deployment and preservation receipts.
+
+A prior browser run [46714598355](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46714598355) passed 15/15 jobs on older staging commit `ba8c38557956f7745815c8570621a9f99f2154a1`; this is not current release-candidate evidence and not physical iPhone testing.
+
+## Current inventory and blockers
+
+| Level | Written | Independently checked | Approved | Source-lead tasks |
+|---|---:|---:|---:|---:|
+| A1 | 200 | 0 | 0 | 32 |
+| A2 | 200 | 0 | 0 | 23 |
+| B1 | 200 | 0 | 0 | 15 |
+| B2 | 200 | 0 | 0 | 23 |
+| C1 | 200 | 0 | 0 | 42 |
+| **Total** | **1,000** | **0** | **0** | **135** |
+
+There are 263 source-URL references (192 unique URLs) across the 135 author-side source-lead tasks. These remain research leads, not independent verification. All 1,000 entries remain on editorial hold; all five review dimensions and the additional named-entity, historical WordNet, cross-level and CEFR-risk review dimensions remain pending.
+
+**Latest code/evidence commits in this run:**
+- Review-task metadata: `31f965418c3299ad08497fc4abdc4272b1eb71b3`, then `8ed56bd8bcc5619dbe94b0c3cb5ea12be2347bcd`.
+- A2 packet: `2fa0d6d7522f00e1f857c1f3d3dbcf9e22926bdc`; packet blob `004b543bf5935eddb454a52322f0fef399eea653`.
+- Editorial note: `855e58521959df8c50c62f3b928c8c2044a1beaa`.
+- Audit/test additions and repairs: `ebb885f5c90d06c741fdb40d49907a3172099739`, `617ac9bc998e7dd6203a0e00581a826d07af5a96`, `f000b8a9526a459f4d75c449993832ce38261187`, `9ac4c64510f22e0b0e4925ab1577f830f907a934`, `5d39da0ef232b850b6e6e9e7e35f2788d0882b22`.
+- Parallel release-workflow integration: `9137a3461d73a5b76115ddd507b003e2b222f5fc`.
+- Browser install repair: `95f3b01d626affb4a432430b436c8ff16a052d10`.
+- Release-gate evidence update: `99d0b1487f2a4ad5549201bf96f478b091cde7f2`.
+
+All seven mandatory release gates remain `NOT_VERIFIED`. No audio generation/listening, physical iPhone QA, hosting measurement, preservation receipt or production deployment is claimed. **STAGING ONLY.**
