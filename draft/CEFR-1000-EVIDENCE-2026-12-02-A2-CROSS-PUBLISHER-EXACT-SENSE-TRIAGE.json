@@ -123,16 +123,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "တကယ်တော့၊ အမှန်တကယ်",
-        "observation": "တကယ်တော့၊ အမှန်တကယ်",
+        "observation": "တကယ်တော့ is natural for clarifying what is true; do not imply every use is surprise or disagreement.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "I thought it was Tuesday, but it is actually Wednesday.",
-        "grammar": "တကယ်တော့ is natural for clarifying what is true; do not imply every use is surprise or disagreement.",
+        "grammar": "Actually modifies the clause and corrects the earlier belief. This is the A2 truth sense, not B1 surprise or B2 disagreement.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Actually modifies the clause and corrects the earlier belief. This is the A2 truth sense, not B1 surprise or B2 disagreement."
+        "Cambridge separately labels B1 surprise and B2 disagreement/correction uses; keep them separate from the current A2 truth example."
       ],
       "shortlist_snapshot": {
         "english_definition": "Used to say what is true, especially when it differs from what someone expected.",
@@ -183,16 +183,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "နီးပါး၊ လုနီးပါး",
-        "observation": "နီးပါး၊ လုနီးပါး",
+        "observation": "နီးပါး is concise; လုနီးပါး often foregrounds an event nearly happening. Review the broader degree use in almost empty.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "The classroom was almost empty.",
-        "grammar": "နီးပါး is concise; လုနီးပါး often foregrounds an event nearly happening. Review the broader degree use in almost empty.",
+        "grammar": "Almost modifies the adjective empty; it is a degree adverb, not an adjective. The sentence is grammatical.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Almost modifies the adjective empty; it is a degree adverb, not an adjective. The sentence is grammatical."
+        "Cambridge's extract foregrounds a near event while the example modifies a state adjective; confirm the same A2 degree sense covers both."
       ],
       "shortlist_snapshot": {
         "english_definition": "Very nearly, but not completely.",
@@ -243,16 +243,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "လုပ်နိုင်စွမ်းရှိသော",
-        "observation": "လုပ်နိုင်စွမ်းရှိသော",
+        "observation": "Accurate but formal. A fluent reviewer should assess whether လုပ်နိုင်တယ် better fits everyday usage.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "She is able to explain the problem clearly.",
-        "grammar": "Accurate but formal. A fluent reviewer should assess whether လုပ်နိုင်တယ် better fits everyday usage.",
+        "grammar": "The example uses be able to + bare infinitive; clearly modifies explain. This selects the ability sense.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "The example uses be able to + bare infinitive; clearly modifies explain. This selects the ability sense."
+        "Keep be able to distinct from can and from able meaning clever or good at something."
       ],
       "shortlist_snapshot": {
         "english_definition": "Having the skill or opportunity to do something.",
@@ -303,16 +303,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော",
-        "observation": "ရရှိနိုင်သော၊ အသုံးပြုနိုင်သော",
+        "observation": "For a meeting room, အသုံးပြုနိုင်သော is closer than the broader ရရှိနိုင်သော.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "The meeting room is available after lunch.",
-        "grammar": "For a meeting room, အသုံးပြုနိုင်သော is closer than the broader ရရှိနိုင်သော.",
+        "grammar": "Available is a predicative adjective after is. After lunch identifies when the room can be used.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Available is a predicative adjective after is. After lunch identifies when the room can be used."
+        "Keep ready-to-use distinct from the A2 sense of a person who is not busy."
       ],
       "shortlist_snapshot": {
         "english_definition": "Able to be used, bought, or reached at a particular time.",
@@ -363,16 +363,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "ကုမ္ပဏီ၊ လုပ်ငန်း",
-        "observation": "ကုမ္ပဏီ၊ လုပ်ငန်း",
+        "observation": "ကုမ္ပဏီ is precise for a business; လုပ်ငန်း is broader. The example selects business organisation, not companionship.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "She works for a small company.",
-        "grammar": "ကုမ္ပဏီ is precise for a business; လုပ်ငန်း is broader. The example selects business organisation, not companionship.",
+        "grammar": "Works for a small company is natural. A is required because company is a singular count noun.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Works for a small company is natural. A is required because company is a singular count noun."
+        "Cambridge business sense is A2 while Oxford headword/POS is A1; Cambridge companionship is B2. This is a publisher conflict, not an automatic correction."
       ],
       "shortlist_snapshot": {
         "english_definition": "A business that sells goods or services.",
@@ -423,16 +423,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "တစ်စုံတစ်ယောက်",
-        "observation": "တစ်စုံတစ်ယောက်",
+        "observation": "Natural neutral equivalent; identity is unspecified, not a particular known person.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "Someone left an umbrella on the bus.",
-        "grammar": "Natural neutral equivalent; identity is unspecified, not a particular known person.",
+        "grammar": "Someone is an indefinite pronoun and takes a singular verb: Someone left an umbrella on the bus.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Someone is an indefinite pronoun and takes a singular verb: Someone left an umbrella on the bus."
+        "Cambridge A2 versus Oxford A1 headword/POS. Someone is not usually used in ordinary negatives and questions."
       ],
       "shortlist_snapshot": {
         "english_definition": "A person whose name or identity is not known or stated.",
@@ -483,16 +483,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "ကျန်းမာရေး၊ ကိုယ်စိတ်ကျန်းမာမှုအခြေအနေ",
-        "observation": "ကျန်းမာရေး၊ ကိုယ်စိတ်ကျန်းမာမှုအခြေအနေ",
+        "observation": "ကျန်းမာရေး is the concise natural gloss. The longer gloss adds mind and broadens the English definition.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "Regular sleep is important for good health.",
-        "grammar": "ကျန်းမာရေး is the concise natural gloss. The longer gloss adds mind and broadens the English definition.",
+        "grammar": "Health is uncountable in good health; no indefinite article is used.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Health is uncountable in good health; no indefinite article is used."
+        "Cambridge A2 body-condition sense is narrower than the shortlist definition body and mind; Oxford lists the noun at A1."
       ],
       "shortlist_snapshot": {
         "english_definition": "The condition of a person's body and mind.",
@@ -543,16 +543,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "သတင်းအချက်အလက်၊ သိရှိရန်အချက်အလက်",
-        "observation": "သတင်းအချက်အလက်၊ သိရှိရန်အချက်အလက်",
+        "observation": "အချက်အလက် may be more concise for facts/details. Keep information uncountable in English explanations.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "The notice gives information about the new bus route.",
-        "grammar": "အချက်အလက် may be more concise for facts/details. Keep information uncountable in English explanations.",
+        "grammar": "Gives information is correct; not gives an information. Give information about something is natural.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Gives information is correct; not gives an information. Give information about something is natural."
+        "Cambridge exact noun sense A2 versus Oxford noun headword A1. Use a piece of information for one item."
       ],
       "shortlist_snapshot": {
         "english_definition": "Facts or details that help someone understand something.",
@@ -603,16 +603,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "ပုံပြင်၊ ဇာတ်လမ်း",
-        "observation": "ပုံပြင်၊ ဇာတ်လမ်း",
+        "observation": "ပုံပြင် can imply fiction; ဇာတ်လမ်း is broader and can include real events.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "My grandmother told us a funny story.",
-        "grammar": "ပုံပြင် can imply fiction; ဇာတ်လမ်း is broader and can include real events.",
+        "grammar": "Told us a funny story uses tell + indirect object + direct object; story is a singular count noun.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Told us a funny story uses tell + indirect object + direct object; story is a singular count noun."
+        "Cambridge A2 versus Oxford A1. The definition includes real and imaginary events, so ပုံပြင် alone may be too narrow."
       ],
       "shortlist_snapshot": {
         "english_definition": "A description of events, real or imagined, told or written for others.",
@@ -663,16 +663,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "နေရာဒေသ၊ ဧရိယာ",
-        "observation": "နေရာဒေသ၊ ဧရိယာ",
+        "observation": "နေရာဒေသ fits a region; ဧရိယာ is common in measured/technical contexts. Current example describes a designated visitor space.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "This area is reserved for visitors.",
-        "grammar": "နေရာဒေသ fits a region; ဧရိယာ is common in measured/technical contexts. Current example describes a designated visitor space.",
+        "grammar": "Is reserved for visitors is a present-simple passive; the example selects a designated part of a building/land, not clearly a region.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Is reserved for visitors is a present-simple passive; the example selects a designated part of a building/land, not clearly a region."
+        "Cambridge region sense A2, designated-purpose part sense B1. Oxford lists area as an A1 noun."
       ],
       "shortlist_snapshot": {
         "english_definition": "A particular part of a place or region.",
@@ -723,16 +723,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "အသင်း၊ အဖွဲ့",
-        "observation": "အသင်း၊ အဖွဲ့",
+        "observation": "အသင်း often fits sport; အဖွဲ့ is broader and fits a work group. The example selects a work team.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "Our team meets every Monday morning.",
-        "grammar": "အသင်း often fits sport; အဖွဲ့ is broader and fits a work group. The example selects a work team.",
+        "grammar": "Our team meets every Monday uses a singular collective noun and verb in standard British English when treated as one unit.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Our team meets every Monday uses a singular collective noun and verb in standard British English when treated as one unit."
+        "Cambridge sports-team sense A2, work-group sense B1; the current Monday-meeting example selects B1. Oxford lists the noun at A1."
       ],
       "shortlist_snapshot": {
         "english_definition": "A group of people who work or play together.",
@@ -783,16 +783,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "နေစဉ်၊ အချိန်အတွင်း",
-        "observation": "နေစဉ်၊ အချိန်အတွင်း",
+        "observation": "နေစဉ် is the more natural concise conjunction; အချိန်အတွင်း can suggest a time limit.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "I listened to music while I cooked dinner.",
-        "grammar": "နေစဉ် is the more natural concise conjunction; အချိန်အတွင်း can suggest a time limit.",
+        "grammar": "The while-clause gives the time of the main past-simple action. With the clause at the end, no comma is normally needed.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "The while-clause gives the time of the main past-simple action. With the clause at the end, no comma is normally needed."
+        "Keep Cambridge B1 comparing and B2 although uses separate from this A2 time conjunction."
       ],
       "shortlist_snapshot": {
         "english_definition": "During the time that something else is happening.",
@@ -843,16 +843,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "ပြောင်းလဲသည်",
-        "observation": "ပြောင်းလဲသည်",
+        "observation": "ပြောင်းလဲသည် suits become different; in change the meeting time, အချိန်ကို ပြောင်းသည် is more natural.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "We need to change the meeting time.",
-        "grammar": "ပြောင်းလဲသည် suits become different; in change the meeting time, အချိန်ကို ပြောင်းသည် is more natural.",
+        "grammar": "Need to + base verb is correct; change takes the object the meeting time. This can mean replacing one scheduled time with another.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Need to + base verb is correct; change takes the object the meeting time. This can mean replacing one scheduled time with another."
+        "Cambridge labels become different A2 but change the meeting time can select the A1 switch-from-one-thing-to-another sense; Oxford lists A1."
       ],
       "shortlist_snapshot": {
         "english_definition": "To make or become different.",
@@ -903,16 +903,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "အနာဂတ်",
-        "observation": "အနာဂတ်",
+        "observation": "အနာဂတ် is accurate for time to come. Cambridge A2 refers to the grammatical future form, not this noun sense.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "He hopes to start his own business in the future.",
-        "grammar": "အနာဂတ် is accurate for time to come. Cambridge A2 refers to the grammatical future form, not this noun sense.",
+        "grammar": "In the future is a time expression; hopes to start is not teaching the grammatical future form.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "In the future is a time expression; hopes to start is not teaching the grammatical future form."
+        "The current definition/example select Cambridge B1 time noun, not the Cambridge A2 grammatical future form; Oxford lists A1."
       ],
       "shortlist_snapshot": {
         "english_definition": "The time that will come after the present.",
@@ -963,16 +963,16 @@
       ],
       "myanmar_qa": {
         "current_gloss": "အလုပ်အကိုင်",
-        "observation": "အလုပ်အကိုင်",
+        "observation": "အလုပ်အကိုင် fits paid employment. Cambridge A2 piece-of-work sense is closer to လုပ်စရာအလုပ် or တာဝန်.",
         "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
       },
       "example_grammar_qa": {
         "current_example": "She found a new job in a factory.",
-        "grammar": "အလုပ်အကိုင် fits paid employment. Cambridge A2 piece-of-work sense is closer to လုပ်စရာအလုပ် or တာဝန်.",
+        "grammar": "Found a new job in a factory selects paid employment; job is a singular count noun and takes a.",
         "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
       },
       "cross_level_and_sense_risks": [
-        "Found a new job in a factory selects paid employment; job is a singular count noun and takes a."
+        "Cambridge paid-employment sense is A1; the separate piece-of-work sense is A2. Current definition/example select A1; Oxford lists A1."
       ],
       "shortlist_snapshot": {
         "english_definition": "Paid work that someone does regularly.",

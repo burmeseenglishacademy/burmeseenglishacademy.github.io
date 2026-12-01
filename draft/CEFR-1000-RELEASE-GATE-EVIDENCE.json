@@ -127,7 +127,20 @@
       "B1": 0,
       "B2": 0,
       "C1": 0
-    }
+    },
+    "source_register_records": 34,
+    "source_register_records_by_level": {
+      "A1": 2,
+      "A2": 15,
+      "B1": 5,
+      "B2": 2,
+      "C1": 10
+    },
+    "source_register_explicit_cefr_labels": 30,
+    "source_register_explicit_label_matches": 23,
+    "source_register_explicit_label_mismatches": 7,
+    "source_register_unlabelled": 4,
+    "source_register_independently_approved": 0
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked."
 }

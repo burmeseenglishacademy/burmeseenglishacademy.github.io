@@ -245,3 +245,10 @@ The fifteen corresponding A2 review tasks now contain Cambridge and Oxford sourc
 A new parallel Actions job, `a2-cross-publisher-exact-sense-research-integrity`, runs the adversarial suite and frozen-source audit before the release-readiness gate. Existing A1 common-verb, A1 locomotion and A1 pronoun audit pins were refreshed to the new append-only review-task blob SHA; their frozen research snapshots were re-bound to that updated shared task inventory.
 
 Current author-side evidence totals are **127 tasks**, **254 URL references**, **183 unique URLs**; per-level source-lead tasks A1 32, A2 15, B1 15, B2 23, C1 42. Written counts remain 200 per level; independently checked and approved counts remain 0 in every level. Historical WordNet mapping and project-wide named-entity screening remain NOT PERFORMED.
+
+
+### A2 cross-publisher QA repair and shared source register
+
+The first Actions execution of the new A2 job exposed an implementation defect in the audit harness: its expected-record JSON list was treated as a word-keyed mapping, and the record builder had shifted Myanmar, example-grammar and risk observations by one field. The initial run executed 47 tests but ended with 9 failures and 27 errors. The packet fields and audit mapping are corrected in the follow-up commit; no shortlist, reviewer, approval or release flags were changed.
+
+The first documentary evidence-note check also found that the new note lacked the required explicit observation-date/SHA line and that the two pre-existing A2 source-register rows for actually and available retained 2026-11-30 while their task rows were refreshed to 2026-12-02. The note and shared source register are being corrected together. The register now carries 34 Cambridge author-side leads: A1 2, A2 15, B1 5, B2 2, C1 10; 30 have explicit publisher CEFR labels (23 matching shortlist levels, 7 differing), 4 are unlabelled, and 0 are independently approved. Cambridge direct-page access remains unverified/HTTP 403; these remain search-index leads only.

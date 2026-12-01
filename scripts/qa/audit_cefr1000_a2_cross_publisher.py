@@ -13,7 +13,7 @@ TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
 DATE="2026-12-02"
 OXFORD_URL="https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 REVIEW_FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
-EXPECTED=json.loads(r'''[
+EXPECTED_LIST=json.loads(r'''[
   {
     "word": "actually",
     "task": "CEFR1000-A2-0233",
@@ -225,6 +225,7 @@ EXPECTED=json.loads(r'''[
     "assessment": "CAMBRIDGE_A1_PAID_EMPLOYMENT_SENSE_NOT_A2_TASK_SENSE"
   }
 ]''')
+EXPECTED={row["word"]:row for row in EXPECTED_LIST}
 def read_json(path:Path)->dict:
  value=json.loads(path.read_text(encoding="utf-8"))
  if not isinstance(value,dict): raise ValueError(f"{path.name} must contain an object")

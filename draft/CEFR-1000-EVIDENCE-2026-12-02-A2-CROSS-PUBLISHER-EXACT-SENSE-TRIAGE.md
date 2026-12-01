@@ -2,6 +2,10 @@
 
 **Scope:** CEFR-1000 only. Author-side research; not independent review, a level change or approval.
 
+**Observation date:** 2026-12-02  
+**Frozen review-task blob SHA:** 2a4a098a23910ebdf56d1507fe69e5d822848477  
+**Research status:** author-side source leads only; not independent review or signoff.
+
 ## Evidence method and limits
 
 Fifteen existing A2 shortlist entries were checked against Cambridge Learner's Dictionary search-result extracts and the directly opened official Oxford 3000 by CEFR level PDF. All fifteen Cambridge page opens returned HTTP 403, so Cambridge observations are search-index extracts only. The Oxford PDF was directly opened; its labels identify headword/POS list placement, not exact sense.
@@ -12,6 +16,8 @@ Sources:
 - Cambridge Learner's Dictionary: https://dictionary.cambridge.org/dictionary/learner-english/
 - Oxford 3000 by CEFR level PDF: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf
 - Oxford CEFR explanation: https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr
+
+Task IDs covered: CEFR1000-A2-0233, CEFR1000-A2-0254, CEFR1000-A2-0269, CEFR1000-A2-0298, CEFR1000-A2-0211, CEFR1000-A2-0208, CEFR1000-A2-0239, CEFR1000-A2-0242, CEFR1000-A2-0238, CEFR1000-A2-0229, CEFR1000-A2-0207, CEFR1000-A2-0204, CEFR1000-A2-0217, CEFR1000-A2-0265, CEFR1000-A2-0222
 
 ## Fifteen records
 
