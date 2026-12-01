@@ -908,3 +908,83 @@ The same go-live job's protected-production-path diff guard passed: protected pr
 The official [GitHub Pages limits documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) was opened directly on 2026-12-01. It states: source repositories have a **recommended 1 GB** limit; the published site may be no larger than **1 GB**; a deployment times out after **10 minutes**; bandwidth has a **soft 100 GB/month** limit; and builds have a **soft 10/hour** limit, with the 10/hour limit not applying when a custom GitHub Actions workflow builds and publishes the site. GitHub also notes that rate limits may apply.
 
 The automated Pages negative-test step checked the documented thresholds and custom-Actions exception. **Actual site artifact size, bandwidth consumption, build/deployment usage and production usage were not measured in this run.** Hosting readiness therefore remains blocked pending measured evidence; the documentation check is not a hosting-capacity signoff.
+
+---
+
+## 2026-12-01 continuation — publisher sense triage, browser regression repair and latest gate results
+
+**Code/workflow head before this report append:** `8e66dc3548b4fc97c1551ffbf5cbc4645f3213a8`  
+**Branch:** `cefr-5000-bilingual-qa-staging` (name retained)  
+**Frozen shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
+**Frozen review-task blob:** `55d893c5ca5eb597e88264ce9b682349e046d7cc`  
+**Main head observed:** `dca0db7aa30118ecc18350db8dc406e6cac91554` (unchanged)
+
+### Frozen inventory and review state
+
+The 1,000-word first-pass shortlist still contains exactly 1,000 unique headwords: 200 each at A1, A2, B1, B2 and C1. The separate review-task file still contains 1,000 matching pending tasks.
+
+| Level | Written | Review tasks | Tasks with publisher URLs | URL entries | Independent English | Independent Myanmar | Independent examples | Exact-sense/CEFR signoffs | Fully approved |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
+| A2 | 200 | 200 | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
+| B1 | 200 | 200 | 5 | 5 | 0 | 0 | 0 | 0 | 0 |
+| B2 | 200 | 200 | 6 | 21 | 0 | 0 | 0 | 0 | 0 |
+| C1 | 200 | 200 | 21 | 46 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **36** | **76** | **0** | **0** | **0** | **0** | **0** |
+
+All 1,000 tasks remain `PENDING_INDEPENDENT_REVIEW`; reviewer identity/signature fields remain unset. The 76 URL entries are author-side publisher leads, not 76 independent checks. The new C1 research packet below is separately pinned to the same frozen shortlist/task blobs and does not modify either frozen file.
+
+### New C1 exact-sense and CEFR research packet
+
+Added:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.md`
+- `tools/audit_cefr1000_c1_racism_spy_treasury.py`
+- `tests/test_cefr1000_c1_racism_spy_treasury.py`
+
+The packet binds five existing C1 tasks and records 12 dated publisher search-result extracts:
+
+- **racism** — Cambridge Learner's Dictionary labels the exact noun B2. This directly challenges the provisional C1 assignment; the frozen definition covers unfair treatment but omits the belief/ideology component in the publisher definition.
+- **spy** — Cambridge Learner's Dictionary and Cambridge Dictionary both label the exact noun B1. Oxford's C1 War and conflict / Jobs labels are topic tags, not an exact word-level CEFR label, and must not be used to override the B1 evidence.
+- **abortion** — Cambridge labels the frozen intentional-ending noun sense C1. Oxford's Life stages C1 and Healthcare C1 markers are sense/topic tags, not a universal word-level band.
+- **noble** — Cambridge labels the selected moral adjective sense C1; Oxford's Personal qualities C1 marker is attached to the corresponding sense. The example “a noble cause” selects that moral sense rather than the social-rank sense.
+- **treasury** — the captured Cambridge entries show no explicit CEFR band. Oxford's Money C2 marker is a topic tag on the government-department sense, not a C2 word-level label. The publishers present the institution as “the Treasury”; the frozen lowercase headword/example therefore retain a capitalization/canonical-form and possible named-entity issue for human adjudication.
+
+The packet separates **5 exact headword/POS CEFR labels**, **4 publisher topic-tag records** and **3 records with no explicit CEFR label**. It records two direct cross-level challenges (racism and spy) and one treasury institutional-form warning. All 12 publisher entry URLs were directly attempted on 2026-12-01 and returned HTTP 403; the recorded evidence is search-result extracts, not direct page inspection. The Oxford CEFR methodology search extract is retained separately to prevent topic tags being promoted into word-level CEFR judgements.
+
+The packet remains author-side only: all five tasks stay on hold; no English, Myanmar, example, CEFR or approval flags were changed; no reviewer was invented; no WordNet version/synset was used to assign CEFR. Historical WordNet ancestry and project-wide named-entity/homonym review remain unresolved. The treasury named-institution question is explicitly left for independent adjudication.
+
+### Browser regression and CI repairs
+
+The Playwright 1.55.0 browser matrix initially encountered an unsupported Ubuntu 26.04 image when `ubuntu-latest` rolled forward. The browser-regression matrix is now pinned to `ubuntu-24.04`, which supports the pinned Playwright runner. The next browser run exposed two genuine test/UI issues: an unscoped “Lessons” locator matched duplicate links, and the desktop top bar exceeded a 1440-pixel viewport by 46 pixels. The locator now scopes to the named Main navigation landmark, and a responsive desktop rule reduces header spacing/side padding at common laptop widths.
+
+The staging browser workflow now also triggers when CEFR evidence Markdown notes or `tools/audit_cefr1000*.py` audits change, so evidence changes cannot silently bypass the regression workflow.
+
+Latest complete browser/structural run:
+
+- [Staging structural QA — run 46582341786](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46582341786): **success** on commit `8e66dc3548b4fc97c1551ffbf5cbc4645f3213a8`. All five provisional level structural lanes, all five adversarial structural lanes, the corruption/release-refusal checks and all four Playwright projects completed successfully: desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit.
+- [Five-level structural QA — run 46582115079](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46582115079): **success** on commit `2b1444717a386b13ff60193249263f794fc02234`. A1/A2/B1/B2/C1 lanes and the new five-task C1 racism/abortion/spy/noble/treasury audit passed; all 13 adversarial tests for that packet passed.
+- [Staging structural checks — run 46582115123](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46582115123): **success**. Five-level structural, fail-closed provenance, adversarial and release-preflight checks passed.
+- [Staging structural QA — run 46582115087](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46582115087): **success**. Node cross-level structural lanes, structural integrity and explicit release-denial checks passed.
+- [Independent evidence gate — run 46582115117](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46582115117): **success as a fail-closed gate**. This is a mechanical refusal/readiness check, not independent human review.
+- [Go-live evidence QC — run 46582115124](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46582115124): **success as a staging-only diagnostic report; no deployment**. The job validated 100 author-side evidence notes referencing 449 canonical task IDs and passed the Pages documented-limit and protected-production-path checks. Its report explicitly keeps release blocked.
+
+The Playwright result is a staging browser simulation/regression pass, **not** a final-approved-manifest release signoff and **not** physical iPhone Safari evidence. The Go-live diagnostic still reports no matched final-manifest browser evidence because no independently approved release manifest exists.
+
+### Current release blockers — unchanged
+
+The latest go-live diagnostic still reports:
+
+- 0 independently approved words and no separate independently signed 1,000-entry release manifest.
+- 0 independent English, Myanmar, original-example and exact-sense/CEFR signoffs at every level.
+- 0 actual George/Emma headword-and-example listening receipts; 0 both-voice listening signoffs.
+- No real physical iPhone Safari review or British-audio evidence. Playwright mobile emulation is not a physical iPhone test.
+- No measured actual GitHub Pages site size, bandwidth, build/deployment usage or production hosting consumption. Documented limits were checked only.
+- No final signed preservation receipt for the existing 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets.
+- No formally approved release candidate and no confirmed production deployment.
+
+The protected-production-path diff guard passed; the existing production asset paths were untouched. The main head remains `dca0db7aa30118ecc18350db8dc406e6cac91554`. No main write, merge, publication or deployment was performed.
+
+**Disposition: STAGING ONLY.** The browser/structural test improvements and the new publisher research packet are useful author-side progress, but they do not constitute independent word approval, real audio listening, physical-device QA, measured hosting signoff or a production release. All 1,000 words remain on editorial hold.
+
