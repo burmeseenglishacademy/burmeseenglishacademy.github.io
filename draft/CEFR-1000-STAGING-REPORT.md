@@ -421,3 +421,58 @@ There are 254 source-URL references (183 unique URLs) across the 127 author-side
 - Release-gate evidence update: `99d0b1487f2a4ad5549201bf96f478b091cde7f2`, then `be8b30f97862c3c67b633caf4de68c8cfae5b647`.
 
 All seven mandatory release gates remain `NOT_VERIFIED`. No audio generation/listening, physical iPhone QA, hosting measurement, preservation receipt or production deployment is claimed. **STAGING ONLY.**
+
+
+## Additional A2 contextual noun and quantifier research — 2 December 2026
+
+A new dated eight-record publisher-evidence packet covers **group, public, system, case, person, enough, support and power**:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.md`
+
+Cambridge publisher-owned search extracts give exact-sense labels for the selected and competing senses. Direct opens of all eight Cambridge pages returned HTTP 403; no direct-page inspection is claimed. Oxford word-list search extracts were captured only where visible; those are headword/POS-level labels, not exact-sense proof.
+
+Key challenges for independent adjudication:
+- **group** and **person:** the current A2 entries/examples select Cambridge A1 noun senses; Oxford also lists the headword/POS at A1.
+- **public:** the example “The library is open to the public” selects Cambridge B1 collective-noun use.
+- **system:** the order-tracking example selects the Cambridge B1 equipment/software-system sense, not the B2 method sense.
+- **case:** “In this case…” selects Cambridge B1 situation sense; Cambridge's A2 container/bag senses are different. Oxford's A2 noun headword/POS label does not prove the situation sense is A2.
+- **enough:** the necessary-quantity use is Cambridge A2, but Oxford distinguishes determiner A1 from adverb A2; the shortlist POS is determiner. The POS taxonomy and level need human adjudication.
+- **support:** the current practical-help example selects Cambridge B1; Oxford's A2 verb label is only headword/POS evidence.
+- **power:** the definition selects B2 control/influence, while the example selects official authority/right, for which the consulted Cambridge extract did not show an explicit CEFR label.
+
+The packet records proposed Myanmar translations, countability/POS/register notes and original example grammar observations. These are author-side prompts, not accepted copy. The canonical shortlist and review-task file were not modified; all eight tasks remain pending, with no reviewer identity, signature or approval. Historical WordNet provenance remains unresolved and this tranche is not a comprehensive named-entity screen.
+
+New safeguards:
+- `scripts/qa/audit_cefr1000_a2_contextual_nouns_quantifiers.py`
+- `tests/test_cefr1000_a2_contextual_nouns_quantifiers.py` — 55 adversarial test methods
+- Parallel `a2-contextual-nouns-quantifiers-research-integrity` job in `.github/workflows/cefr-1000-release-readiness.yml`, included as a dependency of the final release-gate job.
+
+The audit pins the frozen shortlist, review-task and packet blob SHAs; checks 200-per-level inventories and exact task linkage; validates Cambridge exact-sense versus Oxford headword/POS label scope; and rejects invented reviewer identities, approvals, WordNet mappings, named-entity completion, audio/listening, iPhone or deployment claims. The tests are authored but are **not claimed as executed** until a real Actions run and logs are retrieved.
+
+## CI recheck and browser failure analysis — 2 December 2026
+
+Actual job conclusions and logs were retrieved for:
+
+- [Release-readiness run 46727717712](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717712), tested commit `eda56ccdbbe18ee4893dd829a53c8b19643b3279`: all 17 preflight jobs passed, including the whole-manifest structural job (200 entries per level) and the A2 lexical-conflict research-integrity job (38 adversarial tests). The final human/production release-gate job failed closed, as required. Its log identifies missing independent approvals, George/Emma audio asset manifests, human listening, final-manifest browser evidence, physical iPhone evidence, measured Pages hosting fields, confirmed deployment, and complete preservation hashes for 54 lessons, the IELTS bank and both production audio sets.
+- [Browser/mobile run 46737604717](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46737604717), tested commit `95f3b01d626affb4a432430b436c8ff16a052d10`: desktop/mobile Chromium passed; desktop/mobile WebKit failed to launch because required Ubuntu system libraries were missing. Five level-specific adversarial jobs and the C1 provisional structural job also failed because pinned review-task blob SHA expectations did not match the checked-out canonical review-task file. These failures are not treated as successful regression.
+- Browser workflow repair commit `fd052d52efa2c6d8b80034eebbbc31c801b75730` changes WebKit matrix jobs to install their required system dependencies, leaves Chromium on browser-only installation, and increases the timeout to 30 minutes. A fresh post-repair Actions run and logs are still **NOT_VERIFIED**.
+- The new A2 contextual noun/quantifier workflow integration is commit `c5015c20788677f8280fffaf6c54ff069a9427ee`; its audit repair is `265c62fc7d1f8dac9c122c5715f2233bce4a6e18` and its 55-test file is `1c42a26e6c210e282accc8839948be659c4d9092`. The connected commit-status read returned no status records and its workflow-run reader exposes pull-request-triggered runs only. Therefore the new push-run ID, job conclusion and logs remain **NOT_VERIFIED**; the 55 tests are not claimed as CI-passed.
+- A stale review-task SHA in the earlier A2 core-sense Markdown note was corrected in commit `33b2220065e172647eff5f3e8de20574f8061331`; the canonical review-task file itself was not changed.
+
+## Inventory and release status after this research
+
+| Level | Written | Independently checked | Approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+The canonical review-task inventory remains 1,000 pending tasks, exactly 200 per level. Existing author-side task source leads remain 127 tasks / 254 URL references / 183 unique URLs; the eight new records are retained in a separate packet and do not inflate canonical task evidence counts. All 1,000 entries remain on editorial hold.
+
+Audio remains 0/4,000 final-shortlist clips verified and 0 real both-voice listening signoffs. Final-manifest browser/mobile regression is not verified; physical iPhone Safari evidence is absent; actual Pages hosting measurements and preservation checksums are absent; production deployment is not performed.
+
+**Disposition: STAGING ONLY.** No merge, main-branch write, publish or production deployment was performed.
