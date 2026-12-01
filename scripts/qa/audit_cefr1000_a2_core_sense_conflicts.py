@@ -19,14 +19,14 @@ TASKS_SHA="61c4eeb74e0a3e514572a586b154404cb9363190"
 PACKET_SHA="004b543bf5935eddb454a52322f0fef399eea653"
 DATE="2026-12-02"
 EXPECTED={
- "world":("CEFR1000-A2-0201","noun",{"A1","A2","B1"}),
- "through":("CEFR1000-A2-0203","preposition",{"A2"}),
- "part":("CEFR1000-A2-0205","noun",{"A1","A2","B1","C2"}),
- "better":("CEFR1000-A2-0206","adjective",{"A1","A2"}),
- "must":("CEFR1000-A2-0209","modal verb",{"A2","B1","B2"}),
- "show":("CEFR1000-A2-0210","verb",{"A1","B1","B2"}),
- "line":("CEFR1000-A2-0225","noun",{"A2","B1","B2"}),
- "side":("CEFR1000-A2-0223","noun",{"A2"}),
+ "world":("CEFR1000-A2-0201","noun",{"A1","A2","B1"},"CURRENT_A2_ENTRY_USES_CAMBRIDGE_A1_EARTH_SENSE; CAMBRIDGE_A2_LIFE_EXPERIENCE_SENSE_IS_DIFFERENT"),
+ "through":("CEFR1000-A2-0203","preposition",{"A2"},"ALIGNS_WITH_CAMBRIDGE_A2_PLACE_SENSE"),
+ "part":("CEFR1000-A2-0205","noun",{"A1","A2","B1","C2"},"CURRENT_DEFINITION_AND_EXAMPLE_MAY_SELECT_A1_COMPONENT_SENSE; A2_SOME_NOT_ALL_SENSE_NEEDS_EXACTER_WORDING"),
+ "better":("CEFR1000-A2-0206","adjective",{"A1","A2"},"CURRENT_ADJECTIVE_QUALITY_SENSE_IS_CAMBRIDGE_A1; A2_HAD_BETTER_IS_A_FIXED_CONSTRUCTION_NOT_THIS_ADJECTIVE_SENSE"),
+ "must":("CEFR1000-A2-0209","modal verb",{"A2","B1","B2"},"ALIGNS_WITH_CAMBRIDGE_A2_NECESSITY_SENSE; KEEP_B1_SUGGESTION_AND_B2_DEDUCTION_SEPARATE"),
+ "show":("CEFR1000-A2-0210","verb",{"A1","B1","B2"},"CURRENT_VERB_LET_SOMEONE_SEE_SENSE_IS_CAMBRIDGE_A1_NOT_A2"),
+ "line":("CEFR1000-A2-0225","noun",{"A2","B1","B2"},"ALIGNS_WITH_CAMBRIDGE_A2_MARK_SENSE"),
+ "side":("CEFR1000-A2-0223","noun",{"A2"},"ALIGNS_WITH_CAMBRIDGE_A2_SURFACE_SENSE; CURRENT_GLOSS_MAY_BLUR_SURFACE_AND_EDGE"),
 }
 def git_blob_sha(path:Path)->str:
  data=path.read_bytes()
@@ -58,8 +58,8 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
   word=record.get("headword")
   if word not in EXPECTED or word in seen: errors.append(f"unexpected or duplicate headword: {word!r}"); continue
   seen.add(word)
-  task_id,pos,expected_labels=EXPECTED[word]
-  if record.get("task_id")!=task_id or record.get("level")!="A2" or record.get("part_of_speech")!=pos: errors.append(f"task/level/POS mismatch for {word}")
+  task_id,pos,expected_labels,expected_assessment=EXPECTED[word]
+  if record.get("task_id")!=task_id or record.get("level")!="A2" or record.get("part_of_speech")!=pos: errors.append(f"task/level/POS mismatch for {word}")\n  if record.get("candidate_level_assessment")!=expected_assessment: errors.append(f"candidate assessment mismatch for {word}")
   frozen=by_key.get(("A2",word,pos))
   snap=record.get("frozen_shortlist",{})
   if not frozen: errors.append(f"shortlist row missing for {word}")
@@ -74,7 +74,7 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
   if not task or task.get("level")!="A2" or task.get("headword")!=word or task.get("part_of_speech")!=pos: errors.append(f"review task linkage mismatch for {word}")
   else:
    if task.get("review_status")!="PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False: errors.append(f"task must remain pending/unapproved for {word}")
-   if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None: errors.append(f"reviewer signature must remain absent for {word}")
+   if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None: errors.append(f"reviewer assignment/signature must remain absent for {word}")\n   for review_field in ("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review"):\n    if task.get(review_field)!="PENDING": errors.append(f"{review_field} must remain PENDING for {word}")
    if task.get("source_observed_on")!=DATE: errors.append(f"task observation date missing for {word}")
   if state.get("review_status")!="PENDING_INDEPENDENT_REVIEW" or state.get("approval") is not False or state.get("reviewer_identity") is not None or state.get("reviewer_signed_at") is not None: errors.append(f"packet review state must remain pending for {word}")
   if not record.get("myanmar_editorial_note") or not record.get("proposed_myanmar_example_translation") or not record.get("example_grammar_note"): errors.append(f"bilingual/example QA notes missing for {word}")
@@ -84,7 +84,7 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
   urls=set()
   for obs in observations:
    u=urlparse(obs.get("source_url",""))
-   if u.scheme!="https" or u.hostname!="dictionary.cambridge.org": errors.append(f"non-Cambridge or invalid URL for {word}")
+   if u.scheme!="https" or u.hostname!="dictionary.cambridge.org" or u.path.rstrip("/").split("/")[-1]!=word: errors.append(f"non-Cambridge, wrong-headword or invalid URL for {word}")
    if obs.get("observed_on")!=DATE or obs.get("direct_page_access")!="HTTP_403_CONFIRMED" or obs.get("independent_review") is not False: errors.append(f"source access/review boundary mismatch for {word}")
    if obs.get("capture_method")!="PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT": errors.append(f"capture method mismatch for {word}")
    if not obs.get("search_extract") or not obs.get("sense_level_observations"): errors.append(f"exact-sense extract missing for {word}")
