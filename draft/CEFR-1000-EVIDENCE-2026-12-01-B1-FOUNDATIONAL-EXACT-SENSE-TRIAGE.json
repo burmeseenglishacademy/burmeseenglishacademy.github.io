@@ -1,0 +1,423 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-01",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "B1 exact-sense and cross-level triage for ten provisional entries whose current noun/adjective/verb senses or examples appear below the B1 lane. The packet records publisher observations and bilingual/example QA prompts without changing any shortlist level or review decision.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "1cd50b9f17259d663b02cfabc3a863564dda7da7"
+  },
+  "provenance": {
+    "observed_on": "2026-12-01",
+    "capture_method": "Official Cambridge Dictionary search-index extracts; for weekend and worst, an official Oxford 3000 by CEFR word-list search-index extract. No direct publisher-page inspection is claimed; Cambridge/Oxford direct page access was not confirmed.",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/",
+    "oxford_3000_by_cefr": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000.",
+    "scope_note": "Cambridge sense-level CEFR labels are treated as evidence leads for the displayed sense. Oxford 3000 observations are headword/POS-level only and are not treated as definition-level CEFR tags."
+  },
+  "counts": {
+    "records": 10,
+    "challenged_or_ambiguous": 9,
+    "clear_b1_sense_alignments": 1,
+    "independent_approvals": 0,
+    "unique_publisher_urls": 11
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-B1-0403",
+      "headword": "weekend",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 12,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Saturday and Sunday, when many people do not work.",
+      "shortlist_myanmar_meaning": "သီတင်းပတ်ကုန်",
+      "shortlist_example": "We visited our grandparents at the weekend.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/weekend",
+          "cefr_label": "A1",
+          "exact_sense_summary": "Saturday and Sunday, or Friday evening until Sunday night; the weekend period.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000.",
+          "cefr_label": "A1",
+          "exact_sense_summary": "weekend noun appears in Oxford 3000 A1 headword/POS list.",
+          "sense_alignment": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "capture_method": "Official Oxford 3000 by CEFR word-list search-index extract observed 2026-12-01; the list is headword/POS-level, not a definition-level sense tag; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A1_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "The definition is a plain weekend-time sense; Cambridge labels this noun sense A1. Confirm whether the B1 lane has a separate intended sense; none is expressed in the frozen definition.",
+        "myanmar_meaning_prompt": "သီတင်းပတ်ကုန် is concise and natural. A Myanmar reviewer should check whether the course consistently explains the weekend as စနေ၊ တနင်္ဂနွေ or includes Friday evening in the definition.",
+        "example_grammar_observation": "The sentence is grammatical and natural in British English. 'At the weekend' is the standard UK prepositional phrase; the grammar does not make the vocabulary B1.",
+        "sense_disambiguation": "Cambridge and Oxford both show A1 for the noun. Do not confuse weekend with the adjective in compounds such as weekend break.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; retain the separate legacy WordNet review as pending.",
+        "named_entity_risk": "No named entity is indicated by this common noun or example; the formal named-entity screening task remains pending.",
+        "review_boundary": "Author-side source triage only; no independent English, Myanmar, example or CEFR review has been performed."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0435",
+      "headword": "rich",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 170,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Having a great deal of money or valuable possessions.",
+      "shortlist_myanmar_meaning": "ချမ်းသာကြွယ်ဝသော",
+      "shortlist_example": "He became rich after building a successful business.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/rich",
+          "cefr_label": "A2",
+          "exact_sense_summary": "rich adjective (MONEY): having a lot of money or valuable possessions.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "other_sense_labels": [
+            "B2: containing a large amount of a valuable natural substance; rich history / rich decoration / rich colour, sound, smell or taste are distinct uses; C1: the rich as a plural noun."
+          ]
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A2_MONEY_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "The frozen definition is the money/wealth adjective sense, which Cambridge labels A2. Keep it separate from B2 rich-in substances/history/decoration and from the C1 collective noun 'the rich'.",
+        "myanmar_meaning_prompt": "ချမ်းသာကြွယ်ဝသော is a natural gloss for the wealth sense. Do not use it as a blanket translation for rich food, rich colour, rich voice or rich in minerals.",
+        "example_grammar_observation": "The sentence is grammatical and natural. 'Become + adjective' is correct, and 'build a successful business' gives a plausible reason for becoming wealthy.",
+        "sense_disambiguation": "Cambridge gives different levels to other senses and POS uses. The current adjective and example unambiguously select the A2 money sense.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; no independent review or approval."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0442",
+      "headword": "machine",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 214,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Equipment that uses power to perform work.",
+      "shortlist_myanmar_meaning": "စက်",
+      "shortlist_example": "This machine cuts wood into smaller pieces.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/machine",
+          "cefr_label": "A2",
+          "exact_sense_summary": "A piece of equipment with moving parts that uses power to do a particular job.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A2_EQUIPMENT_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Cambridge labels the ordinary equipment noun sense A2. The shortlist wording omits the publisher's moving-parts detail but otherwise selects that sense; do not infer B1 from technical context alone.",
+        "myanmar_meaning_prompt": "စက် is natural and concise. A reviewer may prefer စက်ကိရိယာ in a more formal definition, but should check whether it is too broad or redundant in this learner context.",
+        "example_grammar_observation": "The sentence is grammatical: 'This machine' is the subject, 'cuts' is a transitive verb, and 'into smaller pieces' states the resulting form. It is a concrete, natural example.",
+        "sense_disambiguation": "Cambridge also shows separate group and computer uses. The cutting-equipment example selects the A2 equipment sense.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; independent review remains pending."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0415",
+      "headword": "band",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 58,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A group of musicians who perform together.",
+      "shortlist_myanmar_meaning": "တေးဂီတအဖွဲ့",
+      "shortlist_example": "The band played at the school festival.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/band",
+          "cefr_label": "A1",
+          "exact_sense_summary": "A group of musicians who play modern music together.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A1_MUSIC_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "The frozen sense is the music group noun; Cambridge labels it A1. Distinguish it from band as a strip, ring or group/section, which are different senses.",
+        "myanmar_meaning_prompt": "တေးဂီတအဖွဲ့ clearly expresses the music-group sense and is more precise than a bare အဖွဲ့. Check consistency with the academy's preferred spelling for music group.",
+        "example_grammar_observation": "The sentence is grammatical and idiomatic. Singular collective noun 'band' takes 'played'; the place phrase 'at the school festival' is natural.",
+        "sense_disambiguation": "The source labels the music sense A1; the other senses should not be used to justify a higher level for this entry.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; no independent review or approval."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0414",
+      "headword": "worst",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 57,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "The least good or most unpleasant of a group.",
+      "shortlist_myanmar_meaning": "အဆိုးဆုံး",
+      "shortlist_example": "That was the worst storm of the year.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/worst",
+          "cefr_label": "A2",
+          "exact_sense_summary": "worst adjective: superlative of bad; the most unpleasant or difficult.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "other_sense_labels": [
+            "B1: the worst as a noun meaning the most unpleasant or difficult thing/person/situation; B2: worst as an adverb, superlative of badly."
+          ]
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000.",
+          "cefr_label": "A2",
+          "exact_sense_summary": "worst adjective appears in Oxford 3000 A2; the same list places worst adverb at B1 and worst noun at B2.",
+          "sense_alignment": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "capture_method": "Official Oxford 3000 by CEFR word-list search-index extract observed 2026-12-01; the list is headword/POS-level, not a definition-level sense tag; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "other_pos_labels": [
+            "B1 adverb",
+            "B2 noun"
+          ]
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A2_ADJECTIVE_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Both publisher resources place the adjective at A2. Cambridge separately labels the noun B1 and adverb B2; Oxford's list gives different POS bands for those other forms. Preserve the adjective/POS distinction.",
+        "myanmar_meaning_prompt": "အဆိုးဆုံး is a natural superlative gloss. The Myanmar reviewer should ensure the comparative/superlative context is clear and not confuse adjective use with adverbial 'worst'.",
+        "example_grammar_observation": "The sentence is grammatical: 'worst' is the superlative adjective modifying 'storm', with 'of the year' giving the comparison set.",
+        "sense_disambiguation": "This is an adjective, not the B1 noun phrase 'the worst' and not the B2 adverb. The exact POS is decisive.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge and Oxford search-index observations only; no independent review or approval."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0405",
+      "headword": "cash",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 14,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Money in the form of notes and coins.",
+      "shortlist_myanmar_meaning": "ငွေသား",
+      "shortlist_example": "The small shop accepts cash only.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/cash",
+          "cefr_label": "A2",
+          "exact_sense_summary": "cash noun (COINS): money in the form of coins or notes; a separate B1 noun sense is money in any form.",
+          "sense_alignment": "MATCHES_A2_COINS_AND_NOTES_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "other_sense_labels": [
+            "B1: cash noun meaning money in any form; separate from the notes-and-coins sense."
+          ]
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A2_NOTES_AND_COINS_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "The frozen wording explicitly selects the notes-and-coins sense, labelled A2. Cambridge's separate B1 'money in any form' sense is broader and should not be borrowed for this definition.",
+        "myanmar_meaning_prompt": "ငွေသား is the normal concise Myanmar gloss for physical cash. Check that it is not read as excluding coins; in Myanmar usage it can cover both notes and coins.",
+        "example_grammar_observation": "The sentence is grammatical and natural. 'Accepts cash only' is a standard payment restriction construction.",
+        "sense_disambiguation": "The B1 label belongs to the broader 'money in any form' sense, not the exact physical-cash definition frozen here.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; no independent review or approval."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0444",
+      "headword": "trip",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 218,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A journey to a place and back.",
+      "shortlist_myanmar_meaning": "ခရီး",
+      "shortlist_example": "We took a short trip to the coast.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/trip",
+          "cefr_label": "A2",
+          "exact_sense_summary": "A journey in which someone goes somewhere, usually for a short time, and comes back again.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "other_sense_labels": [
+            "A separate noun sense: an occasion when someone catches a foot and loses balance; no CEFR label asserted for that sense here."
+          ]
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A2_JOURNEY_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "The frozen journey noun sense matches Cambridge's A2 definition closely. Do not transfer labels or complexity from the unrelated fall/tripping sense.",
+        "myanmar_meaning_prompt": "ခရီး is natural; ခရီးစဉ် may be more precise for a particular journey. A fluent reviewer should decide which is clearest for this sentence.",
+        "example_grammar_observation": "The sentence is grammatical and natural. 'Take a trip' is a common collocation, and 'to the coast' gives a clear destination.",
+        "sense_disambiguation": "The source distinguishes the journey sense from the fall/trip sense. The example unambiguously selects the A2 journey sense.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; no independent review or approval."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0413",
+      "headword": "ship",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 55,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A large boat used to carry people or goods across water.",
+      "shortlist_myanmar_meaning": "သင်္ဘော",
+      "shortlist_example": "The ship arrived at the port this morning.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/uk/dictionary/english/ship",
+          "cefr_label": "A2",
+          "exact_sense_summary": "A large boat for travelling on water, especially across the sea.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A2_BOAT_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "The frozen large-boat noun sense matches Cambridge's A2 definition. Do not confuse the noun with ship as a verb meaning to send goods.",
+        "myanmar_meaning_prompt": "သင်္ဘော is the standard Myanmar noun for a ship. A reviewer should check whether the definition needs to distinguish large sea-going vessels from boats more generally.",
+        "example_grammar_observation": "The sentence is grammatical and idiomatic: arrive at + a named type of place is correct, and 'this morning' is a natural time adjunct.",
+        "sense_disambiguation": "Cambridge labels the boat noun A2. The current example selects that noun sense, not the verb 'ship goods'.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; no independent review or approval."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0445",
+      "headword": "basic",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 219,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Including only the simplest or most important parts.",
+      "shortlist_myanmar_meaning": "အခြေခံကျသော",
+      "shortlist_example": "The course teaches basic computer skills.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/basic",
+          "cefr_label": "B1",
+          "exact_sense_summary": "basic adjective: including or providing only the things that are most necessary; also used for the main/important part or a simple starting level.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "ALIGNS_B1_BASIC_ADJECTIVE_SENSE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Cambridge labels the basic adjective's necessary/simple/main senses B1. The frozen definition is closely aligned; confirm whether 'simplest or most important parts' should be phrased more naturally as 'the simplest or most important features'.",
+        "myanmar_meaning_prompt": "အခြေခံကျသော is natural. A fluent reviewer should ensure it expresses the adjective modifying skills, not an abstract noun meaning foundation.",
+        "example_grammar_observation": "The sentence is grammatical and natural. 'Teach + object' and the collocation 'basic computer skills' are standard.",
+        "sense_disambiguation": "The current adjective and example match the B1 learner sense; no alternate POS is being used.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; alignment is a research lead, not an approval."
+      }
+    },
+    {
+      "task_id": "CEFR1000-B1-0441",
+      "headword": "grow",
+      "part_of_speech": "verb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 213,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "To become larger or develop over time.",
+      "shortlist_myanmar_meaning": "ကြီးထွားသည်၊ ဖွံ့ဖြိုးသည်",
+      "shortlist_example": "The plants grow quickly in warm weather.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary / English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/grow",
+          "cefr_label": "A2",
+          "exact_sense_summary": "grow verb (PLANT): if a plant grows, or someone grows it, it develops from a seed to a full plant.",
+          "sense_alignment": "MATCHES_EXAMPLE_PLANT_SENSE",
+          "capture_method": "Official Cambridge Dictionary search-index extract observed 2026-12-01; direct page inspection is not claimed.",
+          "direct_page_access": "NOT_CONFIRMED",
+          "other_sense_labels": [
+            "A2: develop and become bigger or taller; B1: increase in amount/number and hair/nails get longer; B2: gradually become tired/old/calm, etc."
+          ]
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A2_PLANT_SENSE_IN_B1_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "The definition is broad, but the example explicitly selects the plant-growth sense, which Cambridge labels A2. The B1 increase and B2 gradual-become senses are separate; do not apply them to this example.",
+        "myanmar_meaning_prompt": "ကြီးထွားသည် fits the plant-growth example; ဖွံ့ဖြိုးသည် is broader and may suggest development. A fluent reviewer should choose one or explain the distinction rather than leave an undifferentiated slash gloss.",
+        "example_grammar_observation": "The sentence is grammatical and natural. 'Plants grow' is an ordinary intransitive verb pattern, and 'quickly in warm weather' is a natural manner/condition adjunct.",
+        "sense_disambiguation": "The example is about plants growing from seed/young plant, not population growth, hair growth or the B2 gradual-change construction 'grow tired'.",
+        "legacy_wordnet_provenance": "No historical WordNet mapping was inspected; legacy provenance review remains pending.",
+        "named_entity_risk": "No named entity is indicated; formal screening remains pending.",
+        "review_boundary": "Author-side Cambridge search-index observation only; no independent review or approval."
+      }
+    }
+  ]
+}
