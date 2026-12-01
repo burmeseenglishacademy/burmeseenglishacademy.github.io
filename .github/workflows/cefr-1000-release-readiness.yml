@@ -1,0 +1,68 @@
+name: CEFR-1000 fail-closed QA
+
+on:
+  push:
+    branches:
+      - cefr-5000-bilingual-qa-staging
+    paths:
+      - "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
+      - "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
+      - "draft/CEFR-1000-RELEASE-GATE-EVIDENCE.json"
+      - "scripts/qa/validate_cefr_1000_release.py"
+      - ".github/workflows/cefr-1000-release-readiness.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cefr-1000-staging-\${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  level-structure:
+    name: \${{ matrix.level }} structural checks
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [A1, A2, B1, B2, C1]
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate exact level count, unique senses and task linkage
+        run: python scripts/qa/validate_cefr_1000_release.py --level "\${{ matrix.level }}"
+
+  manifest-structure:
+    name: Whole-manifest structural checks
+    needs: level-structure
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate 1,000 total, 200 per level and cross-level deduplication
+        run: python scripts/qa/validate_cefr_1000_release.py --all-structure
+
+  release-readiness:
+    name: Human evidence and production release gates
+    needs: [level-structure, manifest-structure]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fail closed unless every human and production gate is evidenced
+        run: python scripts/qa/validate_cefr_1000_release.py --release-gate
