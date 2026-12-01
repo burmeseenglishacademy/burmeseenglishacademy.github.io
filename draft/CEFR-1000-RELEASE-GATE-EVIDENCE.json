@@ -311,19 +311,16 @@
       "protected_production_path_diff": "PASS_UNCHANGED"
     },
     "browser_mobile_regression": {
-      "run_id": 46727717275,
-      "head_sha": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
-      "status": "in_progress_at_last_check",
-      "conclusion": null,
-      "jobs": {
-        "desktop_chromium": "success",
-        "mobile_chromium": "success",
-        "mobile_webkit": "success",
-        "desktop_webkit": "in_progress"
-      },
-      "mobile_webkit_tests_passed": 5,
-      "desktop_webkit_dependency_install": "in_progress",
-      "release_candidate_commit_match": false
+      "run_id": 46737604717,
+      "head_sha": "95f3b01d626affb4a432430b436c8ff16a052d10",
+      "conclusion": "failure",
+      "desktop_chromium": "success",
+      "mobile_chromium": "success",
+      "desktop_webkit": "failure",
+      "mobile_webkit": "failure",
+      "five_level_adversarial_jobs": "failure_due_to_frozen_review_task_blob_sha_mismatch",
+      "release_candidate_commit_match": false,
+      "physical_iphone_safari_review": false
     },
     "new_a2_lexical_conflict": {
       "run_id": 46727717712,
@@ -356,6 +353,116 @@
       "commit": "fd052d52efa2c6d8b80034eebbbc31c801b75730",
       "change": "Install WebKit system dependencies only in WebKit matrix jobs; install Chromium browser binaries without apt dependency installation; increase matrix job timeout to 30 minutes.",
       "status": "AWAITING_FRESH_ACTIONS_VERIFICATION"
+    },
+    "a2_contextual_nouns_quantifiers": {
+      "workflow_commit": "c5015c20788677f8280fffaf6c54ff069a9427ee",
+      "audit_commit": "265c62fc7d1f8dac9c122c5715f2233bce4a6e18",
+      "tests_commit": "1c42a26e6c210e282accc8839948be659c4d9092",
+      "packet_blob_sha": "dd8e1d0d6f83a16d6adb6820381ea4fde22b9fd7",
+      "adversarial_test_methods": 55,
+      "status": "AWAITING_PUSH_WORKFLOW_RUN_AND_LOG_VERIFICATION",
+      "independent_review": false,
+      "approvals": 0
     }
+  },
+  "additional_author_side_research": [
+    {
+      "observed_on": "2026-12-02",
+      "tranche": "A2 contextual nouns and quantifiers exact-sense triage",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.json",
+      "packet_blob_sha": "dd8e1d0d6f83a16d6adb6820381ea4fde22b9fd7",
+      "records": 8,
+      "task_ids": [
+        "CEFR1000-A2-0212",
+        "CEFR1000-A2-0213",
+        "CEFR1000-A2-0214",
+        "CEFR1000-A2-0215",
+        "CEFR1000-A2-0216",
+        "CEFR1000-A2-0218",
+        "CEFR1000-A2-0219",
+        "CEFR1000-A2-0220"
+      ],
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": false,
+      "notable_findings": {
+        "group": "Cambridge A1 ordinary collective noun; Oxford A1 noun headword/POS",
+        "public": "Cambridge B1 general-public noun",
+        "system": "Cambridge B1 equipment sense; B2 method sense",
+        "case": "Current example selects Cambridge B1 situation; separate container/bag senses A2",
+        "person": "Cambridge and Oxford A1 human-being noun",
+        "enough": "Cambridge A2 necessary quantifier; Oxford A1 determiner/A2 adverb POS distinction",
+        "support": "Cambridge B1 practical-help verb; Oxford A2 verb headword/POS lead",
+        "power": "Definition selects B2 control sense but example selects official-right sense without explicit label in the consulted extract"
+      }
+    }
+  ],
+  "latest_browser_mobile_regression_attempt": {
+    "run_id": 46737604717,
+    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46737604717",
+    "tested_commit": "95f3b01d626affb4a432430b436c8ff16a052d10",
+    "status": "COMPLETED_WITH_FAILURES",
+    "conclusion": "failure",
+    "jobs": {
+      "desktop-chromium": {
+        "job_id": 142965631344,
+        "conclusion": "success"
+      },
+      "mobile-chromium": {
+        "job_id": 142965631546,
+        "conclusion": "success"
+      },
+      "desktop-webkit": {
+        "job_id": 142965631529,
+        "conclusion": "failure"
+      },
+      "mobile-webkit": {
+        "job_id": 142965631668,
+        "conclusion": "failure"
+      },
+      "adversarial-A1": {
+        "job_id": 142965631504,
+        "conclusion": "failure"
+      },
+      "adversarial-A2": {
+        "job_id": 142965631399,
+        "conclusion": "failure"
+      },
+      "adversarial-B1": {
+        "job_id": 142965631468,
+        "conclusion": "failure"
+      },
+      "adversarial-B2": {
+        "job_id": 142965631471,
+        "conclusion": "failure"
+      },
+      "adversarial-C1": {
+        "job_id": 142965631366,
+        "conclusion": "failure"
+      },
+      "provisional-structure-C1": {
+        "job_id": 142965631513,
+        "conclusion": "failure"
+      }
+    },
+    "browser_tests": {
+      "desktop-chromium": 5,
+      "mobile-chromium": 5,
+      "desktop-webkit": 0,
+      "mobile-webkit": 0
+    },
+    "failure_analysis": {
+      "webkit": "Both WebKit jobs failed to launch because Ubuntu runner system dependencies were missing after the prior install-without-deps change.",
+      "adversarial": "Five level-specific adversarial suites failed because pinned review-task blob SHA expectations did not match the checked-out canonical task file.",
+      "c1_structure": "C1 provisional structural audit also failed on the frozen review-task blob SHA."
+    },
+    "repair": {
+      "workflow_path": ".github/workflows/cefr1000-staging-qa.yml",
+      "commit": "fd052d52efa2c6d8b80034eebbbc31c801b75730",
+      "change": "Install WebKit system dependencies only in WebKit matrix jobs; Chromium jobs install browser binaries only; timeout raised to 30 minutes.",
+      "status": "COMMITTED; fresh run after this repair is not yet verified"
+    },
+    "physical_iphone_safari_review": false
   }
 }
