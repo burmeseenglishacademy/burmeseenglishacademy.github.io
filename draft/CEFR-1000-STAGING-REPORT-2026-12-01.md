@@ -645,3 +645,51 @@ The report-only commit triggered a fresh set of staging workflows. Actual run/jo
 Latest blocker artifact: [15446916694](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46563336866/artifacts/15446916694), SHA-256 `8dda8c7568a29146befe1dace1791abe74e56598be752c8ad35ee91c835a1c31`.
 
 These fresh green structural/documentary runs confirm that the safeguards execute; they do not change any of the 1,000 editorial holds or turn absent human/device/audio/hosting evidence into approvals. **STAGING ONLY.**
+
+
+---
+
+## Automation run 10 — four-word B2 exact-sense research and source-lead update (2026-12-01)
+
+### New source research
+
+Added [draft/CEFR-1000-EVIDENCE-2026-12-01-B2-SOMEWHAT-TO-CALM-EXACT-SENSE-AND-MYANMAR-TRIAGE.md](draft/CEFR-1000-EVIDENCE-2026-12-01-B2-SOMEWHAT-TO-CALM-EXACT-SENSE-AND-MYANMAR-TRIAGE.md) for B2 tasks CEFR1000-B2-0606 somewhat, CEFR1000-B2-0607 surely, CEFR1000-B2-0611 prepare and CEFR1000-B2-0612 calm. The note records the frozen shortlist/task/starter provenance, official Cambridge and Oxford source URLs, observation date 2026-12-01, exact selected senses, source-access limitations, English/example grammar, Myanmar editorial suggestions, and the historical WordNet/named-entity boundary. All findings are author-side leads only.
+
+Key conflicts retained without changing the shortlist:
+- **somewhat:** Cambridge English C1; Oxford 3000 PDF/current combined-list B2; the Oxford entry's embedded word-list metadata surfaced A2. The Oxford surfaces are internally inconsistent.
+- **surely:** Cambridge B2 versus Oxford 3000 by CEFR PDF B1. The selected example is agreement-seeking, not an unqualified claim of certainty.
+- **prepare:** Cambridge A2 for the GET READY sense; Oxford 3000 by CEFR PDF A1, while the current combined Oxford list surfaced B2. This is an unresolved Oxford version/list conflict as well as a challenge to provisional B2.
+- **calm:** Cambridge and Oxford both show B1 for the person-state adjective, challenging provisional B2.
+
+Cambridge direct entry opens returned HTTP 403. The Oxford evidence is a mixture of official search-indexed PDF/list extracts and one directly retrieved Oxford American entry for surely that did not show a CEFR level. No direct-page verification or independent reviewer signoff is claimed.
+
+### Review-task source leads and frozen counts
+
+The four tasks' source_evidence_urls and source_observed_on fields now contain dated author-side leads only. Current task source-lead coverage is:
+- A1: 2/200 tasks
+- A2: 2/200 tasks
+- B1: 5/200 tasks
+- B2: 6/200 tasks
+- C1: 18/200 tasks
+- Total: 33/1,000 tasks; 65 retained URL entries.
+
+Updated review-task blob: b1ddf387c34b8e0075e85ad87dab8dec099b5989. Updated review-task commit: c9fca1de3f1bb58e964c660210252cea196dc009. New evidence-note commit: 51c8c46fb68845105efc38bb67d4ed13b17369b5. The 1,000-row provisional shortlist blob remains 475e68ae17ab97bd937e73e5ce4794e0dcd76551.
+
+### Exact editorial and release status
+
+| CEFR | First-pass written | Independent English | Independent Myanmar | Independent examples | Independent exact-sense/CEFR | Fully checked / approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| A2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| B2 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
+| **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
+
+All 1,000 tasks remain pending, unassigned and unapproved. All 1,000 shortlist entries remain on editorial hold. No reviewed flag, reviewer identity, signature, approval, CEFR level, English definition, Myanmar meaning, example, audio or production field was changed. The source register remains a separate 16-record author-side register; the new four-word note is not counted as independent evidence.
+
+### Protected release gates
+
+No audio was generated or listened to; George/Emma both-voice listening remains 0/1,000. No matched desktop/mobile Chromium and WebKit regression, physical iPhone Safari evidence, measured production Pages usage, final human production-preservation signoff or confirmed production deployment was added. The 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy assets remain protected.
+
+**Disposition: STAGING ONLY — the new research improves the reviewer queue but does not approve or release any entry.**
