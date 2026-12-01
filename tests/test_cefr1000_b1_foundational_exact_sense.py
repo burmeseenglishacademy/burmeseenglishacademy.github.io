@@ -4,13 +4,14 @@ from __future__ import annotations
 
 import copy
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from audit_cefr1000_b1_foundational_exact_sense import (
-    PACKET_PATH, SHORTLIST_PATH, TASKS_PATH, read_json, validate_data,
+    PACKET_PATH, SHORTLIST_PATH, TASKS_PATH, git_blob_sha, read_json, validate_data,
 )
 
 
@@ -26,6 +27,12 @@ class B1FoundationalExactSenseTests(unittest.TestCase):
 
     def test_packet_is_valid_and_unapproved(self):
         self.assertEqual(validate_data(*self.fresh()), [])
+
+    def test_git_blob_sha_uses_nul_delimited_git_header(self):
+        with tempfile.NamedTemporaryFile() as handle:
+            handle.write(b"abc")
+            handle.flush()
+            self.assertEqual(git_blob_sha(Path(handle.name)), "f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f")
 
     def test_fabricated_independent_signoff_is_rejected(self):
         s, t, p = self.fresh()
