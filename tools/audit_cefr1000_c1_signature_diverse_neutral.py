@@ -170,8 +170,10 @@ def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
                 errors.append(f"{task_id}: source evidence provenance/sense/POS/level scope mismatch")
             if not isinstance(src.get("publisher"), str) or not src["publisher"].strip():
                 errors.append(f"{task_id}: source publisher missing")
-        if observed_urls != expected["urls"] or task.get("source_evidence_urls") != observed_urls:
-            errors.append(f"{task_id}: packet and task URL order/coverage mismatch")
+        if observed_urls != expected["urls"]:
+            errors.append(f"{task_id}: packet source URL order/coverage mismatch")
+        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
+            errors.append(f"{task_id}: task-level source fields must remain empty; evidence belongs in the separate packet")
     if tasks_doc.get("independently_approved_by_level") != dict.fromkeys(("A1","A2","B1","B2","C1"),0):
         errors.append("review task independent approval counts must remain zero")
     if shortlist.get("independently_approved_by_level") != dict.fromkeys(("A1","A2","B1","B2","C1"),0):
