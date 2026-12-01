@@ -1107,6 +1107,45 @@ Editorial risks surfaced for independent review:
 - **probability:** “ဖြစ်နိုင်ခြေ” may be more idiomatic than “ဖြစ်ပေါ်နိုင်ခြေ”.
 - **accommodate:** the frozen definition combines the provide-space and adjust-to-needs verb senses; the current example illustrates only the first.
 
-Added `scripts/qa/audit_cefr1000_c1_second_pass.py` and `tests/test_cefr1000_c1_second_pass.py`, with a new author-side research-integrity job in `.github/workflows/cefr-1000-release-readiness.yml`. The tests explicitly reject fabricated reviewers/signoffs, approval flags, changed task IDs, altered source pointers, missing URLs and changed CEFR labels. Initial runs exposed a missing literal non-signoff statement and a stale test mutation target; both were corrected in subsequent commits. The corrected push-run is still pending verification at the time of this report edit. Do not describe the new audit as passed until its actual run and job log are checked.
+Added `scripts/qa/audit_cefr1000_c1_second_pass.py` and `tests/test_cefr1000_c1_second_pass.py`, with a new author-side research-integrity job in `.github/workflows/cefr-1000-release-readiness.yml`. The tests explicitly reject fabricated reviewers/signoffs, approval flags, changed task IDs, altered source pointers, missing URLs and changed CEFR labels. Initial runs exposed a missing literal non-signoff statement and a stale test mutation target; both were corrected in subsequent commits. Verified in [run 46632925879](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46632925879): the C1 and A2 second-pass research-integrity jobs both passed, all five CEFR level structural jobs passed, and whole-manifest structural checks passed. The overall run is red only because the human-evidence/production release job correctly exits non-zero while required human signoffs, audio, device, hosting and deployment evidence are absent. This is an intentional fail-closed denial, not an unexamined test failure.
 
 The review-task JSON itself was not changed by this second-pass packet. All 1,000 shortlist entries remain on editorial hold; independent English, Myanmar, example and exact-sense/CEFR checks remain 0/1,000 and approvals remain 0/1,000.
+
+
+## A2 exact-sense and cross-level triage — 2026-12-01
+
+Added `draft/CEFR-1000-EVIDENCE-2026-12-01-A2-EXACT-SENSE-TRIAGE.json` and the companion Markdown note. Ten A2 candidate entries were checked against Cambridge publisher search-index sense labels, with exact URLs, observation date, per-sense CEFR labels, frozen shortlist/task pointers, Myanmar prompts and original-example observations retained.
+
+| Triage outcome | Count | Headwords |
+|---|---:|---|
+| Challenged or ambiguous for the A2 lane | 7 | **world** (current planet sense A1), **team** (work-team example B1), **actually** (A2 truth / B1 surprise / B2 polite-correction senses blended), **public** (B1 noun), **system** (B1 noun), **power** (B2 control sense), **life** (A1/B1/B2 senses; example most naturally B1). |
+| Selected sense aligns with A2 | 3 | **company** (business sense), **must** (necessity/obligation sense), **however** (contrast sense). |
+
+Important Myanmar/example prompts: **team**'s Monday meeting example cues a B1 work team rather than A2 sports team; **power**'s အာဏာ and စွမ်းအား may conflate authority with physical strength; **life**'s ဘဝ gloss is broad and the example cues experience/way of living; **actually** blends two discourse functions. The packet is author-side research only. The review-task JSON was not modified and no independent approval was recorded.
+
+Across the two new packets there are 21 author-side research records (10 A2 and 11 C1), with 22 unique publisher URLs retained. These records map to existing review-task IDs but remain supplemental research packets; they do not increase the review-task file's 57-task/129-URL count and do not count as independent checks.
+
+## Verified CI snapshot — staging commit `dde40989d4307fdbfd93e3de5b3b86254b115bc6`
+
+| Run | Result | Actual job evidence |
+|---|---|---|
+| [46632925879](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46632925879) | Overall failure by design | C1 and A2 source-packet integrity passed; A1/A2/B1/B2/C1 structural jobs and whole-manifest structural job passed. Human-evidence/production release job failed closed because all 1,000 remain unapproved and required external gates are missing. |
+| [46633015330](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015330) | Success | 8/8 structural, adversarial and provenance jobs passed. |
+| [46633015452](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015452) | Success | 15/15 jobs passed, including 5 Playwright tests each in desktop Chromium, mobile Chromium, desktop WebKit and mobile WebKit, plus structural/adversarial jobs. These are CI browser simulations, not physical iPhone Safari testing. |
+| [46633015563](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015563) | Success | 15/15 five-level and cross-level structural/adversarial jobs passed, including the explicit staging-only release-denial job. |
+| [46633015468](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015468) | Success | Controlled Node.js evidence gate verified `BLOCKED`, independent approvals A1–C1 all 0, and more than 1,009 task/external blockers. |
+| [46633015397](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015397) | Success | Documentary launch-gate report completed in report-only mode; 0/1,000 independent checks, no George/Emma listening receipts, no physical iPhone Safari evidence, no measured hosting evidence, no production deployment, and no formal preservation receipt. Protected production assets were reported untouched by the staging migration. |
+
+The run 46633015452 logs show five tests passed in each of the four simulated browser engines. They cover fail-closed provisional routing, navigation at desktop/mobile breakpoints, horizontal overflow, keyboard skip navigation and same-origin/no-third-party loading. They do not attest to an actual iPhone or human audio listening.
+
+## GitHub Pages size and usage review — 2026-12-01
+
+The official [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) currently state: source repositories have a **recommended 1 GB** limit; the published site may not exceed **1 GB**; deployments time out after **10 minutes**; bandwidth has a **100 GB/month soft limit**; and builds have a **10/hour soft limit**, except that the 10/hour limit does not apply when using a custom GitHub Actions workflow.
+
+A recursive Git tree snapshot of staging commit `dde40989d4307fdbfd93e3de5b3b86254b115bc6` was complete (not truncated): **6,235 files, 157,345,930 bytes (150.06 MiB)**. GitHub repository metadata reported **127,762 KiB (124.77 MiB)**. These are source-tree/repository measurements, not the final published Pages artifact size or full historical storage. The actual published artifact bytes, real deployment duration, forecast/observed bandwidth and builds-per-hour remain unmeasured, so the hosting gate is **NOT VERIFIED**.
+
+The main branch head remained `dca0db7aa30118ecc18350db8dc406e6cac91554`; all changes in this run were pushed only to `cefr-5000-bilingual-qa-staging`. A path-SHA comparison between main and staging found no changed or missing paths among the 2,326 George-named, 2,326 Emma-named and one IELTS-named paths inspected. The documentary workflow also reported protected production assets untouched. This is not the missing formal preservation receipt for exactly 54 lessons, the IELTS bank, all production audio and privacy assets; that gate remains open.
+
+## Current release decision
+
+**STAGING ONLY — NO MERGE, NO MAIN CHANGE, NO PUBLISH, NO DEPLOY.** Written shortlist counts remain A1 200, A2 200, B1 200, B2 200, C1 200. Independent English, Myanmar, example and exact-sense/CEFR checks remain 0/1,000; independent approvals remain 0/1,000. The complete British George/Emma CEFR audio set and real listening signoff, approved-manifest browser evidence, physical iPhone Safari review, final Pages hosting measurements, formal 54-lesson/IELTS/audio/privacy preservation receipt and confirmed production deployment are still missing.
