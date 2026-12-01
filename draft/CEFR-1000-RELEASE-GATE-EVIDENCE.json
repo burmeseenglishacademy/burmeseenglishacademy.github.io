@@ -119,8 +119,8 @@
     "final_shortlist_audio_verified_clips": 0,
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
-    "browser_mobile_regression_run_id": 46773777766,
-    "browser_mobile_regression_status": "20_STAGING_UI_TESTS_PASSED; FIVE_ADVERSARIAL_JOBS_FAILED_DUE_TO_KNOWN_TEST_FIXES; NOT_FINAL_APPROVED_MANIFEST_REGRESSION",
+    "browser_mobile_regression_run_id": 46774367280,
+    "browser_mobile_regression_status": "IN_PROGRESS; THREE_BROWSER_JOBS_PASSED_5_TESTS_EACH; DESKTOP_WEBKIT_DEPENDENCY_INSTALL_PENDING; ALL_FIVE_ADVERSARIAL_STRUCTURAL_JOBS_PASSED",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -171,44 +171,21 @@
       }
     },
     "latest_release_readiness_run": {
-      "run_id": 46727717712,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717712",
-      "head_sha": "eda56ccdbbe18ee4893dd829a53c8b19643b3279",
-      "status": "completed",
-      "conclusion": "failure",
-      "preflight_jobs_total": 17,
-      "preflight_jobs_passed": 17,
-      "preflight_jobs_failed": 0,
-      "a2_lexical_conflict_job": {
-        "job_id": 142930574232,
-        "conclusion": "success",
-        "adversarial_tests_passed": 38,
-        "frozen_source_audit": "PASS"
-      },
-      "whole_manifest_job": {
-        "job_id": 142930912462,
-        "conclusion": "success",
-        "counts": {
-          "A1": 200,
-          "A2": 200,
-          "B1": 200,
-          "B2": 200,
-          "C1": 200
-        }
-      },
-      "shared_source_register_and_c1_job": {
-        "job_id": 142930574043,
-        "conclusion": "success",
-        "source_note_validator": "PASS_113_NOTES_456_TASK_IDS",
-        "source_register_tests_passed": 34,
-        "c1_tests_passed": 271,
-        "c1_provenance_audits": "ALL_CONFIGURED_AUDITS_PASS"
-      },
-      "final_gate_job": {
-        "job_id": 142931136563,
-        "conclusion": "failure",
-        "disposition": "FAILED_CLOSED_EXPECTED_BLOCKERS"
-      }
+      "run_id": 46774367272,
+      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "conclusion": "failure_fail_closed_as_expected",
+      "successful_jobs": [
+        "A1 source/research integrity",
+        "A2 contextual noun/quantifier integrity",
+        "A2 verb/noun POS and exact-sense integrity",
+        "B1 source/research integrity",
+        "B2 source/research integrity",
+        "C1 source/research integrity",
+        "whole-manifest structural checks"
+      ],
+      "blocked_job": "human evidence and production release gate",
+      "blocked_reason": "No independent signoffs, complete British George/Emma audio/listening, physical iPhone evidence, hosting signoff, preservation receipt or production deployment.",
+      "release_allowed": false
     },
     "latest_documentary_go_live_qc": {
       "run_id": 46773777599,
@@ -263,6 +240,16 @@
       "canonical_shortlist_modified": false,
       "canonical_review_tasks_modified": false,
       "canonical_review_task_changes": "No canonical task fields changed; dated source URLs and observation dates remain in the separate research packet."
+    },
+    "current_staging_head": "87a4eef52881318d61ab3afcc16a66d317b77327",
+    "latest_verified_ci_commit": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+    "latest_staging_structural_qa": {
+      "run_id": 46774367311,
+      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "conclusion": "success",
+      "jobs_passed": 15,
+      "jobs_failed": 0,
+      "note": "All level-specific structural, cross-level and controlled-release-denial jobs passed."
     }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
@@ -487,6 +474,56 @@
       "conclusion": "failure",
       "reason": "Test used parents[2] for repository root, one directory too high, causing the audit import to fail.",
       "repair": "Change test root to Path(__file__).resolve().parents[1] in this commit; fresh verification pending."
+    },
+    "latest_a2_pos_sense_conflict": {
+      "run_id": 46774367272,
+      "job_id": 143095864823,
+      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "conclusion": "success",
+      "tests": 49,
+      "baseline_tests": 1,
+      "adversarial_mutations": 48,
+      "audit": "PASS: ten A2 author-side records, Cambridge/Oxford provenance, bilingual/example notes and no-approval boundary.",
+      "independent_approval": 0
+    },
+    "latest_a2_contextual_nouns": {
+      "run_id": 46774367272,
+      "job_id": 143095865199,
+      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "conclusion": "success",
+      "tests": 61,
+      "audit": "PASS: eight A2 publisher-source records, exact task linkage, frozen bilingual snapshots and pending approval boundary.",
+      "repository_root_fix": "tests/test_cefr1000_a2_contextual_nouns_quantifiers.py now uses Path(__file__).resolve().parents[1]."
+    },
+    "latest_whole_manifest_structural": {
+      "run_id": 46774367272,
+      "job_id": 143096222816,
+      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "conclusion": "success",
+      "per_level": {
+        "A1": "200 provisional; errors=[]",
+        "A2": "200 provisional; errors=[]",
+        "B1": "200 provisional; errors=[]",
+        "B2": "200 provisional; errors=[]",
+        "C1": "200 provisional; errors=[]"
+      },
+      "independent_approvals": 0,
+      "release_status": "BLOCKED"
+    },
+    "latest_human_evidence_gate": {
+      "run_id": 46774367272,
+      "job_id": 143096309463,
+      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "conclusion": "failure_expected_fail_closed",
+      "blockers": [
+        "Independent signoff packets 0/1000",
+        "George/Emma audio and real listening signoff absent",
+        "physical iPhone Safari evidence absent",
+        "GitHub Pages hosting gate not verified",
+        "formal preservation receipt absent",
+        "production deployment absent"
+      ],
+      "note": "This is a release-denial result, not an approval or deployment."
     }
   },
   "additional_author_side_research": [
@@ -561,29 +598,26 @@
     }
   ],
   "latest_browser_mobile_regression_attempt": {
-    "run_id": 46773777766,
-    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777766",
-    "tested_commit": "94556f6453993cb7f86192df384520f9bead47dc",
-    "status": "COMPLETED_WITH_FAILURES",
-    "conclusion": "failure",
-    "jobs": {
-      "desktop_chromium": "success",
-      "mobile_chromium": "success",
-      "desktop_webkit": "success",
-      "mobile_webkit": "success",
-      "adversarial_A1": "failure",
-      "adversarial_A2": "failure",
-      "adversarial_B1": "failure",
-      "adversarial_B2": "failure",
-      "adversarial_C1": "failure"
+    "run_id": 46774367280,
+    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774367280",
+    "tested_commit": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+    "status": "IN_PROGRESS",
+    "conclusion": null,
+    "browser_jobs": {
+      "desktop_chromium": "success_5_tests",
+      "mobile_chromium": "success_5_tests",
+      "mobile_webkit": "success_5_tests",
+      "desktop_webkit": "in_progress_installing_browser_and_system_dependencies"
     },
-    "browser_tests": {
-      "desktop_chromium": 5,
-      "mobile_chromium": 5,
-      "desktop_webkit": 5,
-      "mobile_webkit": 5
+    "adversarial_jobs": {
+      "A1": "success",
+      "A2": "success",
+      "B1": "success",
+      "B2": "success",
+      "C1": "success"
     },
-    "failure_analysis": "20 staging UI tests passed after WebKit dependency repair; broad adversarial jobs failed because of the A2 Oxford section metadata and contextual test root bugs, both corrected in current staging changes. Not an approved-manifest regression.",
-    "physical_iphone_safari_review": false
+    "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
+    "physical_iphone_safari_review": false,
+    "note": "Do not claim the browser matrix passed until desktop WebKit finishes."
   }
 }
