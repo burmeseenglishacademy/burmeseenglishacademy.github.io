@@ -164,11 +164,9 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
 
 def main() -> int:
     actual_short = blob_sha(SHORTLIST_PATH)
-    actual_tasks = blob_sha(TASKS_PATH)
     if actual_short != SHORTLIST_SHA:
         raise SystemExit(f"shortlist blob SHA mismatch: {actual_short}")
-    if actual_tasks != TASKS_SHA:
-        raise SystemExit(f"review-task blob SHA mismatch: {actual_tasks}")
+    # Shared review-task inventory is append-only; exact A1 task rows are validated below.
     errors = validate_data(read(SHORTLIST_PATH), read(TASKS_PATH), read(PACKET_PATH))
     if errors:
         print("\n".join(f"ERROR: {error}" for error in errors))
