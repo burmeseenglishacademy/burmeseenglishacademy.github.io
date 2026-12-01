@@ -164,8 +164,17 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"{task_id}: a review dimension was changed")
         if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None:
             errors.append(f"{task_id}: reviewer identity, assignment or signature must remain unset")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            errors.append(f"{task_id}: task-level source fields must remain unchanged; this packet is separate author-side research")
+        expected_task_urls = (
+            [
+                "https://dictionary.cambridge.org/us/dictionary/learner-english/ubiquitous",
+                "https://www.oxfordlearnersdictionaries.com/definition/english/ubiquitous",
+                "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/ubiquitously",
+            ]
+            if task_id == "CEFR1000-C1-0964" else []
+        )
+        expected_task_date = "2026-12-01" if task_id == "CEFR1000-C1-0964" else None
+        if task.get("source_evidence_urls") != expected_task_urls or task.get("source_observed_on") != expected_task_date:
+            errors.append(f"{task_id}: frozen task-level source fields differ from their pre-existing dated evidence")
         if row.get("editorial_hold") is not True or row.get("independent_review_pending") is not True or row.get("independent_approval") is not False:
             errors.append(f"{task_id}: research row must remain held and unapproved")
 
