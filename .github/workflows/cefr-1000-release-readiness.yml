@@ -40,6 +40,13 @@ on:
       - "scripts/qa/audit_cefr1000_a1_locomotion_sense_conflicts.py"
       - "tests/test_cefr1000_a1_locomotion_sense_conflicts.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json"
+      - "tools/validate_cefr1000_evidence_notes.py"
+      - "tests/test_cefr1000_evidence_notes.py"
+      - "tools/audit_cefr1000_c1_*.py"
+      - "tests/test_cefr1000_c1_*.py"
+      - "tools/audit_cefr1000_c1_obfuscate.py"
+      - "tests/test_cefr1000_c1_obfuscate.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a2_cross_publisher.py"
       - "tests/test_cefr1000_a2_cross_publisher.py"
@@ -223,9 +230,31 @@ jobs:
       - name: Validate frozen A2 Cambridge/Oxford observations and pending review state
         run: python scripts/qa/audit_cefr1000_a2_cross_publisher.py
 
+  shared-source-register-and-c1-provenance-integrity:
+    name: Shared source register and C1 provenance integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate source-note dates, URLs, task references and register provenance
+        run: python tools/validate_cefr1000_evidence_notes.py
+      - name: Run source-register and A1 yes/no adversarial tests
+        run: python tests/test_cefr1000_evidence_notes.py
+      - name: Run all C1 author-side provenance audits
+        run: |
+          for audit in tools/audit_cefr1000_c1_*.py; do
+            python "$audit"
+          done
+      - name: Run all C1 author-side adversarial tests
+        run: python -m unittest discover -s tests -p 'test_cefr1000_c1_*.py' -v
+
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:
