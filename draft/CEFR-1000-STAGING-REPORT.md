@@ -600,3 +600,14 @@ The new A2 packet is separate from the canonical review-task file; the existing 
 Final shortlist audio: 0/4,000 clips verified (1,000 headwords + 1,000 examples for each of George and Emma); real listening signoffs: 0. Physical iPhone Safari evidence: none. GitHub Pages production measurements: not verified. Formal production preservation receipt: absent. Production deployment: not confirmed. All entries remain on editorial hold and all mandatory release gates remain NOT_VERIFIED.
 
 **STAGING ONLY.** No merge, main write, public publish or deployment.
+
+
+## Recheck after A2 audit and test-path repairs — 2 December 2026
+
+Current staging head at this report update: 75d052a867d0d52099b2ef6850d856cf3b2a44ae.
+
+- [Run 46774367272](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774367272) on this commit: the new A2 POS/sense research-integrity job passed, including all 49 tests and the frozen-source/provenance audit. The A2 contextual-nouns test also passed after changing its repository root to the tests-directory parent. The whole-manifest structural job passed. The overall fail-closed workflow conclusion is failure only because the human-evidence/production-release gate correctly denied release: no 1,000 independent signoffs, no complete George/Emma audio and listening receipts, no physical iPhone evidence, no hosting signoff, and no production/preservation evidence.
+- [Run 46774367311](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774367311): all 15/15 structural, cross-level and release-denial jobs passed on the same staging head.
+- [Run 46774367280](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774367280): browser/mobile staging regression is still in progress at this report update. Desktop Chromium, mobile Chromium and mobile WebKit each passed five UI tests; desktop WebKit was still installing browser/system dependencies, so no full matrix pass is claimed yet.
+
+The A2 research job now passes on the corrected Oxford section metadata. The contextual test root fix is also verified. The overall human release gate remains blocked as intended. These are still staging/structural and simulated browser results, not final approved-manifest signoff or physical iPhone Safari evidence.
