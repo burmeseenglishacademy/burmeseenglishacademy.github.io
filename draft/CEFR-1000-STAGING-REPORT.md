@@ -540,3 +540,8 @@ The push-run reader and commit-status read returned no records for the new workf
 The canonical review-task file remains at 1,000 pending tasks. Existing task-file source-lead counts remain 127 tasks, 254 URL references and 183 unique URLs; the new ten-record packet is separately documented and is not silently added to those task-file counts.
 
 **STAGING ONLY.** No merge, main-branch write, public publish or production deployment was performed. All 1,000 entries remain on editorial hold. The independent review, complete George/Emma audio and real listening, browser/mobile verification on a release candidate, physical iPhone Safari evidence, Pages measurements, formal production asset preservation receipt and confirmed production deployment gates remain outstanding.
+
+
+### Staging change-scope comparison
+
+A GitHub compare from the previously tested implementation commit `eda56ccdbbe18ee4893dd829a53c8b19643b3279` to staging report commit `3624c1ccb2f968a6b66241ba479042fcdfc02ea1` returned **48 commits ahead, 0 behind**. The changed-file list was limited to CEFR-1000 research packets, release-gate/staging documentation, QA scripts/tests and staging workflows. It contained no path for the 54 production lessons, separate IELTS 1,000-word bank or established George/Emma production audio. This is a useful diff-scope check, not a formal before/after checksum receipt; the preservation gate therefore remains NOT_VERIFIED.
