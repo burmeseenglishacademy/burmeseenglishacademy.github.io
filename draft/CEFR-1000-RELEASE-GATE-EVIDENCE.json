@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "scope": "CEFR-1000 ONLY",
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "release_status": "STAGING_HOLD_NOT_RELEASE_READY",
   "release_authorized_only_after_all_gates": true,
   "gates": {
@@ -62,7 +62,43 @@
     "final_shortlist_audio_generated": false,
     "final_shortlist_audio_listened": false,
     "physical_iphone_safari_evidence": false,
-    "production_deployment_confirmed": false
+    "production_deployment_confirmed": false,
+    "source_lead_tasks": 104,
+    "source_lead_tasks_by_level": {
+      "A1": 22,
+      "A2": 2,
+      "B1": 15,
+      "B2": 23,
+      "C1": 42
+    },
+    "source_url_references": 204,
+    "unique_source_urls": 157,
+    "latest_author_side_research": {
+      "observed_on": "2026-12-02",
+      "packet": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+      "records": 10,
+      "headwords": [
+        "read",
+        "want",
+        "need",
+        "work",
+        "see",
+        "go",
+        "have",
+        "know",
+        "like",
+        "love"
+      ],
+      "status": "AUTHOR_SIDE_SEARCH_EXTRACTS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "direct_cambridge_page_access": "HTTP_403_FOR_ALL_TEN"
+    },
+    "independently_checked_by_level": {
+      "A1": 0,
+      "A2": 0,
+      "B1": 0,
+      "B2": 0,
+      "C1": 0
+    }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked."
 }
