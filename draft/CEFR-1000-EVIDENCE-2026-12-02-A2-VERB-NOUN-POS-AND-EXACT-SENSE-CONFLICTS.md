@@ -56,5 +56,5 @@ Historical WordNet remains unresolved; no synset mapping or comprehensive named-
 
 - Canonical shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
 - Canonical review-task blob SHA: `2a4a098a23910ebdf56d1507fe69e5d822848477`
-- This research packet blob SHA: `c88aa397f07281982c9417cc0de6fd90e1137eb7`
-- Fail-closed audit script blob SHA: `0d82801a521a1d342b8d74b9e809bb907b231dab`
+- This research packet blob SHA: `8e351742859cd710c41549d5c1956f3eaa469768`
+- Fail-closed audit script blob SHA: `3277207f41d39127e650856848244e1406b3d554`
