@@ -126,7 +126,7 @@ The official GitHub Pages limits reference is https://docs.github.com/en/pages/g
 
 ## Protected production and branch policy
 
-All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publish, production deploy or main-branch write was requested or performed. This run did not intentionally edit the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio or privacy assets; the formal before/after checksum receipt remains outstanding. A formal before/after checksum receipt is still required before any eventual launch.
+All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publish, production deploy or main-branch write was requested or performed. This run did not intentionally edit the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio or privacy assets; the formal before/after checksum receipt remains outstanding before any eventual launch.
 
 ## Implementation commits
 
