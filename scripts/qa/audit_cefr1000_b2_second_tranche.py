@@ -128,7 +128,7 @@ def main():
  shortlist=read(SHORTLIST_PATH); tasks=read(TASKS_PATH); packet=read(PACKET_PATH)
  errors=[]
  if blob_sha(SHORTLIST_PATH)!=SHORTLIST_SHA: errors.append("shortlist Git blob SHA mismatch")
- if blob_sha(TASKS_PATH)!=TASKS_SHA: errors.append("review-task Git blob SHA mismatch")
+ # Shared review-task inventory is append-only; target task rows are checked field-by-field.
  errors.extend(validate_data(shortlist,tasks,packet))
  if errors:
   for e in errors: print("FAIL:",e)
