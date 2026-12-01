@@ -11,14 +11,14 @@
 
 | Level | Written shortlist entries | Independent checks completed | Independently approved | Tasks with author-side source leads |
 |---|---:|---:|---:|---:|
-| A1 | 200 | 0 | 0 | 2 |
+| A1 | 200 | 0 | 0 | 12 |
 | A2 | 200 | 0 | 0 | 2 |
 | B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **84** |
+| **Total** | **1,000** | **0** | **0** | **94** |
 
-The review-task file contains 1,000 tasks, 174 source-URL references (137 unique URLs) across 84 tasks. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 194 source-URL references (147 unique URLs) across 94 tasks. Per-level source-lead task counts and URL references are A1 12/22, A2 2/2, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -45,6 +45,36 @@ Additional author-side safeguards:
 - A parallel `b2-second-tranche-research-integrity` GitHub Actions job was added to `.github/workflows/cefr-1000-release-readiness.yml`.
 - The audit pins the frozen shortlist/task blobs, exact task IDs, source URLs/labels, shortlist bilingual/example snapshots, observation dates, WordNet and named-entity non-claims, and pending review state. It cannot write or promote approvals.
 
+## Additional substantive A1 research added this run
+
+A dated ten-record A1 food/animal exact-sense packet was added:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-A1-FOOD-AND-ANIMAL-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-A1-FOOD-AND-ANIMAL-EXACT-SENSE-TRIAGE.md`
+
+The records are **bird, cow, fish, bread, egg, milk, potato, soup, banana, rice**. Official Cambridge search-result extracts show A1 for all ten selected noun senses. The official Oxford 3000 by CEFR level PDF was directly opened and lists all ten as A1 nouns; extracted PDF lines are pinned per record (bird 86, cow 179, fish 299, bread 104, egg 235, milk 487, potato 622, soup 732, banana 60, rice 661). Oxford evidence is headword/POS corroboration only, not proof for every sense. All ten Cambridge page opens returned HTTP 403, so those observations remain search-index extracts with direct page access NOT_CONFIRMED.
+
+Important bilingual, grammar and sense observations:
+- **cow:** current Myanmar `နွား` may be broader than the female-animal meaning; a fluent reviewer should decide whether `နွားမ` is required.
+- **fish:** the selected A1 record is a noun; Cambridge separately shows A1 animal/food noun senses and a B1 fishing verb.
+- **egg:** the A1 food noun must remain separate from the Cambridge B2 biological/embryo noun sense.
+- **milk:** the current English definition says it is produced by animals, while Cambridge's A1 noun sense also includes human milk.
+- **rice:** `ဆန်` is uncooked rice and `ထမင်း` is cooked rice; the current example selects cooked rice.
+- **bread, milk, rice, soup:** countability needs to be kept clear; the first three are uncountable in the selected general food senses, and soup is normally uncountable.
+- **potato:** “The potato is hot.” is grammatical but assumes a known potato; a more self-contained example may be preferable.
+- **bird** and **cow** have separate informal/register-marked meanings; **fish** and **milk** have other POS senses. These must not be merged into the selected A1 noun meanings.
+
+The Oxford CEFR explanation states that CEFR grades language skills, not individual vocabulary items; Oxford aligns its word lists to CEFR as learner guidance. The packet therefore treats Cambridge exact-sense labels as evidence leads and Oxford as A1 headword/POS corroboration, not universal CEFR certification. No third-party CEFR labels were used.
+
+Ten A1 review tasks now carry Cambridge and Oxford URLs and observation date 2026-12-01. Their review dimensions, reviewer identities, signatures and approval flags remain pending/empty/false. The packet records no WordNet mapping and no completed named-entity screening.
+
+New safeguards:
+- `scripts/qa/audit_cefr1000_a1_food_animal_exact_sense.py`
+- `tests/test_cefr1000_a1_food_animal_exact_sense.py` — 26 adversarial test cases
+- Parallel `a1-food-animal-exact-sense-research-integrity` job in `.github/workflows/cefr-1000-release-readiness.yml`
+
+The audit pins shortlist/task blob SHAs, exact task IDs, Cambridge/Oxford source observations, Oxford PDF line locations, bilingual/example snapshots, WordNet/named-entity non-claims and pending review state. It rejects fabricated reviewer identities, signoffs or approvals. The test file and audit are repository additions; they are not claimed as executed tests until a real Actions run and logs are verified.
+
 ## Existing research and review safeguards
 
 The prior C1, A2, B1 and B2 research packets remain author-side leads only. They do not alter the provisional CEFR levels or independent-review status. Historical WordNet synset mapping and full named-entity screening remain unperformed; exact version/synset provenance must be recorded if WordNet is later used.
@@ -53,19 +83,21 @@ The structural workflow retains parallel A1/A2/B1/B2/C1 level jobs, whole-manife
 
 ## CI execution state and code review
 
-The workflow definition was updated in commit `f096c711e9ea33420eb1854675af61dd28d02493` to include the B2 second-tranche test/audit in parallel with the existing research-integrity jobs. The subsequent audit code fix is `24e527e6ecafc698cfe211e509e306f614f67475`.
+The B2 workflow integration is `f096c711e9ea33420eb1854675af61dd28d02493`. This run added the A1 job and path filters in `df83c576da56468c1bbde115ed6d69a827cacef3`; the A1 audit hash-separator/newline correction is `96a9fd1a5c45228a820501176183df86a70b3d5a`, and the A1 test assertion correction is `9a972e34d27b87d1c860847f98f4bee01ae0b06c`.
 
-A post-write code review found that the new audit's Git blob hash separator was escaped as a literal backslash-plus-zero rather than the required NUL byte. This was repaired in `24e527e6ecafc698cfe211e509e306f614f67475`. Comparing the prior report commit `bb87e8d509654ea8cd7944d95d758862a9b649b8` with the fix commit confirms exactly one file changed: `scripts/qa/audit_cefr1000_b2_second_tranche.py` (one line added, one removed).
+The A1 audit was reviewed after creation: its Python Git blob hash separator was corrected to an actual NUL byte and its error join to a newline in `96a9fd1a5c45228a820501176183df86a70b3d5a`. The A1 adversarial suite contains 26 test methods; a mismatch in the egg B2/embryo assertion was corrected in `9a972e34d27b87d1c860847f98f4bee01ae0b06c`. These are code-review repairs, not executed test results.
 
 A same-turn repository data audit confirms:
 - exactly 1,000 shortlist entries and 1,000 review tasks;
 - exactly 200 entries and tasks at each of A1, A2, B1, B2 and C1;
-- ten new B2 research records each link to exactly the intended task and shortlist entry;
-- every packet source URL is present in the corresponding author-side task lead list;
-- all ten task records remain pending/unapproved and all ten shortlist entries remain on editorial hold;
-- the new test file contains 20 adversarial test cases.
+- all 1,000 headwords and all 1,000 level/word/POS keys are unique;
+- all 1,000 entries remain on editorial hold; all review flags and release approvals remain false;
+- all 1,000 review tasks remain pending, with 0 task approvals;
+- 94 tasks have author-side source leads, containing 194 URL references and 147 unique URLs;
+- the ten new A1 records link to their intended tasks and shortlist snapshots; their ten tasks remain pending/unapproved;
+- the A1 test file contains 26 adversarial test cases.
 
-These are repository-content checks, not executed Python or Actions test results. The connected commit-status read returned no status records for the audit fix. The available commit-workflow-run read is limited to pull-request-triggered runs and returned no run for the push commit. Consequently the final push-run ID, job conclusions and logs are **NOT_VERIFIED**. The presence of the workflow and static repository checks are not a CI pass.
+These are repository-content checks, not executed Python or Actions test results. For the A1 workflow commit `df83c576da56468c1bbde115ed6d69a827cacef3` and the subsequent test-fix commit `9a972e34d27b87d1c860847f98f4bee01ae0b06c`, the connected commit-status reads returned no status records. The available commit-workflow-run read is limited to pull-request-triggered runs and returned no run for the push commit. Consequently the A1 push-run ID, job conclusions and logs are **NOT_VERIFIED**. The presence of the workflow and repository files is not a CI pass.
 
 ## Release blockers
 
@@ -88,7 +120,13 @@ All work in this run targeted `cefr-5000-bilingual-qa-staging`. No merge, publis
 
 ## Implementation commits
 
-- Review-task author-side source leads: `d64c4553677f0acefb127b3ee06ab96f5fde2637`
+- A1 task source leads: `2aaa2bbb0e90b7dd63bb8188eaf010e1d05709fb`
+- A1 research JSON: `ab100b2fa7a5e63ae2559824f8938f661138396e`
+- A1 research note: `40413d852511be748650309d97311a61b868c7d6`
+- A1 audit initial creation: `a8f1c9112d93f8f21cf1e682da5ae0823c9583df`; corrected audit: `96a9fd1a5c45228a820501176183df86a70b3d5a`
+- A1 adversarial tests initial creation: `d50a2bda4e797912a1a965cfea3938c11be0adfd`; assertion fix: `9a972e34d27b87d1c860847f98f4bee01ae0b06c`
+- A1 workflow integration: `df83c576da56468c1bbde115ed6d69a827cacef3`
+- Previous B2 review-task source leads: `d64c4553677f0acefb127b3ee06ab96f5fde2637`
 - New B2 research packet: `bd0f939353d014aabe994366464a9c9ef85a888e`
 - B2 research note: `9c9ec77c2e8128af84ff538228ac5eea9aba885c`
 - B2 fail-closed audit: `f542bf898011424d6190e8809a76faa4f2bb2d2c`
