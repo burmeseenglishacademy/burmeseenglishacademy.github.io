@@ -161,6 +161,10 @@ class C1ConsistentlyNavalPopularityTests(unittest.TestCase):
         self.save_shortlist(data)
         self.assertTrue(any("frozen shortlist blob SHA mismatch" in e for e in self.errors()))
 
+    def test_wordnet_and_named_entity_non_inference_disclosure_is_required(self):
+        self.packet["entries"][0]["wordnet_and_named_entity_risks"] = "No WordNet evidence was used."
+        self.assertTrue(any("WordNet/named-entity non-inference disclosure missing" in e for e in self.errors()))
+
     def test_wordnet_cannot_be_used_as_cefr_evidence(self):
         data = self.packet()
         data["entries"][1]["wordnet_and_named_entity_risks"] = "WordNet synset assigns C1."
