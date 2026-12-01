@@ -4,6 +4,8 @@ on:
     branches: [cefr-5000-bilingual-qa-staging]
     paths:
       - 'draft/CEFR-1000-*.json'
+      - 'draft/CEFR-1000-EVIDENCE-*.md'
+      - 'tools/audit_cefr1000*.py'
       - 'scripts/audit_cefr1000*.py'
       - 'scripts/cefr1000_provisional_lexical_audit.py'
       - 'scripts/cefr1000_release_gate.py'
