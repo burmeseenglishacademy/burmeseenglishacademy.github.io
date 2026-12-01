@@ -16,9 +16,9 @@
   "note_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-INVASION-TERRORISM-B2-CONFLICTS.md",
   "summary": {
     "entries": 2,
-    "publisher_source_records": 5,
-    "explicit_b2_level_labels": 5,
-    "direct_publisher_page_inspections": 1,
+    "publisher_source_records": 7,
+    "explicit_b2_level_labels": 7,
+    "direct_publisher_page_inspections": 2,
     "independent_approvals": 0
   },
   "methodology_sources": [
@@ -86,6 +86,29 @@
           "direct_open_status": "HTTP_200_OK",
           "line_range_start": 4199,
           "line_range_end": 4201,
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Oxford University Press — The Oxford 5000 by CEFR level",
+          "source_role": "PUBLISHER_CEFR_WORD_LIST",
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "exact_headword": "terrorism",
+          "surface_form": "terrorism",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "OXFORD_5000_B2_SECTION_WORD_LIST_ENTRY",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "DIRECT_PDF_TEXT_INSPECTION",
+          "direct_page_opened": true,
+          "publisher_source": true,
+          "sense_or_level_note": "The Oxford 5000 by CEFR level PDF has a B2 heading at lines 3–5; terrorism appears as a noun at line 449 in that B2 section. This is publisher word-list evidence, not independent sense review or signoff.",
+          "source_search_result_ref": "turn512172search3",
+          "direct_open_attempt_ref": "turn197901view0",
+          "direct_open_status": "HTTP_200_OK",
+          "line_range_start": 449,
+          "line_range_end": 449,
+          "cefr_section_heading_line_start": 3,
+          "cefr_section_heading_line_end": 5,
           "additional_surface_forms": []
         }
       ],
@@ -183,6 +206,29 @@
           "direct_open_status": "HTTP_200_OK",
           "line_range_start": 2424,
           "line_range_end": 2426,
+          "additional_surface_forms": []
+        },
+        {
+          "publisher": "Oxford University Press — The Oxford 5000 by CEFR level",
+          "source_role": "PUBLISHER_CEFR_WORD_LIST",
+          "url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "exact_headword": "invasion",
+          "surface_form": "invasion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "OXFORD_5000_B2_SECTION_WORD_LIST_ENTRY",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "DIRECT_PDF_TEXT_INSPECTION",
+          "direct_page_opened": true,
+          "publisher_source": true,
+          "sense_or_level_note": "The Oxford 5000 by CEFR level PDF has a B2 heading at lines 3–5; invasion appears as a noun at line 294 in that B2 section. This is publisher word-list evidence, not independent sense review or signoff.",
+          "source_search_result_ref": "turn512172search3",
+          "direct_open_attempt_ref": "turn197901view0",
+          "direct_open_status": "HTTP_200_OK",
+          "line_range_start": 294,
+          "line_range_end": 294,
+          "cefr_section_heading_line_start": 3,
+          "cefr_section_heading_line_end": 5,
           "additional_surface_forms": []
         }
       ],
