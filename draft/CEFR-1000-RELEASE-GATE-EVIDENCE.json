@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "updated_on": "2026-12-01",
+  "release_status": "STAGING_HOLD_NOT_RELEASE_READY",
+  "release_authorized_only_after_all_gates": true,
+  "gates": {
+    "independent_human_review": {
+      "status": "NOT_VERIFIED",
+      "required": "All 1,000 entries independently reviewed for English definition, fluent Myanmar meaning, original example grammar, exact sense and source-backed CEFR placement; each task must carry reviewer identity, signed timestamp, source evidence and approval. Reviewer must be independent of authoring."
+    },
+    "british_audio_and_real_listening": {
+      "status": "NOT_VERIFIED",
+      "required": "For both George and Emma in British English: 1,000 headword clips plus 1,000 example clips each; asset manifest and checksums; real human listening signoff covering completeness, correct lexical reading, accent, intelligibility, clipping and playback."
+    },
+    "browser_mobile_regression": {
+      "status": "NOT_VERIFIED",
+      "required": "Passing regression evidence for desktop browsers and mobile browser layouts on the release commit, with run IDs, job conclusions, tester and dated evidence."
+    },
+    "physical_iphone_safari": {
+      "status": "NOT_VERIFIED",
+      "required": "Real physical iPhone (not simulator) Safari review with device model, iOS/Safari versions, tester, date, tested routes, pass/fail results and evidence URL."
+    },
+    "github_pages_hosting": {
+      "status": "NOT_VERIFIED",
+      "reference_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "reference_observed_on": "2026-12-01",
+      "documented_limits": {
+        "source_repository_recommended_max_bytes": 1073741824,
+        "published_site_max_bytes": 1073741824,
+        "deployment_timeout_seconds": 600,
+        "soft_monthly_bandwidth_bytes": 107374182400,
+        "soft_builds_per_hour": 10,
+        "builds_per_hour_note": "The 10-build soft limit does not apply when building and publishing with a custom GitHub Actions workflow."
+      },
+      "required": "Measure the actual production repository and published artifact; record build duration, expected monthly transfer and build rate; show headroom against documented limits."
+    },
+    "production_deployment": {
+      "status": "NOT_VERIFIED",
+      "required": "Confirmed successful production deployment run ID, deployed commit SHA, production URL, HTTP 200 verification, deployment timestamp and confirmation that the live site serves the intended approved manifest."
+    },
+    "production_asset_preservation": {
+      "status": "NOT_VERIFIED",
+      "required": "Before/after checksums prove all 54 existing lessons, the separate IELTS 1,000-word bank, and established George/Emma production audio are preserved unchanged unless an explicitly approved migration says otherwise."
+    }
+  },
+  "current_observations": {
+    "shortlist_written_by_level": {
+      "A1": 200,
+      "A2": 200,
+      "B1": 200,
+      "B2": 200,
+      "C1": 200
+    },
+    "independently_approved_by_level": {
+      "A1": 0,
+      "A2": 0,
+      "B1": 0,
+      "B2": 0,
+      "C1": 0
+    },
+    "final_shortlist_audio_generated": false,
+    "final_shortlist_audio_listened": false,
+    "physical_iphone_safari_evidence": false,
+    "production_deployment_confirmed": false
+  },
+  "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked."
+}
