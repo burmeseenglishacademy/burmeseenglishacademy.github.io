@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "A1 exact-sense source evidence and editorial triage for ten existing provisional verb entries. This packet does not alter shortlist wording or levels and does not approve any entry.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "7aa88d454948a90585c350d48b7665e81771a66a"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge Dictionary search-result extracts captured on 2026-12-02. Direct opens of all ten corresponding Cambridge pages returned HTTP 403 Forbidden; no direct page inspection is claimed.",
+    "direct_page_access": "NOT_CONFIRMED_HTTP_403_FOR_ALL_TEN",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "interpretation": {
+    "cefr": "Cambridge A1 labels are publisher-specific exact-sense evidence leads. They are not a universal CEFR certification and do not independently establish that the whole shortlist entry is suitable.",
+    "scope": "Evidence applies only to the sense and POS stated in each record. Other senses and constructions may have different labels.",
+    "limitations": [
+      "Cambridge page text was captured from official search-result extracts; all direct page opens returned HTTP 403.",
+      "No Oxford headword/POS cross-check was added in this tranche.",
+      "No Princeton WordNet synset mapping was performed.",
+      "No comprehensive named-entity/canonical-form screening was performed.",
+      "No independent human review or approval was performed."
+    ]
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/dictionary/english/",
+    "cambridge_learner": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "cefr_context": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from WordNet synset order, sense frequency or historical WordNet data."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "A headword's presence in this ten-word tranche does not imply project-wide named-entity or canonical-form clearance."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "rule": "Only the sense contrasts explicitly listed in each record have been noted; no project-wide cross-level duplicate/conflict audit is claimed."
+  },
+  "records": [
+    {
+      "headword": "read",
+      "task_id": "CEFR1000-A1-0031",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "look at written words or symbols and understand their meaning",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/read",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "look at written words or symbols and understand their meaning",
+          "search_extract": "to look at words or symbols and understand what they mean",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ဖတ်သည်",
+        "observation": "ဖတ်သည် is the standard verb. In ordinary learner examples, စာဖတ်သည် may sound more complete; check whether the object makes the shorter form natural.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I read a book every night.",
+        "grammar": "Simple present for a repeated habit; read is the base/present form pronounced /riːd/ in this sentence. The past form is spelt the same but pronounced /red/.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The same spelling has a distinct past-tense pronunciation /red/; the headword and present-tense example require /riːd/.",
+        "Do not confuse the selected A1 written-word sense with specialist senses such as interpreting measurements or reading a situation.",
+        "No WordNet synset mapping or comprehensive named-entity screening was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To look at written words and understand them.",
+        "burmese_meaning": "ဖတ်သည်",
+        "example_sentence": "I read a book every night."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "want",
+      "task_id": "CEFR1000-A1-0048",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "wish for a particular thing or plan of action",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/want",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "wish for a particular thing or plan of action",
+          "search_extract": "to wish for a particular thing or plan of action",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "လိုချင်သည်၊ ဆန္ဒရှိသည်",
+        "observation": "လိုချင်သည် is the natural direct equivalent here. ဆန္ဒရှိသည် is more formal/abstract and may not be needed in an A1 gloss for water.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I want some water.",
+        "grammar": "want + noun phrase; some water is a natural partitive with uncountable water. The statement is direct, not a polite request.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge explicitly notes that plain want is not the usual polite-request form; distinguish I want... from I'd like....",
+        "Other verb patterns (want to, want someone to) should not be collapsed into this simple noun-object example.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To wish to have or do something.",
+        "burmese_meaning": "လိုချင်သည်၊ ဆန္ဒရှိသည်",
+        "example_sentence": "I want some water."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "need",
+      "task_id": "CEFR1000-A1-0050",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "have to have something; the selected verb sense expresses necessity",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/need?topic=wanting-things",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "have to have something; the selected verb sense expresses necessity",
+          "search_extract": "to have to have something, or to want something very much",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "လိုအပ်သည်",
+        "observation": "လိုအပ်သည် is accurate but somewhat formal. In fluent everyday Myanmar, အကူအညီလိုတယ် is natural; a reviewer should choose the register intended for the dictionary.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I need your help.",
+        "grammar": "need + noun phrase; your help is a grammatical uncountable noun phrase. The example expresses necessity, not a polite request.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge also labels the need + to-infinitive must-do construction A1; it is related but distinct from this noun-object construction.",
+        "Cambridge identifies a B1 sense meaning that something should have or would benefit from something; do not use that broader sense to justify this A1 example.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To require something important or necessary.",
+        "burmese_meaning": "လိုအပ်သည်",
+        "example_sentence": "I need your help."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "work",
+      "task_id": "CEFR1000-A1-0053",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "do a job, especially one done to earn money",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/work",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "do a job, especially one done to earn money",
+          "search_extract": "to do a job, especially the job you do to earn money",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "အလုပ်လုပ်သည်",
+        "observation": "အလုပ်လုပ်သည် fits the job sense. The English definition currently adds or activity that needs effort, which is broader and may mix the A1 job sense with other senses; a fluent Myanmar reviewer should not be asked to approve that broadened wording automatically.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I work in a shop.",
+        "grammar": "work in + workplace is natural British English. Present simple expresses a regular job or routine.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The current definition combines the Cambridge A1 paid-job sense with a broader effort/activity sense; this is a material exact-sense mismatch to resolve before approval.",
+        "Cambridge distinguishes A2 work for a functioning machine and other noun senses; B1 effort-related uses must remain separate.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To do a job or activity that needs effort.",
+        "burmese_meaning": "အလုပ်လုပ်သည်",
+        "example_sentence": "I work in a shop."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "see",
+      "task_id": "CEFR1000-A1-0046",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "be conscious of what is around you by using your eyes",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/see?topic=using-the-eyes",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "be conscious of what is around you by using your eyes",
+          "search_extract": "to be conscious of what is around you by using your eyes",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "မြင်သည်၊ တွေ့သည်",
+        "observation": "The example selects မြင်သည်. တွေ့သည် can mean meet, encounter or find, so listing both without sense labels may blur the A1 eyesight sense.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I can see the moon.",
+        "grammar": "can + bare infinitive is correct. the moon is naturally definite as a unique, identifiable object.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge also labels a meet/visit sense A1; it is not the selected eyesight sense.",
+        "The understand/realise sense is B1; keep it separate from the eyesight sense.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To notice something with your eyes.",
+        "burmese_meaning": "မြင်သည်၊ တွေ့သည်",
+        "example_sentence": "I can see the moon."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "go",
+      "task_id": "CEFR1000-A1-0049",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "travel or move to another place",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/go",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "travel or move to another place",
+          "search_extract": "to travel or move to another place",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "သွားသည်",
+        "observation": "သွားသည် is the direct, natural equivalent. No additional synonym is needed for this movement sense.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "We go to the park.",
+        "grammar": "Simple present is grammatical for a habitual or general activity. go to the park correctly uses to for the destination.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge lists several separate A1 patterns (movement, going to do an activity, and going somewhere for an activity); the current example selects destination movement.",
+        "Phrasal verbs and idiomatic uses of go have separate meanings and levels; do not treat the lemma's A1 label as applying to every construction.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To move or travel from one place to another.",
+        "burmese_meaning": "သွားသည်",
+        "example_sentence": "We go to the park."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "have",
+      "task_id": "CEFR1000-A1-0034",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "own something",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/have",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "own something",
+          "search_extract": "to own something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ရှိသည်၊ ပိုင်ဆိုင်သည်",
+        "observation": "In a family relationship example, ကျွန်တော့်မှာ ညီအစ်မ နှစ်ယောက်ရှိတယ် is natural; ပိုင်ဆိုင်သည် can sound like literal ownership and should not be presented as an interchangeable translation here.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I have two sisters.",
+        "grammar": "have + noun phrase is correct; two sisters is plural and requires no article.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge separately labels A1 illness and eat/drink senses, A2 experience patterns, and B1 causative constructions. This record selects only the own/possess relationship sense.",
+        "The Myanmar gloss lists ပိုင်ဆိုင်သည်, which may be too literal for family relationships; fluent review is needed.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To own or possess something.",
+        "burmese_meaning": "ရှိသည်၊ ပိုင်ဆိုင်သည်",
+        "example_sentence": "I have two sisters."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "know",
+      "task_id": "CEFR1000-A1-0045",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "have knowledge or information in one's mind",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/know?q=know_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "have knowledge or information in one's mind",
+          "search_extract": "to have knowledge or information about something in your mind",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "သိသည်",
+        "observation": "သိသည် is natural and concise. အဖြေကို သိတယ် fits the example. Avoid adding နားလည်သည် as an unrestricted synonym because it can shift the sense toward understanding.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I know the answer.",
+        "grammar": "Simple present is correct for a current state of knowledge. the answer is a definite noun phrase.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The current English definition information or understanding may overextend the selected A1 information sense into separate understanding/familiarity senses.",
+        "Cambridge labels knowing a language A2 and being familiar with a person/place/subject B1; those are not the selected A1 sense.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To have information or understanding.",
+        "burmese_meaning": "သိသည်",
+        "example_sentence": "I know the answer."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "like",
+      "task_id": "CEFR1000-A1-0041",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "enjoy or approve of something or someone",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/like?topic=also-extra-and-in-addition",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "enjoy or approve of something or someone",
+          "search_extract": "to enjoy or approve of something or someone",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ကြိုက်နှစ်သက်သည်",
+        "observation": "ကြိုက်တယ် is more conversational and simple; နှစ်သက်သည် is more formal. A fluent reviewer should decide the preferred register and avoid implying that like always means polite wanting.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I like this song.",
+        "grammar": "like + noun phrase is correct. this song is a natural demonstrative object.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge also labels would like for polite wanting A1; it is a different construction from the selected enjoyment sense.",
+        "The preposition like meaning similar to is a separate B1 use; do not merge it into the verb entry.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To enjoy or feel pleased about something.",
+        "burmese_meaning": "ကြိုက်နှစ်သက်သည်",
+        "example_sentence": "I like this song."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "love",
+      "task_id": "CEFR1000-A1-0055",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "have strong feelings of liking for a friend or family member",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/love",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "have strong feelings of liking for a friend or family member",
+          "search_extract": "to like a friend or a person in your family very much",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ချစ်သည်",
+        "observation": "ချစ်သည် is appropriate for family affection. Keep it distinct from ကြိုက်သည်; the intensity and relationship sense are different.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess meaning, register, naturalness and exact sense. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I love my family.",
+        "grammar": "Simple present with a plural collective noun phrase my family is grammatical. The sentence is natural and self-contained.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge separates romantic/sexual attraction, affection for friends/family and strong liking for things; the current example selects family affection.",
+        "would love in polite offers/requests is labelled A2 in Cambridge and should not be mixed into this A1 lexical sense.",
+        "No WordNet mapping or comprehensive named-entity screen was performed."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "To care very deeply about someone or something.",
+        "burmese_meaning": "ချစ်သည်",
+        "example_sentence": "I love my family."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
