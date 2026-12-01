@@ -56,7 +56,7 @@ class A1FoodAnimalExactSenseTests(unittest.TestCase):
     def test_egg_b2_biological_sense_is_distinct_from_a1_food(self):
         _, _, packet = self.fresh()
         egg = next(r for r in packet["records"] if r["headword"] == "egg")
-        self.assertTrue(any("B2" in risk and "biological" in risk for risk in egg["unresolved_risks"]))
+        self.assertTrue(any("B2" in risk and "embryo" in risk for risk in egg["unresolved_risks"]))
 
     def test_fish_verb_b1_is_not_promoted_into_a1_noun(self):
         _, _, packet = self.fresh()
