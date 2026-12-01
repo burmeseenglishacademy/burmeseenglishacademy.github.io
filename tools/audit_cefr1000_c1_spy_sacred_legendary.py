@@ -19,6 +19,7 @@ TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 OBSERVED = "2026-12-01"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 SOURCE_BLOB = "b04dd85db5cfae131c25aa4c73109778991b6fdc"
 
 # Each tuple: URL, exact headword, POS, CEFR, scope, search ref, open ref,
@@ -115,8 +116,8 @@ def audit(root: Path = ROOT):
 
     if git_blob_sha(root / SHORTLIST) != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    # The task queue is append-only; packet metadata above retains the historical
-    # task-file SHA while referenced task identities are checked individually below.
+    if git_blob_sha(root / TASKS) != CURRENT_TASKS_SHA:
+        errors.append("review-task blob SHA mismatch")
 
     shortlist_rows = {e.get("word"): e for e in shortlist.get("entries", []) if isinstance(e, dict)}
     task_rows = {t.get("task_id"): t for t in tasks.get("tasks", []) if isinstance(t, dict)}

@@ -18,6 +18,7 @@ TASKS_PATH = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 OBSERVED = "2026-12-01"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 
 EXPECTED = {
     "CEFR1000-C1-0804": {
@@ -125,8 +126,8 @@ def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
         errors.append("frozen shortlist blob SHA mismatch")
     # Review tasks are an append-only queue. Keep the historical packet SHA
     # immutable while validating each referenced task identity and hold state below.
-    if packet.get("review_tasks_blob_sha") != TASKS_SHA:
-        errors.append("historical review-task snapshot SHA mismatch")
+    if actual_tasks_sha != CURRENT_TASKS_SHA or packet.get("review_tasks_blob_sha") != TASKS_SHA:
+        errors.append("review-task blob SHA mismatch")
     if packet.get("observed_on") != OBSERVED or packet.get("branch") != "cefr-5000-bilingual-qa-staging":
         errors.append("packet branch/observation date mismatch")
     if packet.get("author_side_only") is not True or packet.get("independent_review") is not False or packet.get("approval") is not False:

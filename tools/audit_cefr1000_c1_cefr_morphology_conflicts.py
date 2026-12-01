@@ -16,6 +16,7 @@ NOTE = "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CEFR-MORPHOLOGY-CONFLICTS.md"
 SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 HISTORICAL_TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 OBSERVED = "2026-12-01"
 
 # URL -> (exact form, POS, CEFR label, scope, search ref, open ref,
@@ -162,6 +163,8 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"{key} does not match actual frozen file blob")
     if packet.get("review_tasks_blob_sha") != HISTORICAL_TASKS_SHA:
         errors.append("historical review-task snapshot SHA mismatch")
+    if git_blob_sha(root / TASKS) != CURRENT_TASKS_SHA:
+        errors.append("review_tasks_blob_sha does not match actual frozen file blob")
     try:
         shortlist_sha = git_blob_sha(root / SHORTLIST)
     except OSError:

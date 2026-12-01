@@ -119,11 +119,10 @@ class C1RacismSpyTreasuryTests(unittest.TestCase):
         self.save_packet(value)
         self.assertTrue(any("hold/independent approval boundary changed" in x for x in self.errors()))
 
-    def test_append_only_task_metadata_does_not_break_frozen_packet(self):
-        tasks = self.load(audit.TASKS)
-        tasks["tasks"][0]["author_side_research_note"] = "Later author-side note; not a review."
-        self.save(audit.TASKS, tasks)
-        self.assertEqual(self.errors(), [])
+    def test_current_task_queue_blob_drift_fails_closed(self):
+        path = self.root / audit.TASKS
+        path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
+        self.assertTrue(any("review-task blob SHA mismatch" in x for x in self.errors()))
 
     def test_historical_task_snapshot_pin_cannot_be_forged(self):
         packet = self.packet()

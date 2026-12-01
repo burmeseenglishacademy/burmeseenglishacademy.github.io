@@ -23,6 +23,7 @@ PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINER
 
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 STARTER_SHA = "ff1e93f60828ef2f94c9146522ce94075183b0ae"
 OXFORD_PACKET_SHA = "58f3e5f786c86f16979c562249c1688c63f5f2e1"
 PACKET_SHA = "ec398e1c61c4ef2886d6c02297258245d4e1e484"
@@ -97,7 +98,7 @@ def load(root: Path = ROOT):
     }
     expected = {
         "shortlist": SHORTLIST_SHA,
-        "tasks": TASKS_SHA,
+        "tasks": CURRENT_TASKS_SHA,
         "starter": STARTER_SHA,
         "oxford": OXFORD_PACKET_SHA,
         "packet": PACKET_SHA,
@@ -105,10 +106,8 @@ def load(root: Path = ROOT):
     values = {}
     for name, path in paths.items():
         raw = path.read_bytes()
-        # Review tasks are an append-only queue. Preserve the historical packet SHA
-        # in validate(), but check the current referenced rows field-by-field below.
-        if name != "tasks" and blob_sha(raw) != expected[name]:
-            raise ValueError(f"{name} blob SHA mismatch; immutable source changed without auditor re-pin")
+        if blob_sha(raw) != expected[name]:
+            raise ValueError(f"{name} blob SHA mismatch; source changed without auditor re-pin")
         values[name] = json.loads(raw)
     return values["packet"], values["shortlist"], values["tasks"], values["starter"], values["oxford"]
 

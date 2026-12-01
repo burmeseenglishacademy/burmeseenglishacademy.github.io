@@ -7,6 +7,7 @@ language, Myanmar translations, examples, CEFR placement, or release readiness.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from datetime import date
@@ -15,6 +16,7 @@ from urllib.parse import urlparse
 
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 PACKET_PATH = "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SIGNATURE-DIVERSE-RACISM-UPGRADE-COPYRIGHT-NOBLE.json"
 EXPECTED = {
     "CEFR1000-C1-0804": (3, "signature", "noun", "C1"),
@@ -216,6 +218,11 @@ def audit_data(packet: dict, shortlist: dict, tasks: dict) -> list[str]:
     return errors
 
 
+def git_blob_sha(path: Path) -> str:
+    raw = path.read_bytes()
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
+
+
 def audit(root: Path) -> list[str]:
     try:
         packet = _load_json(root / PACKET_PATH)
@@ -223,7 +230,10 @@ def audit(root: Path) -> list[str]:
         tasks = _load_json(root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json")
     except (OSError, ValueError) as exc:
         return [f"unreadable evidence inputs: {exc}"]
-    return audit_data(packet, shortlist, tasks)
+    errors = audit_data(packet, shortlist, tasks)
+    if git_blob_sha(root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json") != CURRENT_TASKS_SHA:
+        errors.append("current review-task queue blob SHA mismatch")
+    return errors
 
 
 def main() -> int:

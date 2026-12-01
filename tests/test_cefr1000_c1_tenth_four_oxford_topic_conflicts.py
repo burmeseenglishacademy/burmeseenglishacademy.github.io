@@ -93,12 +93,10 @@ class C1SourcePacketTests(unittest.TestCase):
         path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
         self.assertTrue(any("source_batch_blob_sha" in e for e in audit(self.root)))
 
-    def test_append_only_task_metadata_does_not_break_frozen_packet(self):
+    def test_current_task_queue_blob_drift_fails_closed(self):
         path = self.root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
-        data = json.loads(path.read_text(encoding="utf-8"))
-        data["tasks"][0]["author_side_research_note"] = "Later author-side note; not a review."
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        self.assertEqual(audit(self.root), [])
+        path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
+        self.assertTrue(any("review_tasks_blob_sha does not match actual pinned file blob" in e for e in audit(self.root)))
 
     def test_referenced_task_identity_still_fails_closed(self):
         path = self.root / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"

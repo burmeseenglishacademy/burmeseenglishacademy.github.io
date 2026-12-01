@@ -14,6 +14,7 @@ SOURCE_BATCH = "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json"
 OBSERVED = "2026-12-01"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 SOURCE_BLOB = "da7df62123acfac89a0acedad4652ec499c7ed3d"
 TASK_ID = "CEFR1000-C1-0990"
 WORD = "misconstrue"
@@ -58,10 +59,8 @@ def validate_data(shortlist: dict, tasks_doc: dict, source_doc: dict, packet: di
     errors: list[str] = []
     if actual_shortlist_sha != SHORTLIST_SHA or packet.get("shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    # The review-task inventory is append-only. Preserve its historical SHA in the
-    # packet and validate this referenced task's immutable identity/pending state below.
-    if packet.get("review_tasks_blob_sha") != TASKS_SHA:
-        errors.append("historical review-task snapshot SHA mismatch")
+    if actual_tasks_sha != CURRENT_TASKS_SHA or packet.get("review_tasks_blob_sha") != TASKS_SHA:
+        errors.append("frozen review-task blob SHA mismatch")
     if actual_source_sha != SOURCE_BLOB or packet.get("source_batch_blob_sha") != SOURCE_BLOB:
         errors.append("source batch blob SHA mismatch")
     if packet.get("branch") != "cefr-5000-bilingual-qa-staging" or packet.get("observed_on") != OBSERVED:

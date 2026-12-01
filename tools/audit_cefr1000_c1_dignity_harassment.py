@@ -13,6 +13,7 @@ TASKS="draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 OBSERVED="2026-12-01"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA="d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 LEVELS=("A1","A2","B1","B2","C1")
 REVIEW_FLAGS=("reviewed_english","reviewed_burmese","reviewed_example","reviewed_level","reviewed_pronunciation","release_approved")
 TASK_FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review")
@@ -52,8 +53,7 @@ def audit(root:Path=ROOT)->list[str]:
  for k,v in meta.items():
   if packet.get(k)!=v: errors.append(f"packet metadata/provenance mismatch: {k}")
  if blob_sha(root/SHORTLIST)!=SHORTLIST_SHA: errors.append("frozen shortlist blob SHA mismatch")
- # Review tasks are an append-only queue; meta above preserves the historical SHA.
- # Referenced task identities and pending states are checked individually below.
+ if blob_sha(root/TASKS)!=CURRENT_TASKS_SHA: errors.append("frozen review-task blob SHA mismatch")
  if task_data.get("source_shortlist_blob_sha")!=SHORTLIST_SHA: errors.append("review-task inventory is not bound to frozen shortlist")
  rows=shortlist.get("entries"); tasks=task_data.get("tasks")
  if not isinstance(rows,list) or len(rows)!=1000: return errors+["frozen shortlist must contain exactly 1000 entries"]

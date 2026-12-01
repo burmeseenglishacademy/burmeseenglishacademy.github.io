@@ -16,6 +16,7 @@ SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 SOURCE_BATCH = "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json"
 HISTORICAL_TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 EXPECTED = {
     "CEFR1000-C1-0996": ("abstruse", "adjective", "UNSUBSTANTIATED_C1"),
     "CEFR1000-C1-0997": ("acrimonious", "adjective", "CONFLICT_C1_VS_C2"),
@@ -81,10 +82,12 @@ def audit(root: Path = ROOT) -> list[str]:
             actual = ""
         if packet.get(key) != actual:
             errors.append(f"{key} does not match the actual pinned file blob")
-    # The task file is a mutable append-only queue. Keep the historical snapshot SHA
-    # in the packet while validating referenced task identities below.
+    # Preserve the historical task-file SHA in the packet and pin the current
+    # review-task queue separately after the append-only evidence update.
     if packet.get("review_tasks_blob_sha") != HISTORICAL_TASKS_SHA:
         errors.append("historical review-task snapshot SHA mismatch")
+    if git_blob_sha(root / TASKS) != CURRENT_TASKS_SHA:
+        errors.append("review_tasks_blob_sha does not match actual pinned file blob")
     if tasks_data.get("source_shortlist_blob_sha") != git_blob_sha(root / SHORTLIST):
         errors.append("review-task inventory is not bound to the frozen shortlist blob")
     if not isinstance(packet.get("methodology_sources"), list) or not packet["methodology_sources"]:

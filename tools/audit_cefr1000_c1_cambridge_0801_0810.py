@@ -14,6 +14,7 @@ NOTE = "draft/CEFR-1000-EVIDENCE-2026-11-30-C1-CAMBRIDGE-0801-0810-LEVEL-CONFLIC
 SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 HISTORICAL_TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 SOURCE_BATCH = "draft/A2-C1-EDITORIAL-STARTER.json"
 EXPECTED = {
     "CEFR1000-C1-0801": ("tribute", "noun", "CONFLICT_C1_VS_C2", "C2", "EXACT_SENSE_WORD_LEVEL"),
@@ -90,6 +91,8 @@ def audit(root: Path = ROOT) -> list[str]:
     # validate the referenced task identities and pending states below.
     if packet.get("review_tasks_blob_sha") != HISTORICAL_TASKS_SHA:
         errors.append("historical review-task snapshot SHA mismatch")
+    if git_blob_sha(root / TASKS) != CURRENT_TASKS_SHA:
+        errors.append("review_tasks_blob_sha does not match actual pinned file blob")
     if task_data.get("source_shortlist_blob_sha") != git_blob_sha(root / SHORTLIST):
         errors.append("review-task inventory is not bound to frozen shortlist blob")
 

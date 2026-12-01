@@ -18,6 +18,7 @@ SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+CURRENT_TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
 OBSERVED = "2026-12-01"
 FLAGS = ("reviewed_english", "reviewed_burmese", "reviewed_example",
          "reviewed_level", "reviewed_pronunciation", "release_approved")
@@ -89,8 +90,8 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"packet metadata mismatch: {key}")
     if blob_sha(root / SHORTLIST) != SHORTLIST_SHA:
         errors.append("frozen shortlist blob SHA mismatch")
-    # Do not hash-pin the mutable append-only queue. expected_meta above preserves
-    # the packet's historical SHA; each referenced task is validated field-by-field.
+    if blob_sha(root / TASKS) != CURRENT_TASKS_SHA:
+        errors.append("review-task blob SHA mismatch")
     if tasks_data.get("source_shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("review tasks are not bound to frozen shortlist")
 
