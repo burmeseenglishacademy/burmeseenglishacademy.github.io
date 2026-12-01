@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_PUBLISHER_RESEARCH_ONLY_NOT_INDEPENDENT_SIGNOFF",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-12-01",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "55d893c5ca5eb597e88264ce9b682349e046d7cc",
+  "summary": {
+    "entries": 3,
+    "publisher_source_records": 10,
+    "explicit_exact_target_cefr_labels": 6,
+    "related_pos_cefr_labels": 1,
+    "exact_sense_cefr_challenges": 2,
+    "scope_or_sense_attachment_warnings": 1,
+    "direct_publisher_page_inspections": 0,
+    "independent_approvals": 0
+  },
+  "methodology_sources": [
+    {
+      "publisher": "Oxford University Press",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-01",
+      "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+      "direct_page_opened": false,
+      "direct_open_status": "HTTP_403_FORBIDDEN",
+      "note": "Oxford says CEFR describes learner abilities and that its Oxford 3000/5000 vocabulary lists are aligned to CEFR; this is methodology context, not a word-level CEFR label."
+    }
+  ],
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0830",
+      "headword": "coalition",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "An alliance of groups working together toward a shared aim.",
+        "burmese_meaning": "မဟာမိတ်အဖွဲ့၊ ပူးပေါင်းအဖွဲ့",
+        "example_sentence": "Several parties formed a coalition after the election."
+      },
+      "cefr_disposition": "CONDITIONAL_C1_SENSE_SUPPORT_ONLY_FOR_POLITICAL_PARTY_GOVERNMENT_SENSE",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press — Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_LEARNER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/coalition",
+          "exact_headword": "coalition",
+          "surface_form": "coalition",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn764755search4",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines a coalition as two or more political parties joined together, usually to govern a country; supports the political-party sense but the captured result shows no CEFR label."
+        },
+        {
+          "publisher": "Cambridge University Press — Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/coalition",
+          "exact_headword": "coalition",
+          "surface_form": "coalition",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn764755search1",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines joining different political parties or groups for a usually limited purpose, or a government formed in this way; the Business English subsection also includes groups/organisations working together. No CEFR label is visible in the captured result."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/coalition",
+          "exact_headword": "coalition",
+          "surface_form": "coalition",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C1",
+          "cefr_scope": "TOPIC_TAG_ATTACHED_TO_SENSE_1_ONLY",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn159548search1",
+          "publisher_source": true,
+          "sense_or_level_note": "Sense 1 is a government formed by two or more political parties working together and carries Politics C1. Sense 2 is a group formed by people from several groups for a shared purpose; no CEFR topic tag is shown beside sense 2 in the captured result."
+        }
+      ],
+      "english_example_triage": "The example is grammatical and natural. It selects the political-party/government sense (Oxford sense 1), whereas the frozen definition is broader and aligns more closely with Oxford sense 2. Consider narrowing the definition to the political-party sense before any human approval.",
+      "possible_definition_direction_unapproved": "A group of political parties that join together to govern a country.",
+      "myanmar_editorial_triage_unapproved": "The current gloss မဟာမိတ်အဖွဲ့၊ ပူးပေါင်းအဖွဲ့ is broad. A possible political-party direction is ပူးပေါင်းဖွဲ့စည်းထားသော နိုင်ငံရေးပါတီအဖွဲ့; a fluent Myanmar reviewer must decide the clearest natural wording.",
+      "risks": [
+        "Do not apply Oxford's Politics C1 tag from sense 1 to the broader sense 2 without aligning the definition and example.",
+        "The Cambridge Learner's entry supports the political-party sense but displays no explicit CEFR band in the captured result.",
+        "No level was inferred from WordNet, frequency or formality."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Coalition is treated as a lowercase common noun in the selected sense; project-wide named-entity/homonym audit remains open."
+      },
+      "reviewer_task": "Independently adjudicate whether the target is the political-party sense or the broader alliance sense, verify the Oxford C1 tag scope and Cambridge sense alignment, then review English, fluent Myanmar and original example. No signoff is recorded here.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0829",
+      "headword": "civilian",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A person who is not a member of the armed forces or police.",
+        "burmese_meaning": "အရပ်သား",
+        "example_sentence": "The shelter was opened for civilian families."
+      },
+      "cefr_disposition": "C1_CHALLENGED_BY_CAMBRIDGE_C2_EXACT_NOUN; OXFORD_C1_IS_ADJECTIVE_ONLY",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press & Assessment — Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/civilian",
+          "exact_headword": "civilian",
+          "surface_form": "civilian",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C2",
+          "cefr_scope": "EXACT_NOUN_HEADWORD_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn764755search0",
+          "publisher_source": true,
+          "sense_or_level_note": "The noun sense is a person who is not a member of the police or armed forces and is labelled C2. The same entry separately labels the adjective C2."
+        },
+        {
+          "publisher": "Cambridge University Press — Cambridge Essential British English Dictionary",
+          "source_role": "PUBLISHER_ESSENTIAL_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/civilian",
+          "exact_headword": "civilian",
+          "surface_form": "civilian",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "NOT_ATTEMPTED",
+          "source_search_result_ref": "turn764755search8",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines the noun as someone who is not a member of a military organisation or the police; no CEFR label is shown in the captured extract."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/civilian_1",
+          "exact_headword": "civilian",
+          "surface_form": "civilian",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "NOT_ATTEMPTED",
+          "source_search_result_ref": "turn764755search15",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines the noun as a person who is not a member of the armed forces or police; the captured noun entry does not show a CEFR tag."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/civilian_2",
+          "exact_headword": "civilian",
+          "surface_form": "civilian",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C1",
+          "cefr_scope": "RELATED_PART_OF_SPEECH_ONLY_NOT_TRANSFERABLE",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "NOT_ATTEMPTED",
+          "source_search_result_ref": "turn159548search13",
+          "publisher_source": true,
+          "sense_or_level_note": "The adjective means connected with people who are not members of the armed forces or police and carries War and conflict C1. This C1 tag belongs to the adjective, not the shortlist noun."
+        }
+      ],
+      "english_example_triage": "The frozen example uses civilian as an adjective modifying families, although the shortlist POS is noun. This is a POS/example mismatch. An original noun-use direction is: “The shelter was opened for civilians who had lost their homes.”",
+      "myanmar_editorial_triage_unapproved": "အရပ်သား is concise and matches the noun sense; a fluent Myanmar reviewer should confirm naturalness and whether the intended contrast with military/police is clear.",
+      "risks": [
+        "Cambridge labels the exact noun sense C2, challenging provisional C1.",
+        "Oxford's C1 tag belongs to civilian adjective, not civilian noun; do not transfer it across parts of speech.",
+        "The current example uses the adjective, not the noun, so it does not demonstrate the shortlisted POS.",
+        "No WordNet or named-entity-based CEFR inference was used."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Civilian is treated as a lowercase common noun; project-wide named-entity/homonym audit remains open."
+      },
+      "reviewer_task": "Independently verify the noun sense and Cambridge C2 evidence, reject any transfer from Oxford adjective C1, correct the example POS mismatch if approved, and review English and Myanmar. No signoff is recorded here.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0831",
+      "headword": "controversial",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_snapshot": {
+        "english_definition": "Causing strong disagreement among people.",
+        "burmese_meaning": "အငြင်းပွားဖွယ်ဖြစ်သော",
+        "example_sentence": "The proposal remains controversial."
+      },
+      "cefr_disposition": "C1_CHALLENGED_BY_CAMBRIDGE_AND_OXFORD_B2",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press — Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_LEARNER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/controversial",
+          "exact_headword": "controversial",
+          "surface_form": "controversial",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_ADJECTIVE_SENSE_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "NOT_ATTEMPTED",
+          "source_search_result_ref": "turn159548search19",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines the adjective as causing a lot of disagreement or argument and labels it B2."
+        },
+        {
+          "publisher": "Cambridge University Press & Assessment — Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/controversial",
+          "exact_headword": "controversial",
+          "surface_form": "controversial",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_ADJECTIVE_SENSE_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "NOT_ATTEMPTED",
+          "source_search_result_ref": "turn159548search6",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines the adjective as causing disagreement or discussion and labels it B2."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAG",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/controversial",
+          "exact_headword": "controversial",
+          "surface_form": "controversial",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "B2",
+          "cefr_scope": "TOPIC_TAGS_FOR_EXACT_ADJECTIVE_ENTRY",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn159548search0",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines the adjective as causing angry public discussion and disagreement; the entry displays Opinion and argument B2 and Feelings B2 topic tags."
+        }
+      ],
+      "english_example_triage": "The frozen definition matches the publisher sense. “The proposal remains controversial.” is grammatical and natural; it is a short original example.",
+      "myanmar_editorial_triage_unapproved": "အငြင်းပွားဖွယ်ဖြစ်သော is a concise sense-aligned first-pass gloss. Fluent Myanmar review remains required.",
+      "risks": [
+        "Cambridge Learner's and Advanced entries both label the exact adjective B2; Oxford shows B2 topic tags, challenging provisional C1.",
+        "Oxford topic tags are vocabulary-list evidence and should not be treated as a universal CEFR verdict; retain publisher methodology and sense scope.",
+        "No level was inferred from subject matter, frequency or WordNet."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Controversial is treated as a lowercase common adjective; project-wide named-entity/homonym audit remains open."
+      },
+      "reviewer_task": "Independently adjudicate the C1/B2 publisher evidence, verify the selected adjective sense, and review English, fluent Myanmar and original example grammar. No signoff is recorded here.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false
+    }
+  ],
+  "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
+}
