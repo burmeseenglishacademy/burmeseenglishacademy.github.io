@@ -20,7 +20,10 @@
   "reference_sources": {
     "cambridge": "https://dictionary.cambridge.org/",
     "oxford_3000_by_cefr": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000.",
-    "scope_note": "Cambridge sense-level CEFR labels are treated as evidence leads for the displayed sense. Oxford 3000 observations are headword/POS-level only and are not treated as definition-level CEFR tags."
+    "scope_note": "Cambridge sense-level CEFR labels are treated as evidence leads for the displayed sense. Oxford 3000 observations are headword/POS-level only and are not treated as definition-level CEFR tags.",
+    "princeton_wordnet_home": "https://wordnet.princeton.edu/",
+    "wordnet_3wn_reference": "https://wordnet.princeton.edu/documentation/wnintro3wn",
+    "wordnet_1wn_cli": "https://wordnet.princeton.edu/documentation/wn1wn"
   },
   "counts": {
     "records": 10,
@@ -531,5 +534,39 @@
       "release_approval": false,
       "source_observed_on": "2026-12-01"
     }
-  ]
+  ],
+  "legacy_wordnet_context": {
+    "status": "OFFICIAL_REFERENCE_CONTEXT_ONLY_NO_HEADWORD_SYNSET_MAPPING_CLAIMED",
+    "observed_on": "2026-12-01",
+    "capture_method": "Official Princeton WordNet documentation pages opened and relevant text inspected on 2026-12-01.",
+    "source_observations": [
+      {
+        "publisher": "Princeton WordNet",
+        "resource": "Official WordNet homepage",
+        "source_url": "https://wordnet.princeton.edu/",
+        "direct_page_access": "CONFIRMED",
+        "observation": "The project states that Princeton WordNet is no longer developed, although the database and tools remain freely available. It models nouns, verbs, adjectives and adverbs as synsets; distinct meanings of a word form are represented in distinct synsets. It also distinguishes common-noun types from specific-person/country/geographic instances.",
+        "locator": "Page lines 47-65"
+      },
+      {
+        "publisher": "Princeton WordNet",
+        "resource": "WordNet library reference manual",
+        "source_url": "https://wordnet.princeton.edu/documentation/wnintro3wn",
+        "direct_page_access": "CONFIRMED",
+        "observation": "The official reference documents separate POS codes for noun, verb, adjective and adverb, and gives WordNet-3.0 as the default WNHOME installation path.",
+        "locator": "Page lines 193-208"
+      },
+      {
+        "publisher": "Princeton WordNet",
+        "resource": "WordNet command-line reference manual",
+        "source_url": "https://wordnet.princeton.edu/documentation/wn1wn",
+        "direct_page_access": "CONFIRMED",
+        "observation": "The CLI supports POS-specific sense searches and displays synset offsets/lexicographer files. Sense order is generally an estimate of frequency derived from a small corpus, not a CEFR scale or a definitive difficulty ranking.",
+        "locator": "Page lines 90-104 and 157-178"
+      }
+    ],
+    "interpretation": "This is historical-method context only. It justifies version pinning and exact POS/synset disambiguation, and warns against using WordNet sense order as CEFR evidence. No WordNet 3.0/3.1 synset ID, lemma mapping or per-headword legacy mapping has been asserted for any of the ten B1 records. Each record's legacy_wordnet_provenance_review remains pending.",
+    "headword_synset_mapping_performed": false,
+    "independent_review_status": "NOT_REVIEWED"
+  }
 }
