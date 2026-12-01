@@ -16,7 +16,7 @@
 | C1 | 200/200 | 0/200 | 0/200 | 0/200 | 0/200 | 0/200 |
 | **Total** | **1,000/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** | **0/1,000** |
 
-All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16-record Cambridge source register remains author-side research only. In the current review-task blob `55d893c5ca5eb597e88264ce9b682349e046d7cc`, 36 tasks carry 76 dated source URLs (A1 2 tasks/2 URLs; A2 2/2; B1 5/5; B2 6/21; C1 21/46). These are source leads, not direct publisher verification or independent signoff.
+All 1,000 remain on editorial hold. All review-task dimensions remain `PENDING`; reviewer identities, independent decisions and approval flags remain unset/false. The 16-record Cambridge source register remains author-side research only. The current review-task blob is `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`; it contains 57 tasks with 129 dated author-side source URLs (A1 2 tasks/2 URLs; A2 2/2; B1 5/5; B2 6/21; C1 42/99). These are source leads, not direct publisher verification or independent signoff. The shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
 
 ## Source-supported research added
 
@@ -1082,3 +1082,31 @@ The workflow change was committed as `5459eebe92b45d5bf4724dbaf4d0aba0183521dc`.
 The last retrieved completed source-audit job for these two rows was job `142527949185` in run [46614501447](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46614501447), on earlier staging commit `ffa31a6e2b4ec12bea235b28bfaa2e493e882ea1`. Its actual log shows the packet audit passed and **18/18 tests passed**. That run predates the Oxford 5000 PDF additions and the new note-hash regression test; it does **not** validate the current 21-test version. The current version remains uncounted as CI-passed until its own completed run and logs are retrieved.
 
 The review-task blob remains `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`; the shortlist remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. The two C1 rows remain held and no approval, retiering, merge, publication or deployment occurred.
+
+
+## Second-pass C1 cross-publisher triage — 2026-12-01
+
+Added `draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CROSS-PUBLISHER-TRIAGE-02.json` and its human-readable companion note. The packet maps 11 provisional C1 headwords to their frozen shortlist records and pending task IDs, retains publisher URLs, source capture methods, 2026-12-01 observation dates, exact-sense comparisons, Myanmar wording prompts and example-grammar observations.
+
+| Evidence group | Items | Finding |
+|---|---:|---|
+| Cross-publisher label disagreement | 3 | **subsequently** (Cambridge C1 / Oxford B2), **sustainable** (Cambridge C1 / Oxford B2), **probability** (Cambridge C1 / Oxford B2). |
+| Exact-sense publisher label below/above C1 challenging the candidate | 8 | **controversial** (B2), **vulnerable** (C2), **implement** (B2), **precisely** (B2 exactness sense; Cambridge C1 is a separate agreement response), **identical** (B2), **disability** (B2), **additionally** (B2), **accommodate** (Oxford B2 headword/POS only; Cambridge search extract showed no CEFR label). |
+
+All 11 records contain at least one non-C1 publisher label; the three disagreements are preserved for human adjudication rather than resolved by majority vote. Oxford 5000 evidence is a headword/POS band, not a definition-level sense label. Cambridge observations are publisher search-index extracts; several attempted direct page opens returned HTTP 403, so the packet does not claim direct Cambridge page inspection.
+
+Editorial risks surfaced for independent review:
+- **vulnerable:** the shortlist's “limited protection” wording is narrower than Cambridge's broader hurt/influence/attack sense; Myanmar alternatives should be assessed without conflating vulnerability with lack of protection.
+- **implement:** the Myanmar first pass omits the “system” nuance from the English definition.
+- **precisely:** the frozen example selects the B2 exactness sense, not Cambridge's separate C1 agreement-response sense.
+- **subsequently:** “ထို့နောက်” may fit the sequential example better than “နောက်ပိုင်းတွင်”.
+- **sustainable:** the frozen definition blends generic continuity and environmental/resource senses.
+- **identical:** the current example says the documents looked identical but one lacked a signature; grammatically correct, but semantically self-undermining without “at first glance”.
+- **disability:** review the Myanmar wording for respectful, person-centred phrasing.
+- **additionally:** “ထို့အပြင်” is the concise connective gloss to assess.
+- **probability:** “ဖြစ်နိုင်ခြေ” may be more idiomatic than “ဖြစ်ပေါ်နိုင်ခြေ”.
+- **accommodate:** the frozen definition combines the provide-space and adjust-to-needs verb senses; the current example illustrates only the first.
+
+Added `scripts/qa/audit_cefr1000_c1_second_pass.py` and `tests/test_cefr1000_c1_second_pass.py`, with a new author-side research-integrity job in `.github/workflows/cefr-1000-release-readiness.yml`. The tests explicitly reject fabricated reviewers/signoffs, approval flags, changed task IDs, altered source pointers, missing URLs and changed CEFR labels. Initial runs exposed a missing literal non-signoff statement and a stale test mutation target; both were corrected in subsequent commits. The corrected push-run is still pending verification at the time of this report edit. Do not describe the new audit as passed until its actual run and job log are checked.
+
+The review-task JSON itself was not changed by this second-pass packet. All 1,000 shortlist entries remain on editorial hold; independent English, Myanmar, example and exact-sense/CEFR checks remain 0/1,000 and approvals remain 0/1,000.
