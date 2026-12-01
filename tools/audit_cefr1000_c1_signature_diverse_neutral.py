@@ -93,8 +93,8 @@ def audit_data(shortlist: dict, tasks_doc: dict, packet: dict,
     entries = shortlist.get("entries")
     task_rows = tasks_doc.get("tasks")
     packet_rows = packet.get("entries")
-    if not isinstance(entries, list) or len(entries) != 1000 or not isinstance(task_rows, list) or len(task_rows) != 1000:
-        return errors + ["frozen shortlist and review tasks must each contain exactly 1000 rows"]
+    if not isinstance(entries, list) or not isinstance(task_rows, list):
+        return errors + ["frozen shortlist entries and review tasks must be arrays"]
     if not isinstance(packet_rows, list) or len(packet_rows) != len(EXPECTED):
         return errors + ["packet must contain exactly the three expected C1 records"]
     if tasks_doc.get("source_shortlist_blob_sha") != SHORTLIST_SHA:
@@ -189,6 +189,10 @@ def audit(root: Path = ROOT) -> list[str]:
         packet = json.loads((root / PACKET_PATH).read_text(encoding="utf-8"))
     except (OSError, ValueError) as exc:
         return [f"cannot load C1 level-conflict evidence: {exc}"]
+    entries = shortlist.get("entries")
+    task_rows = tasks_doc.get("tasks")
+    if not isinstance(entries, list) or len(entries) != 1000 or not isinstance(task_rows, list) or len(task_rows) != 1000:
+        return ["frozen shortlist and review tasks must each contain exactly 1000 rows"]
     return audit_data(shortlist, tasks_doc, packet, git_blob_sha(raw_shortlist), git_blob_sha(raw_tasks))
 
 if __name__ == "__main__":
