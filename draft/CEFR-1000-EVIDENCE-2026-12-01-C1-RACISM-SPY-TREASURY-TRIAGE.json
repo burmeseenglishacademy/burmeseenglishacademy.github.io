@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "project": "Burmese English Academy CEFR 1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "status": "AUTHOR_SIDE_PUBLISHER_RESEARCH_ONLY_NOT_INDEPENDENT_SIGNOFF",
+  "author_side_only": true,
+  "independent_review": false,
+  "approval": false,
+  "observed_on": "2026-12-01",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "55d893c5ca5eb597e88264ce9b682349e046d7cc",
+  "summary": {
+    "entries": 5,
+    "publisher_source_records": 12,
+    "explicit_exact_target_cefr_labels": 5,
+    "publisher_topic_tag_records": 4,
+    "no_explicit_cefr_label_records": 3,
+    "exact_sense_cefr_challenges": 2,
+    "capitalization_or_named_entity_warnings": 1,
+    "observed_cefr_label_records": 9,
+    "direct_publisher_page_inspections": 0,
+    "independent_approvals": 0
+  },
+  "methodology_sources": [
+    {
+      "publisher": "Oxford University Press",
+      "source_role": "PUBLISHER_CEFR_METHODOLOGY",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-01",
+      "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+      "direct_page_opened": false,
+      "direct_open_status": "NOT_ATTEMPTED",
+      "source_search_result_ref": "turn318229search1",
+      "note": "Oxford explains that CEFR describes learner abilities rather than grading individual vocabulary items; Oxford 3000/5000 core vocabulary lists are aligned to CEFR. Topic tags on dictionary entries must not be promoted to exact word-level CEFR labels."
+    }
+  ],
+  "entries": [
+    {
+      "task_id": "CEFR1000-C1-0803",
+      "headword": "racism",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "Unfair treatment of people because of their race.",
+        "burmese_meaning": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု",
+        "example_sentence": "The organisation runs programmes to challenge racism."
+      },
+      "cefr_disposition": "C1_CHALLENGED_BY_CAMBRIDGE_LEARNER_B2_EXACT_NOUN_LABEL",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press — Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_LEARNER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/racism",
+          "exact_headword": "racism",
+          "surface_form": "racism",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B2",
+          "cefr_scope": "EXACT_NOUN_HEADWORD_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn397647search1",
+          "publisher_source": true,
+          "sense_or_level_note": "Labels the noun B2 and defines both belief in racial superiority and unfair treatment based on race; the frozen definition covers the unfair-treatment part."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced American Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_NO_CEFR_LABEL",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/racism",
+          "exact_headword": "racism",
+          "surface_form": "racism",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn318229search20",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines the noun through unfair treatment and the belief that some races are better than others; no explicit CEFR band is visible in the captured extract."
+        }
+      ],
+      "english_example_triage": "The example is grammatical and natural; 'challenge racism' is an appropriate collocation. The frozen definition selects the unfair-treatment sense but omits the belief component included in Cambridge's broader definition. This is a sense-scope issue, not an example grammar defect.",
+      "myanmar_editorial_triage_unapproved": "The current gloss လူမျိုးရေးခွဲခြားဆက်ဆံမှု expresses discriminatory treatment. It does not explicitly cover the belief/ideology component; a fluent Myanmar reviewer should decide whether the selected sense needs a second gloss.",
+      "risks": [
+        "Cambridge labels the exact noun B2, which directly challenges provisional C1.",
+        "Do not infer C1 from the social importance or abstractness of the concept.",
+        "Oxford's captured entry supplies sense information but no word-level CEFR label."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Racism is treated as a common noun in the selected sense. No WordNet version or synset was used. Historical WordNet ancestry and project-wide named-entity/homonym review remain unresolved."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher pages directly, adjudicate the exact sense and CEFR placement, review English and fluent Myanmar wording, and assess the original example. No reviewer identity, signature or decision is recorded in this packet.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 71,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+    },
+    {
+      "task_id": "CEFR1000-C1-0805",
+      "headword": "abortion",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The intentional ending of a pregnancy.",
+        "burmese_meaning": "ကိုယ်ဝန်ကို ရည်ရွယ်ချက်ရှိရှိ ဖျက်ချခြင်း",
+        "example_sentence": "The article discussed access to abortion services."
+      },
+      "cefr_disposition": "C1_SUPPORTED_BY_CAMBRIDGE_EXACT_NOUN_LABEL_AND_OXFORD_SENSE_TOPIC_TAGS",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press — Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/abortion",
+          "exact_headword": "abortion",
+          "surface_form": "abortion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "C1",
+          "cefr_scope": "EXACT_NOUN_HEADWORD_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn771106search0",
+          "publisher_source": true,
+          "sense_or_level_note": "Labels the noun sense 'the intentional ending of a pregnancy' C1; the frozen definition closely matches this exact sense."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_SENSE_TOPIC_TAGS",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/abortion",
+          "exact_headword": "abortion",
+          "surface_form": "abortion",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "TOPIC_TAGS_ON_SENSES_1_AND_2_NOT_WORD_LEVEL_CEFR",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn318229search6",
+          "publisher_source": true,
+          "sense_or_level_note": "Sense 1 is the deliberate ending of a pregnancy at an early stage and carries Life stages C1; sense 2 is a medical operation and carries Healthcare C1. These are topic tags, not a universal word-level CEFR label."
+        }
+      ],
+      "english_example_triage": "The example is grammatical and natural. 'Access to abortion services' is a suitable collocation, although it can evoke the service/procedure aspect as well as the general concept.",
+      "myanmar_editorial_triage_unapproved": "The frozen Myanmar wording is explicit and understandable. A fluent Myanmar reviewer should check clinical register, neutrality and whether ဖျက်ချခြင်း is the most natural wording for the intended learner audience.",
+      "risks": [
+        "Cambridge supplies an exact C1 noun label for the intentional-ending sense.",
+        "Oxford's C1 labels are topic tags attached to two senses; they are corroborative metadata, not a separate word-level CEFR scale."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Abortion is treated as a common noun in the selected sense. No WordNet version or synset was used. Historical WordNet ancestry and project-wide named-entity/homonym review remain unresolved."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher pages directly, adjudicate the exact sense and CEFR placement, review English and fluent Myanmar wording, and assess the original example. No reviewer identity, signature or decision is recorded in this packet.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 78,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+    },
+    {
+      "task_id": "CEFR1000-C1-0818",
+      "headword": "spy",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A person who secretly collects information for another organisation.",
+        "burmese_meaning": "သူလျှို",
+        "example_sentence": "The spy passed information to another country."
+      },
+      "cefr_disposition": "C1_CHALLENGED_BY_CAMBRIDGE_B1_EXACT_NOUN_LABEL_OXFORD_C1_TOPIC_TAGS_NOT_TRANSFERABLE",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press — Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_LEARNER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/spy",
+          "exact_headword": "spy",
+          "surface_form": "spy",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B1",
+          "cefr_scope": "EXACT_NOUN_HEADWORD_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn397647search9",
+          "publisher_source": true,
+          "sense_or_level_note": "Labels the noun B1 and defines someone who secretly tries to discover information about a person, country, etc."
+        },
+        {
+          "publisher": "Cambridge University Press — Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/spy",
+          "exact_headword": "spy",
+          "surface_form": "spy",
+          "exact_part_of_speech": "noun",
+          "cefr_label": "B1",
+          "cefr_scope": "EXACT_NOUN_HEADWORD_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn397647search11",
+          "publisher_source": true,
+          "sense_or_level_note": "Labels the noun B1 and defines a person who secretly collects and reports information about another country or organisation."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_TOPIC_TAGS",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/spy_1",
+          "exact_headword": "spy",
+          "surface_form": "spy",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "TOPIC_TAGS_ON_ENTRY_NOT_WORD_LEVEL_CEFR",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn318229search11",
+          "publisher_source": true,
+          "sense_or_level_note": "Sense 1 describes a person who tries to get secret information, especially someone employed by a government or police; the entry shows War and conflict C1 and Jobs C1 topic tags, not an exact word-level C1 label."
+        }
+      ],
+      "english_example_triage": "The example is grammatical and natural, and it selects the information-gathering noun sense. The definition is broadly aligned, although 'another organisation' is narrower than Cambridge's person/country/organisation scope.",
+      "myanmar_editorial_triage_unapproved": "သူလျှို is a concise, familiar equivalent. A fluent reviewer should decide whether the learner definition needs the broader 'person, country or organisation' scope reflected in the English.",
+      "risks": [
+        "Two Cambridge entries label the exact noun B1, a substantial challenge to provisional C1.",
+        "Oxford's C1 War and conflict / Jobs topic tags do not cancel or replace Cambridge's exact B1 labels.",
+        "Do not treat the topic tag as an exact word-level CEFR judgement."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Spy is treated as a common noun, not a named individual or organisation. No WordNet version or synset was used. Historical WordNet ancestry and project-wide named-entity/homonym review remain unresolved."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher pages directly, adjudicate the exact sense and CEFR placement, review English and fluent Myanmar wording, and assess the original example. No reviewer identity, signature or decision is recorded in this packet.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 159,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+    },
+    {
+      "task_id": "CEFR1000-C1-0819",
+      "headword": "noble",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_snapshot": {
+        "english_definition": "Showing qualities such as honesty, courage and generosity.",
+        "burmese_meaning": "မြင့်မြတ်သော၊ ဂုဏ်သိက္ခာရှိသော",
+        "example_sentence": "The volunteers worked for a noble cause."
+      },
+      "cefr_disposition": "C1_SUPPORTED_FOR_THE_FROZEN_MORAL_ADJECTIVE_SENSE",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press — Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY",
+          "url": "https://dictionary.cambridge.org/dictionary/english/noble",
+          "exact_headword": "noble",
+          "surface_form": "noble",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": "C1",
+          "cefr_scope": "EXACT_ADJECTIVE_MORAL_SENSE_LABEL",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn397647search0",
+          "publisher_source": true,
+          "sense_or_level_note": "The moral adjective sense is labelled C1 and defined as moral in an honest, brave and kind way; this matches the frozen definition and noble cause example."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_SENSE_TOPIC_TAG",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/noble_1",
+          "exact_headword": "noble",
+          "surface_form": "noble",
+          "exact_part_of_speech": "adjective",
+          "cefr_label": null,
+          "cefr_scope": "TOPIC_TAG_ON_SENSE_1_NOT_WORD_LEVEL_CEFR",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn318229search5",
+          "publisher_source": true,
+          "sense_or_level_note": "Sense 1 is having or showing admirable personal qualities such as courage, honesty and care for others; it carries Personal qualities C1. This is a topic tag, not a word-level CEFR label."
+        }
+      ],
+      "english_example_triage": "The example is grammatical and idiomatic. 'A noble cause' directly illustrates the moral adjective sense and avoids confusing it with the high-social-rank sense.",
+      "myanmar_editorial_triage_unapproved": "မြင့်မြတ်သော captures the moral sense; ဂုဏ်သိက္ခာရှိသော may be broader. A fluent Myanmar reviewer should decide whether a phrase such as မွန်မြတ်သော ရည်ရွယ်ချက် is more natural in the example context.",
+      "risks": [
+        "The Cambridge exact adjective sense is C1 and matches the frozen moral sense.",
+        "Oxford's Personal qualities C1 tag is attached to sense 1; it should not be generalized to every sense of noble."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Noble is treated as a common adjective in the selected moral sense. No WordNet version or synset was used. Historical WordNet ancestry and project-wide named-entity/homonym review remain unresolved."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher pages directly, adjudicate the exact sense and CEFR placement, review English and fluent Myanmar wording, and assess the original example. No reviewer identity, signature or decision is recorded in this packet.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 181,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+    },
+    {
+      "task_id": "CEFR1000-C1-0822",
+      "headword": "treasury",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The department that manages a government's money and finances.",
+        "burmese_meaning": "အစိုးရဘဏ္ဍာရေးဌာန",
+        "example_sentence": "The treasury released a new budget statement."
+      },
+      "cefr_disposition": "C1_UNSUBSTANTIATED_WORD_LEVEL_CEFR_WITH_OXFORD_C2_MONEY_TOPIC_AND_CAPITALIZATION_RISK",
+      "source_evidence": [
+        {
+          "publisher": "Cambridge University Press — Cambridge Learner's Dictionary",
+          "source_role": "PUBLISHER_LEARNER_DICTIONARY_ENTRY_NO_CEFR_LABEL",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/treasury",
+          "exact_headword": "treasury",
+          "surface_form": "treasury",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn771106search7",
+          "publisher_source": true,
+          "sense_or_level_note": "Defines treasury as the government department that controls a country's money supply and economy; no CEFR band is visible in the captured extract."
+        },
+        {
+          "publisher": "Cambridge University Press — Cambridge Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_NO_CEFR_LABEL",
+          "url": "https://dictionary.cambridge.org/dictionary/english/treasury",
+          "exact_headword": "treasury",
+          "surface_form": "the Treasury",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn771106search4",
+          "publisher_source": true,
+          "target_relation": "RELATED_ARTICLE_PLUS_CAPITALIZED_INSTITUTION_FORM",
+          "sense_or_level_note": "The captured entry is headed 'the Treasury' and defines the government department responsible for financial matters such as spending and tax; no CEFR band is shown. The article and capitalization are relevant to the frozen lowercase form."
+        },
+        {
+          "publisher": "Oxford University Press — Oxford Advanced Learner's Dictionary",
+          "source_role": "PUBLISHER_DICTIONARY_ENTRY_WITH_SENSE_TOPIC_TAG",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/treasury",
+          "exact_headword": "treasury",
+          "surface_form": "treasury",
+          "exact_part_of_speech": "noun",
+          "cefr_label": null,
+          "cefr_scope": "TOPIC_TAG_ON_SENSE_1_NOT_WORD_LEVEL_CEFR",
+          "observed_on": "2026-12-01",
+          "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+          "direct_page_opened": false,
+          "direct_open_status": "HTTP_403_FORBIDDEN",
+          "source_search_result_ref": "turn318229search2",
+          "publisher_source": true,
+          "sense_or_level_note": "Sense 1 is 'the Treasury', the government department controlling public money, with Money C2 topic metadata; sense 2 is a place where valuable things are stored. C2 is a topic tag, not an exact word-level CEFR label."
+        }
+      ],
+      "english_example_triage": "The sentence is understandable and grammatical. The intended government-department sense is clear, but Cambridge/Oxford present this institution as 'the Treasury'; Oxford capitalizes it. The lowercase bare noun may be a style or canonical-form issue that must be adjudicated before any editorial change.",
+      "myanmar_editorial_triage_unapproved": "အစိုးရဘဏ္ဍာရေးဌာန is a clear gloss for the government-department sense. A fluent reviewer should check whether the entry should be rendered as a named institution (the Treasury) and distinguish it from a treasury/storehouse.",
+      "risks": [
+        "No consulted publisher extract supplies an exact word-level CEFR label for this task.",
+        "Oxford Money C2 is a topic tag on sense 1, not a C2 word-level label; do not convert it into a CEFR verdict.",
+        "The frozen lowercase treasury form and example may conflict with the capitalized institutional form 'the Treasury'.",
+        "The word also has a separate storehouse sense; the selected government sense must remain explicit."
+      ],
+      "wordnet_and_named_entity_provenance": {
+        "wordnet_version": null,
+        "wordnet_synset_id": null,
+        "wordnet_derived_cefr": false,
+        "historical_wordnet_audit": "NOT_PERFORMED",
+        "named_entity_sense_review": "Treasury may denote a generic government finance department or the named institution 'the Treasury'. This is a live capitalization/named-entity adjudication risk, not a settled proper-name classification. No WordNet version or synset was used; historical WordNet ancestry and project-wide named-entity review remain unresolved."
+      },
+      "reviewer_task": "An independent human reviewer must inspect the publisher pages directly, adjudicate the exact sense and CEFR placement, review English and fluent Myanmar wording, and assess the original example. No reviewer identity, signature or decision is recorded in this packet.",
+      "editorial_hold": true,
+      "independent_review_pending": true,
+      "independent_approval": false,
+      "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+      "source_index": 261,
+      "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+    }
+  ],
+  "release_effect": "NO_SHORTLIST_CHANGE_NO_REVIEW_STATUS_CHANGE_NO_APPROVAL_NO_DEPLOYMENT"
+}
