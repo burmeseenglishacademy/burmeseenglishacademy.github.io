@@ -269,6 +269,10 @@ def audit(root: Path = ROOT) -> list[str]:
     for phrase in ("not independent signoff", "No shortlist level was changed", "no deployment"):
         if phrase.casefold() not in note.casefold():
             errors.append(f"human-readable note must explicitly disclose: {phrase}")
+    for key in ("shortlist_blob_sha", "review_tasks_blob_sha", "source_batch_blob_sha"):
+        value = packet.get(key)
+        if not isinstance(value, str) or value not in note:
+            errors.append(f"human-readable note has stale or missing {key}")
 
     summary = packet.get("summary")
     if not isinstance(summary, dict) or summary.get("entries") != 2 or summary.get("publisher_source_records") != 7 or summary.get("explicit_b2_level_labels") != 7 or summary.get("direct_publisher_page_inspections") != 2 or summary.get("independent_approvals") != 0:
