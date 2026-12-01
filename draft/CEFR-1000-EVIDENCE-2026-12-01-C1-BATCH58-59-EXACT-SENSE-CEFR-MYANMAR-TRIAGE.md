@@ -55,6 +55,21 @@ These are reviewer prompts, **not replacements or approvals**:
 
 No WordNet version, synset or WordNet-derived CEFR assignment was used in this packet. Historical source ancestry for batches 58 and 59 and the project-wide legacy WordNet audit remain unresolved. These eight rows are treated as lowercase common lexical forms in the selected senses; no proper-name sense is selected here. This is not a project-wide named-entity or homonym audit.
 
+## Retained publisher source URLs
+
+Observation date for these source leads: **2026-12-01**. The paired JSON packet records the access method and the per-headword sense observations.
+
+- **abstruse** — Oxford entry: https://www.oxfordlearnersdictionaries.com/definition/english/abstruse ; Cambridge Advanced index: https://assets.cambridge.org/97813166/30068/index/9781316630068_index.pdf ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+- **acrimonious** — Cambridge entry: https://dictionary.cambridge.org/dictionary/english/acrimonious ; Oxford entry: https://www.oxfordlearnersdictionaries.com/definition/english/acrimonious ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+- **adulation** — Cambridge entry: https://dictionary.cambridge.org/us/dictionary/english/adulation ; Oxford entry: https://www.oxfordlearnersdictionaries.com/definition/english/adulation ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+- **acquiescence** — Cambridge entry: https://dictionary.cambridge.org/dictionary/english/acquiescence ; Oxford entry: https://www.oxfordlearnersdictionaries.com/definition/english/acquiescence ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+- **assiduous** — Cambridge entry: https://dictionary.cambridge.org/dictionary/english/assiduous ; Oxford entry: https://www.oxfordlearnersdictionaries.com/definition/english/assiduous ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+- **arbitrariness** — Oxford entry: https://www.oxfordlearnersdictionaries.com/us/definition/english/arbitrariness ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+- **culpability** — Cambridge entry: https://dictionary.cambridge.org/dictionary/english/culpability ; Oxford entry: https://www.oxfordlearnersdictionaries.com/definition/english/culpability ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+- **salience** — Cambridge entry: https://dictionary.cambridge.org/dictionary/english/salience ; Oxford entry: https://www.oxfordlearnersdictionaries.com/definition/english/salience ; Oxford 5000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
+
+Shared Oxford word-list scope and methodology: https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+
 ## Decision boundary
 
 All eight linked review tasks remain `PENDING_INDEPENDENT_REVIEW`, unassigned and unapproved. All eight shortlist rows remain on editorial hold. No English, Myanmar, example, CEFR, pronunciation, reviewed, approval or production field was changed. The source URLs and observation date are retained in the paired JSON evidence packet as author-side leads only; they are not independent review or direct publisher-page receipts for every URL.
