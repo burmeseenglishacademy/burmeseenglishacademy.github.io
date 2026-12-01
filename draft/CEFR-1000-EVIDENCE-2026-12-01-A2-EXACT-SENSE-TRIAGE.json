@@ -1,0 +1,569 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-01",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "A2 exact-sense CEFR triage to detect cross-level placement, blended senses and first-pass example alignment without changing the shortlist.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
+  },
+  "provenance": {
+    "observed_on": "2026-12-01",
+    "capture_method": "Cambridge publisher search-index extracts observed 2026-12-01; no direct page inspection is claimed.",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "counts": {
+    "records": 10,
+    "challenged_or_ambiguous": 7,
+    "clear_a2_sense_alignments": 3,
+    "independent_approvals": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A2-0201",
+      "headword": "world",
+      "candidate_level": "A2",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 7,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "The Earth and all the people and places on it.",
+      "shortlist_myanmar_meaning": "ကမ္ဘာကြီး",
+      "shortlist_example": "People around the world speak different languages.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/world",
+          "cefr_label": "A1",
+          "exact_sense_summary": "The Earth and all its people, places and things.",
+          "sense_alignment": "MATCHES_SHORTLIST_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/world",
+          "cefr_label": "A2",
+          "exact_sense_summary": "A person's life and experiences.",
+          "sense_alignment": "SEPARATE_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/world",
+          "cefr_label": "B1",
+          "exact_sense_summary": "People and things in a particular activity or subject area.",
+          "sense_alignment": "SEPARATE_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_A1_SENSE_IN_A2_LANE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "ကမ္ဘာကြီး is natural for the Earth/world sense. Keep the A2 'life and experiences' sense separate if that was the intended learner target; do not blend it with the planet sense.",
+        "example_grammar_observation": "The sentence is grammatical and natural and clearly selects the planet/earth sense, which Cambridge labels A1. This is a direct level-placement risk.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/world"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0207",
+      "headword": "team",
+      "candidate_level": "A2",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 88,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A group of people who work or play together.",
+      "shortlist_myanmar_meaning": "အသင်း၊ အဖွဲ့",
+      "shortlist_example": "Our team meets every Monday morning.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/team",
+          "cefr_label": "A2",
+          "exact_sense_summary": "A group of people who play a sport or game together.",
+          "sense_alignment": "MATCHES_PLAY_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/team",
+          "cefr_label": "B1",
+          "exact_sense_summary": "A group of people who work together to do something.",
+          "sense_alignment": "MATCHES_WORK_SENSE_AND_EXAMPLE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_B1_WORK_SENSE_AND_EXAMPLE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "အသင်း၊ အဖွဲ့ are both natural. The Myanmar gloss does not distinguish sports team from work team; context must do that.",
+        "example_grammar_observation": "The sentence is grammatical and natural, but it cues a recurring work group (B1 sense), not the A2 sports-team sense. A sport-based example would be needed if A2 is retained.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/team"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0233",
+      "headword": "actually",
+      "candidate_level": "A2",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 287,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Used to say what is true, especially when it differs from what someone expected.",
+      "shortlist_myanmar_meaning": "တကယ်တော့၊ အမှန်တကယ်",
+      "shortlist_example": "I thought it was Tuesday, but it is actually Wednesday.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/actually",
+          "cefr_label": "A2",
+          "exact_sense_summary": "Used to state what is true in a situation.",
+          "sense_alignment": "MATCHES_TRUTH_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/actually",
+          "cefr_label": "B1",
+          "exact_sense_summary": "Used when saying something surprising.",
+          "sense_alignment": "MATCHES_EXPECTATION_CONTRAST",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/actually",
+          "cefr_label": "B2",
+          "exact_sense_summary": "Used to disagree, correct someone or politely refuse.",
+          "sense_alignment": "SEPARATE_DISCOURSE_FUNCTION",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "AMBIGUOUS_A2_TRUTH_AND_B1_SURPRISE_SENSES",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "တကယ်တော့ is a natural discourse marker. အမှန်တကယ် can be more literal; reviewer should decide whether both glosses are needed for the chosen sense.",
+        "example_grammar_observation": "The sentence is grammatical. It may cue the B1 surprise/expectation-contrast function rather than the simpler A2 truth function; independent review should pin the exact function.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/actually"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0213",
+      "headword": "public",
+      "candidate_level": "A2",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 185,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "People in a community or society in general.",
+      "shortlist_myanmar_meaning": "ပြည်သူလူထု",
+      "shortlist_example": "The library is open to the public.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/public",
+          "cefr_label": "B1",
+          "exact_sense_summary": "All ordinary people considered as a group.",
+          "sense_alignment": "MATCHES_NOUN_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_B1_NOUN_SENSE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "ပြည်သူလူထု is a natural collective noun gloss. Check consistency with the phrase အများပြည်သူ if the final example uses open to the public.",
+        "example_grammar_observation": "The sentence is grammatical and idiomatic. It clearly selects the general-public noun sense, labelled B1 in Cambridge Learner's Dictionary.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/public"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0214",
+      "headword": "system",
+      "candidate_level": "A2",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 188,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A set of connected parts that work together.",
+      "shortlist_myanmar_meaning": "စနစ်",
+      "shortlist_example": "The new system keeps track of our orders.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/system",
+          "cefr_label": "B1",
+          "exact_sense_summary": "A set of connected pieces of equipment working together, or a method of doing things.",
+          "sense_alignment": "CLOSE_MATCH",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_B1_NOUN_SENSE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "စနစ် is concise and appropriate. The English sense includes both connected components and a method; Myanmar can remain broad if the reviewer confirms the same coverage.",
+        "example_grammar_observation": "The sentence is grammatical and natural. It demonstrates an operational/computerised system, close to the connected-parts sense.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/essential-british-english/system"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0220",
+      "headword": "power",
+      "candidate_level": "A2",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 199,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "The ability to control or influence what happens.",
+      "shortlist_myanmar_meaning": "အာဏာ၊ စွမ်းအား",
+      "shortlist_example": "The manager has the power to approve requests.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/power",
+          "cefr_label": "B2",
+          "exact_sense_summary": "Control or influence over people and events.",
+          "sense_alignment": "MATCHES_CONTROL_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/power",
+          "cefr_label": "B1",
+          "exact_sense_summary": "Energy, usually electricity, used to provide light, heat or operation.",
+          "sense_alignment": "SEPARATE_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "CHALLENGED_B2_CONTROL_SENSE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "အာဏာ fits the authority/control sense. စွမ်းအား can suggest strength or physical capacity, a separate sense; ask the Myanmar reviewer whether to retain both glosses for this entry.",
+        "example_grammar_observation": "The sentence is grammatical and natural; 'the power to approve' selects the authority/right sense, not energy or physical strength.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/power"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0202",
+      "headword": "life",
+      "candidate_level": "A2",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 8,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A person's experience of being alive.",
+      "shortlist_myanmar_meaning": "ဘဝ",
+      "shortlist_example": "Living in a new city changed her life.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/life",
+          "cefr_label": "A1",
+          "exact_sense_summary": "The time between birth and death.",
+          "sense_alignment": "SEPARATE_TIME_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/life",
+          "cefr_label": "B1",
+          "exact_sense_summary": "A way of living or one part of a person's existence.",
+          "sense_alignment": "CLOSE_TO_EXAMPLE_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/life",
+          "cefr_label": "B2",
+          "exact_sense_summary": "The existence of a person.",
+          "sense_alignment": "POSSIBLE_BROAD_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "AMBIGUOUS_B1_EXPERIENCE_VS_B2_EXISTENCE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "ဘဝ is a natural broad gloss, but the entry needs a precise sense boundary: life as a way of living/experience is not identical to the time between birth and death.",
+        "example_grammar_observation": "The sentence is grammatical and idiomatic. It most naturally selects a person's way of living or experience (Cambridge B1), not the A1 time-between-birth-and-death sense.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/life"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0211",
+      "headword": "company",
+      "candidate_level": "A2",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 160,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A business that sells goods or services.",
+      "shortlist_myanmar_meaning": "ကုမ္ပဏီ၊ လုပ်ငန်း",
+      "shortlist_example": "She works for a small company.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/company",
+          "cefr_label": "A2",
+          "exact_sense_summary": "An organisation that sells goods or services.",
+          "sense_alignment": "MATCHES_BUSINESS_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/company",
+          "cefr_label": "B2",
+          "exact_sense_summary": "The state of having someone with you; a different uncountable sense.",
+          "sense_alignment": "SEPARATE_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "ALIGNS_A2_BUSINESS_SENSE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "ကုမ္ပဏီ is precise for a registered business; လုပ်ငန်း is broader and can mean an activity or enterprise. Reviewer should select according to learner needs.",
+        "example_grammar_observation": "The sentence is grammatical and natural and selects the A2 business sense. Do not apply the separate B2 'enjoy someone's company' label.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/company"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0209",
+      "headword": "must",
+      "candidate_level": "A2",
+      "part_of_speech": "modal verb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 123,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Used to say that something is necessary or required.",
+      "shortlist_myanmar_meaning": "မဖြစ်မနေ လုပ်ရမည်",
+      "shortlist_example": "You must wear a helmet at work.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/must",
+          "cefr_label": "A2",
+          "exact_sense_summary": "Used to say an action is necessary or required.",
+          "sense_alignment": "MATCHES_OBLIGATION_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/must",
+          "cefr_label": "B1",
+          "exact_sense_summary": "Used to give advice or express a strong belief/certainty.",
+          "sense_alignment": "SEPARATE_MODAL_SENSES",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "ALIGNS_A2_NECESSITY_SENSE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "မဖြစ်မနေ လုပ်ရမည် is natural for obligation/necessity. Preserve modal meaning separately from inference (must be) and advice.",
+        "example_grammar_observation": "The sentence is grammatical and natural. Must expresses a rule/obligation here, not logical deduction or advice.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/must",
+        "https://dictionary.cambridge.org/dictionary/essential-british-english/must"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0231",
+      "headword": "however",
+      "candidate_level": "A2",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 285,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Used to introduce a fact that contrasts with what was just said.",
+      "shortlist_myanmar_meaning": "သို့သော်၊ ဒါပေမဲ့",
+      "shortlist_example": "The room was small; however, it was comfortable.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/however",
+          "cefr_label": "A2",
+          "exact_sense_summary": "Used before a contrasting or surprising fact about what was just said.",
+          "sense_alignment": "MATCHES_CONTRAST_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/however",
+          "cefr_label": "B2",
+          "exact_sense_summary": "Used in concessive clauses meaning no matter how.",
+          "sense_alignment": "SEPARATE_CONCESSIVE_SENSE",
+          "capture_method": "Publisher search-index extract observed 2026-12-01; direct page inspection not claimed",
+          "direct_page_access": "NOT_CONFIRMED"
+        }
+      ],
+      "editorial_assessment": "ALIGNS_A2_CONTRAST_SENSE",
+      "editorial_qa_observations": {
+        "english_definition_prompt": "Compare the exact shortlisted lexical sense with each separately labelled Cambridge sense; do not apply another sense's CEFR label to the whole headword.",
+        "myanmar_meaning_prompt": "သို့သော် is a concise written connector; ဒါပေမဲ့ is more conversational. Keep register consistent with the lesson.",
+        "example_grammar_observation": "The semicolon joins two independent clauses correctly; however is followed by a comma. The example selects the A2 contrast sense, not B2 concessive however.",
+        "review_boundary": "Author-side source triage only. Independent English, fluent Myanmar, example-grammar and exact-sense/CEFR review remains pending."
+      },
+      "source_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/however"
+      ],
+      "source_observed_on": "2026-12-01",
+      "provenance": "AUTHOR_SIDE_CAMBRIDGE_SEARCH_INDEX_RESEARCH_ONLY",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "editorial_hold": true,
+      "release_approval": false
+    }
+  ]
+}
