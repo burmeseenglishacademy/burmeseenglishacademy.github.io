@@ -17,8 +17,9 @@
     "scope": "The eight provisional A2 records are compared with publisher evidence for the exact sense selected by each existing definition/example. Conflicts are editorial challenges, not automatic re-level decisions.",
     "counts": {
       "records": 8,
-      "clear_lower_or_other_level_sense_conflicts": 7,
+      "clear_lower_or_other_level_same_pos_sense_conflicts": 6,
       "quantifier_pos_and_publisher_taxonomy_conflict": 1,
+      "example_definition_sense_mismatch": 1,
       "independent_approvals": 0
     },
     "limitations": [
@@ -100,14 +101,10 @@
           "sense_level_observations": [
             {
               "cefr_label": "A1",
-              "summary": "A1 noun: a number of people or things together in one place or connected; a separate A1 music-group sense."
-            },
-            {
-              "cefr_label": "C1",
-              "summary": "C1 verb: to form a group or put people or things into groups."
+              "summary": "A1 noun: a number of people or things together in one place or connected."
             }
           ],
-          "search_extract": "Cambridge labels the ordinary collective noun A1; its separate verb is C1.",
+          "search_extract": "Cambridge labels the ordinary collective noun A1. A separate verb use is C1 and is not the noun sense selected by this record.",
           "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
           "direct_page_access": "HTTP_403_CONFIRMED",
           "independent_review": false
@@ -140,7 +137,14 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "related_pos_uses": [
+        {
+          "part_of_speech": "verb",
+          "cefr_label": "C1",
+          "summary": "to form a group or put people or things into groups; separate POS, not the A2 noun sense."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0213",
@@ -180,13 +184,9 @@
             {
               "cefr_label": "B1",
               "summary": "B1 noun: the general public, all ordinary people considered as a group."
-            },
-            {
-              "cefr_label": "B2",
-              "summary": "B2 adjective uses: relating to ordinary people, open for everyone to use, or known to everyone."
             }
           ],
-          "search_extract": "Cambridge labels the noun the general public B1; several adjective uses are B2.",
+          "search_extract": "Cambridge labels the general-public noun B1. Several separate adjective uses are B2.",
           "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
           "direct_page_access": "HTTP_403_CONFIRMED",
           "independent_review": false
@@ -202,7 +202,14 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "related_pos_uses": [
+        {
+          "part_of_speech": "adjective",
+          "cefr_label": "B2",
+          "summary": "public awareness/opinion, public places and public statements; separate POS, not the noun sense selected."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0214",
@@ -391,13 +398,9 @@
             {
               "cefr_label": "A1",
               "summary": "A1 count noun: a human being."
-            },
-            {
-              "cefr_label": "B2",
-              "summary": "B2 phrase in person: doing or going somewhere oneself."
             }
           ],
-          "search_extract": "Cambridge labels the human-being noun A1; the phrase in person is B2.",
+          "search_extract": "Cambridge labels the human-being noun A1. The phrase in person is B2 but is a multiword phrase, not this noun sense.",
           "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
           "direct_page_access": "HTTP_403_CONFIRMED",
           "independent_review": false
@@ -430,7 +433,14 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "related_pos_uses": [
+        {
+          "part_of_speech": "multiword phrase",
+          "cefr_label": "B2",
+          "summary": "in person: doing or going somewhere oneself; not a standalone person noun sense."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0218",
@@ -469,18 +479,14 @@
           "sense_level_observations": [
             {
               "cefr_label": "A2",
-              "summary": "A2 pronoun/quantifier: as much as is necessary; examples include enough fuel and enough chairs."
-            },
-            {
-              "cefr_label": "A2",
-              "summary": "A2 adverb: to the necessary degree, as in old enough or fast enough."
+              "summary": "A2 pronoun/quantifier: as much as is necessary."
             },
             {
               "cefr_label": "B2",
-              "summary": "B2 quantity use meaning as much as or more than wanted."
+              "summary": "B2 pronoun/quantifier: as much as or more than wanted."
             }
           ],
-          "search_extract": "Cambridge Learner's Dictionary labels the necessary-quantity quantifier and adverb A2, and a separate wanted-quantity use B2.",
+          "search_extract": "Cambridge labels the necessary-quantity pronoun/quantifier A2 and a separate wanted-quantity use B2. Its A2 adverb use is a different POS and is retained separately.",
           "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
           "direct_page_access": "HTTP_403_CONFIRMED",
           "independent_review": false
@@ -521,7 +527,14 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "related_pos_uses": [
+        {
+          "part_of_speech": "adverb",
+          "cefr_label": "A2",
+          "summary": "as much as is necessary to the degree expressed by an adjective/adverb; separate POS from the current determiner entry."
+        }
+      ]
     },
     {
       "task_id": "CEFR1000-A2-0219",
