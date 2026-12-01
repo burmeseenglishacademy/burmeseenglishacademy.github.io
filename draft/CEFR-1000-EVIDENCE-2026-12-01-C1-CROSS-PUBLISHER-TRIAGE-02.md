@@ -2,7 +2,7 @@
 
 **Observed:** 2026-12-01  
 **Scope:** CEFR-1000 only; 11 provisional C1 items.  
-**Status:** AUTHOR-SIDE RESEARCH ONLY — NOT INDEPENDENTLY REVIEWED; all entries remain on editorial hold.  
+**Status:** AUTHOR-SIDE RESEARCH ONLY — NOT INDEPENDENTLY REVIEWED; all entries remain on editorial hold. This note is not independent signoff.  
 **Frozen shortlist:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Frozen review-task file:** `d9b5dc04b3632ee263a6332b53f9c0d7b5990726`
 
