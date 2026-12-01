@@ -34,6 +34,8 @@ on:
       - 'tests/test_cefr1000_c1_signature_diverse_racism_upgrade_copyright_noble.py'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CIVILIAN-COALITION-CONTROVERSIAL-TRIAGE.json'
       - 'tools/audit_cefr1000_c1_civilian_coalition_controversial.py'
+      - 'tools/audit_cefr1000_c1_racism_spy_treasury.py'
+      - 'tests/test_cefr1000_c1_racism_spy_treasury.py'
       - 'tests/test_cefr1000_c1_civilian_coalition_controversial.py'
   workflow_dispatch:
 permissions:
@@ -99,6 +101,8 @@ jobs:
           python tools/audit_cefr1000_c1_civilian_coalition_controversial.py
           python -m unittest discover -s tests -p 'test_cefr1000_c1_civilian_coalition_controversial.py' -v
           python tests/test_cefr1000_evidence_notes.py
+          python tools/audit_cefr1000_c1_racism_spy_treasury.py
+          python -m unittest discover -s tests -p 'test_cefr1000_c1_racism_spy_treasury.py' -v
       - name: Exercise adversarial provenance regressions
         run: python -m unittest discover -s tests -p 'test_cefr1000_review_intake_provenance.py' -v
 
