@@ -164,20 +164,28 @@ def audit(root: Path = ROOT) -> list[str]:
         errors.append("source packet summary or zero-approval count mismatch")
 
     methods = packet.get("methodology_sources")
-    if not isinstance(methods, list) or len(methods) != 1:
+    if not isinstance(methods, list) or len(methods) != 1 or not isinstance(methods[0], dict):
         errors.append("exactly one Oxford CEFR methodology record is required")
     else:
         method = methods[0]
-        if (
-            method.get("publisher") != "Oxford University Press"
-            or method.get("url") != METHOD_URL
-            or method.get("observed_on") != OBSERVED
-            or method.get("retrieval_method") != "WEB_SEARCH_RESULT_EXTRACT"
-            or method.get("direct_page_opened") is not False
-            or method.get("direct_open_status") != "HTTP_403_FORBIDDEN"
-            or "not a word-level CEFR label" not in str(method.get("note", "")).lower()
-        ):
-            errors.append("Oxford CEFR methodology/access limitation is misrepresented")
+        method_fields = {
+            "publisher": "Oxford University Press",
+            "url": METHOD_URL,
+            "observed_on": OBSERVED,
+            "retrieval_method": "WEB_SEARCH_RESULT_EXTRACT",
+            "direct_open_status": "HTTP_403_FORBIDDEN",
+        }
+        for field, expected_value in method_fields.items():
+            actual_value = method.get(field)
+            if isinstance(actual_value, str):
+                actual_value = actual_value.strip()
+            if actual_value != expected_value:
+                errors.append(f"Oxford CEFR methodology field mismatch: {field}")
+        if type(method.get("direct_page_opened")) is not bool or method.get("direct_page_opened") is not False:
+            errors.append("Oxford CEFR methodology must retain direct_page_opened=false")
+        method_note = " ".join(str(method.get("note", "")).lower().split())
+        if "not a word-level cefr label" not in method_note:
+            errors.append("Oxford CEFR methodology must distinguish list alignment from word-level CEFR labels")
 
     task_by_id = {row.get("task_id"): row for row in task_rows if isinstance(row, dict)}
     shortlist_by_key = {(row.get("level"), row.get("word")): row for row in rows if isinstance(row, dict)}

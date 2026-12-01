@@ -135,6 +135,18 @@ class C1CivilianCoalitionControversialTests(unittest.TestCase):
         path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
         self.assertTrue(any("review-task blob SHA mismatch" in x for x in self.errors()))
 
+    def test_methodology_direct_open_claim_is_rejected(self):
+        data = self.packet()
+        data["methodology_sources"][0]["direct_page_opened"] = True
+        self.save_packet(data)
+        self.assertTrue(any("direct_page_opened=false" in x for x in self.errors()))
+
+    def test_methodology_must_not_call_wordlist_a_word_level_label(self):
+        data = self.packet()
+        data["methodology_sources"][0]["note"] = "Oxford lists are aligned to CEFR."
+        self.save_packet(data)
+        self.assertTrue(any("word-level CEFR labels" in x for x in self.errors()))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

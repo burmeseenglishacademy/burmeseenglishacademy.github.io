@@ -46,6 +46,9 @@ jobs:
       - run: python3 scripts/audit_cefr1000_level.py --level "${{ matrix.level }}"
       - name: Check synchronized shortlist/review mapping (not approval)
         run: python3 scripts/cefr1000_staging_gate.py --level "${{ matrix.level }}"
+      - name: Audit C1 dignity and harassment publisher research (report only)
+        if: matrix.level == 'C1'
+        run: python3 tools/audit_cefr1000_c1_dignity_harassment.py
   fail-closed-negative-tests:
     name: Provisional corruption and release-refusal regressions
     runs-on: ubuntu-latest
