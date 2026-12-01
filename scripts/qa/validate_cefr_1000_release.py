@@ -36,6 +36,13 @@ def normalise(value: Any) -> str:
     return " ".join(str(value or "").casefold().split())
 
 
+def matching_key(record: dict[str, Any]) -> tuple[Any, ...]:
+    headword = record.get("headword") if "headword" in record else record.get("word")
+    return (str(record.get("level")), normalise(headword), normalise(record.get("part_of_speech")),
+            normalise(record.get("source_path")), record.get("source_index"),
+            str(record.get("source_blob_sha", "")))
+
+
 def valid_iso_datetime(value: Any) -> bool:
     if not isinstance(value, str) or not value.strip():
         return False
@@ -116,9 +123,9 @@ def structural_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
     if len(task_ids) != len(set(task_ids)):
         errors.append("duplicate task_id detected in selected level(s)")
 
-    tasks_by_key: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    tasks_by_key: dict[tuple[Any, ...], list[dict[str, Any]]] = defaultdict(list)
     for task in selected_tasks:
-        tasks_by_key[(str(task.get("level")), normalise(task.get("headword")))].append(task)
+        tasks_by_key[matching_key(task)].append(task)
 
     seen_senses: dict[tuple[str, str, str, str], str] = {}
     for entry in selected_entries:
@@ -152,7 +159,7 @@ def structural_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
         else:
             seen_senses[sense_key] = str(entry.get("source_path"))
 
-        matches = tasks_by_key.get((str(item_level), normalise(word)), [])
+        matches = tasks_by_key.get(matching_key(entry), [])
         if len(matches) != 1:
             errors.append(f"{item_level} {word}: expected exactly one matching review task; found {len(matches)}")
             continue
@@ -214,8 +221,7 @@ def release_gate_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
     require(task_doc.get("independently_approved_by_level") == expected,
             "task independently_approved_by_level must be 200 at every level", errors)
 
-    entry_by_key = {(str(e.get("level")), normalise(e.get("word"))): e
-                    for e in entries if isinstance(e, dict)}
+    entry_by_key = {matching_key(e): e for e in entries if isinstance(e, dict)}
     dimensions = ("english_definition_review", "myanmar_meaning_review",
                   "original_example_review", "exact_sense_cefr_review",
                   "pronunciation_review", "named_entity_review",
@@ -224,7 +230,7 @@ def release_gate_errors(shortlist: dict[str, Any], task_doc: dict[str, Any],
     for task in tasks:
         level = str(task.get("level"))
         word = str(task.get("headword"))
-        key = (level, normalise(word))
+        key = matching_key(task)
         entry = entry_by_key.get(key)
         for field in dimensions:
             require(task.get(field) == "APPROVED",
