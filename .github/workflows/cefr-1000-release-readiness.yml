@@ -63,6 +63,10 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-COMPARATIVE-LEXICAL-CONFLICTS-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a2_comparative_lexical_conflicts.py"
       - "tests/test_cefr1000_a2_comparative_lexical_conflicts.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.md"
+      - "scripts/qa/audit_cefr1000_a2_verb_noun_pos_conflicts.py"
+      - "tests/test_cefr1000_a2_verb_noun_pos_conflicts.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CONTEXTUAL-NOUNS-AND-QUANTIFIERS-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a2_contextual_nouns_quantifiers.py"
       - "tests/test_cefr1000_a2_contextual_nouns_quantifiers.py"
@@ -330,7 +334,7 @@ jobs:
 
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity, a2-verb-noun-pos-sense-conflict-research-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -342,3 +346,19 @@ jobs:
           python-version: "3.12"
       - name: Fail closed unless every human and production gate is evidenced
         run: python scripts/qa/validate_cefr_1000_release.py --release-gate
+
+  
+  a2-verb-noun-pos-sense-conflict-research-integrity:
+    name: A2 verb/noun POS and exact-sense conflict integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run A2 POS/sense provenance and no-approval adversarial tests
+        run: python tests/test_cefr1000_a2_verb_noun_pos_conflicts.py
+      - name: Validate frozen Cambridge/Oxford observations and pending review state
+        run: python scripts/qa/audit_cefr1000_a2_verb_noun_pos_conflicts.py
