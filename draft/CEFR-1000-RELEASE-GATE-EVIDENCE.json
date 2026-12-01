@@ -75,25 +75,26 @@
     "unique_source_urls": 183,
     "latest_author_side_research": {
       "observed_on": "2026-12-02",
-      "tranche": "A2 core-sense exact-sense conflict research",
-      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.json",
-      "packet_blob_sha": "598000941751efbd5882ff7e5ad7ef65c42dabf7",
-      "records": 8,
+      "tranche": "A2 verb/noun POS and exact-sense conflict research",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.json",
+      "packet_blob_sha": "8e351742859cd710c415856d5c1956f3eaa469768",
+      "records": 10,
       "linked_task_ids": [
-        "CEFR1000-A2-0201",
-        "CEFR1000-A2-0203",
-        "CEFR1000-A2-0205",
-        "CEFR1000-A2-0206",
-        "CEFR1000-A2-0209",
-        "CEFR1000-A2-0210",
-        "CEFR1000-A2-0223",
-        "CEFR1000-A2-0225"
+        "CEFR1000-A2-0221",
+        "CEFR1000-A2-0226",
+        "CEFR1000-A2-0244",
+        "CEFR1000-A2-0247",
+        "CEFR1000-A2-0250",
+        "CEFR1000-A2-0251",
+        "CEFR1000-A2-0258",
+        "CEFR1000-A2-0278",
+        "CEFR1000-A2-0281",
+        "CEFR1000-A2-0291"
       ],
       "independent_review": false,
       "approval_count": 0,
       "canonical_shortlist_modified": false,
-      "canonical_review_tasks_modified": false,
-      "canonical_review_task_changes": "No canonical task fields changed; dated source URLs and observation dates remain in the separate research packet."
+      "canonical_review_tasks_modified": false
     },
     "independently_checked_by_level": {
       "A1": 0,
@@ -118,8 +119,8 @@
     "final_shortlist_audio_verified_clips": 0,
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
-    "browser_mobile_regression_run_id": 46727717275,
-    "browser_mobile_regression_status": "LATEST_FRESH_MATRIX_PENDING_AFTER_WEBKIT_ONLY_SYSTEM_DEPENDENCY_INSTALL_REPAIR; prior no-with-deps run failed due missing WebKit system libraries.",
+    "browser_mobile_regression_run_id": 46773777766,
+    "browser_mobile_regression_status": "20_STAGING_UI_TESTS_PASSED; FIVE_ADVERSARIAL_JOBS_FAILED_DUE_TO_KNOWN_TEST_FIXES; NOT_FINAL_APPROVED_MANIFEST_REGRESSION",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -210,12 +211,13 @@
       }
     },
     "latest_documentary_go_live_qc": {
-      "run_id": 46726796687,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46726796687",
-      "status": "completed",
+      "run_id": 46773777599,
+      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
       "conclusion": "success",
-      "tested_commit": "c8dbde84c188e4df95c20bb7fc33fb3e743d1c1d",
-      "scope": "documentary/report-only; protected production paths unchanged; not deployment"
+      "scope": "REPORT_ONLY_NO_DEPLOYMENT",
+      "protected_production_path_diff": "PASS_UNCHANGED",
+      "formal_preservation_receipt": false,
+      "production_deployment": false
     },
     "latest_browser_mobile_regression_attempt": {
       "run_id": 46737604717,
@@ -239,6 +241,28 @@
       "workflow_path": ".github/workflows/cefr1000-staging-qa.yml",
       "change": "npx playwright install --with-deps ${{ matrix.browser }}",
       "status": "COMMITTED_AWAITING_FRESH_ACTIONS_VERIFICATION"
+    },
+    "previous_author_side_research": {
+      "observed_on": "2026-12-02",
+      "tranche": "A2 core-sense exact-sense conflict research",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.json",
+      "packet_blob_sha": "598000941751efbd5882ff7e5ad7ef65c42dabf7",
+      "records": 8,
+      "linked_task_ids": [
+        "CEFR1000-A2-0201",
+        "CEFR1000-A2-0203",
+        "CEFR1000-A2-0205",
+        "CEFR1000-A2-0206",
+        "CEFR1000-A2-0209",
+        "CEFR1000-A2-0210",
+        "CEFR1000-A2-0223",
+        "CEFR1000-A2-0225"
+      ],
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": false,
+      "canonical_review_task_changes": "No canonical task fields changed; dated source URLs and observation dates remain in the separate research packet."
     }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
@@ -372,6 +396,97 @@
       "commit_status_records": 0,
       "independent_review": false,
       "approvals": 0
+    },
+    "latest_staging_structural_checks": {
+      "run_id": 46773777661,
+      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "conclusion": "success",
+      "jobs_passed": 8,
+      "jobs_failed": 0,
+      "per_level_logs": {
+        "A1": "200 provisional entries; errors=0",
+        "A2": "200 provisional entries; errors=0",
+        "B1": "200 provisional entries; errors=0",
+        "B2": "200 provisional entries; errors=0",
+        "C1": "200 provisional entries; errors=0"
+      },
+      "release_preflight": "PASS_CONTROLLED_DEFAULT_DENY; separately approved manifest missing; release blocked"
+    },
+    "latest_five_level_structural": {
+      "run_id": 46773777581,
+      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "conclusion": "success",
+      "jobs_passed": 13,
+      "jobs_failed": 0,
+      "per_level_logs": {
+        "A1": "200 provisional entries; 200 tasks; independently_verified=0; BLOCKED",
+        "A2": "200 provisional entries; 200 tasks; independently_verified=0; BLOCKED",
+        "B1": "200 provisional entries; 200 tasks; independently_verified=0; BLOCKED",
+        "B2": "200 provisional entries; 200 tasks; independently_verified=0; BLOCKED",
+        "C1": "200 provisional entries; 200 tasks; independently_verified=0; BLOCKED"
+      }
+    },
+    "latest_independent_evidence_gate": {
+      "run_id": 46773777712,
+      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "conclusion": "success",
+      "jobs_passed": 1,
+      "jobs_failed": 0,
+      "disposition": "CONTROLLED_RELEASE_DENIAL_EXPECTED",
+      "log": "Controlled Node.js release denial verified; 1000 provisional, zero independently approved."
+    },
+    "latest_documentary_go_live_qc": {
+      "run_id": 46773777599,
+      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "conclusion": "success",
+      "jobs_passed": 1,
+      "jobs_failed": 0,
+      "scope": "REPORT_ONLY_NO_DEPLOYMENT",
+      "protected_production_path_diff": "PASS_UNCHANGED",
+      "blockers": [
+        "0/1000 independent word-review packets",
+        "no separately approved release manifest",
+        "no matched final desktop/mobile regression",
+        "no formal production preservation receipt",
+        "no production deployment"
+      ],
+      "artifact_id": 15552693339,
+      "artifact_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777599/artifacts/15552693339"
+    },
+    "latest_browser_matrix": {
+      "run_id": 46773777766,
+      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "conclusion": "failure",
+      "browser_jobs": {
+        "desktop_chromium": "success_5_tests",
+        "mobile_chromium": "success_5_tests",
+        "desktop_webkit": "success_5_tests",
+        "mobile_webkit": "success_5_tests"
+      },
+      "browser_test_total": 20,
+      "adversarial_jobs_failed": 5,
+      "failure_causes": [
+        "A2 POS Oxford section-heading metadata corrected in commit 2859006316677bf11ecfe89b0ceb53709922f0a7",
+        "A2 contextual test repository-root path corrected in current report commit"
+      ],
+      "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
+      "physical_iphone_safari": false
+    },
+    "a2_pos_sense_conflict_attempt": {
+      "run_id": 46773674134,
+      "job_id": 143093669275,
+      "head_sha": "497a07c4fc4ac0527c69733649e0a4a87fd3955e",
+      "conclusion": "failure",
+      "reason": "Baseline failed because five Oxford A1 section-heading values were incorrectly set to the A2 section line.",
+      "repair_commit": "2859006316677bf11ecfe89b0ceb53709922f0a7",
+      "fresh_verification": "PENDING"
+    },
+    "a2_contextual_test_path_repair": {
+      "failed_run_id": 46773674134,
+      "job_id": 143093669347,
+      "conclusion": "failure",
+      "reason": "Test used parents[2] for repository root, one directory too high, causing the audit import to fail.",
+      "repair": "Change test root to Path(__file__).resolve().parents[1] in this commit; fresh verification pending."
     }
   },
   "additional_author_side_research": [
@@ -415,83 +530,60 @@
         "definition_example_sense_mismatch": 1,
         "independent_approvals": 0
       }
+    },
+    {
+      "observed_on": "2026-12-02",
+      "tranche": "A2 verb/noun POS and exact-sense conflict research",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.json",
+      "packet_blob_sha": "8e351742859cd710c415856d5c1956f3eaa469768",
+      "records": 10,
+      "task_ids": [
+        "CEFR1000-A2-0221",
+        "CEFR1000-A2-0226",
+        "CEFR1000-A2-0244",
+        "CEFR1000-A2-0247",
+        "CEFR1000-A2-0250",
+        "CEFR1000-A2-0251",
+        "CEFR1000-A2-0258",
+        "CEFR1000-A2-0278",
+        "CEFR1000-A2-0281",
+        "CEFR1000-A2-0291"
+      ],
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": false,
+      "candidate_findings": {
+        "records_with_level_or_sense_conflict": 10,
+        "cross_publisher_differences": 8,
+        "definition_example_sense_mismatches": 4
+      }
     }
   ],
   "latest_browser_mobile_regression_attempt": {
-    "run_id": 46737604717,
-    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46737604717",
-    "tested_commit": "95f3b01d626affb4a432430b436c8ff16a052d10",
+    "run_id": 46773777766,
+    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777766",
+    "tested_commit": "94556f6453993cb7f86192df384520f9bead47dc",
     "status": "COMPLETED_WITH_FAILURES",
     "conclusion": "failure",
     "jobs": {
-      "desktop-chromium": {
-        "job_id": 142965631344,
-        "conclusion": "success"
-      },
-      "mobile-chromium": {
-        "job_id": 142965631546,
-        "conclusion": "success"
-      },
-      "desktop-webkit": {
-        "job_id": 142965631529,
-        "conclusion": "failure"
-      },
-      "mobile-webkit": {
-        "job_id": 142965631668,
-        "conclusion": "failure"
-      },
-      "adversarial-A1": {
-        "job_id": 142965631504,
-        "conclusion": "failure"
-      },
-      "adversarial-A2": {
-        "job_id": 142965631399,
-        "conclusion": "failure"
-      },
-      "adversarial-B1": {
-        "job_id": 142965631468,
-        "conclusion": "failure"
-      },
-      "adversarial-B2": {
-        "job_id": 142965631471,
-        "conclusion": "failure"
-      },
-      "adversarial-C1": {
-        "job_id": 142965631366,
-        "conclusion": "failure"
-      },
-      "provisional-structure-C1": {
-        "job_id": 142965631513,
-        "conclusion": "failure"
-      }
+      "desktop_chromium": "success",
+      "mobile_chromium": "success",
+      "desktop_webkit": "success",
+      "mobile_webkit": "success",
+      "adversarial_A1": "failure",
+      "adversarial_A2": "failure",
+      "adversarial_B1": "failure",
+      "adversarial_B2": "failure",
+      "adversarial_C1": "failure"
     },
     "browser_tests": {
-      "desktop-chromium": 5,
-      "mobile-chromium": 5,
-      "desktop-webkit": 0,
-      "mobile-webkit": 0
+      "desktop_chromium": 5,
+      "mobile_chromium": 5,
+      "desktop_webkit": 5,
+      "mobile_webkit": 5
     },
-    "failure_analysis": {
-      "webkit": "Both WebKit jobs failed to launch because Ubuntu runner system dependencies were missing after the prior install-without-deps change.",
-      "adversarial": "Five level-specific adversarial suites and the C1 structural audit failed on tested commit 95f3b01d626affb4a432430b436c8ff16a052d10 because that snapshot's review-task blob was 03134501097a336007b88b4196aff3e87c88ab20, while the C1 audits pinned current task blob 2a4a098a23910ebdf56d1507fe69e5d822848477. At the browser-repair base commit fd052d52efa2c6d8b80034eebbbc31c801b75730, and on the current staging branch, the canonical review-task blob is 2a4a098a23910ebdf56d1507fe69e5d822848477. This resolves the snapshot mismatch in current branch content; a fresh Actions run is still required to verify the C1 tests.",
-      "c1_structure": "C1 provisional structural audit also failed on the frozen review-task blob SHA."
-    },
-    "repair": {
-      "workflow_path": ".github/workflows/cefr1000-staging-qa.yml",
-      "commit": "fd052d52efa2c6d8b80034eebbbc31c801b75730",
-      "change": "Install WebKit system dependencies only in WebKit matrix jobs; Chromium jobs install browser binaries only; timeout raised to 30 minutes.",
-      "status": "COMMITTED; fresh run after this repair is not yet verified"
-    },
-    "physical_iphone_safari_review": false,
-    "review_task_blob_snapshot": {
-      "tested_commit": "95f3b01d626affb4a432430b436c8ff16a052d10",
-      "tested_blob_sha": "03134501097a336007b88b4196aff3e87c88ab20",
-      "expected_current_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
-      "repair_base_commit": "fd052d52efa2c6d8b80034eebbbc31c801b75730",
-      "repair_base_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
-      "current_branch_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
-      "current_content_matches_audit_pin": true,
-      "fresh_actions_verification": "NOT_VERIFIED"
-    }
+    "failure_analysis": "20 staging UI tests passed after WebKit dependency repair; broad adversarial jobs failed because of the A2 Oxford section metadata and contextual test root bugs, both corrected in current staging changes. Not an approved-manifest regression.",
+    "physical_iphone_safari_review": false
   }
 }

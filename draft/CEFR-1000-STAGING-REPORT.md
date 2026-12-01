@@ -545,3 +545,58 @@ The canonical review-task file remains at 1,000 pending tasks. Existing task-fil
 ### Staging change-scope comparison
 
 A GitHub compare from the previously tested implementation commit `eda56ccdbbe18ee4893dd829a53c8b19643b3279` to staging report commit `3624c1ccb2f968a6b66241ba479042fcdfc02ea1` returned **48 commits ahead, 0 behind**. The changed-file list was limited to CEFR-1000 research packets, release-gate/staging documentation, QA scripts/tests and staging workflows. It contained no path for the 54 production lessons, separate IELTS 1,000-word bank or established George/Emma production audio. This is a useful diff-scope check, not a formal before/after checksum receipt; the preservation gate therefore remains NOT_VERIFIED.
+
+
+## Additional A2 POS, exact-sense and cross-level conflict research — 2 December 2026
+
+A new ten-record author-side packet covers believe, order, course, fact, mind, become, cause, set, mean and matter (existing A2 task IDs CEFR1000-A2-0221, 0226, 0244, 0247, 0250, 0251, 0258, 0278, 0281 and 0291).
+
+Key findings:
+- believe / become: Cambridge search extracts label the selected verb senses A2; Oxford's 3000 headword/POS list places the verbs at A1. These are publisher-level differences, not grounds for automatic releveling.
+- order: Cambridge's A2 noun sense is a restaurant request for food/drinks. The provisional ten-box commercial-order example is grammatical but does not instantiate that exact sense; Oxford lists the headword at A1.
+- course: the classes/study-plan noun sense is A1 in the Cambridge extract and Oxford list, challenging the provisional A2 placement.
+- fact: Cambridge's true-thing noun sense is A2; Oxford lists the noun headword at A1. Keep it separate from B1 “in fact” and B2 fact/fiction uses.
+- mind: the provisional noun definition selects Cambridge's B1 mental-capacity noun, while the current example selects the B1 phrase “change your mind”; A2 “do you mind/never mind” are different constructions. Oxford's A2 headword/POS listing does not resolve the exact sense.
+- cause: the current “make something happen” verb sense is Cambridge B2 in the captured extract, while Oxford lists the noun/verb headword at A2. The noun “cause” meaning reason/principle must not be conflated with the verb.
+- set: the current A2 row is a verb. Cambridge's captured put/place verb sense had no visible CEFR label; other verb senses are B1/B2. Oxford's POS-specific search extract says set verb B1 and set noun A2. Do not transfer the noun label to the verb.
+- mean: the provisional definition merges Cambridge's A2 “have a particular meaning” with the separate B1 “intend to express” sense; Oxford lists mean v. at A1.
+- matter: the current definition/example select Cambridge's B2 situation/subject noun; the A2 evidence found is the fixed expression “what's the matter?”, not the same count-noun use. Oxford lists the headword at A2.
+
+The Oxford 3000 PDF was opened and line-inspected: A1 section begins at line 4; the A2 section begins at line 919. Entries were observed at believe 77, become 69, course 177, fact 270, order 568, mean 476, cause 1044, matter 1401 and mind 1412. The Oxford set wordlist page returned HTTP 403; set noun A2 / set verb B1 remain search-result extracts. Cambridge records are publisher-owned search-result extracts observed 2026-12-02; the dictionary pages were not directly opened in this run. Oxford's headword/POS list is corroboration, not exact-sense certification. No automatic CEFR changes were made.
+
+Myanmar/editorial prompts: distinguish ယုံကြည်သည် from ထင်သည်; မှာယူမှု from အမိန့်; သင်တန်း from သင်ရိုး; အမှန်ဖြစ်ကြောင်း သိထားသည့်အချက် from generic information; စိတ် from anatomical ဦးနှောက်; ဖြစ်လာသည် for change of state; verb ဖြစ်စေသည် from noun အကြောင်းရင်း; ချထားသည် from သတ်မှတ်သည် for different set senses; ဆိုလိုသည် from ရည်ရွယ်သည်; and ကိစ္စ/အကြောင်းအရာ from the A2 question ဘာဖြစ်တာလဲ။. Proposed Burmese translations are editorial prompts, not independently approved.
+
+New files:
+- draft/CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.json
+- draft/CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.md
+- scripts/qa/audit_cefr1000_a2_verb_noun_pos_conflicts.py
+- tests/test_cefr1000_a2_verb_noun_pos_conflicts.py
+
+The new A2 test file has 49 test methods (one baseline plus 48 adversarial mutations). The packet and audit pin the canonical shortlist/task blob SHAs and exact task IDs, validate publisher hosts, CEFR label scope, Oxford PDF line/section provenance, Myanmar/example notes and no-approval boundaries. The Git blob SHA separator was repaired to an actual NUL byte in commit 94556f6453993cb7f86192df384520f9bead47dc. Oxford A1/A2 section-heading metadata and summaries were corrected in commit 2859006316677bf11ecfe89b0ceb53709922f0a7. The canonical shortlist and review-task files remain unchanged.
+
+### Fresh Actions evidence and repairs
+
+- [Run 46773777661](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777661), commit 94556f6453993cb7f86192df384520f9bead47dc: 8/8 jobs passed. Actual A1/A2/B1/B2/C1 structural logs each report 200 provisional entries and zero structural errors. The preflight adversarial/default-deny job passed; its log blocks release because the separately approved manifest is missing and three release gates remain failed.
+- [Run 46773777581](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777581), same commit: 13/13 jobs passed. The five level logs each report 200 provisional entries, 200 review tasks, 0 independently verified and release=BLOCKED.
+- [Run 46773777712](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777712), same commit: 1/1 job passed because the independent-evidence gate correctly denied release. Its log explicitly reports 1,000 provisional entries and zero independently approved.
+- [Run 46773777766](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777766), same commit: overall failure. Desktop Chromium, mobile Chromium, desktop WebKit and mobile WebKit each ran and passed five staging UI tests (20 browser tests total), confirming the WebKit system-dependency installation repair. Five broad adversarial-regression jobs failed: the A2 POS packet still had the section-heading metadata now corrected in 2859006316677bf11ecfe89b0ceb53709922f0a7, and the existing A2 contextual-nouns test used a repository-root path one directory too high. The latter is corrected to Path(__file__).resolve().parents[1] in this report commit. This was a staging UI matrix, not an approved-manifest release-candidate regression and not physical iPhone Safari.
+- [Run 46773777599](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777599), same commit: 1/1 documentary go-live QC job passed as a report-only audit. Its log reports 0/1,000 independent word-review packets, no approved release manifest, no matched final desktop/mobile regression, no formal production-preservation receipt, and no production deployment. It checked the documented Pages limits and passed the protected-production-path diff check (“protected production assets untouched by staging migration”). Artifact: [go-live blocker report](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777599/artifacts/15552693339). This does not constitute a formal checksum preservation receipt or deployment.
+- [Run 46773674134](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773674134), commit 497a07c4fc4ac0527c69733649e0a4a87fd3955e: the A2 POS research job failed its baseline because five Oxford A1 section-heading values were incorrectly set to the A2 line; the corrected section metadata is in 2859006316677bf11ecfe89b0ceb53709922f0a7. The A2 contextual-nouns job also failed because its test root was one directory too high; corrected in this commit. These failures are recorded rather than described as passes.
+- The fail-closed workflow run [46773777562](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777562) on commit 94556f6453993cb7f86192df384520f9bead47dc was cancelled before jobs began. Fresh verification of the corrected A2 POS job on the current staging head is still required.
+
+The new A2 packet is separate from the canonical review-task file; the existing task-file source-lead counts remain 127 tasks, 254 URL references and 183 unique URLs. The new ten-record packet is not silently added to those administrative counts.
+
+### Current release inventory
+
+| Level | Written | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+Final shortlist audio: 0/4,000 clips verified (1,000 headwords + 1,000 examples for each of George and Emma); real listening signoffs: 0. Physical iPhone Safari evidence: none. GitHub Pages production measurements: not verified. Formal production preservation receipt: absent. Production deployment: not confirmed. All entries remain on editorial hold and all mandatory release gates remain NOT_VERIFIED.
+
+**STAGING ONLY.** No merge, main write, public publish or deployment.

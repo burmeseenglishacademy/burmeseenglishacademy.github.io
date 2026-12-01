@@ -6,7 +6,7 @@ import json
 import sys
 import unittest
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from audit_cefr1000_a2_contextual_nouns_quantifiers import validate_data
 
