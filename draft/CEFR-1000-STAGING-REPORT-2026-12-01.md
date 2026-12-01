@@ -2,7 +2,7 @@
 
 **Scope:** The user-approved **1,000-total** A1–C1 project only. This report does not revive the superseded 5,000-word plan.  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
-**Latest fully verified staging snapshot (before this report-only addendum):** `dde40989d4307fdbfd93e3de5b3b86254b115bc6`. **Latest B1 research/audit code commit (not yet CI-verified):** `8086a14311deb1f2a50811e8d7ba725b2c41c427`. **Staging structural checks:** [run 46633015330 — 8/8 jobs succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015330). **Browser/mobile and adversarial QA:** [run 46633015452 — 15/15 jobs succeeded, including desktop/mobile Chromium and WebKit](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015452). **Five-level structural QA:** [run 46633015563 — 15/15 jobs succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015563). **Independent evidence gate:** [run 46633015468 — controlled denial verified](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015468). **Go-live documentary QC:** [run 46633015397 — 1/1 report-only blocker audit succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015397); no deployment occurred.
+**Latest fully verified staging snapshot (before this report-only addendum):** `dde40989d4307fdbfd93e3de5b3b86254b115bc6`. **Latest B1 research/audit code commit (not yet CI-verified):** `8086a14311deb1f2a50811e8d7ba725b2c41c427`. **Latest B2 research/workflow commit (not yet CI-verified):** `26365533772f1431ad0ab970e29ab3ff403a6600`. **Staging structural checks:** [run 46633015330 — 8/8 jobs succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015330). **Browser/mobile and adversarial QA:** [run 46633015452 — 15/15 jobs succeeded, including desktop/mobile Chromium and WebKit](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015452). **Five-level structural QA:** [run 46633015563 — 15/15 jobs succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015563). **Independent evidence gate:** [run 46633015468 — controlled denial verified](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015468). **Go-live documentary QC:** [run 46633015397 — 1/1 report-only blocker audit succeeded](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46633015397); no deployment occurred.
 **Disposition:** STAGING ONLY — NOT APPROVED FOR PUBLICATION.
 
 ## Exact inventory and review counts
@@ -1161,6 +1161,80 @@ The official [GitHub Pages limits](https://docs.github.com/en/pages/getting-star
 A recursive Git tree snapshot of staging commit `dde40989d4307fdbfd93e3de5b3b86254b115bc6` was complete (not truncated): **6,235 files, 157,345,930 bytes (150.06 MiB)**. GitHub repository metadata reported **127,762 KiB (124.77 MiB)**. These are source-tree/repository measurements, not the final published Pages artifact size or full historical storage. The actual published artifact bytes, real deployment duration, forecast/observed bandwidth and builds-per-hour remain unmeasured, so the hosting gate is **NOT VERIFIED**.
 
 The main branch head remained `dca0db7aa30118ecc18350db8dc406e6cac91554`; all changes in this run were pushed only to `cefr-5000-bilingual-qa-staging`. A path-SHA comparison between main and staging found no changed or missing paths among the 2,326 George-named, 2,326 Emma-named and one IELTS-named paths inspected. The documentary workflow also reported protected production assets untouched. This is not the missing formal preservation receipt for exactly 54 lessons, the IELTS bank, all production audio and privacy assets; that gate remains open.
+
+## B2 core exact-sense and bilingual triage — 2026-12-01
+
+**Status:** AUTHOR-SIDE RESEARCH ONLY — NOT INDEPENDENTLY REVIEWED. Ten existing B2 entries were investigated; no shortlist level, definition, Myanmar meaning, example or review/approval flag was changed.
+
+Added:
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-B2-CORE-EXACT-SENSE-TRIAGE.json` — ten frozen exact-sense records with source URLs, CEFR scope, provenance and bilingual/example QA prompts.
+- `draft/CEFR-1000-EVIDENCE-2026-12-01-B2-CORE-EXACT-SENSE-TRIAGE.md` — reviewer-facing summary.
+- `scripts/qa/audit_cefr1000_b2_core_exact_sense.py` and `tests/test_cefr1000_b2_core_exact_sense.py` — fail-closed source/task/label/hold/signoff integrity checks and 19 adversarial test cases.
+- A parallel `b2-core-exact-sense-research-integrity` job in `.github/workflows/cefr-1000-release-readiness.yml`, included in the release-readiness dependency set.
+
+### Main B2 findings
+
+| Headword | Observed evidence | Triage |
+|---|---|---|
+| personality | Cambridge B2 exact character sense | B2 alignment lead |
+| relief | Cambridge B2 exact emotional-relief sense; Oxford B2 noun headword/POS | B2 alignment lead |
+| resistance | Cambridge/Oxford exact definitions but no explicit CEFR label; Oxford “Preferences and decisions C1” is a topic tag, not CEFR | Provisional B2 unsubstantiated |
+| retail | Oxford B2 noun headword/POS; Cambridge exact Business English sense but no CEFR label | B2 alignment lead with limited exact-sense CEFR evidence |
+| shame | Cambridge C1 guilt/shame sense; Oxford B2 noun headword/POS; Cambridge separately labels “a shame” (disappointment) A2 | Cross-publisher/scope tension |
+| somewhat | Cambridge C1 “to some degree”; Oxford entry nearby-word label A2; separate Oxford search-index extract surfaced B2 without stable locator | Major unresolved publisher/index conflict |
+| surely | Cambridge B2 certainty/near-certainty sense; Oxford B1 topic label is not CEFR | B2 lead; pragmatic nuance matters |
+| absolute | Cambridge B2 complete/total sense; Oxford B2 adjective headword/POS | B2 alignment lead |
+| advertising | Cambridge B2 commercial-activity sense; Oxford A2 noun headword/POS | Cross-publisher tension |
+| constant | Cambridge B2 frequent/persistent sense vs C2 unchanged-level sense | Example selects B2; frozen definition conflates senses |
+
+The source extracts were observed on **2026-12-01**. Cambridge and Oxford direct page access was not confirmed; direct opens returned HTTP 403. Oxford word-list tags are retained as headword/POS evidence only. “Intermediate English”, Oxford topic taxonomy labels and OPAL tags are not treated as CEFR labels. No publisher disagreement was resolved by majority vote.
+
+### Myanmar and example QA prompts
+
+Priority issues for a fluent independent reviewer:
+- **resistance:** `ခုခံဆန့်ကျင်မှု` may imply physical defence; the target is opposition to a proposal.
+- **shame:** the current gloss may understate guilt; distinguish shame from embarrassment and guilt.
+- **somewhat:** `တစ်စိတ်တစ်ပိုင်း` may mean “partly”, not “to some degree”.
+- **surely:** `သေချာပေါက်၊ ဧကန်မုချ` may overstate certainty and miss the speaker's expectation of agreement.
+- **constant:** `အဆက်မပြတ်ဖြစ်သော` fits the example; `တည်မြဲသော` belongs to the separate unchanged-level sense.
+- The other six entries have sense-aligned first-pass Myanmar glosses, but still require fluent independent signoff.
+
+All ten examples are grammatically sound at first-pass review. This is an author-side observation only, not an independent grammar review.
+
+### Review-task source inventory — supersedes earlier totals
+
+The task file was updated only in `source_evidence_urls` and `source_observed_on` for eight additional B2 tasks (0601–0605 and 0608–0610). The existing somewhat/surely task source leads were retained. No reviewer, review dimension, hold or approval field was changed.
+
+- Review-task blob: `bc21f1d56331bc6bd691a91c36e87336333b4e95`
+- Task update commit: `02d921916e67776dec038277320e8cb84a5186cf`
+- Total dated source-lead tasks: **75**
+- Total task-level URL entries: **159**
+
+| Level | Tasks with author-side source leads | Task-level URL entries |
+|---|---:|---:|
+| A1 | 2 | 2 |
+| A2 | 2 | 2 |
+| B1 | 15 | 17 |
+| B2 | 14 | 39 |
+| C1 | 42 | 99 |
+| **Total** | **75** | **159** |
+
+These are author-side research leads, not direct publisher verification, independent checks or approvals.
+
+### B2 integrity and CI status
+
+Key commits:
+- Research packet JSON (corrected counts): `292ed2a8c346350a81c5d60cdbe84dae8a7425ed`
+- Research note: `2f92049e08f3d9d13f9703996476b5c742d8ba35`
+- B2 adversarial tests: `7fa170f1b04f29498e8a46638c2d068c663116ce`
+- B2 audit Git-blob NUL-separator repair: `efa649f52cf6cdc4106c6eb65ad3f31e54bb20b4`
+- B2 workflow job: `26365533772f1431ad0ab970e29ab3ff403a6600`
+
+The workflow now runs B2 provenance tests and the audit in parallel with the existing five level-structure jobs and other research-integrity jobs. **The new B2 job is NOT VERIFIED:** the connected commit-run lookup returned no PR-triggered runs for the workflow push, and the commit combined-status endpoint returned no status records. No B2 run ID, job conclusion or log was available; no CI pass is claimed. The 19 tests are authored but their GitHub Actions execution remains unverified.
+
+The previous verified staging/browser runs listed above remain evidence for their earlier commits only; they do not verify this B2 addition. Physical iPhone Safari and real audio listening are still not evidenced.
+
+WordNet synset mapping remains unperformed; no synset IDs are claimed. Named-entity/canonical-form screening remains pending. All ten B2 entries remain editorially held, all review dimensions remain pending, and independent approvals remain 0.
 
 ## Current release decision
 
