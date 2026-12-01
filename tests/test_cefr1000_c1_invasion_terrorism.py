@@ -110,6 +110,14 @@ class InvasionTerrorismPacketTests(unittest.TestCase):
         self.save(data)
         self.assertTrue(any("Oxford 5000 PDF headword line range mismatch" in e for e in audit(self.root)))
 
+    def test_note_review_task_blob_pin_must_match_packet(self):
+        path = self.root / FILES[1]
+        content = path.read_text(encoding="utf-8")
+        content = content.replace("d9b5dc04b3632ee263a6332b53f9c0d7b5990726",
+                                  "b1272a7a74b885547d7feb7b10574ed3cce7bf0a")
+        path.write_text(content, encoding="utf-8")
+        self.assertTrue(any("stale or missing review_tasks_blob_sha" in e for e in audit(self.root)))
+
     def test_shortlist_blob_drift_fails(self):
         path = self.root / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
         path.write_text(path.read_text(encoding="utf-8") + " ", encoding="utf-8")
