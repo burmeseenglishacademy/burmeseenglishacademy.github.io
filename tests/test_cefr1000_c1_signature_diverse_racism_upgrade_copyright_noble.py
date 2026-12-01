@@ -103,11 +103,11 @@ class C1PacketAuditTests(unittest.TestCase):
         self.assertTrue(any("line range cannot be claimed" in x for x in self.errors(p,s,t)))
 
     def test_20_editorial_hold_cannot_be_removed(self):
-        p,s,t=self.mutated(); s["entries"][3]["editorial_hold"]=False
+        p,s,t=self.mutated(); s["entries"][803]["editorial_hold"]=False
         self.assertTrue(any("editorial hold removed" in x for x in self.errors(p,s,t)))
 
     def test_21_shortlist_review_flag_cannot_be_forged(self):
-        p,s,t=self.mutated(); s["entries"][3]["reviewed_english"]=True
+        p,s,t=self.mutated(); s["entries"][803]["reviewed_english"]=True
         self.assertTrue(any("must remain false" in x for x in self.errors(p,s,t)))
 
     def test_22_task_approval_cannot_be_forged(self):
