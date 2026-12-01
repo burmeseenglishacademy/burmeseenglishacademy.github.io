@@ -12,13 +12,13 @@
 | Level | Written shortlist entries | Independent checks completed | Independently approved | Tasks with author-side source leads |
 |---|---:|---:|---:|---:|
 | A1 | 200 | 0 | 0 | 32 |
-| A2 | 200 | 0 | 0 | 23 |
+| A2 | 200 | 0 | 0 | 15 |
 | B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **135** |
+| **Total** | **1,000** | **0** | **0** | **127** |
 
-The review-task file contains 1,000 tasks, 263 source-URL references (192 unique URLs) across 135 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 23/41, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 254 source-URL references (183 unique URLs) across 127 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -377,7 +377,7 @@ Four entries align with an A2 Cambridge sense:
 
 The packet includes reviewer prompts for Burmese precision and original example grammar. Proposed Myanmar translations are explicitly review prompts, not accepted copy. Examples include `တစ်စိတ်တစ်ပိုင်း` rather than generic `အစိတ်အပိုင်း` for the A2 “some but not all” sense of **part**, and `စာရွက်ရဲ့ ဒီဘက်ခြမ်း` as a candidate for the paper-surface sense of **side**.
 
-Eight A2 review tasks now carry dated Cambridge URLs (nine new URL references after de-duplication) and observation date 2026-12-02. Their review dimensions remain `PENDING`; reviewer assignment, identity, signatures and approvals remain absent/false. The canonical shortlist is unchanged and all 1,000 editorial holds remain in place.
+The research packet retains dated Cambridge source URLs and observation dates for eight A2 task IDs. The canonical review-task file remains byte-identical to its frozen baseline; review dimensions remain `PENDING`, reviewer assignment, identity, signatures and approvals remain absent/false. The canonical shortlist is unchanged and all 1,000 editorial holds remain in place.
 
 New safeguards:
 - `scripts/qa/audit_cefr1000_a2_core_sense_conflicts.py` — frozen blob, task linkage, exact-sense label set, source-host/path/date, HTTP-403 provenance, review-pending and release-boundary checks.
@@ -390,7 +390,9 @@ These checks are author-side provenance safeguards, not independent linguistic r
 
 The latest browser matrix attempt, [run 46727717275](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717275), tested staging commit `eda56ccdbbe18ee4893dd829a53c8b19643b3279`. Desktop Chromium, mobile Chromium and mobile WebKit jobs succeeded; mobile WebKit logged five passing tests. Desktop WebKit was cancelled during `npx playwright install --with-deps webkit`, while apt was installing a large set of system packages. Its browser test step never started. This is a cancelled dependency-install step, not a failing WebKit assertion.
 
-The workflow `.github/workflows/cefr1000-staging-qa.yml` was repaired to use `npx playwright install ${{ matrix.browser }}` without `--with-deps`; Ubuntu 24.04 hosted runners already provide the browser system libraries. Commit: `95f3b01d626affb4a432430b436c8ff16a052d10`. A fresh full desktop/mobile browser matrix on the current release candidate is still required.
+A first dependency repair removed `--with-deps` from all browser installs (commit `95f3b01d626affb4a432430b436c8ff16a052d10`), but the resulting [run 46737604717](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46737604717) failed both WebKit jobs because the Ubuntu runner lacked required WebKit system libraries. The same run's adversarial jobs exposed stale pinned review-task blob references after an earlier task-metadata experiment. The canonical review-task file has now been restored byte-identically to its original blob `2a4a098a23910ebdf56d1507fe69e5d822848477`; all eight new source URLs remain in the separate research packet, so no task review fields or baseline pins need to change.
+
+The browser workflow was repaired again: only WebKit matrix jobs now run `npx playwright install --with-deps webkit`; Chromium jobs install Chromium without apt dependencies; matrix timeout is 30 minutes. Commit: `fd052d52efa2c6d8b80034eebbbc31c801b75730`. A fresh full desktop/mobile browser matrix on the current release candidate remains required.
 
 The last verified release-readiness run before this tranche is [run 46727717712](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46727717712), tested commit `eda56ccdbbe18ee4893dd829a53c8b19643b3279`. All 17 preflight jobs passed, including five-level structure, whole-manifest 200-per-level counts, A2 lexical-conflict research (38 adversarial tests), and the shared source/C1 integrity job. The final human-evidence/production gate failed closed as expected. Its log explicitly reports missing independent approvals/signatures for the 1,000 entries, 4,000 George/Emma clips and real listening signoffs, current-release browser regression, physical iPhone evidence, hosting measurements, production deployment and preservation receipts.
 
@@ -401,21 +403,21 @@ A prior browser run [46714598355](https://github.com/burmeseenglishacademy/burme
 | Level | Written | Independently checked | Approved | Source-lead tasks |
 |---|---:|---:|---:|---:|
 | A1 | 200 | 0 | 0 | 32 |
-| A2 | 200 | 0 | 0 | 23 |
+| A2 | 200 | 0 | 0 | 15 |
 | B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **135** |
+| **Total** | **1,000** | **0** | **0** | **127** |
 
-There are 263 source-URL references (192 unique URLs) across the 135 author-side source-lead tasks. These remain research leads, not independent verification. All 1,000 entries remain on editorial hold; all five review dimensions and the additional named-entity, historical WordNet, cross-level and CEFR-risk review dimensions remain pending.
+There are 254 source-URL references (183 unique URLs) across the 127 author-side source-lead tasks. These remain research leads, not independent verification. All 1,000 entries remain on editorial hold; all five review dimensions and the additional named-entity, historical WordNet, cross-level and CEFR-risk review dimensions remain pending.
 
 **Latest code/evidence commits in this run:**
-- Review-task metadata: `31f965418c3299ad08497fc4abdc4272b1eb71b3`, then `8ed56bd8bcc5619dbe94b0c3cb5ea12be2347bcd`.
+- The canonical review-task file was restored byte-identically to its frozen baseline in commit `b66d407116ff9e76179dab43b9b199d241c71e17`; source URLs remain in the packet, not in the task file.
 - A2 packet: `2fa0d6d7522f00e1f857c1f3d3dbcf9e22926bdc`; packet blob `004b543bf5935eddb454a52322f0fef399eea653`.
 - Editorial note: `855e58521959df8c50c62f3b928c8c2044a1beaa`.
-- Audit/test additions and repairs: `ebb885f5c90d06c741fdb40d49907a3172099739`, `617ac9bc998e7dd6203a0e00581a826d07af5a96`, `f000b8a9526a459f4d75c449993832ce38261187`, `9ac4c64510f22e0b0e4925ab1577f830f907a934`, `5d39da0ef232b850b6e6e9e7e35f2788d0882b22`.
+- Audit/test additions and repairs: `ebb885f5c90d06c741fdb40d49907a3172099739`, `617ac9bc998e7dd6203a0e00581a826d07af5a96`, `f000b8a9526a459f4d75c449993832ce38261187`, `9ac4c64510f22e0b0e4925ab1577f830f907a934`, `5d39da0ef232b850b6e6e9e7e35f2788d0882b22`, `a675e0f61409858de3d3690a190e3518743554c9`, `79206bd2a584348f2db64d5f360d9500280af781`.
 - Parallel release-workflow integration: `9137a3461d73a5b76115ddd507b003e2b222f5fc`.
-- Browser install repair: `95f3b01d626affb4a432430b436c8ff16a052d10`.
-- Release-gate evidence update: `99d0b1487f2a4ad5549201bf96f478b091cde7f2`.
+- Browser install repair: `95f3b01d626affb4a432430b436c8ff16a052d10`, then `fd052d52efa2c6d8b80034eebbbc31c801b75730`.
+- Release-gate evidence update: `99d0b1487f2a4ad5549201bf96f478b091cde7f2`, then `be8b30f97862c3c67b633caf4de68c8cfae5b647`.
 
 All seven mandatory release gates remain `NOT_VERIFIED`. No audio generation/listening, physical iPhone QA, hosting measurement, preservation receipt or production deployment is claimed. **STAGING ONLY.**
