@@ -40,10 +40,10 @@ class CoreSenseTests(unittest.TestCase):
   p=copy.deepcopy(PACKET); self.record(p,"line")["source_observations"][0]["search_extract"]=""; self.assertTrue(self.errors(p=p))
  def test_source_cannot_claim_independent_review(self):
   p=copy.deepcopy(PACKET); self.record(p,"show")["source_observations"][0]["independent_review"]=True; self.assertTrue(self.errors(p=p))
- def test_task_url_must_cover_each_observation(self):
-  t=copy.deepcopy(TASKS); self.task(t,"part")["source_evidence_urls"].pop(); self.assertTrue(self.errors(t=t))
- def test_task_observation_date_required(self):
-  t=copy.deepcopy(TASKS); self.task(t,"world")["source_observed_on"]=None; self.assertTrue(self.errors(t=t))
+ def test_packet_observation_url_required(self):
+  p=copy.deepcopy(PACKET); self.record(p,"part")["source_observations"][0]["source_url"]="https://example.org/part"; self.assertTrue(self.errors(p=p))
+ def test_packet_observation_date_required(self):
+  p=copy.deepcopy(PACKET); self.record(p,"world")["source_observations"][0]["observed_on"]=None; self.assertTrue(self.errors(p=p))
  def test_task_approval_cannot_be_fabricated(self):
   t=copy.deepcopy(TASKS); self.task(t,"world")["approval"]=True; self.assertTrue(self.errors(t=t))
  def test_task_review_status_cannot_be_promoted(self):
