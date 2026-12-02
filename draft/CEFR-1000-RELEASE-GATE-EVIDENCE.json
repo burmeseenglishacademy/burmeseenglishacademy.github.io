@@ -119,8 +119,8 @@
     "final_shortlist_audio_verified_clips": 0,
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
-    "browser_mobile_regression_run_id": 46774951040,
-    "browser_mobile_regression_status": "IN_PROGRESS; CHROMIUM_DESKTOP_AND_MOBILE_5_TESTS_EACH_PASSED; ALL_FIVE_ADVERSARIAL_JOBS_PASSED; WEBKIT_JOBS_PENDING",
+    "browser_mobile_regression_run_id": 46775124009,
+    "browser_mobile_regression_status": "CURRENT_RUN_IN_PROGRESS; PREVIOUS_STAGING_MATRIX_46774951040_PASSED_20_TESTS; NO_PHYSICAL_IPHONE_EVIDENCE",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -171,11 +171,11 @@
       }
     },
     "latest_release_readiness_run": {
-      "run_id": 46774951016,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
-      "conclusion": "failure_fail_closed_as_expected",
-      "research_and_structural_jobs_passed": 21,
-      "human_evidence_gate": "failure_missing_human_and_production_evidence",
+      "run_id": 46775123956,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "status": "in_progress",
+      "research_and_whole_manifest_structural_jobs_passed": true,
+      "human_evidence_gate": "queued",
       "release_allowed": false
     },
     "latest_documentary_go_live_qc": {
@@ -232,11 +232,11 @@
       "canonical_review_tasks_modified": false,
       "canonical_review_task_changes": "No canonical task fields changed; dated source URLs and observation dates remain in the separate research packet."
     },
-    "current_staging_head": "13f21767df7e7b1096e024bd1fc757382f1be472",
-    "latest_verified_ci_commit": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+    "current_staging_head": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
+    "latest_verified_ci_commit": "13f21767df7e7b1096e024bd1fc757382f1be472",
     "latest_staging_structural_qa": {
-      "run_id": 46774951039,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "run_id": 46775123910,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0
@@ -431,9 +431,11 @@
       "artifact_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777599/artifacts/15552693339"
     },
     "latest_browser_matrix": {
-      "run_id": 46773777766,
-      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
-      "conclusion": "failure",
+      "run_id": 46774951040,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "conclusion": "success",
+      "jobs_passed": 15,
+      "jobs_failed": 0,
       "browser_jobs": {
         "desktop_chromium": "success_5_tests",
         "mobile_chromium": "success_5_tests",
@@ -441,13 +443,9 @@
         "mobile_webkit": "success_5_tests"
       },
       "browser_test_total": 20,
-      "adversarial_jobs_failed": 5,
-      "failure_causes": [
-        "A2 POS Oxford section-heading metadata corrected in commit 2859006316677bf11ecfe89b0ceb53709922f0a7",
-        "A2 contextual test repository-root path corrected in current report commit"
-      ],
+      "adversarial_jobs_passed": 5,
       "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
-      "physical_iphone_safari": false
+      "physical_iphone_safari_review": false
     },
     "a2_pos_sense_conflict_attempt": {
       "run_id": 46773674134,
@@ -466,26 +464,26 @@
       "repair": "Change test root to Path(__file__).resolve().parents[1] in this commit; fresh verification pending."
     },
     "latest_a2_pos_sense_conflict": {
-      "run_id": 46774951016,
-      "job_id": 143097904325,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "run_id": 46775123956,
+      "job_id": 143098555869,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
       "conclusion": "success",
       "tests": 49,
       "audit": "PASS: ten A2 author-side records, Cambridge/Oxford provenance, bilingual/example notes and no-approval boundary.",
       "independent_approval": 0
     },
     "latest_a2_contextual_nouns": {
-      "run_id": 46774951016,
-      "job_id": 143097904659,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "run_id": 46775123956,
+      "job_id": 143098556151,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
       "conclusion": "success",
       "tests": 61,
       "audit": "PASS: eight A2 publisher-source records, exact task linkage, frozen bilingual snapshots and pending approval boundary."
     },
     "latest_whole_manifest_structural": {
-      "run_id": 46774951016,
-      "job_id": 143098351023,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "run_id": 46775123956,
+      "job_id": 143098921511,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
       "conclusion": "success",
       "per_level": {
         "A1": "200 provisional; errors=[]",
@@ -513,21 +511,20 @@
       "note": "Release denial only; no deployment or approval."
     },
     "latest_staging_structural_qa": {
-      "run_id": 46774951039,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "run_id": 46775123910,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0
     },
     "latest_fail_closed_qa": {
-      "run_id": 46774951016,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
-      "conclusion": "failure_fail_closed_as_expected",
+      "run_id": 46775123956,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "status": "in_progress",
       "jobs_total": 22,
-      "jobs_success": 21,
-      "jobs_failed": 1,
-      "research_and_structural_jobs_all_passed": true,
-      "human_evidence_gate_job_id": 143098431638,
+      "research_and_structural_jobs_passed": 21,
+      "human_evidence_gate_job_id": 143099020272,
+      "human_evidence_gate_status": "queued",
       "release_allowed": false
     },
     "latest_staging_structural_checks_attempt": {
@@ -537,21 +534,21 @@
       "note": "Several level-specific structural jobs passed; cross-level/release-refusal jobs still running."
     },
     "latest_browser_matrix_attempt": {
-      "run_id": 46774951040,
-      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "run_id": 46775124009,
+      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
       "status": "in_progress",
       "browser_jobs": {
-        "desktop_chromium": "in_progress",
-        "mobile_chromium": "in_progress",
+        "desktop_chromium": "success_5_tests",
+        "mobile_chromium": "success_5_tests",
         "desktop_webkit": "in_progress",
         "mobile_webkit": "in_progress"
       },
       "adversarial_jobs": {
-        "A1": "in_progress",
-        "A2": "in_progress",
-        "B1": "in_progress",
-        "B2": "queued",
-        "C1": "in_progress"
+        "A1": "success",
+        "A2": "success",
+        "B1": "success",
+        "B2": "success",
+        "C1": "success"
       },
       "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
       "physical_iphone_safari_review": false
@@ -632,21 +629,18 @@
     "run_id": 46774951040,
     "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774951040",
     "tested_commit": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
-    "status": "IN_PROGRESS",
-    "conclusion": null,
-    "browser_jobs": {
-      "desktop_chromium": "success_5_tests",
-      "mobile_chromium": "success_5_tests",
-      "desktop_webkit": "in_progress",
-      "mobile_webkit": "in_progress"
+    "status": "COMPLETED_SUCCESS_STAGING_UI_ONLY",
+    "conclusion": "success",
+    "jobs_passed": 15,
+    "jobs_failed": 0,
+    "browser_tests": {
+      "desktop_chromium": 5,
+      "mobile_chromium": 5,
+      "desktop_webkit": 5,
+      "mobile_webkit": 5
     },
-    "adversarial_jobs": {
-      "A1": "success",
-      "A2": "success",
-      "B1": "success",
-      "B2": "success",
-      "C1": "success"
-    },
+    "browser_test_total": 20,
+    "adversarial_jobs_passed": 5,
     "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
     "physical_iphone_safari_review": false
   }
