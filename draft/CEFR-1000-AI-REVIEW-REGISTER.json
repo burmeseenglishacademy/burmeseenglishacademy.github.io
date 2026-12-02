@@ -28,22 +28,24 @@
     "source_register_path": "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json",
     "source_register_blob_sha": "0d2f469fa6a79e91725c73a1d7cda3a7518dddac",
     "b2_third_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
-    "b2_third_tranche_packet_blob_sha": "ef03f7c52b5b62e8102247502269b411758e05d5"
+    "b2_third_tranche_packet_blob_sha": "ef03f7c52b5b62e8102247502269b411758e05d5",
+    "a1_common_verb_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+    "a1_common_verb_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a"
   },
   "summary": {
     "total": 1000,
-    "ai_reviewed": 10,
-    "pending_ai_review": 990,
-    "ai_reviewed_hold": 10,
+    "ai_reviewed": 20,
+    "pending_ai_review": 980,
+    "ai_reviewed_hold": 20,
     "ai_reviewed_pass": 0,
     "release_eligible": 0
   },
   "counts_by_level": {
     "A1": {
       "total": 200,
-      "ai_reviewed": 0,
-      "pending": 200,
-      "hold": 0
+      "ai_reviewed": 10,
+      "pending": 190,
+      "hold": 10
     },
     "A2": {
       "total": 200,
@@ -721,9 +723,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/read",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "look at written words or symbols and understand their meaning",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition selects the ordinary written-word comprehension sense and matches the example."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ဖတ်သည် is the standard concise verb. The sentence supplies a clear object, so the shorter gloss is adequate; စာဖတ်သည် may be used in fuller prose but is not required in the headword gloss."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I read a book every night is grammatical present simple for a habit and selects the written-word sense. The headword has a pronunciation-changing past form /red/; the present example uses /riːd/."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official search extract labels this written-word verb sense A1, but the dictionary page itself was not directly accessible in this observation."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "The past-tense form is spelt read but pronounced /red/. This is morphology and pronunciation ambiguity, not evidence that the selected present-tense written-word sense belongs to another CEFR level."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established for this shortlist row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The lowercase form is used as an ordinary verb. No exhaustive proper-name, title, brand or homograph screen is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Only one Cambridge search-index observation is captured; direct page access and an independent second publisher's exact-sense label are not confirmed."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge English Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/read",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "look at written words or symbols and understand their meaning",
+            "search_extract": "to look at words or symbols and understand what they mean",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Retain the present-tense written-word sense and current example. Keep the audio pronunciation tied to present /riːd/ in the example and record the past-form homograph separately; keep the A1 placement on hold pending stronger source access and provenance resolution.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0032",
@@ -785,9 +868,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/have",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "own something",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The current definition says own or possess, but the example I have two sisters uses have to express a family relationship, not literal ownership. The definition should cover the selected relational/existence use or the example should be changed to match ownership."
+          },
+          "myanmar_meaning": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "ရှိသည် fits the family-relationship example. ပိုင်ဆိုင်သည် suggests possession/ownership and is not a natural interchangeable gloss for having sisters."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I have two sisters is grammatical and idiomatic; have + noun phrase expresses a family relationship."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's search extract labels the selected have verb sense A1, but direct page access was not confirmed and the source record's 'own something' summary does not fully match the relationship example."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Have also has separate A1 illness and eating/drinking patterns, A2 experience patterns and B1 causative uses. This record must identify one coherent target sense rather than merge them."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The selected form is an ordinary verb; exhaustive entity screening is not claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The exact-sense source lead and the entry's definition/example alignment both need resolution."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/have",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "own something",
+            "search_extract": "to own something",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Either revise the definition to the relationship sense used in 'I have two sisters' or replace the example with a clear ownership example; do not present ပိုင်ဆိုင်သည် as an interchangeable gloss for family relationships.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0035",
@@ -929,9 +1093,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/like?topic=also-extra-and-in-addition",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "enjoy or approve of something or someone",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition describes the enjoyment/approval verb sense selected by the song example."
+          },
+          "myanmar_meaning": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "ကြိုက်သည် is more conversational and direct for an A1 learner. နှစ်သက်သည် is more formal; ကြိုက်နှစ်သက်သည် is understandable but less simple as a beginner gloss."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I like this song is grammatical and natural with like + noun phrase."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official search extract labels the selected enjoyment verb sense A1, but direct page access is not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Keep would like for polite wanting as a separate construction and the preposition like meaning similar to as a distinct B1 use; the current example selects the enjoyment verb."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The lowercase form is an ordinary verb in this example; no exhaustive entity screen is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "One Cambridge search-index label is captured; direct page access and a second exact-sense publisher source are not confirmed."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge English Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/like?topic=also-extra-and-in-addition",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "enjoy or approve of something or someone",
+            "search_extract": "to enjoy or approve of something or someone",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Use ကြိုက်သည် as the primary learner gloss and keep the current example. Do not merge the polite would like construction or the preposition into this verb sense.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0042",
@@ -1013,9 +1258,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/know?q=know_1",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "have knowledge or information in one's mind",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The phrase 'information or understanding' merges knowledge of a fact with the distinct understanding/familiarity senses; the example selects knowing an answer."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "သိသည် is concise and accurate for knowing the answer. Avoid adding နားလည်သည် as an unrestricted synonym because it shifts toward understanding."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I know the answer is grammatical and idiomatic; the present simple expresses a current state of knowledge."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official search extract labels the information/knowledge sense A1, but direct page access was not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Knowing a language is separately labelled A2 and being familiar with a person, place or subject B1 in the source notes; keep those uses apart from knowing a fact/answer."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Ordinary verb use; no exhaustive entity screening is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The single search-index CEFR observation is not direct-page or independent cross-publisher confirmation."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/know?q=know_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "have knowledge or information in one's mind",
+            "search_extract": "to have knowledge or information about something in your mind",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Narrow the definition to having knowledge or information about a fact. Keep သည် and the current example; retain the A1 label as provisional.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0046",
@@ -1037,9 +1363,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/see?topic=using-the-eyes",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "be conscious of what is around you by using your eyes",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "The definition identifies visual perception, though 'notice' can imply deliberate attention; the example's can see construction expresses perception rather than deliberate noticing."
+          },
+          "myanmar_meaning": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "မြင်သည် is the precise visual-perception gloss. တွေ့သည် may mean meet, encounter or find and should not be listed as an unrestricted synonym for this sense."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I can see the moon is grammatical with can + bare infinitive and selects visual perception."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official search extract labels an A1 visual-perception sense; direct page access was not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Cambridge also labels a separate meet/visit sense A1 and an understand/realise sense B1. The current example selects only eyesight perception."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The selected item is an ordinary verb; no exhaustive entity screen is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The exact-sense label is preserved as an author-side search extract, not independently confirmed source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge English Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/see?topic=using-the-eyes",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "be conscious of what is around you by using your eyes",
+            "search_extract": "to be conscious of what is around you by using your eyes",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Use မြင်သည် as the primary gloss for this example and remove or separately label တွေ့သည်. Keep visual perception distinct from meeting and understanding senses.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0047",
@@ -1081,9 +1488,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/want",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "wish for a particular thing or plan of action",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "To wish to have or do something is a concise description of the selected desire sense and fits the noun-object example."
+          },
+          "myanmar_meaning": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "လိုချင်သည် is the direct everyday equivalent. ဆန္ဒရှိသည် is more formal and abstract; presenting both as interchangeable beginner glosses obscures register."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I want some water is grammatical and idiomatic with an uncountable noun. It is a direct statement of desire, not a polite request."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official search extract labels the selected desire sense A1; direct dictionary-page access was not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "The example selects want + noun phrase. Keep want to + verb, want someone to do something, and would like as separate constructions; the latter is commonly used for polite requests."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The lowercase form is used as an ordinary verb; exhaustive entity screening is not claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "A single search-index CEFR observation is a useful author-side lead, not sufficient independently verified evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge English Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/want",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "wish for a particular thing or plan of action",
+            "search_extract": "to wish for a particular thing or plan of action",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Useလိုချင်သည် as the primary Myanmar gloss; label any formal alternative separately. Keep the example as a direct desire statement and retain the A1 level only as a provisional source-backed lead.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0049",
@@ -1105,9 +1593,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/go",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "travel or move to another place",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition accurately describes movement or travel to another place and matches the example."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "သွားသည် is a direct and natural Myanmar equivalent for the selected destination-movement sense."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "We go to the park is grammatical for a habit or general routine. If a one-time event is intended, use a past or future form; the present example is best understood as habitual."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official search extract labels the destination-movement verb sense A1; direct dictionary-page access is not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "The example selects destination movement. Other A1 go patterns and higher-level phrasal/idiomatic uses are separate; the A1 label is not a blanket label for the lemma's full polysemy."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Ordinary lowercase verb use; no exhaustive named-entity screen is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Only one official search-index exact-sense label is captured and direct page access remains unconfirmed."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge English Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/go",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "travel or move to another place",
+            "search_extract": "to travel or move to another place",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Retain the current gloss, definition and habitual example. Preserve the destination-movement sense as a provisional A1 lead and do not generalize it to phrasal verbs.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0050",
@@ -1129,9 +1698,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/need?topic=wanting-things",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "have to have something; the selected verb sense expresses necessity",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The wording is broadly understandable, but 'important' is not necessary to the core necessity sense and may narrow or distort the source definition."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "လိုအပ်သည် is accurate and concise, though more formal than everyday speech. A conversational sentence may use အကူအညီလိုတယ်; choose register consistently across the A1 bank."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I need your help is grammatical; need takes the noun phrase your help and expresses necessity rather than a polite request."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official extract labels the selected have-to-have/necessity verb sense A1; direct page access is not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Keep the noun-object necessity pattern separate from need + to-infinitive and from the distinct B1 benefit/requirement sense; the lemma's A1 label must not be generalized across all uses."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Ordinary verb use only; no exhaustive entity screening is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Exact-sense A1 is supported by one official search extract, but the direct page and second-publisher evidence remain unconfirmed."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge English Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/need?topic=wanting-things",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "have to have something; the selected verb sense expresses necessity",
+            "search_extract": "to have to have something, or to want something very much",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Remove 'important' unless it is deliberately part of the intended sense; retain the necessity pattern and separate its A1 constructions from the distinct B1 use.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0051",
@@ -1193,9 +1843,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/work",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "do a job, especially one done to earn money",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The current definition combines doing a job with a broader activity/effort sense, while the selected Cambridge A1 record is specifically the paid-job sense."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "အလုပ်လုပ်သည် is natural and aligned with the paid-job sense selected by the example."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I work in a shop is natural British English; work in + workplace is correct and the present simple expresses a regular job."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's search extract labels the paid-job verb sense A1, but direct page access was not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Do not blend the A1 paid-job sense with the separate A2 machine-function sense, noun senses or B1 effort/activity uses."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The selected lowercase item is an ordinary verb; no exhaustive named-entity screening is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The source label is a single search-index exact-sense observation; the entry's broadened definition also needs correction before any level conclusion."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/work",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "do a job, especially one done to earn money",
+            "search_extract": "to do a job, especially the job you do to earn money",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Narrow the English definition to doing a job, especially paid work. Keep the example and Myanmar gloss; keep the A1 placement provisional until exact-sense evidence is strengthened.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0054",
@@ -1237,9 +1968,90 @@
       "source_observed_on": [
         "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/love",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "have strong feelings of liking for a friend or family member",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A1 shortlist snapshot and dated Cambridge source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The example selects affection for family, while 'someone or something' may combine the separate people-affection and strong-liking-for-things senses."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "ချစ်သည် is natural and appropriately distinct from ကြိုက်သည် for family affection."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I love my family is grammatical and self-contained; it clearly selects family affection."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's official search extract labels the family/friend affection sense A1; direct page access was not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Keep family/friend affection separate from romantic/sexual attraction and strong liking for objects; the source notes also distinguish the A2 would love polite-request pattern."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The selected lowercase form is an ordinary verb; exhaustive named-entity screening is not claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The single official search-index observation is not direct-page or independently corroborated exact-sense evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge English Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/love",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "have strong feelings of liking for a friend or family member",
+            "search_extract": "to like a friend or a person in your family very much",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Narrow the definition to strong affection for a person, consistent with 'I love my family'. Keep ချစ်သည် and separate object-liking and romantic senses.",
+        "limitations": [
+          "Cambridge observations are official search-result extracts; direct dictionary-page access was not confirmed (HTTP 403 in the source packet).",
+          "No Oxford exact-sense cross-check is included in this packet; the Cambridge label must remain an author-side evidence lead, not universal CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this entry.",
+          "Named-entity screening is surface-level only; no exhaustive person, place, brand, title or organization scan is claimed.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A1-0056",

@@ -19,10 +19,22 @@ LEVELS = ("A1", "A2", "B1", "B2", "C1")
 DIMENSIONS = ("english_definition", "myanmar_meaning", "example_sentence", "exact_sense_cefr",
               "cross_level_conflict", "legacy_wordnet_provenance", "named_entity_risk",
               "unsubstantiated_cefr_risk")
-REVIEWED_IDS = {
-    "CEFR1000-B2-0625", "CEFR1000-B2-0626", "CEFR1000-B2-0627", "CEFR1000-B2-0628",
-    "CEFR1000-B2-0629", "CEFR1000-B2-0630", "CEFR1000-B2-0631", "CEFR1000-B2-0632",
-    "CEFR1000-B2-0633", "CEFR1000-B2-0635"
+REVIEWED_BY_PACKET = {
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": {
+        "CEFR1000-B2-0625", "CEFR1000-B2-0626", "CEFR1000-B2-0627", "CEFR1000-B2-0628",
+        "CEFR1000-B2-0629", "CEFR1000-B2-0630", "CEFR1000-B2-0631", "CEFR1000-B2-0632",
+        "CEFR1000-B2-0633", "CEFR1000-B2-0635"
+    },
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": {
+        "CEFR1000-A1-0031", "CEFR1000-A1-0034", "CEFR1000-A1-0041", "CEFR1000-A1-0045",
+        "CEFR1000-A1-0046", "CEFR1000-A1-0048", "CEFR1000-A1-0049", "CEFR1000-A1-0050",
+        "CEFR1000-A1-0053", "CEFR1000-A1-0055"
+    }
+}
+REVIEWED_IDS = set().union(*REVIEWED_BY_PACKET.values())
+PACKET_SHA_KEYS = {
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "b2_third_tranche_packet_blob_sha",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": "a1_common_verb_packet_blob_sha"
 }
 
 def read(path: Path) -> dict[str, Any]:
@@ -36,8 +48,12 @@ def git_blob_sha(path: Path) -> str:
     return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
 
 def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_register: dict[str, Any],
-                  packet: dict[str, Any], register: dict[str, Any]) -> list[str]:
+                  packet: dict[str, Any], register: dict[str, Any],
+                  a1_packet: dict[str, Any] | None = None) -> list[str]:
     errors: list[str] = []
+    packet_docs = {PACKET_PATH.relative_to(ROOT).as_posix(): packet}
+    if a1_packet is not None:
+        packet_docs[A1_PACKET_PATH.relative_to(ROOT).as_posix()] = a1_packet
     if register.get("scope") != "CEFR-1000 ONLY":
         errors.append("AI register scope must be CEFR-1000 ONLY")
     if register.get("status") != "AI_REVIEW_IN_PROGRESS_NOT_RELEASE_READY":
@@ -158,13 +174,29 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
                     errors.append(f"{task_id}: AI review must not claim {field}")
             if ai_review.get("overall_verdict") != "HOLD":
                 errors.append(f"{task_id}: first-tranche AI verdict must remain HOLD")
-            if ai_review.get("source_packet_path") != register.get("frozen_inputs", {}).get("b2_third_tranche_packet_path"):
+            expected_packet_path = next((path for path, ids in REVIEWED_BY_PACKET.items() if task_id in ids), None)
+            if expected_packet_path is None:
+                errors.append(f"{task_id}: reviewed task has no registered source packet")
+                continue
+            expected_sha_key = PACKET_SHA_KEYS[expected_packet_path]
+            frozen_inputs = register.get("frozen_inputs", {})
+            if frozen_inputs.get(expected_packet_path.split("/")[-1].replace(".json", "_path")) not in (None, expected_packet_path):
+                errors.append(f"{task_id}: frozen source packet path mismatch")
+            if ai_review.get("source_packet_path") != expected_packet_path:
                 errors.append(f"{task_id}: source packet path mismatch")
-            if ai_review.get("source_packet_blob_sha") != register.get("frozen_inputs", {}).get("b2_third_tranche_packet_blob_sha"):
+            if ai_review.get("source_packet_blob_sha") != frozen_inputs.get(expected_sha_key):
                 errors.append(f"{task_id}: source packet blob SHA mismatch")
-            packet_record = next((r for r in packet.get("records", []) if r.get("task_id") == task_id), None)
+            packet_doc = packet_docs.get(expected_packet_path)
+            packet_record = next((r for r in packet_doc.get("records", []) if r.get("task_id") == task_id), None) if packet_doc else None
             if packet_record is None or ai_review.get("source_observations") != packet_record.get("source_observations"):
                 errors.append(f"{task_id}: AI review source observations are not bound to the frozen packet")
+            if packet_record is not None:
+                expected_urls = list(dict.fromkeys(o.get("source_url") for o in packet_record.get("source_observations", []) if o.get("source_url")))
+                expected_dates = list(dict.fromkeys(o.get("observed_on") for o in packet_record.get("source_observations", []) if o.get("observed_on")))
+                if record.get("source_evidence_urls") != expected_urls:
+                    errors.append(f"{task_id}: source URL register differs from packet observations")
+                if record.get("source_observed_on") != expected_dates:
+                    errors.append(f"{task_id}: source observation dates differ from packet observations")
             dimensions = ai_review.get("dimensions", {})
             if set(dimensions) != set(DIMENSIONS):
                 errors.append(f"{task_id}: AI review dimensions incomplete")
@@ -204,8 +236,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
                         "ai_reviewed_hold":total_holds,"ai_reviewed_pass":0,"release_eligible":0}
     if summary != expected_summary:
         errors.append("AI register summary counts mismatch")
-    if set(reviewed_counts) - {"B2"}:
-        errors.append("the initial AI review tranche must remain scoped to B2 only")
+    if set(reviewed_counts) - {"A1", "B2"}:
+        errors.append("AI-reviewed rows may only come from the registered A1 and B2 source packets")
     if register.get("policy", {}).get("release_requires_all_1000_ai_reviewed_and_all_holds_resolved") is not True:
         errors.append("AI release policy must require complete coverage and resolved holds")
     return errors
@@ -215,13 +247,15 @@ def main() -> int:
     tasks = read(TASKS_PATH)
     source_register = read(SOURCE_REGISTER_PATH)
     packet = read(PACKET_PATH)
+    a1_packet = read(A1_PACKET_PATH)
     register = read(REGISTER_PATH)
-    errors = validate_data(shortlist, tasks, source_register, packet, register)
+    errors = validate_data(shortlist, tasks, source_register, packet, register, a1_packet)
     expected_hashes = {
         "shortlist_blob_sha": (SHORTLIST_PATH, register.get("frozen_inputs", {}).get("shortlist_blob_sha")),
         "review_tasks_blob_sha": (TASKS_PATH, register.get("frozen_inputs", {}).get("review_tasks_blob_sha")),
         "source_register_blob_sha": (SOURCE_REGISTER_PATH, register.get("frozen_inputs", {}).get("source_register_blob_sha")),
-        "b2_third_tranche_packet_blob_sha": (PACKET_PATH, register.get("frozen_inputs", {}).get("b2_third_tranche_packet_blob_sha"))
+        "b2_third_tranche_packet_blob_sha": (PACKET_PATH, register.get("frozen_inputs", {}).get("b2_third_tranche_packet_blob_sha")),
+        "a1_common_verb_packet_blob_sha": (A1_PACKET_PATH, register.get("frozen_inputs", {}).get("a1_common_verb_packet_blob_sha"))
     }
     for label, (path, expected) in expected_hashes.items():
         if git_blob_sha(path) != expected:
@@ -230,7 +264,7 @@ def main() -> int:
         for error in errors:
             print("FAIL:", error)
         return 1
-    print("PASS: 1,000 rows are bound to the frozen CEFR-1000 shortlist/tasks; 10 B2 entries have AI-only HOLD assessments; 990 remain pending; no human or release approvals were written.")
+    print("PASS: 1,000 rows are bound to the frozen CEFR-1000 shortlist/tasks; 10 A1 and 10 B2 entries have source-packet-bound AI-only HOLD assessments; 980 remain pending; no human or release approvals were written.")
     return 0
 
 if __name__ == "__main__":

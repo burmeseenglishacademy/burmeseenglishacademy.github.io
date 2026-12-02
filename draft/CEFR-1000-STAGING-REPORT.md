@@ -830,20 +830,25 @@ A separate, read-only register is now present:
 
 - `draft/CEFR-1000-AI-REVIEW-REGISTER.json`
 - `draft/CEFR-1000-AI-REVIEW-2026-12-02-B2-THIRD-TRANCHE.md`
+- `draft/CEFR-1000-AI-REVIEW-2026-12-02-A1-COMMON-VERBS.md`
 - Validator: `scripts/qa/validate_cefr1000_ai_review_register.py`
 - Adversarial tests: `tests/test_cefr1000_ai_review_register.py`
 - Staging workflow: `.github/workflows/cefr-1000-ai-review-register.yml`
 
 | Level | Total | AI-reviewed | Pending AI review | AI-reviewed holds | AI-reviewed pass |
 |---|---:|---:|---:|---:|---:|
-| A1 | 200 | 0 | 200 | 0 | 0 |
+| A1 | 200 | 10 | 190 | 10 | 0 |
 | A2 | 200 | 0 | 200 | 0 | 0 |
 | B1 | 200 | 0 | 200 | 0 | 0 |
 | B2 | 200 | 10 | 190 | 10 | 0 |
 | C1 | 200 | 0 | 200 | 0 | 0 |
-| **Total** | **1,000** | **10** | **990** | **10** | **0** |
+| **Total** | **1,000** | **20** | **980** | **20** | **0** |
 
-The first AI tranche covers **broad, heavily, hide, print, reporting, closely, constantly, contest, hardly** and **motor**. All ten are deliberately on AI editorial hold: the tranche found exact-sense CEFR conflicts, a missing CEFR label, source-access limitations, or bilingual refinements that should be resolved before release. The AI review records English-definition, Myanmar-meaning, example, exact-sense CEFR, cross-level, WordNet-provenance, named-entity and unsubstantiated-CEFR findings. None is release-eligible.
+The first B2 AI tranche covers **broad, heavily, hide, print, reporting, closely, constantly, contest, hardly** and **motor**. All ten remain on AI editorial hold because the tranche found exact-sense CEFR conflicts, a missing CEFR label, source-access limitations or bilingual refinements.
+
+A second, A1 common-verb AI tranche now covers **read, have, like, know, see, want, go, need, work** and **love**. All ten remain on AI editorial hold. The review found several actionable bilingual and sense-alignment issues: *work* combines a paid-job sense with a broader activity definition; *have* uses a family-relationship example with an ownership-only definition and an overly literal Myanmar synonym; *see* includes တွေ့သည် for a visual-perception example; *know* blends factual knowledge with understanding; *love* combines family affection with liking things; and *want/like* need simpler register guidance. The examples for *read, go, need, like* and *love* are grammatical, while the *read* audio must preserve present /riːd/ versus past /red/. The Cambridge A1 labels are official search-index extracts with direct dictionary-page access unconfirmed; they remain author-side leads, not independent verification.
+
+The AI review records English-definition, Myanmar-meaning, example, exact-sense CEFR, cross-level, WordNet-provenance, named-entity and unsubstantiated-CEFR findings. No row is release-eligible.
 
 The AI register is bound to these frozen Git blobs:
 
@@ -851,8 +856,13 @@ The AI register is bound to these frozen Git blobs:
 - Review tasks: `2a4a098a23910ebdf56d1507fe69e5d822848477`
 - Source evidence register: `0d2f469fa6a79e91725c73a1d7cda3a7518dddac`
 - B2 third-tranche packet: `ef03f7c52b5b62e8102247502269b411758e05d5`
+- A1 common-verb packet: `acf3b455549f75614c28514c1488735d52c4ec9a`
 
 All 1,000 canonical shortlist entries remain on editorial hold. The separate AI register does not write human review fields, reviewer identities, independent signatures or release approvals.
+
+### A1 common-verb AI review tranche (2 December 2026)
+
+The ten assessments are stored in the separate AI register and bound to `draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json` (blob `acf3b455549f75614c28514c1488735d52c4ec9a`). The packet records Cambridge official search-result extracts observed 2026-12-02; direct page access was not confirmed. The A1 tranche has 10 AI_REVIEWED_HOLD, 0 AI_REVIEWED_PASS and 0 release-eligible. The shortlist, review-task file and all canonical human-review fields remain unchanged. No historical WordNet mapping or exhaustive named-entity scan is claimed.
 
 ### Verified automation on the new staging work
 
@@ -871,4 +881,4 @@ The existing full-audio candidate workflow is staging-only and technically valid
 
 The separate policy is recorded in `draft/CEFR-1000-AI-RELEASE-POLICY.md`. Manual independent review, human listening and physical iPhone review are not prerequisites for the selected AI-reviewed profile, but their absence must be disclosed. Automated editorial coverage, machine audio QA, desktop/mobile browser regression, actual GitHub Pages measurements, production-asset preservation hashes and deployment verification remain required. No merge, public deployment, main-branch change or production-asset modification was performed.
 
-**Current decision:** STAGING ONLY. AI review is 10/1,000; 10 holds remain unresolved; 990 entries are still pending AI review; 0 entries are release-eligible.
+**Current decision:** STAGING ONLY. AI review is 20/1,000; 20 holds remain unresolved; 980 entries are still pending AI review; 0 entries are release-eligible.

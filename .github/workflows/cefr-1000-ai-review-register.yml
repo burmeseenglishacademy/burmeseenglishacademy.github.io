@@ -8,6 +8,8 @@ on:
       - 'draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json'
       - 'draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json'
+      - 'tests/test_cefr1000_a1_common_verb_exact_sense.py'
       - 'scripts/qa/validate_cefr1000_ai_review_register.py'
       - 'tests/test_cefr1000_ai_review_register.py'
       - 'tests/test_cefr1000_b2_third_tranche.py'
@@ -30,3 +32,5 @@ jobs:
         run: python tests/test_cefr1000_ai_review_register.py
       - name: Run repaired B2 third-tranche source integrity suite
         run: python tests/test_cefr1000_b2_third_tranche.py
+      - name: Run A1 common-verb source integrity suite
+        run: python tests/test_cefr1000_a1_common_verb_exact_sense.py
