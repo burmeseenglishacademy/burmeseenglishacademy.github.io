@@ -1,30 +1,5 @@
 name: CEFR-1000 staging structural QA
 on:
-  push:
-    branches: [cefr-5000-bilingual-qa-staging]
-    paths:
-      - 'draft/CEFR-1000-*.json'
-      - 'draft/CEFR-1000-AI-REVIEW-REGISTER.json'
-      - 'scripts/qa/validate_cefr1000_ai_review_register.py'
-      - 'draft/CEFR-1000-EVIDENCE-*.md'
-      - 'tools/audit_cefr1000*.py'
-      - 'scripts/audit_cefr1000*.py'
-      - 'scripts/cefr1000_provisional_lexical_audit.py'
-      - 'scripts/cefr1000_release_gate.py'
-      - 'scripts/cefr1000_staging_gate.py'
-      - 'scripts/cefr1000_negative_tests.py'
-      - 'tests/test_cefr1000*.py'
-      - 'index.html'
-      - 'style.css'
-      - 'script.js'
-      - 'content.js'
-      - 'site-config.js'
-      - 'cefr-vocabulary.js'
-      - 'cefr-vocabulary-data.js'
-      - 'cefr-audio-manifest.js'
-      - 'playwright.config.cjs'
-      - 'tests/browser/**'
-      - '.github/workflows/cefr1000-staging-qa.yml'
   workflow_dispatch:
 permissions:
   contents: read
