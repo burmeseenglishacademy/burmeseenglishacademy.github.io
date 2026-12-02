@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "B2 third-tranche exact-sense and cross-publisher triage for ten frozen provisional entries. Records official Cambridge search-index observations, direct-open failures, and the directly opened Oxford 3000 PDF. No shortlist wording, level, review or approval is changed.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Cambridge official dictionary search-index extracts were captured on 2026-12-02; direct Cambridge page opens returned HTTP 403. The Oxford 3000 by CEFR level static PDF was directly opened and exact headword/POS lines were inspected. No third-party CEFR labels were used.",
+    "direct_page_access": "MIXED_PER_OBSERVATION",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/",
+    "oxford_wordlists": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_3000_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "oxford_cefr_explanation": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr"
+  },
+  "interpretation_note": "Cambridge sense-specific CEFR labels are not interchangeable with Oxford headword/POS list placement. Oxford states CEFR grades language skills, not individual vocabulary items; its aligned lists are learner guidance. A headword in an Oxford level section is not proof that every sense belongs at that level.",
+  "records": [
+    {
+      "task_id": "CEFR1000-B2-0625",
+      "headword": "broad",
+      "level": "B2",
+      "part_of_speech": "adjective",
+      "shortlist_snapshot": {
+        "english_definition": "Covering a wide range of subjects or ideas.",
+        "burmese_meaning": "ကျယ်ပြန့်သော",
+        "example_sentence": "The course provides a broad understanding of management."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/broad",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_WIDE_RANGE",
+          "sense_description": "a broad range/variety: a group including many different things or people; broad outline: general description without detail",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "broad adjective listed in the B2 section; no exact sense mapping supplied",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 2669,
+          "oxford_pdf_page": 10
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_B1_SELECTED_WIDE_RANGE_SENSE_OXFORD_B2_HEADWORD_ONLY",
+      "exact_sense_note": "The selected wide-range/outline sense is Cambridge B1. Oxford's B2 list entry is headword/POS corroboration only and does not override the exact-sense Cambridge label.",
+      "myanmar_editorial_note": "The current gloss is understandable but broad; a fluent reviewer should decide whether the phrase needs to express a wide range rather than physical width.",
+      "example_grammar_note": "Grammatical and idiomatic; the phrase broad understanding selects the wide-range/coverage sense.",
+      "suggested_editorial_option": "If retained for a B1-level entry, keep the current meaning but review the level; do not treat Oxford's headword-only B2 tag as exact-sense proof.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/broad",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0626",
+      "headword": "heavily",
+      "level": "B2",
+      "part_of_speech": "adverb",
+      "shortlist_snapshot": {
+        "english_definition": "In large amounts or with great force.",
+        "burmese_meaning": "ပြင်းပြင်းထန်ထန်၊ များစွာ",
+        "example_sentence": "It rained heavily all night."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/heavily",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_DEGREE_AND_FORCE",
+          "sense_description": "to a great degree; the extract also gives it had snowed heavily",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "heavily adverb listed in the B1 section",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 2137,
+          "oxford_pdf_page": 8
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_B1_AND_OXFORD_B1_SELECTED_DEGREE_SENSE",
+      "exact_sense_note": "The shortlist example It rained heavily all night selects the common degree/intensity use, which Cambridge and Oxford place at B1 in the observed sources.",
+      "myanmar_editorial_note": "For rain, mိုးသည်းထန်စွာ ရွာသည် is more idiomatic than a generic gloss such as များစွာ; the current meaning is broad enough for other collocations but should be sense-labelled.",
+      "example_grammar_note": "Grammatical and idiomatic; it selects the B1 rain/intensity use, not a higher-level specialised sense.",
+      "suggested_editorial_option": "Retain the example only if the entry is re-levelled after independent review; no level change is made here.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/english/heavily",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0627",
+      "headword": "hide",
+      "level": "B2",
+      "part_of_speech": "verb",
+      "shortlist_snapshot": {
+        "english_definition": "To put something where other people cannot see it.",
+        "burmese_meaning": "ဝှက်ထားသည်၊ ဖုံးကွယ်သည်",
+        "example_sentence": "Please do not hide important documents."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/hide",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_OBJECT_CONCEALMENT",
+          "sense_description": "put something or someone where it cannot be seen or found",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "hide verb listed in the A2 section",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 1288,
+          "oxford_pdf_page": 5
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_B1_OXFORD_A2_HEADWORD_ONLY",
+      "exact_sense_note": "The selected transitive conceal-an-object sense is Cambridge B1; Oxford's static list places hide verb in A2. The B2 lane is not supported by these sources.",
+      "myanmar_editorial_note": "ဝှက်ထားသည် is the most direct gloss for the physical-object example. ဖုံးကွယ်သည် can also cover hiding feelings or information, so it is broader than the selected sense.",
+      "example_grammar_note": "Grammatical and natural. The object important documents selects the physical concealment sense.",
+      "suggested_editorial_option": "Use a narrow object-concealment gloss if retained; level remains on editorial hold.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/hide",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0628",
+      "headword": "print",
+      "level": "B2",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "Letters or words that appear on a printed surface.",
+        "burmese_meaning": "ပုံနှိပ်ထားသောစာသား",
+        "example_sentence": "The print on the label is too small to read."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/print?topic=photography",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_TEXT_NOUN",
+          "sense_description": "letters, numbers or symbols produced on paper by a machine using ink",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "print noun listed in the B2 section; Oxford list does not distinguish this text noun sense",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 3101,
+          "oxford_pdf_page": 11
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_C2_SELECTED_TEXT_NOUN_OXFORD_B2_HEADWORD_ONLY",
+      "exact_sense_note": "The shortlist is a noun meaning printed letters/words. Cambridge's exact text-noun sense is labelled C2 in the captured extract; Oxford's B2 headword/POS list is not exact-sense proof.",
+      "myanmar_editorial_note": "ပုံနှိပ်ထားသောစာသား is understandable; ပုံနှိပ်စာသား or ပုံနှိပ်စာလုံးများ may be more compact depending on intended scope.",
+      "example_grammar_note": "Grammatical and natural; it directly selects the printed-text noun sense.",
+      "suggested_editorial_option": "Do not borrow the Cambridge B2 verb senses (printing books or including text in a newspaper) to justify this noun entry.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/print?topic=photography",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0629",
+      "headword": "reporting",
+      "level": "B2",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The activity of giving information about events.",
+        "burmese_meaning": "သတင်းတင်ပြခြင်း၊ အစီရင်ခံခြင်း",
+        "example_sentence": "Accurate reporting helps the public understand events."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/reporting",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_DIRECT_PAGE_BLOCKED",
+          "sense_description": "direct page request returned HTTP 403; no searchable extract with a CEFR label was captured",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "DIRECT_OPEN_ATTEMPT_NO_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NOT_LISTED_IN_OXFORD_3000_PDF",
+          "sense_description": "exact headword reporting not found in the full directly opened Oxford 3000 by CEFR level PDF; this is absence from this list only",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECT_PDF_FIND_NO_MATCH"
+        }
+      ],
+      "candidate_level_assessment": "B2_UNSUBSTANTIATED_NO_EXACT_SENSE_CEFR_LABEL_CAPTURED",
+      "exact_sense_note": "No exact-sense CEFR label was captured for reporting in the consulted Cambridge search results, and the headword is not present in the directly inspected Oxford 3000 by CEFR level PDF. Absence from one list is not a CEFR level.",
+      "myanmar_editorial_note": "သတင်းတင်ပြခြင်း and အစီရင်ခံခြင်း are both possible, but context/register should decide which one is natural for a general noun entry.",
+      "example_grammar_note": "Grammatical and clear. It describes accurate reporting as an activity; no CEFR claim follows from the sentence.",
+      "suggested_editorial_option": "Keep the B2 placement unsubstantiated until an exact-sense publisher source or independent CEFR review supports it.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/reporting",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0630",
+      "headword": "closely",
+      "level": "B2",
+      "part_of_speech": "adverb",
+      "shortlist_snapshot": {
+        "english_definition": "With careful attention to details.",
+        "burmese_meaning": "အသေအချာ၊ အနီးကပ်",
+        "example_sentence": "The engineer examined the drawing closely."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/uk/dictionary/english/closely",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR_SEPARATE_RELATIONSHIP_SENSE",
+          "sense_description": "directly connected or having a strong relationship",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/uk/dictionary/english/closely",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_CAREFULLY_SENSE",
+          "sense_description": "carefully and paying attention to details",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "closely adverb listed in the B2 section",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 2700,
+          "oxford_pdf_page": 10
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_SELECTED_CAREFULLY_SENSE_CAMBRIDGE_C1_OXFORD_B2_HEADWORD_ONLY",
+      "exact_sense_note": "The frozen definition and example choose carefully and paying attention to details, which Cambridge labels C1. Cambridge also labels the separate relationship sense B2; Oxford lists the headword/POS at B2 but does not resolve which sense is selected.",
+      "myanmar_editorial_note": "အသေအချာ fits the selected carefully sense. အနီးကပ် normally suggests spatial proximity and should not be bundled into this single definition without a separate sense.",
+      "example_grammar_note": "Grammatical and idiomatic; it clearly selects the C1 careful-attention sense.",
+      "suggested_editorial_option": "A possible B2 sense/example for an independent editor to assess is the relationship sense: The two departments work closely on safety projects. This is an editorial option, not a replacement.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/uk/dictionary/english/closely",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0631",
+      "headword": "constantly",
+      "level": "B2",
+      "part_of_speech": "adverb",
+      "shortlist_snapshot": {
+        "english_definition": "Very often or all the time.",
+        "burmese_meaning": "အမြဲမပြတ်၊ မကြာခဏ",
+        "example_sentence": "The schedule is constantly changing."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/constantly",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR_ALL_TIME_OR_OFTEN",
+          "sense_description": "all the time or often",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "constantly adverb listed in the B2 section",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 2725,
+          "oxford_pdf_page": 10
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_B2_EXACT_SENSE_AND_OXFORD_B2_HEADWORD_POS_ALIGNMENT",
+      "exact_sense_note": "Cambridge's all-the-time-or-often adverb sense is B2; Oxford also lists constantly adverb in B2. This is the strongest B2 alignment in the tranche.",
+      "myanmar_editorial_note": "အမြဲမပြတ် conveys continuity; မကြာခဏ conveys frequency. The two can be retained as contextual alternatives but are not perfectly interchangeable in every sentence.",
+      "example_grammar_note": "Grammatical and natural. The schedule is changing repeatedly or continuously.",
+      "suggested_editorial_option": "No rewrite is required by this source check; independent Myanmar review is still needed.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/constantly",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0632",
+      "headword": "contest",
+      "level": "B2",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A competition in which a winner is chosen.",
+        "burmese_meaning": "ပြိုင်ပွဲ",
+        "example_sentence": "She entered a photography contest."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/contest",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR_COMPETITION_NOUN",
+          "sense_description": "a competition to do better than other people, usually with prizes",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "contest noun and verb listed in the B2 section",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 2729,
+          "oxford_pdf_page": 10
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_B1_COMPETITION_NOUN_OXFORD_B2_HEADWORD_ONLY",
+      "exact_sense_note": "The shortlist's competition-with-a-winner noun sense is Cambridge B1. Oxford lists contest noun/verb under B2, but that headword/POS marker does not specify this competition noun sense.",
+      "myanmar_editorial_note": "ပြိုင်ပွဲ is natural for the selected event sense.",
+      "example_grammar_note": "Grammatical and idiomatic; photography contest selects the prize/competition noun, not the separate political contest-for-power sense.",
+      "suggested_editorial_option": "Do not treat Oxford's combined noun/verb B2 headword marker as exact-sense proof.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/contest",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0633",
+      "headword": "hardly",
+      "level": "B2",
+      "part_of_speech": "adverb",
+      "shortlist_snapshot": {
+        "english_definition": "Almost not at all.",
+        "burmese_meaning": "မ…သလောက်၊ လုံးဝနီးပါး မ…",
+        "example_sentence": "I could hardly hear the speaker."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/hardly",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_ONLY_JUST_SENSE",
+          "sense_description": "only just; almost not",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "hardly adverb listed in the B1 section",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 2132,
+          "oxford_pdf_page": 8
+        }
+      ],
+      "candidate_level_assessment": "B2_CHALLENGED_CAMBRIDGE_B1_AND_OXFORD_B1_SELECTED_ONLY_JUST_SENSE",
+      "exact_sense_note": "The shortlist definition and example select only just/almost not, labelled B1 by Cambridge; Oxford also lists hardly adverb at B1.",
+      "myanmar_editorial_note": "မ…သလောက် is a useful construction; the final translation should be checked in the full sentence rather than treated as a standalone one-to-one gloss.",
+      "example_grammar_note": "Grammatical and idiomatic; could hardly hear selects the B1 almost-not sense.",
+      "suggested_editorial_option": "The current example is a clear sense match but the B2 placement is challenged by both observed lists.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/hardly",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B2-0635",
+      "headword": "motor",
+      "level": "B2",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A machine that produces movement or power.",
+        "burmese_meaning": "မော်တာ",
+        "example_sentence": "The motor stopped when the power failed."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/motor",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR_SELECTED_DEVICE_NOUN",
+          "sense_description": "device changing electricity or fuel into movement and making a machine work",
+          "direct_page_access": "NOT_CONFIRMED",
+          "capture_method": "SEARCH_INDEX_EXTRACT"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_description": "motor noun and adjective listed in the B2 section",
+          "direct_page_access": "CONFIRMED",
+          "capture_method": "DIRECTLY_OPENED_STATIC_PDF",
+          "oxford_pdf_line": 3018,
+          "oxford_pdf_page": 11
+        }
+      ],
+      "candidate_level_assessment": "B2_CAMBRIDGE_B2_EXACT_DEVICE_NOUN_AND_OXFORD_B2_HEADWORD_POS_ALIGNMENT",
+      "exact_sense_note": "The selected device noun is Cambridge B2: a device changing electricity or fuel into movement and making a machine work. Oxford lists motor noun/adjective at B2; this is POS corroboration, not sense certification.",
+      "myanmar_editorial_note": "မော်တာ is a familiar loanword; an independent Myanmar reviewer should decide whether a short explanatory gloss is needed for general learners.",
+      "example_grammar_note": "Grammatical and natural; the motor is a machine component and the power failure is a plausible cause of stopping.",
+      "suggested_editorial_option": "A more exact definition option is: A device that converts electricity or fuel into movement and makes a machine work.",
+      "historical_wordnet_status": "NOT_MAPPED_NO_SYNSET_IDS",
+      "named_entity_status": "NOT_SCREENED_INDEPENDENT_REVIEW_REQUIRED",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/motor",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
+      ]
+    }
+  ],
+  "counts": {
+    "records": 10,
+    "cambridge_exact_sense_b2_alignments": 2,
+    "lower_level_or_selected_sense_conflict_challenges": 7,
+    "cross_publisher_cefr_disagreements": 5,
+    "unsubstantiated_cefr_risks": 1,
+    "independent_approvals": 0
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED_REFERENCE_ONLY",
+    "headword_synset_mapping_performed": false,
+    "synset_ids": [],
+    "note": "No WordNet mapping is claimed by this packet; historical source lineage remains a separate unresolved audit."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED_INDEPENDENT_REVIEW_REQUIRED",
+    "note": "This is a targeted lowercase headword/sense packet, not a comprehensive proper-name, brand, title, zodiac or homonym screen."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PENDING_INDEPENDENT_REVIEW"
+  },
+  "unsubstantiated_cefr_risk_screening": {
+    "status": "PENDING_INDEPENDENT_REVIEW"
+  },
+  "global_review_boundary": {
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "all_records_not_reviewed": true,
+    "all_release_approvals_false": true,
+    "editorial_hold_must_remain": true
+  }
+}
