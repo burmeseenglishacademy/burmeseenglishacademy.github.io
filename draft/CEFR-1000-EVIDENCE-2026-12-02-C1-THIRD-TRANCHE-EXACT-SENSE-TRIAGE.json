@@ -1,0 +1,724 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "C1 third-tranche source-backed exact-sense/CEFR, Myanmar gloss and example triage for task IDs 0811–0820.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "source_capture": "Official Cambridge and Oxford dictionary search-result extracts; direct page access was not confirmed. Oxford topic tags are not CEFR levels; Oxford 5000 wordlist CEFR markers were not captured for this tranche."
+  },
+  "counts": {
+    "records": 10,
+    "cambridge_exact_sense_cefr_labels": 8,
+    "cambridge_unlabelled": 2,
+    "cambridge_below_c1_evidence": 4,
+    "oxford_cefr_wordlist_markers_captured": 0,
+    "oxford_topic_tags_not_cefr": 7,
+    "ai_register_updated": true,
+    "independent_approvals": 0
+  },
+  "limitations": [
+    "Cambridge records are official search-result extracts; direct dictionary-page access was not confirmed.",
+    "Oxford records are OALD definition/topic-tag extracts only. Topic tags such as 'War and conflict c1' or 'Religion and festivals c1' are not CEFR labels.",
+    "No Oxford 5000 by CEFR level marker was captured for this tranche; do not infer a CEFR level from OALD topic tags.",
+    "Four Cambridge exact-sense labels are below C1 (functional B2, naval C2, popularity B2, spy noun B1); the provisional C1 placement is challenged.",
+    "The Cambridge divine and suspension entries supplied no CEFR label in the captured extract.",
+    "Historical WordNet release/synset mapping and original shortlist lineage are not recovered.",
+    "Named-entity and homonym screening is surface-level only, not exhaustive.",
+    "No independent human review, Burmese signoff, audio listening, physical iPhone Safari testing or release approval is claimed."
+  ],
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0811",
+      "headword": "functional",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 118,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Designed to work well for a particular practical purpose.",
+        "burmese_meaning": "အသုံးဝင်စွာ လုပ်ဆောင်နိုင်သော",
+        "example_sentence": "The prototype is functional, but its appearance needs improvement."
+      },
+      "shortlist_sense": "Designed to work well for a particular practical purpose.",
+      "shortlist_myanmar_meaning": "အသုံးဝင်စွာ လုပ်ဆောင်နိုင်သော",
+      "shortlist_example": "The prototype is functional, but its appearance needs improvement.",
+      "candidate_level_assessment": "Cambridge's exact useful/practical adjective sense is B2, below the provisional C1. Oxford confirms the sense definition but its retrieved entry shows no CEFR wordlist marker.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/functional",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "The useful/practical adjective sense is labelled B2: designed to be practical and useful rather than attractive.",
+          "search_extract": "The useful/practical adjective sense is labelled B2: designed to be practical and useful rather than attractive.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn914084search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/functional",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD sense 1: practical and useful, with little or no decoration; no CEFR level captured in this entry.",
+          "search_extract": "OALD sense 1: practical and useful, with little or no decoration; no CEFR level captured in this entry.",
+          "topic_tags": [],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search1",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အသုံးဝင်စွာ လုပ်ဆောင်နိုင်သော",
+        "observation": "The current gloss is broad and does not clearly express the practical-purpose / not decorative contrast. Consider a concise sense such as လက်တွေ့အသုံးဝင်သော; the longer explanation can note that function is prioritised over appearance."
+      },
+      "example_grammar_qa": {
+        "current_example": "The prototype is functional, but its appearance needs improvement.",
+        "observation": "Grammatical and natural. The contrast after but explicitly selects the practical/useful rather than attractive sense.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: Cambridge labels the selected practical/useful adjective sense B2. Do not keep it at C1 without a documented reason for this project-specific level mapping."
+    },
+    {
+      "task_id": "CEFR1000-C1-0812",
+      "headword": "divine",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 151,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Connected with a god or a religious power.",
+        "burmese_meaning": "နတ်ဘုရားဆိုင်ရာ၊ ဘုရားသခင်နှင့် သက်ဆိုင်သော",
+        "example_sentence": "The painting shows a divine figure."
+      },
+      "shortlist_sense": "Connected with a god or a religious power.",
+      "shortlist_myanmar_meaning": "နတ်ဘုရားဆိုင်ရာ၊ ဘုရားသခင်နှင့် သက်ဆိုင်သော",
+      "shortlist_example": "The painting shows a divine figure.",
+      "candidate_level_assessment": "The chosen god-related adjective sense is supported semantically by both dictionaries, but no exact-sense Cambridge CEFR label or Oxford wordlist CEFR marker was captured. The Oxford topic code must not be mistaken for C1.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/divine",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "exact_sense_summary": "The adjective has a god-related sense and a separate informal 'extremely good' sense; no CEFR label was captured in the retrieved entry.",
+          "search_extract": "The adjective has a god-related sense and a separate informal 'extremely good' sense; no CEFR label was captured in the retrieved entry.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn914084search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/divine_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD adjective sense 1 means coming from or relating to God or a god; the topic tag is Religion and festivals c1, not a CEFR label.",
+          "search_extract": "OALD adjective sense 1 means coming from or relating to God or a god; the topic tag is Religion and festivals c1, not a CEFR label.",
+          "topic_tags": [
+            "Religion and festivals (topic code c1; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search15",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "နတ်ဘုရားဆိုင်ရာ၊ ဘုရားသခင်နှင့် သက်ဆိုင်သော",
+        "observation": "The two alternatives are useful because divine may refer to a god in polytheistic contexts or God in a monotheistic context. Keep the Myanmar gloss religiously neutral; avoid treating the word as belonging to one religion only."
+      },
+      "example_grammar_qa": {
+        "current_example": "The painting shows a divine figure.",
+        "observation": "Grammatical. 'A divine figure' is understandable but somewhat broad; a fuller context may make the religious sense clearer.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: meaning is broadly aligned, but exact-sense CEFR placement remains unsubstantiated. Oxford's c1 topic code is not a CEFR level."
+    },
+    {
+      "task_id": "CEFR1000-C1-0813",
+      "headword": "municipal",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 153,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Relating to a city or town and its local government.",
+        "burmese_meaning": "စည်ပင်သာယာရေးဆိုင်ရာ၊ မြို့အုပ်ချုပ်ရေးဆိုင်ရာ",
+        "example_sentence": "The municipal council approved the new park."
+      },
+      "shortlist_sense": "Relating to a city or town and its local government.",
+      "shortlist_myanmar_meaning": "စည်ပင်သာယာရေးဆိုင်ရာ၊ မြို့အုပ်ချုပ်ရေးဆိုင်ရာ",
+      "shortlist_example": "The municipal council approved the new park.",
+      "candidate_level_assessment": "Cambridge labels the adjective sense C1. Oxford's definition is compatible, but the retrieved Oxford c1 tag is a topic label, not independent CEFR corroboration.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/municipal",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge C1 adjective sense: of or belonging to a town or city.",
+          "search_extract": "Cambridge C1 adjective sense: of or belonging to a town or city.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn914084search6",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/municipal",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD sense: connected with or belonging to a town, city or district with its own local government; topic tag Buildings c1 is topical metadata, not CEFR.",
+          "search_extract": "OALD sense: connected with or belonging to a town, city or district with its own local government; topic tag Buildings c1 is topical metadata, not CEFR.",
+          "topic_tags": [
+            "Buildings (topic code c1; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "စည်ပင်သာယာရေးဆိုင်ရာ၊ မြို့အုပ်ချုပ်ရေးဆိုင်ရာ",
+        "observation": "စည်ပင်သာယာရေးဆိုင်ရာ is natural for municipal services/council in Myanmar usage, while မြို့အုပ်ချုပ်ရေးဆိုင်ရာ is broader. A fluent Myanmar reviewer should choose the wording that matches the example and local-government context."
+      },
+      "example_grammar_qa": {
+        "current_example": "The municipal council approved the new park.",
+        "observation": "Grammatical and idiomatic. 'Municipal council' is a natural collocation; 'approved the new park' is clear.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: the Cambridge C1 lead is plausible, but independent CEFR confirmation, historical source lineage and Myanmar register review remain incomplete."
+    },
+    {
+      "task_id": "CEFR1000-C1-0814",
+      "headword": "naval",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 154,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Connected with a country's navy.",
+        "burmese_meaning": "ရေတပ်ဆိုင်ရာ",
+        "example_sentence": "The port hosts an annual naval exercise."
+      },
+      "shortlist_sense": "Connected with a country's navy.",
+      "shortlist_myanmar_meaning": "ရေတပ်ဆိုင်ရာ",
+      "shortlist_example": "The port hosts an annual naval exercise.",
+      "candidate_level_assessment": "Cambridge explicitly labels the selected adjective sense C2, above the provisional C1. Oxford confirms meaning but its c1 topic tag is not a CEFR label.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/naval",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge C2 adjective sense: belonging to a country's navy or relating to military ships.",
+          "search_extract": "Cambridge C2 adjective sense: belonging to a country's navy or relating to military ships.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn914084search8",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/naval",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD defines naval as connected with a country's navy; topic tag War and conflict c1 is topical metadata, not CEFR.",
+          "search_extract": "OALD defines naval as connected with a country's navy; topic tag War and conflict c1 is topical metadata, not CEFR.",
+          "topic_tags": [
+            "War and conflict (topic code c1; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search4",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ရေတပ်ဆိုင်ရာ",
+        "observation": "ရေတပ်ဆိုင်ရာ is concise and accurate for the adjective; avoid confusing naval with maritime, which can be broader than a country's navy."
+      },
+      "example_grammar_qa": {
+        "current_example": "The port hosts an annual naval exercise.",
+        "observation": "Grammatical. 'Naval exercise' is an established collocation for a military drill involving a navy.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: Cambridge's exact adjective sense is C2. The C1 provisional placement is challenged and should not be retained without a documented mapping rationale."
+    },
+    {
+      "task_id": "CEFR1000-C1-0815",
+      "headword": "neutral",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 155,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Not supporting either side in a disagreement.",
+        "burmese_meaning": "ဘက်မလိုက်သော",
+        "example_sentence": "The mediator remained neutral during the talks."
+      },
+      "shortlist_sense": "Not supporting either side in a disagreement.",
+      "shortlist_myanmar_meaning": "ဘက်မလိုက်သော",
+      "shortlist_example": "The mediator remained neutral during the talks.",
+      "candidate_level_assessment": "Cambridge supplies a C1 label for the no-opinion/no-support adjective sense. Oxford confirms the meaning but no exact CEFR wordlist marker was captured; Oxford topic codes refer to topics and can relate to different senses.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/neutral",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge C1 adjective sense: not saying or doing anything that would encourage or help any group involved in an argument or war.",
+          "search_extract": "Cambridge C1 adjective sense: not saying or doing anything that would encourage or help any group involved in an argument or war.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn914084search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/neutral_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD defines the selected disagreement sense as not supporting or helping either side; the retrieved entry does not give a CEFR label for that sense. Its War and conflict b2 and Colours and Shapes c1 topic tags apply to other senses/topics, not CEFR.",
+          "search_extract": "OALD defines the selected disagreement sense as not supporting or helping either side; the retrieved entry does not give a CEFR label for that sense. Its War and conflict b2 and Colours and Shapes c1 topic tags apply to other senses/topics, not CEFR.",
+          "topic_tags": [
+            "War and conflict (topic code b2; not CEFR)",
+            "Colours and Shapes (topic code c1; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn853824search0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဘက်မလိုက်သော",
+        "observation": "ဘက်မလိုက်သော is concise and natural. The definition should include both disagreement and war/competition contexts if the intended sense is broad."
+      },
+      "example_grammar_qa": {
+        "current_example": "The mediator remained neutral during the talks.",
+        "observation": "Natural and grammatical. The mediator context clearly selects impartiality rather than the colour, chemistry or electrical senses.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: Cambridge C1 is a useful exact-sense lead, but Oxford CEFR corroboration, full cross-level homograph review and historical lineage are unresolved."
+    },
+    {
+      "task_id": "CEFR1000-C1-0816",
+      "headword": "popularity",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 156,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The condition of being liked by many people.",
+        "burmese_meaning": "လူကြိုက်များမှု",
+        "example_sentence": "The programme grew in popularity."
+      },
+      "shortlist_sense": "The condition of being liked by many people.",
+      "shortlist_myanmar_meaning": "လူကြိုက်များမှု",
+      "shortlist_example": "The programme grew in popularity.",
+      "candidate_level_assessment": "Cambridge labels the selected noun sense B2, below the provisional C1. Oxford confirms the meaning but no wordlist CEFR marker was captured.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/popularity",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge B2 noun sense: the fact that something or someone is liked, enjoyed or supported by many people.",
+          "search_extract": "Cambridge B2 noun sense: the fact that something or someone is liked, enjoyed or supported by many people.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn914084search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/popularity",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD noun sense: the state of being liked, enjoyed or supported by a large number of people; no CEFR level captured in the retrieved entry.",
+          "search_extract": "OALD noun sense: the state of being liked, enjoyed or supported by a large number of people; no CEFR level captured in the retrieved entry.",
+          "topic_tags": [],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search2",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "လူကြိုက်များမှု",
+        "observation": "လူကြိုက်များမှု is a clear and natural Myanmar noun. It can refer to people, products, programmes or ideas being liked by many."
+      },
+      "example_grammar_qa": {
+        "current_example": "The programme grew in popularity.",
+        "observation": "'Grow in popularity' is grammatical and idiomatic. The programme is a suitable subject.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: Cambridge exact-sense B2 evidence challenges the C1 placement; Oxford meaning evidence does not supply a CEFR label."
+    },
+    {
+      "task_id": "CEFR1000-C1-0817",
+      "headword": "sacred",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 158,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Considered holy or deserving religious respect.",
+        "burmese_meaning": "အထွတ်အမြတ်ထားသော၊ ဘာသာရေးအရ မြင့်မြတ်သော",
+        "example_sentence": "The temple is a sacred place for many people."
+      },
+      "shortlist_sense": "Considered holy or deserving religious respect.",
+      "shortlist_myanmar_meaning": "အထွတ်အမြတ်ထားသော၊ ဘာသာရေးအရ မြင့်မြတ်သော",
+      "shortlist_example": "The temple is a sacred place for many people.",
+      "candidate_level_assessment": "Cambridge labels the holy/religious adjective sense C1. Oxford confirms the meaning but its topic code is not independent CEFR evidence. Keep the C2 figurative 'too important to change' sense separate.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/sacred",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge C1 adjective sense: considered holy and deserving respect, especially because of a connection with a god; a separate C2 figurative sense means too important to be changed.",
+          "search_extract": "Cambridge C1 adjective sense: considered holy and deserving respect, especially because of a connection with a god; a separate C2 figurative sense means too important to be changed.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search10",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/sacred",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD sense 1: relating to God or a god and considered holy; topic tag Religion and festivals c1 is topical metadata, not a CEFR level.",
+          "search_extract": "OALD sense 1: relating to God or a god and considered holy; topic tag Religion and festivals c1 is topical metadata, not a CEFR level.",
+          "topic_tags": [
+            "Religion and festivals (topic code c1; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search3",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အထွတ်အမြတ်ထားသော၊ ဘာသာရေးအရ မြင့်မြတ်သော",
+        "observation": "အထွတ်အမြတ်ထားသော is natural for something treated as holy or deeply revered. ဘာသာရေးအရ မြင့်မြတ်သော is more explicitly religious; choose based on the intended example context."
+      },
+      "example_grammar_qa": {
+        "current_example": "The temple is a sacred place for many people.",
+        "observation": "Grammatical and natural. The temple context clearly selects the holy/religious sense, not the figurative C2 sense.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: C1 is supported by Cambridge for the selected sense, but source lineage, exhaustive sense separation and fluent Myanmar review are still outstanding."
+    },
+    {
+      "task_id": "CEFR1000-C1-0818",
+      "headword": "spy",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 159,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A person who secretly collects information for another organisation.",
+        "burmese_meaning": "သူလျှို",
+        "example_sentence": "The spy passed information to another country."
+      },
+      "shortlist_sense": "A person who secretly collects information for another organisation.",
+      "shortlist_myanmar_meaning": "သူလျှို",
+      "shortlist_example": "The spy passed information to another country.",
+      "candidate_level_assessment": "Cambridge labels the selected person noun sense B1, below C1. Oxford confirms the noun meaning, but the c1 topic codes are not CEFR evidence. The spy verb has separate senses and must not be merged with the noun.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/uk/dictionary/english/spy",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge B1 noun sense: a person who secretly collects and reports information about the activities of another country or organization.",
+          "search_extract": "Cambridge B1 noun sense: a person who secretly collects and reports information about the activities of another country or organization.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn256886search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/spy_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD noun sense: a person who tries to get secret information about another country, organization or person; topic tags War and conflict c1 and Jobs c1 are topical metadata, not CEFR.",
+          "search_extract": "OALD noun sense: a person who tries to get secret information about another country, organization or person; topic tags War and conflict c1 and Jobs c1 are topical metadata, not CEFR.",
+          "topic_tags": [
+            "War and conflict (topic code c1; not CEFR)",
+            "Jobs (topic code c1; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn853824search1",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သူလျှို",
+        "observation": "သူလျှို is the standard concise Myanmar noun. The English definition can be tightened to include secretly collecting and reporting information, usually for a country or organization."
+      },
+      "example_grammar_qa": {
+        "current_example": "The spy passed information to another country.",
+        "observation": "Grammatical. 'Passed information to another country' is natural; a more precise example could identify an organization or government without introducing a real entity.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: Cambridge's exact noun sense is B1 and contradicts the provisional C1. Oxford topic tags do not justify C1."
+    },
+    {
+      "task_id": "CEFR1000-C1-0819",
+      "headword": "noble",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 181,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Showing qualities such as honesty, courage and generosity.",
+        "burmese_meaning": "မြင့်မြတ်သော၊ ဂုဏ်သိက္ခာရှိသော",
+        "example_sentence": "The volunteers worked for a noble cause."
+      },
+      "shortlist_sense": "Showing qualities such as honesty, courage and generosity.",
+      "shortlist_myanmar_meaning": "မြင့်မြတ်သော၊ ဂုဏ်သိက္ခာရှိသော",
+      "shortlist_example": "The volunteers worked for a noble cause.",
+      "candidate_level_assessment": "Cambridge labels the moral adjective sense C1. Oxford confirms the selected moral sense but its c1 topic tag is not a CEFR marker. The aristocratic/high-rank sense must remain separate.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/noble",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge C1 moral adjective sense: moral in an honest, brave and kind way; a separate C1 high-social-rank adjective sense is also listed.",
+          "search_extract": "Cambridge C1 moral adjective sense: moral in an honest, brave and kind way; a separate C1 high-social-rank adjective sense is also listed.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733560search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/noble_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD sense 1: having or showing admired personal qualities such as courage, honesty and care for others; topic tag Personal qualities c1 is topical metadata, not CEFR.",
+          "search_extract": "OALD sense 1: having or showing admired personal qualities such as courage, honesty and care for others; topic tag Personal qualities c1 is topical metadata, not CEFR.",
+          "topic_tags": [
+            "Personal qualities (topic code c1; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733560search1",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "မြင့်မြတ်သော၊ ဂုဏ်သိက္ခာရှိသော",
+        "observation": "မြင့်မြတ်သော alone may sound abstract; for this moral sense, a phrase such as စိတ်ထားမြင့်မြတ်သော၊ ရိုးသားရဲရင့်ကြင်နာသော is clearer. ဂုဏ်သိက္ခာရှိသော may imply social status or reputation."
+      },
+      "example_grammar_qa": {
+        "current_example": "The volunteers worked for a noble cause.",
+        "observation": "Grammatical and idiomatic. 'A noble cause' is a conventional collocation for a morally admirable aim.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: C1 is supported by Cambridge for the moral sense, but Myanmar gloss precision and sense separation from aristocratic noble remain unresolved."
+    },
+    {
+      "task_id": "CEFR1000-C1-0820",
+      "headword": "suspension",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 259,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A temporary stopping of an activity or permission.",
+        "burmese_meaning": "ယာယီရပ်ဆိုင်းခြင်း",
+        "example_sentence": "The school announced a suspension of classes."
+      },
+      "shortlist_sense": "A temporary stopping of an activity or permission.",
+      "shortlist_myanmar_meaning": "ယာယီရပ်ဆိုင်းခြင်း",
+      "shortlist_example": "The school announced a suspension of classes.",
+      "candidate_level_assessment": "No Cambridge exact-sense CEFR label was captured. Oxford's Education c1 topic tag belongs to the job/school punishment sense, while the shortlist definition mixes a broad stopping sense with permission; it is not a C1 label.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/suspension",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "exact_sense_summary": "Cambridge defines the stopping sense as stopping something happening or operating for a period; no CEFR label was captured in the retrieved entry. Separate punishment, vehicle and liquid senses are listed.",
+          "search_extract": "Cambridge defines the stopping sense as stopping something happening or operating for a period; no CEFR label was captured in the retrieved entry. Separate punishment, vehicle and liquid senses are listed.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn730217search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/suspension",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR_OR_NO_WORDLIST_MARKER_CAPTURED",
+          "exact_sense_summary": "OALD has a school/job punishment sense (topic Education c1), a delaying-until-decision sense, and vehicle/physics senses. The Education c1 tag is topical metadata, not CEFR; it does not establish C1 for the broad temporary-stopping sense.",
+          "search_extract": "OALD has a school/job punishment sense (topic Education c1), a delaying-until-decision sense, and vehicle/physics senses. The Education c1 tag is topical metadata, not CEFR; it does not establish C1 for the broad temporary-stopping sense.",
+          "topic_tags": [
+            "Education (topic code c1; not CEFR)",
+            "Transport by car or lorry (topic code c2; not CEFR)",
+            "Physics and chemistry (topic code c2; not CEFR)"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733560search0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ယာယီရပ်ဆိုင်းခြင်း",
+        "observation": "ယာယီရပ်ဆိုင်းခြင်း is concise for an activity or service being paused. If the intended sense is punishment, specify a temporary loss of permission to work or attend school; the current gloss alone does not show that nuance."
+      },
+      "example_grammar_qa": {
+        "current_example": "The school announced a suspension of classes.",
+        "observation": "Grammatical and natural. 'A suspension of classes' selects temporary stopping of lessons, not necessarily a student's punishment.",
+        "grammar": "Reviewed by AI for syntax and naturalness; not independent language review."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "recommendation": "HOLD: no exact-sense CEFR label was captured and the current definition may blend different suspension senses. Clarify the target sense before any level decision."
+    }
+  ]
+}
