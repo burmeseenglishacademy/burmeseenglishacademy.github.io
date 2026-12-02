@@ -18,7 +18,7 @@
 | C1 | 200 | 0 | 0 | 42 |
 | **Total** | **1,000** | **0** | **0** | **132** |
 
-The review-task file contains 1,000 tasks, 280 source-URL references (193 unique URLs) across 132 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 20/43, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 280 source-URL references (192 unique URLs) across 132 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 20/43, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -768,4 +768,13 @@ The new B1 job has been wired into the parallel workflow. Its fresh Actions run 
 | C1 | 42 | 99 |
 | **Total** | **132** | **280** |
 
-There are **193 unique URLs** across these 132 source-lead tasks. These are author-side leads, not independent checks.
+There are **192 unique URLs** across these 132 source-lead tasks. These are author-side leads, not independent checks.
+
+
+### CI repair note after the 2026-12-02 research commit
+
+The first push-triggered Actions batch exposed a stale current-task-blob pin in `tools/audit_cefr1000_c1_dignity_harassment.py`: the source audit still expected the previous task-file blob `2a4a098a23910ebdf56d1507fe69e5d822848477`. The review-task file now legitimately includes ten additional dated source-link updates; no review or approval fields changed. The audit pin is updated to the new task blob `5950bdf90672958231a294aa42235df5c1f2548b`. The same repair commit corrects the new B1 audit's Git blob header separator to use an actual NUL byte.
+
+At the time of this report update, the new B1 research-integrity job in [run 46790599509](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790599509) is queued; the full fail-closed run has not produced conclusions yet. The provisional regression [run 46790598615](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598615) and structural/browser matrix [run 46790598731](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598731) are still in progress. No pass is claimed for these runs.
+
+Canonical source-link totals are corrected to **132 source-lead tasks, 280 URL references and 192 unique URLs** (A1 32/52, A2 15/32, B1 20/43, B2 23/54, C1 42/99).

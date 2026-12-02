@@ -549,15 +549,14 @@
       "scope": "staging structural/cross-level checks only; no independent review"
     },
     "latest_fail_closed_qa": {
-      "run_id": 46778210340,
-      "head_sha": "66b222787be2288d1bc13e9903de6f179d0f41bf",
-      "status": "completed",
-      "conclusion": "failure_expected_fail_closed",
-      "jobs_total": 22,
-      "research_and_structural_jobs_passed": 21,
-      "human_evidence_gate_status": "failure",
+      "run_id": 46790599509,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790599509",
+      "head_sha": "514896fb4c1b14061f1ec80a5bc01710dcabee12",
+      "status": "queued",
+      "conclusion": null,
+      "new_b1_job_id": 143151764208,
       "release_allowed": false,
-      "note": "This is the latest observed fail-closed run, on the preceding staging commit; the final gate correctly rejected missing human and production evidence."
+      "note": "Fresh fail-closed workflow queued; no job conclusions are available yet."
     },
     "latest_staging_structural_checks_attempt": {
       "run_id": 46774951039,
@@ -598,13 +597,31 @@
     },
     "latest_b1_cross_publisher_research": {
       "workflow_path": ".github/workflows/cefr-1000-release-readiness.yml",
-      "status": "PENDING_FRESH_ACTIONS_VERIFICATION",
+      "status": "QUEUED_FRESH_ACTIONS_VERIFICATION",
+      "run_id": 46790599509,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790599509",
+      "job_id": 143151764208,
       "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json",
       "audit_path": "scripts/qa/audit_cefr1000_b1_cross_publisher_conflicts.py",
       "test_path": "tests/test_cefr1000_b1_cross_publisher_conflicts.py",
       "adversarial_test_methods": 26,
       "independent_review": false,
       "approvals": 0
+    },
+    "latest_provisional_release_regression": {
+      "run_id": 46790598615,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598615",
+      "head_sha": "514896fb4c1b14061f1ec80a5bc01710dcabee12",
+      "status": "IN_PROGRESS_AT_LAST_READ",
+      "observed_issue": "C1 dignity/harassment audit failed because its current review-task blob pin was stale after dated source-link additions.",
+      "repair": "C1 current task blob pin updated to 5950bdf90672958231a294aa42235df5c1f2548b; fresh Actions verification pending."
+    },
+    "latest_browser_mobile_matrix": {
+      "run_id": 46790598731,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598731",
+      "head_sha": "514896fb4c1b14061f1ec80a5bc01710dcabee12",
+      "status": "IN_PROGRESS_AT_LAST_READ",
+      "note": "Desktop/mobile Chromium and WebKit jobs still running; one C1 source audit failed on stale task SHA and has been repaired. This is automated staging browser testing, not physical iPhone Safari."
     }
   },
   "additional_author_side_research": [
@@ -766,7 +783,7 @@
       "C1": 42
     },
     "source_url_references": 280,
-    "unique_source_urls": 193,
+    "unique_source_urls": 192,
     "latest_author_side_research": {
       "observed_on": "2026-12-02",
       "tranche": "B1 Cambridge/Oxford cross-publisher exact-sense, CEFR and Oxford version-conflict triage",
