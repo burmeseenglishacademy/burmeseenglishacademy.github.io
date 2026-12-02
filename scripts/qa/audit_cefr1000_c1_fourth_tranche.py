@@ -73,6 +73,10 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
     tasks_by_id = {r.get("task_id"): r for r in tasks.get("tasks", [])}
     register_by_id = {r.get("task_id"): r for r in register.get("entries", [])}
     packet_sha = git_blob_sha(PACKET_PATH)
+    for historical_path, expected_sha in HISTORICAL_PACKETS.items():
+        path_obj = ROOT / historical_path
+        if not path_obj.is_file() or git_blob_sha(path_obj) != expected_sha:
+            errors.append(f"historical source packet blob mismatch: {historical_path}")
     seen: set[str] = set()
     for row in records:
         word = row.get("headword")
