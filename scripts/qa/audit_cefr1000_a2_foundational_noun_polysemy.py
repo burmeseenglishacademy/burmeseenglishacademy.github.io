@@ -47,7 +47,7 @@ def read_json(path: Path):
 
 def git_blob_sha(path: Path) -> str:
     data = path.read_bytes()
-    header = f"blob {len(data)}\\0".encode("ascii")
+    header = f"blob {len(data)}\0".encode("ascii")
     return hashlib.sha1(header + data).hexdigest()
 
 def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:

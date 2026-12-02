@@ -45,3 +45,35 @@ No historical WordNet synset mapping, exhaustive named-entity screening, indepen
 - draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-NOUN-POLYSEMY-TRIAGE.json
 - scripts/qa/audit_cefr1000_a2_foundational_noun_polysemy.py
 - tests/test_cefr1000_a2_foundational_noun_polysemy.py
+
+
+## Retained source URLs and frozen provenance
+
+Source/provenance SHA (JSON packet Git blob): f0f65ae633c91e5af3d48b8c00535cf3efbfe334  
+Frozen shortlist Git blob SHA: 475e68ae17ab97bd937e73e5ce4794e0dcd76551  
+Frozen independent-review task Git blob SHA: 2a4a098a23910ebdf56d1507fe69e5d822848477
+
+Cambridge Learner's Dictionary exact-sense source URLs (official search-result extracts):
+- https://dictionary.cambridge.org/us/dictionary/learner-english/world
+- https://dictionary.cambridge.org/dictionary/learner-english/team
+- https://dictionary.cambridge.org/dictionary/learner-english/someone
+- https://dictionary.cambridge.org/dictionary/learner-english/company
+- https://dictionary.cambridge.org/us/dictionary/learner-english/business
+- https://dictionary.cambridge.org/dictionary/learner-english/case
+- https://dictionary.cambridge.org/dictionary/learner-english/season
+- https://dictionary.cambridge.org/dictionary/learner-english/service
+- https://dictionary.cambridge.org/us/dictionary/learner-english/system
+- https://dictionary.cambridge.org/dictionary/learner-english/power
+
+Oxford Learner's Dictionaries wordlist and sense-description URLs:
+- https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
+- https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000
+- https://www.oxfordlearnersdictionaries.com/definition/english/world
+- https://www.oxfordlearnersdictionaries.com/us/definition/english/team_1
+- https://www.oxfordlearnersdictionaries.com/us/definition/english/company
+- https://www.oxfordlearnersdictionaries.com/definition/english/business
+- https://www.oxfordlearnersdictionaries.com/definition/english/season_1
+- https://www.oxfordlearnersdictionaries.com/definition/american_english/service_1
+- https://www.oxfordlearnersdictionaries.com/definition/english/power_1
+
+All URLs above were captured from official search-result extracts on 2026-12-02. Direct page access was not confirmed; the packet does not claim direct page inspection.

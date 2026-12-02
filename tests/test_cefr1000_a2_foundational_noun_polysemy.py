@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Adversarial tests for A2 CEFR-1000 noun/polysemy research integrity."""
 from __future__ import annotations
-import copy, sys, unittest
+import copy, hashlib, sys, tempfile, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from audit_cefr1000_a2_foundational_noun_polysemy import (
     EXPECTED, EXPECTED_CAMBRIDGE_LEVELS, PACKET_PATH, SHORTLIST_PATH, TASKS_PATH,
-    read_json, validate_data
+    git_blob_sha, read_json, validate_data
 )
 
 class A2FoundationalNounPolysemyTests(unittest.TestCase):
@@ -19,6 +19,13 @@ class A2FoundationalNounPolysemyTests(unittest.TestCase):
 
     def fresh(self):
         return tuple(copy.deepcopy(x) for x in (self.shortlist, self.tasks, self.packet))
+
+    def test_git_blob_sha_uses_git_object_nul_header(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "sample.txt"
+            path.write_bytes(b"test\\n")
+            expected = hashlib.sha1(b"blob 5\\0test\\n").hexdigest()
+            self.assertEqual(git_blob_sha(path), expected)
 
     def test_baseline_packet_is_valid_and_non_independent(self):
         self.assertEqual(validate_data(*self.fresh()), [])
