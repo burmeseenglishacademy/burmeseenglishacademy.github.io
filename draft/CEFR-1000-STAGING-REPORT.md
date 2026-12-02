@@ -1711,6 +1711,7 @@ Latest packet: draft/CEFR-1000-EVIDENCE-2026-12-03-C1-PUBLISHER-LEVEL-AND-SENSE-
 - Added scripts/qa/audit_cefr1000_c1_publisher_level_sense_conflicts.py and tests/test_cefr1000_c1_publisher_level_sense_conflicts.py with **42 adversarial tests**. The auditor pins the frozen shortlist/task/source blobs, 17 task IDs, bilingual/example snapshots, publisher labels and scopes, Oxford PDF line ranges, unresolved conflicts, source dates/URLs and the no-approval boundary.
 - Added parallel job c1-publisher-level-sense-conflict-research-integrity to .github/workflows/cefr-1000-release-readiness.yml and added the new artifacts to its path filters. The job is a dependency of the final fail-closed release-readiness gate.
 - **CI execution is not yet verified for this new job:** the GitHub connector returned no workflow-run record for workflow integration commits e83638f9023bc5821e106ea27c1eaf22057fb811 and b49e31d9db6e21118bb3447e2726c55f32c82718. The 42 tests and audit are authored, not claimed as passed.
+- A repository read-back consistency check confirmed the 1,000-entry / 200-per-level manifest, 17 packet-to-task-to-shortlist snapshots, source dates/URLs, and unchanged pending/unsigned/zero-approval states. This is a data-integrity spot-check only; it does not execute or pass the 42 Python tests or the GitHub Actions job. The latest report commit has no combined status checks returned.
 
 ### Current inventory and release decision
 
