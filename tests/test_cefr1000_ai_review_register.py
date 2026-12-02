@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from validate_cefr1000_ai_review_register import (
-    A1_PACKET_PATH, A2_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
+    A1_PACKET_PATH, A2_PACKET_PATH, B1_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
     SOURCE_REGISTER_PATH, TASKS_PATH, read, validate_data
 )
 
@@ -22,45 +22,47 @@ class AIReviewRegisterTests(unittest.TestCase):
         cls.packet = read(PACKET_PATH)
         cls.a1_packet = read(A1_PACKET_PATH)
         cls.a2_packet = read(A2_PACKET_PATH)
+        cls.b1_packet = read(B1_PACKET_PATH)
         cls.register = read(REGISTER_PATH)
 
     def fresh(self):
         return tuple(copy.deepcopy(value) for value in (
             self.shortlist, self.tasks, self.source_register, self.packet,
-            self.register, self.a1_packet, self.a2_packet
+            self.register, self.a1_packet, self.a2_packet, self.b1_packet
         ))
 
     def errors(self, values):
-        s, t, sr, p, r, a1, a2 = values
-        return validate_data(s, t, sr, p, r, a1, a2)
+        s, t, sr, p, r, a1, a2, b1 = values
+        return validate_data(s, t, sr, p, r, a1, a2, b1)
 
     def test_register_is_valid_and_not_release_ready(self):
         self.assertEqual(self.errors(self.fresh()), [])
 
     def test_exactly_200_entries_per_level(self):
-        s, t, sr, p, r, a1, a2 = self.fresh()
+        s, t, sr, p, r, a1, a2, b1 = self.fresh()
         for level in ("A1", "A2", "B1", "B2", "C1"):
             self.assertEqual(sum(x["level"] == level for x in s["entries"]), 200)
             self.assertEqual(sum(x["level"] == level for x in r["entries"]), 200)
 
-    def test_thirty_five_records_are_ai_reviewed_across_a1_a2_and_b2(self):
-        _, _, _, _, r, _, _ = self.fresh()
+    def test_forty_five_records_are_ai_reviewed_across_a1_a2_b1_and_b2(self):
+        _, _, _, _, r, _, _, _ = self.fresh()
         reviewed = [x for x in r["entries"] if x["ai_review_status"] != "PENDING_AI_REVIEW"]
-        self.assertEqual(len(reviewed), 35)
+        self.assertEqual(len(reviewed), 45)
         self.assertEqual(sum(x["level"] == "A1" for x in reviewed), 10)
         self.assertEqual(sum(x["level"] == "A2" for x in reviewed), 15)
+        self.assertEqual(sum(x["level"] == "B1" for x in reviewed), 10)
         self.assertEqual(sum(x["level"] == "B2" for x in reviewed), 10)
         self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in reviewed))
 
     def test_a1_review_rows_are_bound_to_the_a1_common_verb_packet(self):
-        _, _, _, _, r, a1, _ = self.fresh()
+        _, _, _, _, r, a1, _, _ = self.fresh()
         packet_ids = {x["task_id"] for x in a1["records"]}
         rows = [x for x in r["entries"] if x["level"] == "A1" and x["ai_review"] is not None]
         self.assertEqual({x["task_id"] for x in rows}, packet_ids)
         self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json") for x in rows))
 
     def test_a2_review_rows_are_bound_to_the_a2_cross_publisher_packet(self):
-        _, _, _, _, r, _, a2 = self.fresh()
+        _, _, _, _, r, _, a2, _ = self.fresh()
         packet_ids = {x["task_id"] for x in a2["records"] if x["task_id"] in {
             "CEFR1000-A2-0204", "CEFR1000-A2-0207", "CEFR1000-A2-0208", "CEFR1000-A2-0211",
             "CEFR1000-A2-0217", "CEFR1000-A2-0222", "CEFR1000-A2-0229", "CEFR1000-A2-0233",
@@ -70,6 +72,25 @@ class AIReviewRegisterTests(unittest.TestCase):
         rows = [x for x in r["entries"] if x["level"] == "A2" and x["ai_review"] is not None]
         self.assertEqual({x["task_id"] for x in rows}, packet_ids)
         self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json") for x in rows))
+
+    def test_b1_review_rows_are_bound_to_the_b1_next_tranche_packet(self):
+        _, _, _, _, r, _, _, b1 = self.fresh()
+        packet_ids = {x["task_id"] for x in b1["records"]}
+        rows = [x for x in r["entries"] if x["level"] == "B1" and x["ai_review"] is not None]
+        self.assertEqual({x["task_id"] for x in rows}, packet_ids)
+        self.assertEqual(len(rows), 10)
+        self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in rows))
+        self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json") for x in rows))
+
+    def test_b1_packet_observation_tampering_fails(self):
+        values = self.fresh()
+        values[7]["records"][0]["source_observations"][0]["cefr_label"] = "C2"
+        self.assertTrue(self.errors(values))
+
+    def test_b1_packet_path_is_frozen(self):
+        values = self.fresh()
+        values[4]["frozen_inputs"]["b1_next_tranche_packet_path"] = "draft/other-packet.json"
+        self.assertTrue(self.errors(values))
 
     def test_ai_pass_requires_all_dimensions_resolved(self):
         values = self.fresh()
@@ -81,7 +102,7 @@ class AIReviewRegisterTests(unittest.TestCase):
             dimension["status"] = "PASS"
         register["counts_by_level"]["A1"]["hold"] = 9
         register["counts_by_level"]["A1"]["pass"] = 1
-        register["summary"]["ai_reviewed_hold"] = 34
+        register["summary"]["ai_reviewed_hold"] = 44
         register["summary"]["ai_reviewed_pass"] = 1
         self.assertEqual(self.errors(values), [])
         row["ai_review"]["dimensions"]["legacy_wordnet_provenance"]["status"] = "UNVERIFIED"
@@ -162,7 +183,7 @@ class AIReviewRegisterTests(unittest.TestCase):
         self.assertTrue(self.errors(values))
 
     def test_release_flags_remain_false(self):
-        s, t, sr, p, r, a1, a2 = self.fresh()
+        s, t, sr, p, r, a1, a2, b1 = self.fresh()
         entry = next(x for x in s["entries"] if x["word"] == "motor" and x["level"] == "B2")
         self.assertIs(entry["release_approved"], False)
         self.assertIs(entry["editorial_hold"], True)
