@@ -1,0 +1,388 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Four provisional A1 function-word entries checked against Cambridge selected-sense CEFR search extracts and the directly opened Oxford 3000 by CEFR level PDF; article allomorph, copular-verb, capitalization, Myanmar and example-grammar risks are recorded without changing the canonical shortlist.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "starter_path": "draft/A1-EDITORIAL-STARTER.json",
+    "starter_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "prior_oxford_a1_packet_path": "draft/CEFR-1000-OXFORD-A1-SECOND-TWELVE-2026-10-28.json",
+    "prior_oxford_a1_packet_blob_sha": "58f3e5f786c86f16979c562249c1688c63f5f2e1",
+    "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
+    "ai_review_register_blob_sha": "6715f28206a8d3d000294e8cbfc27685b4e60890"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "cambridge_direct_page_opened": [],
+    "cambridge_direct_page_not_confirmed": [
+      "a",
+      "an",
+      "be",
+      "i"
+    ],
+    "oxford_pdf_direct_opened": true,
+    "oxford_pdf_observation_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE_CEFR",
+    "historical_wordnet_mapping": "NOT_PERFORMED"
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/",
+    "oxford_wordlists": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_static_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "wordnet": "https://wordnet.princeton.edu/",
+    "british_council_articles": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+    "british_council_pronouns": "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/personal-pronouns"
+  },
+  "counts": {
+    "records": 4,
+    "cambridge_exact_sense_cefr_labels": 4,
+    "cambridge_a1_selected_sense_labels": 4,
+    "oxford_headword_pos_markers": 4,
+    "oxford_a1_headword_pos_markers": 4,
+    "publisher_level_disagreements": 0,
+    "provisional_a1_placements_challenged": 0,
+    "unresolved_orthographic_or_allomorph_risks": 2,
+    "independent_approvals": 0
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "wordnet_derived_cefr": false,
+    "rule": "No historical WordNet version/synset mapping is established; do not infer CEFR from synset order, lemma frequency or version-specific ordering."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "exhaustive_scan": false,
+    "surface_risks": [
+      "A/a can be an alphabet letter, grade, musical note or abbreviation; selected article sense is distinct.",
+      "I is also a letter and Roman numeral; uppercase pronoun use must remain distinct.",
+      "BE may be an abbreviation or proper-name token; no exhaustive entity, acronym or title scan was performed."
+    ],
+    "rule": "Surface notes are not a completed named-entity, title, brand, acronym, abbreviation or homonym audit."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "issues": [
+      "a/an are sound-conditioned forms in one indefinite-article system; separate rows require an explicit headword-versus-sense counting policy.",
+      "be includes copular and auxiliary patterns plus inflected forms; this packet only observes the selected identity/job use.",
+      "The canonical entry i is lower-case although the English subject pronoun is conventionally uppercase I."
+    ],
+    "rule": "Four-row tranche only, not a project-wide deduplication, POS, orthography or cross-level sense audit."
+  },
+  "limitations": [
+    "Cambridge pages returned inaccessible responses on direct open; all four Cambridge observations are official search-result extracts, not direct page verification.",
+    "Oxford PDF was directly opened and line-inspected; its A1 markers are headword/POS placements only, not exact-sense CEFR certification.",
+    "No independent fluent-Myanmar review, independent English review, human signoff, historical WordNet mapping or exhaustive named-entity scan is claimed.",
+    "No audio was generated or listened to; no browser/mobile regression, physical iPhone Safari review, hosting measurement or production release is claimed."
+  ],
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_or_task_fields_changed": false,
+    "ai_review_register_changed": false,
+    "audio_generated_or_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0001",
+      "headword": "a",
+      "display_word": "a",
+      "level": "A1",
+      "part_of_speech": "article",
+      "shortlist_source": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 0,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "shortlist_sense": "Used before one person or thing when it is not specified.",
+      "shortlist_myanmar_meaning": "တစ်ခု၊ တစ်ယောက် (မသတ်မှတ်ရသေးသော)",
+      "shortlist_example": "I have a book.",
+      "shortlist_snapshot": {
+        "english_definition": "Used before one person or thing when it is not specified.",
+        "burmese_meaning": "တစ်ခု၊ တစ်ယောက် (မသတ်မှတ်ရသေးသော)",
+        "example_sentence": "I have a book."
+      },
+      "candidate_level_assessment": "Cambridge selected A1 sense label and Oxford A1 headword/POS list marker align. Oxford evidence is headword/POS-only, not an independent exact-sense CEFR verdict; author-side research only.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/a",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Indefinite determiner before a singular count noun for one non-specific person or thing not previously identified.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "access": "SEARCH_RESULT_EXTRACT_ONLY",
+          "retrieval_ref": "turn345493search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "pdf_line": 5,
+          "section_heading_line": 4,
+          "pdf_excerpt_summary": "The A1 list places a and an together as indefinite articles.",
+          "access": "DIRECT_PDF_OPEN_AND_LINE_INSPECTION",
+          "retrieval_ref": "turn216765view0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တစ်ခု၊ တစ်ယောက် (မသတ်မှတ်ရသေးသော)",
+        "observation": "The current gloss may imply that a always means an exact count of one. Burmese usually does not translate an article as a separate word; classifiers and context carry count and specificity.",
+        "review_prompt": "A fluent Myanmar reviewer should decide whether to explain the grammar function rather than present တစ်ခု/တစ်ယောက် as a direct lexical equivalent.",
+        "fluent_myanmar_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "I have a book.",
+        "observation": "I have a book. is grammatical: a precedes the singular count noun book. Check countability and first-mention/non-specific use.",
+        "original_example_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "cross_level_and_sense_risks": [
+        "a and an are complementary allomorphs of one indefinite-article system; separate shortlist rows may create a duplicate-sense/counting risk unless the manifest explicitly treats the two written forms as separate headwords.",
+        "A/a can also be the alphabet letter, a school grade, a musical note or an abbreviation; the selected article sense must not absorb those entries.",
+        "The choice depends on the following sound, not simply the first written letter."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0002",
+      "headword": "an",
+      "display_word": "an",
+      "level": "A1",
+      "part_of_speech": "article",
+      "shortlist_source": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 1,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "shortlist_sense": "Used before one person or thing when the next word starts with a vowel sound.",
+      "shortlist_myanmar_meaning": "တစ်ခု၊ တစ်ယောက် (သရသံဖြင့်စသော စကားလုံးရှေ့တွင်)",
+      "shortlist_example": "She has an apple.",
+      "shortlist_snapshot": {
+        "english_definition": "Used before one person or thing when the next word starts with a vowel sound.",
+        "burmese_meaning": "တစ်ခု၊ တစ်ယောက် (သရသံဖြင့်စသော စကားလုံးရှေ့တွင်)",
+        "example_sentence": "She has an apple."
+      },
+      "candidate_level_assessment": "Cambridge selected A1 sense label and Oxford A1 headword/POS list marker align. Oxford evidence is headword/POS-only, not an independent exact-sense CEFR verdict; author-side research only.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/an",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Indefinite article/determiner variant of a used before a following vowel sound.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "access": "SEARCH_RESULT_EXTRACT_ONLY",
+          "retrieval_ref": "turn453233search27",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "pdf_line": 5,
+          "section_heading_line": 4,
+          "pdf_excerpt_summary": "The A1 list places a and an together as indefinite articles.",
+          "access": "DIRECT_PDF_OPEN_AND_LINE_INSPECTION",
+          "retrieval_ref": "turn216765view0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တစ်ခု၊ တစ်ယောက် (သရသံဖြင့်စသော စကားလုံးရှေ့တွင်)",
+        "observation": "The current gloss mentions a vowel-starting word but not the decisive sound/letter distinction. Burmese has no one-word equivalent for an.",
+        "review_prompt": "A fluent Myanmar reviewer should check that the explanation says vowel sound, not vowel letter, and frames an as a form of a rather than a separate Burmese word.",
+        "fluent_myanmar_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "She has an apple.",
+        "observation": "She has an apple. is grammatical because apple begins with a vowel sound. The rule is phonological: an hour but a university.",
+        "original_example_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "cross_level_and_sense_risks": [
+        "an is the sound-conditioned form of a; count/sense policy must prevent treating the two as unrelated meanings or double-counting one concept.",
+        "The suffix -an (as in a nationality adjective) is unrelated to the selected article and must not be merged with it.",
+        "Vowel-letter heuristics are unsafe: silent initial h and initial /j/ create common exceptions."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0003",
+      "headword": "be",
+      "display_word": "be",
+      "level": "A1",
+      "part_of_speech": "verb",
+      "shortlist_source": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 2,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "shortlist_sense": "To exist or to have a particular quality or identity.",
+      "shortlist_myanmar_meaning": "ဖြစ်သည်၊ ရှိသည်",
+      "shortlist_example": "I want to be a teacher.",
+      "shortlist_snapshot": {
+        "english_definition": "To exist or to have a particular quality or identity.",
+        "burmese_meaning": "ဖြစ်သည်၊ ရှိသည်",
+        "example_sentence": "I want to be a teacher."
+      },
+      "candidate_level_assessment": "Cambridge selected A1 sense label and Oxford A1 headword/POS list marker align. Oxford evidence is headword/POS-only, not an independent exact-sense CEFR verdict; author-side research only.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/be",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Linking-verb use for identifying or describing a person or thing; the shortlisted example selects the job/identity complement use.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "access": "SEARCH_RESULT_EXTRACT_ONLY",
+          "retrieval_ref": "turn453233search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "pdf_line": 65,
+          "section_heading_line": 4,
+          "pdf_excerpt_summary": "The A1 list marks be as a verb and auxiliary verb.",
+          "access": "DIRECT_PDF_OPEN_AND_LINE_INSPECTION",
+          "retrieval_ref": "turn216765view0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဖြစ်သည်၊ ရှိသည်",
+        "observation": "ဖြစ်သည်၊ ရှိသည် are context-sensitive glosses, not fixed equivalents. be also functions as an auxiliary and appears in several inflected forms.",
+        "review_prompt": "A fluent Myanmar reviewer should confirm that the Burmese note distinguishes identity/state/location uses and does not imply one invariant translation.",
+        "fluent_myanmar_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "I want to be a teacher.",
+        "observation": "I want to be a teacher. is grammatical: want + to-infinitive + be + noun complement. am/is/are/was/were/been/being are forms, not separate headwords.",
+        "original_example_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "cross_level_and_sense_risks": [
+        "The lemma be has copular, existential, locative and auxiliary uses; this record covers only a selected A1 linking-verb/identity use.",
+        "Inflected forms must not be counted as separate headwords unless the approved manifest explicitly defines a form-level entry.",
+        "Do not infer CEFR from a WordNet synset or from the breadth of the lemma."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0004",
+      "headword": "i",
+      "display_word": "I",
+      "level": "A1",
+      "part_of_speech": "pronoun",
+      "shortlist_source": {
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 3,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+      },
+      "shortlist_sense": "The person who is speaking or writing.",
+      "shortlist_myanmar_meaning": "ကျွန်တော်၊ ကျွန်မ (မိမိကိုယ်ကို ရည်ညွှန်းသောစကား)",
+      "shortlist_example": "I am a student.",
+      "shortlist_snapshot": {
+        "english_definition": "The person who is speaking or writing.",
+        "burmese_meaning": "ကျွန်တော်၊ ကျွန်မ (မိမိကိုယ်ကို ရည်ညွှန်းသောစကား)",
+        "example_sentence": "I am a student."
+      },
+      "candidate_level_assessment": "Cambridge selected A1 sense label and Oxford A1 headword/POS list marker align. Oxford evidence is headword/POS-only, not an independent exact-sense CEFR verdict; author-side research only.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/i",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "First-person singular subject pronoun referring to the speaker or writer.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "access": "SEARCH_RESULT_EXTRACT_ONLY",
+          "retrieval_ref": "turn453233search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "pdf_line": 391,
+          "section_heading_line": 4,
+          "pdf_excerpt_summary": "The A1 list marks I as a pronoun.",
+          "access": "DIRECT_PDF_OPEN_AND_LINE_INSPECTION",
+          "retrieval_ref": "turn216765view0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကျွန်တော်၊ ကျွန်မ (မိမိကိုယ်ကို ရည်ညွှန်းသောစကား)",
+        "observation": "The Myanmar options ကျွန်တော်၊ ကျွန်မ are useful but not exhaustive: register, relationship and speaker choice may also call for ငါ or ကျွန်ုပ်. English I is not gender-marked.",
+        "review_prompt": "A fluent Myanmar reviewer should check register-sensitive equivalents and ensure no gender distinction is falsely attributed to English I.",
+        "fluent_myanmar_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "I am a student.",
+        "observation": "I am a student. is grammatical. The pronoun is conventionally always capitalized as I, including mid-sentence; the frozen shortlist currently stores the headword as lower-case i.",
+        "original_example_independent_review_required": true,
+        "independent_signoff": false
+      },
+      "cross_level_and_sense_risks": [
+        "The canonical shortlist stores lower-case i although the English subject pronoun is conventionally uppercase I; do not silently normalize the frozen source, but raise a blocking editorial correction.",
+        "Uppercase I is also a letter and Roman numeral; keep the pronoun sense separate from alphabet, numeral and music-note senses.",
+        "Myanmar first-person pronouns vary by register and relationship; no single Burmese form is a universal one-to-one translation."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}

@@ -1487,3 +1487,21 @@ Earlier failed runs 46888553241, 46888553256, 46888553180 and 46888553257 are hi
 ### Safety
 
 Main remains dca0db7aa30118ecc18350db8dc406e6cac91554. No merge, main modification, production deployment or public publication occurred. The new research packet does not alter the approved 1,000-entry scope, the canonical shortlist, the independent-review tasks, the 54 lessons, the IELTS bank or established production audio. Status remains STAGING ONLY — NOT RELEASE READY.
+  
+## Additional substantive A1 article/copula/first-person research — 2 December 2026
+
+A four-entry author-side source packet now covers a, an, be and I (canonical task IDs CEFR1000-A1-0001 to CEFR1000-A1-0004). Cambridge official indexed search extracts show A1 for the selected article, linking-verb and first-person subject-pronoun senses. The directly opened Oxford 3000 by CEFR level PDF lists a/an at line 5, be at line 65 and I at line 391 in its A1 section. Oxford evidence is headword/POS list placement only, not exact-sense CEFR certification. Cambridge direct-page access was not confirmed.
+
+The packet records three material editorial issues without changing the frozen shortlist:
+- a/an are sound-conditioned forms in one indefinite-article system, so the manifest needs an explicit policy for whether the two written forms count as separate headwords or one sense family.
+- The canonical shortlist stores the first-person subject pronoun as lower-case i. The display form is I; do not silently normalize the frozen shortlist. This needs an authorised editorial correction before a final manifest.
+- The Myanmar glosses for a/an are grammatical explanations rather than direct word equivalents; be has context-sensitive translations; I requires register-sensitive Myanmar equivalents and is not gender-marked in English.
+
+The four tasks remain PENDING_INDEPENDENT_REVIEW and PENDING_AI_REVIEW. The source packet is author-side research only; no reviewer, approval, WordNet mapping or exhaustive named-entity scan is claimed. The canonical shortlist, review tasks and AI Review Register were not modified.
+
+## Latest verified staging CI snapshot before this report update — 2 December 2026
+
+- [Five-level staging structural QA run 46890397923](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46890397923) — **success** on commit 8f7601ca911b4e652c7533f8638284f237b577b1. The five A1/A2/B1/B2/C1 structural-integrity jobs all concluded success; each emitted mode=structural, the expected level and errors=[]. The Node cross-level structural jobs for all five levels also concluded success.
+- [Fail-closed release QA run 46890397912](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46890397912) — **failure at the final Human evidence and production release gates job**, as required while evidence is missing. Its log explicitly reports absent independent signoff, complete George/Emma British audio manifests and real listening for 2,000 clips per voice, browser/mobile test-run evidence, physical iPhone Safari attestation, dated GitHub Pages measurements, confirmed deployment and preservation receipts for 54 lessons plus the separate IELTS bank and established George/Emma production audio. The whole-manifest structural job in this run passed and logged A1=200, A2=200, B1=200, B2=200, C1=200. This failure is a truthful release blocker, not a structural-test failure.
+
+These CI runs predate the new four-entry A1 research packet and its dedicated workflow job. The next push must verify the new audit/test job in an actual run. All 1,000 entries remain on editorial hold; independently checked=0; independently approved=0; AI PASS=0; release-eligible=0.
