@@ -9,6 +9,8 @@ TASKS=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 AI=ROOT/"draft/CEFR-1000-AI-REVIEW-REGISTER.json"
 SOURCE=ROOT/"draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json"
 PACKET=ROOT/"draft/CEFR-1000-EVIDENCE-2026-12-02-B1-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.json"
+PACKET_TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 OX="https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 EXPECTED={"direction":("CEFR1000-B1-0401","B1","A2",1141,"direction n.","A2",919),"independent":("CEFR1000-B1-0402","B2","A2",1313,"independent adj.","A2",919),"weekend":("CEFR1000-B1-0403","A1","A1",879,"weekend n.","A1",4),"wonder":("CEFR1000-B1-0404","B1","B2",2611,"wonder v., n.","B2",2514),"cash":("CEFR1000-B1-0405","A2","A2",1041,"cash n.","A2",919),"clearly":("CEFR1000-B1-0406","A2","A2",1063,"clearly adv.","A2",919),"effort":("CEFR1000-B1-0407","B1","B1",2028,"effort n.","B1",1939),"imagine":("CEFR1000-B1-0408","B1","A1",396,"imagine v.","A1",4),"impact":("CEFR1000-B1-0409","B2","B1",2157,"impact n., v.","B1",1939),"cancer":("CEFR1000-B1-0410","B1","B2",2680,"cancer n.","B2",2514)}
 FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
@@ -18,8 +20,9 @@ def sha(p):
  return hashlib.sha1(b"blob "+str(len(b)).encode("ascii")+b"\0"+b).hexdigest()
 def validate_data(s,t,p,a,sr):
  e=[]; f=p.get("frozen_inputs",{})
- for k,path in (("shortlist_blob_sha",SHORTLIST),("review_tasks_blob_sha",TASKS),("ai_review_register_blob_sha",AI),("source_evidence_register_blob_sha",SOURCE)):
+ for k,path in (("shortlist_blob_sha",SHORTLIST),("ai_review_register_blob_sha",AI),("source_evidence_register_blob_sha",SOURCE)):
   if f.get(k)!=sha(path): e.append(k+" mismatch")
+ if f.get("review_tasks_blob_sha")!=PACKET_TASKS_SHA or sha(TASKS)!=CURRENT_TASKS_SHA: e.append("packet-era/current review-task SHA boundary mismatch")
  if f.get("source_blob_sha")!="b04dd85db5cfae131c25aa4c73109778991b6fdc": e.append("starter SHA mismatch")
  if p.get("scope")!="CEFR-1000 ONLY" or p.get("status")!="AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION": e.append("scope/status mismatch")
  v=p.get("provenance",{})
