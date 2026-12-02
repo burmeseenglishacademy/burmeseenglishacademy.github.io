@@ -1,0 +1,1294 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Fourteen existing provisional A2 entries triaged against Cambridge exact-sense observations and Oxford 3000 headword/POS placements. Adds source evidence and reviewer prompts only; no shortlist wording, level, editorial hold, review or approval fields are changed.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "source_capture": "Official Cambridge dictionary/grammar search-result extracts observed 2026-12-02; direct Cambridge page access was not confirmed. The official Oxford 3000 by CEFR level PDF was directly opened and exact headword/POS lines inspected.",
+    "direct_cambridge_page_access": "NOT_CONFIRMED",
+    "direct_oxford_pdf_access": "CONFIRMED_DIRECT_OPENED",
+    "source_capture_refs": [
+      "turn180090search16",
+      "turn208077search1",
+      "turn208077search0",
+      "turn208077search19",
+      "turn208077search4",
+      "turn147727search0",
+      "turn715717search2",
+      "turn147727search5",
+      "turn715717search4",
+      "turn147727search15",
+      "turn715717search8",
+      "turn147727search2",
+      "turn715717search0",
+      "turn715717search1",
+      "turn178535view0",
+      "turn496448search3"
+    ]
+  },
+  "interpretation": {
+    "cefr": "Cambridge labels are publisher-specific exact-sense evidence. Oxford 3000 labels are headword/POS list placements, not exact-sense CEFR labels. Oxford explains that CEFR grades language skills rather than individual vocabulary items; its aligned word lists are learner guidance, not universal certification.",
+    "scope": "Each Cambridge label applies only to the sense/POS stated in its observation. Distinct senses, parts of speech and constructions must not be merged.",
+    "counts": {
+      "records": 14,
+      "cambridge_a2_exact_sense_records": 5,
+      "cambridge_b1_selected_sense_challenges": 5,
+      "cambridge_a1_selected_sense_challenges": 5,
+      "cambridge_spatial_through_without_cefr": 1,
+      "oxford_a1_headword_pos_placements": 10,
+      "oxford_a2_headword_pos_placements": 4,
+      "independent_approvals": 0
+    },
+    "limitations": [
+      "Cambridge observations are official search-result extracts; direct dictionary/grammar page access was not confirmed in this run.",
+      "Oxford PDF was directly opened; its labels are headword/POS list placements only, not exact-sense CEFR certification.",
+      "The current shortlist and review-task manifest remain frozen. The packet does not modify review-task source URL fields or any review/approval fields.",
+      "No independent English review, fluent Myanmar review, reviewer assignment or signoff was performed.",
+      "No historical WordNet synset mapping or original source lineage was recovered.",
+      "Named-entity and homograph screening is surface-level only and not exhaustive.",
+      "Cross-level conflict notes are limited to the fourteen selected A2 entries; they are not a project-wide audit."
+    ]
+  },
+  "reference_sources": {
+    "cambridge_learner_dictionary": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "cambridge_english_dictionary": "https://dictionary.cambridge.org/dictionary/english/",
+    "cambridge_grammar": "https://dictionary.cambridge.org/grammar/british-grammar/across",
+    "oxford_3000_cefr_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "oxford_cefr_explanation": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+    "council_of_europe_cefr": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from historical WordNet synset order, sense frequency or version-specific sense ordering."
+  },
+  "named_entity_screening": {
+    "status": "SURFACE_SCAN_ONLY_NOT_EXHAUSTIVE",
+    "rule": "This fourteen-entry tranche is not a project-wide named-entity, canonical-form or homograph screen."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "conflicts": [
+      "life",
+      "through",
+      "part",
+      "better",
+      "must",
+      "show",
+      "group",
+      "system",
+      "case",
+      "enough",
+      "later",
+      "service",
+      "season",
+      "however"
+    ],
+    "rule": "Only documented publisher and sense contrasts are identified; no project-wide cross-level duplicate/conflict audit is claimed."
+  },
+  "records": [
+    {
+      "headword": "life",
+      "task_id": "CEFR1000-A2-0202",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "The current definition is too broad to identify one Cambridge sense. Cambridge lists A1 time, B1 way-of-living and B2 personal-existence senses; Oxford lists the noun under A1. The example about moving city may select a way-of-life/experience sense rather than the A1 time sense. Do not assign one level until the intended sense is narrowed.",
+      "candidate_level_assessment": "The current definition is too broad to identify one Cambridge sense. Cambridge lists A1 time, B1 way-of-living and B2 personal-existence senses; Oxford lists the noun under A1. The example about moving city may select a way-of-life/experience sense rather than the A1 time sense. Do not assign one level until the intended sense is narrowed.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/life",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "the time between a person's birth and death",
+          "search_extract": "the time between a person's birth and death",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search4"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/life",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a way of living",
+          "search_extract": "a way of living",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search4"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/life",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "the existence of a person",
+          "search_extract": "the existence of a person",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search4"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "life n. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "life n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 444,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဘဝ",
+        "observation": "ဘဝ is natural but broad. A fluent reviewer should decide whether the entry means a person's lifetime, way of living, or lived experience; these are not interchangeable.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Living in a new city changed her life.",
+        "grammar": "Living in a new city changed her life is grammatical. The object her life is countable in this construction, but the example does not uniquely disambiguate the intended sense.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A1/B1/B2 senses are distinct; do not transfer a label from one sense to another.",
+        "The current definition 'A person's experience of being alive' is underspecified.",
+        "Oxford A1 is headword/POS placement only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 8,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A person's experience of being alive.",
+        "burmese_meaning": "ဘဝ",
+        "example_sentence": "Living in a new city changed her life."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "through",
+      "task_id": "CEFR1000-A2-0203",
+      "level": "A2",
+      "part_of_speech": "preposition",
+      "exact_sense_summary": "Oxford lists through as an A1 preposition/adverb. Cambridge's retrieved grammar extract explains the spatial sense but does not assign it a CEFR label; Cambridge B1 labels shown for time/result/using senses must not be transferred to the spatial sense.",
+      "candidate_level_assessment": "Oxford lists through as an A1 preposition/adverb. Cambridge's retrieved grammar extract explains the spatial sense but does not assign it a CEFR label; Cambridge B1 labels shown for time/result/using senses must not be transferred to the spatial sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Grammar Today",
+          "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/across",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_FOR_SELECTED_SPATIAL_SENSE",
+          "exact_sense_summary": "spatial movement within something, entering one side and moving through its interior",
+          "search_extract": "When moving from one side to another while surrounded by something, use through rather than across.",
+          "capture_method": "OFFICIAL_CAMBRIDGE_GRAMMAR_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search15"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/through",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "OTHER_SENSE_ONLY",
+          "exact_sense_summary": "time, result and using preposition senses; these are not the selected spatial movement sense",
+          "search_extract": "Cambridge labels through preposition senses for time, result and using as B1; the retrieved extract does not label the selected spatial movement sense.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search9"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "through prep., adv. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "through prep., adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 805,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်း၍",
+        "observation": "တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်း၍ is understandable; အတွင်းကို ဖြတ်၍ may make the 'inside a place/space' contrast clearer. Independent Myanmar review is needed.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "We walked through the park to reach the station.",
+        "grammar": "We walked through the park to reach the station is grammatical and uses the spatial preposition. The article the is appropriate for a known park.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Do not use Cambridge B1 labels for other through senses as a label for the spatial sense.",
+        "Distinguish through (movement inside) from across (movement over/from one side to the other).",
+        "Oxford A1 is headword/POS evidence only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 80,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "From one side or end of a place to the other.",
+        "burmese_meaning": "တစ်ဖက်မှ တစ်ဖက်သို့ ဖြတ်သန်း၍",
+        "example_sentence": "We walked through the park to reach the station."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "part",
+      "task_id": "CEFR1000-A2-0205",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "The shortlist definition and example select the A1 separate-piece sense, not the Cambridge A2 'some but not all' sense. Oxford also places the noun under A1. The current A2 level is challenged for this exact sense.",
+      "candidate_level_assessment": "The shortlist definition and example select the A1 separate-piece sense, not the Cambridge A2 'some but not all' sense. Oxford also places the noun under A1. The current A2 level is challenged for this exact sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/part",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a separate piece of something, or a piece that combines with other pieces to form the whole",
+          "search_extract": "one of the things that, with other things, makes the whole of something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search8"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/part",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "some but not all of a thing",
+          "search_extract": "some but not all of a thing",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search14"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "part n. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "part n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 583,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အစိတ်အပိုင်း",
+        "observation": "အစိတ်အပိုင်း is a precise, natural gloss for a separate piece or section. It should not be broadened to the A2 'some but not all' quantity sense without changing the definition.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The final part of the lesson is a short quiz.",
+        "grammar": "The final part of the lesson is a short quiz is grammatical. Final part is a singular count-noun phrase with the definite article the.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A1 separate-piece and A2 quantity senses must remain distinct.",
+        "The current definition/example select A1, while the shortlist assigns A2.",
+        "Oxford A1 is headword/POS placement only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 84,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "One piece or section of a larger whole.",
+        "burmese_meaning": "အစိတ်အပိုင်း",
+        "example_sentence": "The final part of the lesson is a short quiz."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "better",
+      "task_id": "CEFR1000-A2-0206",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "The selected quality adjective is Cambridge A1 and Oxford A1. Cambridge A2 had better is a separate modal-like construction, not the adjective sense in this entry. The current A2 placement is challenged.",
+      "candidate_level_assessment": "The selected quality adjective is Cambridge A1 and Oxford A1. Cambridge A2 had better is a separate modal-like construction, not the adjective sense in this entry. The current A2 placement is challenged.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/better",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "comparative adjective meaning of a higher quality, more effective or more enjoyable",
+          "search_extract": "of a higher quality, more effective, or more enjoyable than something or someone else",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search2"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/better",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "CONSTRUCTION_NOT_SELECTED_ADJECTIVE_SENSE",
+          "exact_sense_summary": "had better do something: advice or a warning construction",
+          "search_extract": "used in order to say what you think someone should do",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search2"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "better adj. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "better adj.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 80,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပိုကောင်းသော",
+        "observation": "ပိုကောင်းသော is a natural comparative gloss. The Myanmar reviewer should confirm whether ပိုသင့်လျော်သော is needed for the suitability nuance in the English definition.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The second plan is better for our budget.",
+        "grammar": "The second plan is better for our budget is grammatical. Better is a predicative comparative adjective followed by for + noun phrase.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A2 had better construction is not evidence for the adjective sense.",
+        "The current adjective sense is A1 in Cambridge and Oxford.",
+        "Do not merge better adjective, adverb and idiomatic constructions."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 86,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Of a higher quality or more suitable than something else.",
+        "burmese_meaning": "ပိုကောင်းသော",
+        "example_sentence": "The second plan is better for our budget."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "must",
+      "task_id": "CEFR1000-A2-0209",
+      "level": "A2",
+      "part_of_speech": "modal verb",
+      "exact_sense_summary": "Cambridge labels the necessity modal A2, while Oxford places must modal verb under A1. This is a publisher-level difference, not proof that one source is wrong; retain the conflict for independent interpretation.",
+      "candidate_level_assessment": "Cambridge labels the necessity modal A2, while Oxford places must modal verb under A1. This is a publisher-level difference, not proof that one source is wrong; retain the conflict for independent interpretation.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/must?topic=essential-or-necessary",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "necessity or strong obligation in the present or future",
+          "search_extract": "used to show that it is necessary or very important that something happens in the present or future",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn180090search16"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "must modal v. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "must modal v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 511,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "မဖြစ်မနေ လုပ်ရမည်",
+        "observation": "မဖြစ်မနေ လုပ်ရမည် conveys obligation. A fluent reviewer should distinguish obligation/rule from logical deduction and personal intention.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "You must wear a helmet at work.",
+        "grammar": "You must wear a helmet at work is grammatical. Must is followed by the base form wear, without to or third-person -s.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A2 exact modal sense differs from Oxford A1 headword/POS placement.",
+        "Must also expresses deduction and intention; keep these uses separate.",
+        "Oxford A1 is headword/POS placement only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 123,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Used to say that something is necessary or required.",
+        "burmese_meaning": "မဖြစ်မနေ လုပ်ရမည်",
+        "example_sentence": "You must wear a helmet at work."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "show",
+      "task_id": "CEFR1000-A2-0210",
+      "level": "A2",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "The selected verb sense 'let someone see' is Cambridge A1 and Oxford A1. Cambridge A2 show is a noun sense, and B1 is a different teach/demonstrate verb sense. The current A2 verb entry is challenged.",
+      "candidate_level_assessment": "The selected verb sense 'let someone see' is Cambridge A1 and Oxford A1. Cambridge A2 show is a noun sense, and B1 is a different teach/demonstrate verb sense. The current A2 verb entry is challenged.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/show",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "verb meaning to let someone look at something",
+          "search_extract": "to let someone look at something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/show",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "OTHER_VERB_SENSE",
+          "exact_sense_summary": "to teach someone how to do something by explaining or demonstrating it",
+          "search_extract": "to teach someone how to do something by explaining it or by doing it yourself while they watch",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/show",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "OTHER_PART_OF_SPEECH",
+          "exact_sense_summary": "noun meaning a television/radio programme or theatre performance",
+          "search_extract": "a television or radio programme or a theatre performance",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search0"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "show v., n. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "show v., n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 702,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပြသည်၊ ပြသသည်",
+        "observation": "ပြသည်၊ ပြသသည် are natural. A fluent reviewer should choose the most learner-friendly verb form and check the double-object pattern against the Myanmar translation.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Can you show me the picture?",
+        "grammar": "Can you show me the picture? is grammatical and uses the show + person + thing pattern.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A2 show noun must not be transferred to the selected verb.",
+        "Cambridge B1 teach/demonstrate verb is a separate sense.",
+        "The selected verb sense is A1 in Cambridge and Oxford."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 124,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "To let another person see something.",
+        "burmese_meaning": "ပြသည်၊ ပြသသည်",
+        "example_sentence": "Can you show me the picture?"
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "group",
+      "task_id": "CEFR1000-A2-0212",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "The selected noun sense is Cambridge A1 and Oxford A1. The current A2 level is challenged for the general set/group meaning.",
+      "candidate_level_assessment": "The selected noun sense is Cambridge A1 and Oxford A1. The current A2 level is challenged for the general set/group meaning.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/group",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a number of people or things together or connected",
+          "search_extract": "a number of people or things that are together in one place or are connected",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search1"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/group",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "people who play music together",
+          "search_extract": "a few musicians or singers who perform together, usually playing popular music",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search1"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "group n. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "group n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 345,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အုပ်စု",
+        "observation": "အုပ်စု is concise and natural for the selected noun sense. The Myanmar reviewer should ensure it does not imply only a formal organisation.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Our group meets every Saturday.",
+        "grammar": "Our group meets every Saturday is grammatical. Group is treated as a singular collective noun here, so meets agrees with the singular head noun.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A1 set and music senses align with the current noun use.",
+        "British English may also use plural agreement with some collective nouns in other contexts; the singular example is standard.",
+        "Oxford A1 is headword/POS placement only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 184,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Several people or things considered together.",
+        "burmese_meaning": "အုပ်စု",
+        "example_sentence": "Our group meets every Saturday."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "system",
+      "task_id": "CEFR1000-A2-0214",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "Oxford places system noun under A2, while Cambridge labels the connected-equipment sense B1 and the method sense B2. The current definition is closest to the B1 equipment/set sense, but the example about tracking orders may also suggest a method or software system; exact sense needs tightening.",
+      "candidate_level_assessment": "Oxford places system noun under A2, while Cambridge labels the connected-equipment sense B1 and the method sense B2. The current definition is closest to the B1 equipment/set sense, but the example about tracking orders may also suggest a method or software system; exact sense needs tightening.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/system",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a set of connected pieces of equipment that operate together",
+          "search_extract": "a set of connected pieces of equipment that operate together",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search5"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/system",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "OTHER_SENSE_CEFR",
+          "exact_sense_summary": "a way or method of doing things",
+          "search_extract": "a way or method of doing things",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search5"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "system n. is listed under Oxford A2; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "system n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 7,
+          "pdf_line": 1704,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "စနစ်",
+        "observation": "စနစ် is a natural broad gloss. A fluent reviewer should check whether the intended sense is an equipment/software system or a method/process.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The new system keeps track of our orders.",
+        "grammar": "The new system keeps track of our orders is grammatical. System is singular and takes keeps; keeps track of is the correct collocation.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B1 equipment and B2 method senses are distinct.",
+        "The current example may not uniquely select the same sense as the definition.",
+        "Oxford A2 is headword/POS placement only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 188,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A set of connected parts that work together.",
+        "burmese_meaning": "စနစ်",
+        "example_sentence": "The new system keeps track of our orders."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "case",
+      "task_id": "CEFR1000-A2-0215",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "The example 'In this case' selects Cambridge B1 situation sense. Cambridge A2 case refers to a protective container or suitcase. Oxford lists case noun at A2, but that is headword/POS placement, not an exact-sense label.",
+      "candidate_level_assessment": "The example 'In this case' selects Cambridge B1 situation sense. Cambridge A2 case refers to a protective container or suitcase. Oxford lists case noun at A2, but that is headword/POS placement, not an exact-sense label.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/case",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a particular situation or example of something",
+          "search_extract": "a particular situation or example of something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search4"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/case",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "OTHER_SENSE_CEFR",
+          "exact_sense_summary": "a container for storing or protecting something, or a suitcase",
+          "search_extract": "a container for storing or protecting something; another word for suitcase",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search4"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "case n. is listed under Oxford A2; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "case n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 4,
+          "pdf_line": 1040,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အခြေအနေ၊ ဖြစ်ရပ်",
+        "observation": "အခြေအနေ၊ ဖြစ်ရပ် fit the selected situation sense. The reviewer should avoid letting the Myanmar gloss imply a legal case unless that sense is intended.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "In this case, we should wait.",
+        "grammar": "In this case, we should wait is grammatical; the fixed phrase in this case refers back to the current situation.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B1 situation sense differs from Cambridge A2 container/suitcase senses.",
+        "Oxford A2 noun placement does not settle the selected sense.",
+        "The example clearly selects the B1 situation sense."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 190,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A particular situation or example of something.",
+        "burmese_meaning": "အခြေအနေ၊ ဖြစ်ရပ်",
+        "example_sentence": "In this case, we should wait."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "enough",
+      "task_id": "CEFR1000-A2-0218",
+      "level": "A2",
+      "part_of_speech": "determiner",
+      "exact_sense_summary": "Cambridge labels the necessary-quantity use A2; Oxford lists enough as determiner, pronoun and adverb under A1. The example is a determiner before a plural count noun, matching the selected use.",
+      "candidate_level_assessment": "Cambridge labels the necessary-quantity use A2; Oxford lists enough as determiner, pronoun and adverb under A1. The example is a determiner before a plural count noun, matching the selected use.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/enough",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "as much or as many as is necessary",
+          "search_extract": "as much as is necessary",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search1"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "enough det., pron., adv. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "enough det., pron., adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 245,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "လုံလောက်သော",
+        "observation": "လုံလောက်သော is a concise gloss, but Burmese word order differs from English; a fluent reviewer should ensure it is not taught as a fixed pre-noun pattern.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "We have enough chairs for everyone.",
+        "grammar": "We have enough chairs for everyone is grammatical. Enough precedes the plural count noun chairs and expresses sufficient quantity.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A2 exact quantifier sense differs from Oxford A1 headword/POS placement.",
+        "Enough also functions as pronoun and adverb; keep POS-specific examples distinct.",
+        "Oxford A1 is headword/POS placement only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 193,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "As much or as many as needed.",
+        "burmese_meaning": "လုံလောက်သော",
+        "example_sentence": "We have enough chairs for everyone."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "later",
+      "task_id": "CEFR1000-A2-0224",
+      "level": "A2",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "The selected adverb is Cambridge A2, while Oxford lists later adverb under A1. Cambridge later on (B1) and later adjective (B2) are separate forms/POS and should not be merged with the current adverb.",
+      "candidate_level_assessment": "The selected adverb is Cambridge A2, while Oxford lists later adverb under A1. Cambridge later on (B1) and later adjective (B2) are separate forms/POS and should not be merged with the current adverb.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/later?q=laters",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "at a time in the future or after the time already mentioned",
+          "search_extract": "at a time in the future or after the time you have mentioned",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search19"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/later?q=laters",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "OTHER_PHRASE_SENSE",
+          "exact_sense_summary": "later on as a phrase meaning at a time in the future",
+          "search_extract": "later on at a time in the future",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search19"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/later?q=laters",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "OTHER_PART_OF_SPEECH",
+          "exact_sense_summary": "adjective meaning after some time or more recent",
+          "search_extract": "later adjective: after some time; more recent",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search12"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "later adv. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "later adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 433,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "နောက်မှ၊ နောက်ပိုင်းတွင်",
+        "observation": "နောက်မှ၊ နောက်ပိုင်းတွင် are natural. နောက်မှ is concise for a future time after now or another event.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I will call you later.",
+        "grammar": "I will call you later is grammatical. Later is a time adverb in a natural final position.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A2 adverb differs from Oxford A1 adverb placement.",
+        "Later on (B1 phrase) and later adjective (B2) are separate.",
+        "Do not use adjective evidence to classify the adverb."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 203,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "At a time after now or after a particular event.",
+        "burmese_meaning": "နောက်မှ၊ နောက်ပိုင်းတွင်",
+        "example_sentence": "I will call you later."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "service",
+      "task_id": "CEFR1000-A2-0227",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "Cambridge labels both customer help and a service system B1; Oxford lists the noun under A2. The current definition describes customer help, but the shuttle-service example selects the system/facility sense. This is both a level conflict and a definition/example mismatch.",
+      "candidate_level_assessment": "Cambridge labels both customer help and a service system B1; Oxford lists the noun under A2. The current definition describes customer help, but the shuttle-service example selects the system/facility sense. This is both a level conflict and a definition/example mismatch.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/service",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "help provided to customers in a shop, restaurant or hotel",
+          "search_extract": "help that you get in a place such as a shop, restaurant, or hotel",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search2"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/service",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a system that supplies something people need",
+          "search_extract": "a system that supplies something that people need; for example a free bus service",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn715717search2"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "service n. is listed under Oxford A2; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "service n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 6,
+          "pdf_line": 1616,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဝန်ဆောင်မှု",
+        "observation": "ဝန်ဆောင်မှု is natural but broad. The reviewer should distinguish customer service (接客/help) from a shuttle service (transport system/facility).",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The hotel provides a free shuttle service.",
+        "grammar": "The hotel provides a free shuttle service is grammatical. A is needed because this is one countable service/facility; shuttle service is a compound noun.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Definition and example select different service senses.",
+        "Both Cambridge senses retrieved are B1; Oxford noun placement is A2.",
+        "Countability differs by sense and context."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 206,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Work done to help customers or other people.",
+        "burmese_meaning": "ဝန်ဆောင်မှု",
+        "example_sentence": "The hotel provides a free shuttle service."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "season",
+      "task_id": "CEFR1000-A2-0228",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "The selected rainy-season sense is Cambridge B1; Oxford lists season noun at A2. The current level should be challenged rather than changed automatically; publisher list scope differs.",
+      "candidate_level_assessment": "The selected rainy-season sense is Cambridge B1; Oxford lists season noun at A2. The current level should be challenged rather than changed automatically; publisher list scope differs.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/season",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "one of the four periods of the year",
+          "search_extract": "one of the four periods of the year; winter, spring, summer or autumn",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/season",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a period of the year when a particular thing happens, such as rainy or dry season",
+          "search_extract": "a period of the year when a particular thing happens; the rainy/dry season",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn147727search0"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "season n. is listed under Oxford A2; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "season n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 6,
+          "pdf_line": 1604,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ရာသီ",
+        "observation": "ရာသီ is natural. For Myanmar learners, rainy season is a more locally familiar example than the four temperate seasons; avoid implying that every region experiences the same seasons.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The rainy season starts in June.",
+        "grammar": "The rainy season starts in June is grammatical. The is natural because it refers to the locally understood rainy season.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B1 period-of-year/special-time senses differ from Oxford A2 headword placement.",
+        "Seasonal patterns vary by region; avoid treating four temperate seasons as universal.",
+        "Oxford A2 is headword/POS placement only."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 207,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A period of the year with a particular type of weather.",
+        "burmese_meaning": "ရာသီ",
+        "example_sentence": "The rainy season starts in June."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "however",
+      "task_id": "CEFR1000-A2-0231",
+      "level": "A2",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "The selected contrastive adverb is Cambridge A2; Oxford lists however adverb under A1. Cambridge B2 concessive however + adjective/adverb is a different construction and must remain separate.",
+      "candidate_level_assessment": "The selected contrastive adverb is Cambridge A2; Oxford lists however adverb under A1. Cambridge B2 concessive however + adjective/adverb is a different construction and must remain separate.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/however",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "contrasting adverb used before a surprising fact compared with what was just said",
+          "search_extract": "used when you are about to say something that is surprising compared with what you have just said",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/however",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "OTHER_ADVERB_SENSE",
+          "exact_sense_summary": "concessive use meaning no matter how, before an adjective/adverb",
+          "search_extract": "used to say that it does not make any difference how cold, difficult or slowly something is",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn208077search0"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "however adv. is listed under Oxford A1; this is headword/POS list placement, not exact-sense CEFR certification.",
+          "search_extract": "however adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 387,
+          "independent_review": false,
+          "capture_ref": "turn178535view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သို့သော်၊ ဒါပေမဲ့",
+        "observation": "သို့သော် is suitable in formal writing; ဒါပေမဲ့ is more conversational. The choice should match the Academy's register policy.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The room was small; however, it was comfortable.",
+        "grammar": "The room was small; however, it was comfortable is grammatical. The semicolon joins independent clauses and the conjunctive adverb is followed by a comma.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B2 concessive construction is not the selected contrastive A2 sense.",
+        "Oxford A1 is headword/POS placement only.",
+        "Myanmar register should be consistent across examples."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 285,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Used to introduce a fact that contrasts with what was just said.",
+        "burmese_meaning": "သို့သော်၊ ဒါပေမဲ့",
+        "example_sentence": "The room was small; however, it was comfortable."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
