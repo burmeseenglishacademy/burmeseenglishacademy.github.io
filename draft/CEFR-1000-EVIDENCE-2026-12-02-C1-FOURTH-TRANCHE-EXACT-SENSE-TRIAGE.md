@@ -37,6 +37,17 @@
 
 All ten English examples are grammatically acceptable in their present contexts. These are AI editorial observations only, not independent language review.
 
+## Historical source reconciliation
+
+This tranche also retains seven earlier publisher observations rather than overwriting their original dates:
+
+- **upgrade** — Cambridge B2 verb evidence from 2026-11-02; the earlier packet also recorded UK verb/noun stress contrast.
+- **warrant** — Oxford's legal noun sense was directly opened on 2026-11-02 (lines 88–119). The C1 Law and justice label is a topic tag, not a CEFR label.
+- **treasury** — Cambridge and Oxford extracts from 2026-12-01 show the capitalization/article distinction around “the Treasury”; Oxford Money C2 is topic metadata, not CEFR. This reinforces the named-institution risk.
+- **legendary** — Cambridge's famous/admired sense was already labelled C1 on 2026-12-01; Oxford's extract confirms the separate ancient-story sense but supplies no CEFR label.
+
+Earlier packet provenance is retained by path and blob SHA in the JSON. These historical observations are supplementary author-side evidence, not independent signoff.
+
 ## Provenance and limitations
 
 - Cambridge dictionary entries were official search-result extracts; direct Cambridge page access was not confirmed.
