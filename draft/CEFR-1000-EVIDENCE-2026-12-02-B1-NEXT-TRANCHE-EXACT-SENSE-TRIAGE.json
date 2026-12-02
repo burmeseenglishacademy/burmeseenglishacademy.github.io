@@ -516,7 +516,8 @@
         "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
       },
       "cross_level_and_sense_risks": [
-        "HOLD: Cambridge's B1 noun sense and Oxford's B1 noun headword/POS marker align with the selected noun. Still hold because the project's legacy WordNet lineage and exhaustive named-entity screening are unresolved; AI assessment is not approval."
+        "HOLD: Cambridge's B1 noun sense and Oxford's B1 noun headword/POS marker align with the selected noun. Still hold because the project's legacy WordNet lineage and exhaustive named-entity screening are unresolved; AI assessment is not approval.",
+        "Cambridge separately labels the transitive verb sense B2; this record is the B1 noun only and must not merge the noun and verb."
       ],
       "shortlist_snapshot": {
         "english_definition": "The state of not having enough of something needed.",
