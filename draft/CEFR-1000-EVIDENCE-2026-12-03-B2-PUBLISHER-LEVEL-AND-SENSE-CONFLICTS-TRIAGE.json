@@ -121,7 +121,11 @@
   "release_boundary": {
     "editorial_hold": true,
     "independent_approvals": 0,
-    "shortlist_or_task_level_changes": false,
+    "shortlist_rows_changed": false,
+    "shortlist_level_assignments_changed": false,
+    "review_task_statuses_changed": false,
+    "review_task_reviewer_fields_changed": false,
+    "review_task_metadata_updated": true,
     "review_flags_promoted": false,
     "audio_generated_or_listened": false,
     "physical_iphone_safari_review": false,
