@@ -545,15 +545,14 @@
       "scope": "automated staging structural QA only"
     },
     "latest_fail_closed_qa": {
-      "run_id": 46791743309,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743309",
-      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
+      "run_id": 46792005230,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792005230",
+      "head_sha": "eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69",
       "status": "in_progress_at_last_read",
       "conclusion": null,
-      "b1_research_job_id": 143155624925,
-      "b1_research_job_status": "failed_33_tests_3_assertion_message_expectations",
-      "release_allowed": false,
-      "note": "Three tests expected pre-expansion error text; test expectations repaired without weakening the fail-closed audit. Human gate remains blocked."
+      "b1_cross_publisher_job_id": 143156514337,
+      "status_note": "Queued at last read; other B1 foundational and several A1/A2/B2/C1 research jobs passed.",
+      "release_allowed": false
     },
     "latest_staging_structural_checks_attempt": {
       "run_id": 46774951039,
@@ -593,15 +592,14 @@
       "tests_blob_sha": "671c3729bacb2f2290ee58866355ddfc066e1713"
     },
     "latest_b1_cross_publisher_research": {
-      "run_id": 46791743309,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743309",
-      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
-      "job_id": 143155624925,
-      "status": "test_failure_repaired_pending_rerun",
+      "run_id": 46792005230,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792005230",
+      "head_sha": "eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69",
+      "status": "test_only_repair_pending_rerun",
       "tests_run": 33,
-      "tests_passed": 30,
-      "tests_failed": 3,
-      "repair": "Updated three expected error-message assertions only; audit conditions unchanged.",
+      "tests_passed": 32,
+      "tests_failed": 1,
+      "failure": "One remaining assertion expected the old 'WordNet status' text; updated to the current 'historical WordNet surface finding' message.",
       "independent_review": false,
       "approvals": 0
     },
@@ -615,15 +613,15 @@
       "meaning": "All five level-specific provisional/release negative regression jobs passed; no release approval was granted."
     },
     "latest_browser_mobile_matrix": {
-      "run_id": 46791743110,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743110",
-      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
+      "run_id": 46792005270,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792005270",
+      "head_sha": "eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69",
       "status": "in_progress_at_last_read",
-      "desktop_chromium": "success",
-      "mobile_chromium": "success",
+      "desktop_chromium": "in_progress",
+      "mobile_chromium": "in_progress",
       "desktop_webkit": "in_progress",
       "mobile_webkit": "in_progress",
-      "full_adversarial_suites": "failed on the same three B1 test-message assertions; rerun after test-only repair pending",
+      "full_adversarial_suites": "A1/A2/B1/B2/C1 failed on the single remaining B1 test-message assertion; fixed in this commit, fresh rerun pending.",
       "physical_iphone_safari_review": false
     },
     "latest_evidence_note_validator": {

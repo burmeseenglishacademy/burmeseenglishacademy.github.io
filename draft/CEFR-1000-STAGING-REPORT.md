@@ -787,3 +787,8 @@ On commit `24a35928549dc3d6ae11ce6000ac0cb4f529c46e`:
 - [Go-live evidence QC run 46791743224](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743224): documentary gate was still in progress at last read after adding the missing source URLs and task IDs to the evidence note.
 
 The test repair changes only expected audit-message strings; it does not weaken validation. Fresh Actions verification is pending.
+
+
+### Follow-up B1 test-message repair
+
+The first rerun on `eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69` reduced the B1 cross-publisher tranche's failures from three to one. The remaining failure was a second assertion in `test_wordnet_lineage_remains_unresolved` that still expected the previous message text `WordNet status`; the audit correctly emitted the more specific `historical WordNet surface finding`. That final assertion has now been aligned with the unchanged audit message. This is a test-expectation-only repair; the 33 validation cases and fail-closed conditions are unchanged. Fresh reruns are pending.

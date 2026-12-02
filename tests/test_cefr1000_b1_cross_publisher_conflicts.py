@@ -146,7 +146,7 @@ class B1CrossPublisherConflictTests(unittest.TestCase):
     def test_wordnet_lineage_remains_unresolved(self):
         s,t,p=self.fresh()
         p["legacy_wordnet_context"]["status"]="NO_WORDNET_HISTORY"
-        self.assertTrue(any("WordNet status" in e for e in validate_data(s,t,p)))
+        self.assertTrue(any("historical WordNet surface finding" in e for e in validate_data(s,t,p)))
 
     def test_named_entity_screen_is_not_claimed_complete(self):
         s,t,p=self.fresh()
