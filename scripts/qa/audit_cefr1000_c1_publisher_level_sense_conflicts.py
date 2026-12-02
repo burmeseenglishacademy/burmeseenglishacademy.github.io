@@ -142,10 +142,7 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict, source: dict) -> l
     if tasks.get("source_shortlist_blob_sha") != SHORTLIST_SHA:
         errors.append("review tasks no longer point to frozen shortlist")
     task_by_id = {row.get("task_id"): row for row in tasks.get("tasks", [])}
-    shortlist_by_task = {
-        f"CEFR1000-{row.get('level')}-{int(row.get('source_index', -1))+1:04d}": row
-        for row in shortlist.get("entries", [])
-    }
+    shortlist_rows = shortlist.get("entries", [])
     packet_records = packet.get("records", [])
     if len(packet_records) != len(EXPECTED) or {r.get("headword") for r in packet_records} != set(EXPECTED):
         errors.append("packet must contain exactly the 17 expected C1 records")
@@ -177,7 +174,14 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict, source: dict) -> l
     for word, task_id in EXPECTED.items():
         row = records_by_word.get(word)
         task = task_by_id.get(task_id)
-        canonical = shortlist_by_task.get(task_id)
+        source = row.get("shortlist_source", {}) if row else {}
+        canonical = next((candidate for candidate in shortlist_rows
+            if candidate.get("level") == "C1"
+            and candidate.get("word") == word
+            and candidate.get("part_of_speech") == (row.get("part_of_speech") if row else None)
+            and candidate.get("source_path") == source.get("source_path")
+            and candidate.get("source_index") == source.get("source_index")
+            and candidate.get("source_blob_sha") == source.get("source_blob_sha")), None)
         if row is None or task is None or canonical is None:
             errors.append(f"{word}: packet/task/shortlist row missing")
             continue
