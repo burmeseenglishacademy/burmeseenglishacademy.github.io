@@ -32,13 +32,15 @@
     "a1_common_verb_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
     "a1_common_verb_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
     "a2_cross_publisher_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
-    "a2_cross_publisher_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d"
+    "a2_cross_publisher_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+    "b1_next_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+    "b1_next_tranche_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22"
   },
   "summary": {
     "total": 1000,
-    "ai_reviewed": 35,
-    "pending_ai_review": 965,
-    "ai_reviewed_hold": 35,
+    "ai_reviewed": 45,
+    "pending_ai_review": 955,
+    "ai_reviewed_hold": 45,
     "ai_reviewed_pass": 0,
     "release_eligible": 0
   },
@@ -59,9 +61,9 @@
     },
     "B1": {
       "total": 200,
-      "ai_reviewed": 0,
-      "pending": 200,
-      "hold": 0,
+      "ai_reviewed": 10,
+      "pending": 190,
+      "hold": 10,
       "pass": 0
     },
     "B2": {
@@ -10993,11 +10995,124 @@
         "burmese_meaning": "အရပ်ဘက်ဆိုင်ရာ",
         "example_sentence": "The group works to protect civil rights."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/civil",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/civil"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/civil",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Adjective relating to ordinary people or things in a country, rather than military or religious organizations.",
+          "source_cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED",
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/civil",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford distinguishes people/country, state-versus-military/religion, civil-law and polite senses; its page includes a B2 topic marker for the state-versus-religion/armed-forces sense, not a CEFR label for this row's selected people/country sense.",
+          "source_cefr_label": null,
+          "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "LOW",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The definition is broadly understandable, but the current example 'civil rights' selects a distinct legal/political collocation and does not clearly illustrate the ordinary-citizens-versus-military sense."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "အရပ်ဘက်ဆိုင်ရာ is a reasonable compact gloss; its scope should be made explicit because civil has several distinct senses."
+          },
+          "example_sentence": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The sentence is grammatical but is not a clean example of the definition currently supplied."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "No exact-sense CEFR label was captured for the selected people/country sense; do not infer B1 from unrelated civil senses."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Civil has separate people/country, state-versus-military/religion, civil-law and polite senses; the example currently points to the civil-rights/legal sense."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional B1 level has no captured exact-sense CEFR support and remains unsubstantiated."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/civil",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Adjective relating to ordinary people or things in a country, rather than military or religious organizations.",
+            "search_extract": "relating to the ordinary people or things in a country and not to military or religious organizations",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn783410search0",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/civil",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford distinguishes people/country, state-versus-military/religion, civil-law and polite senses; its page includes a B2 topic marker for the state-versus-religion/armed-forces sense, not a CEFR label for this row's selected people/country sense.",
+            "search_extract": "connected with the people who live in a country; separate sense: connected with the state rather than religion or armed forces (B2 topic marker)",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn189772search1",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: no exact-sense CEFR label captured. The example 'civil rights' is not a clean illustration of the ordinary-citizens-versus-military definition; it selects a distinct legal/political collocation.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0412",
@@ -11013,11 +11128,124 @@
         "burmese_meaning": "တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိ",
         "example_sentence": "None of the boxes were damaged."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/none/",
+        "https://www.oxfordlearnersdictionaries.com/definition/american_english/none_1"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/none/",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Pronoun meaning not one or not any; Cambridge grammar guidance also distinguishes none from no one/nobody and explains none of.",
+          "source_cefr_label": null,
+          "label_scope": "GRAMMAR_GUIDANCE_NO_CEFR_LABEL",
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/none_1",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Pronoun meaning not one of a group; not any.",
+          "source_cefr_label": null,
+          "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "LOW",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "The definition captures the pronoun sense not one/not any."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိ conveys the selected pronoun sense; context-specific phrasing may be more natural."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "None of the boxes were damaged is grammatical in informal use; formal agreement can vary with the referent and style, so learner guidance should explain the choice."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "No CEFR label was captured in the Cambridge grammar or Oxford dictionary extracts."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Keep none as a pronoun distinct from determiner no and from no one/nobody; no exact cross-level evidence was found."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional B1 level has no captured exact-sense CEFR support."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "English Grammar Today",
+            "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/none/",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "GRAMMAR_GUIDANCE_NO_CEFR_LABEL",
+            "exact_sense_summary": "Pronoun meaning not one or not any; Cambridge grammar guidance also distinguishes none from no one/nobody and explains none of.",
+            "search_extract": "None is the pronoun form of no. None means not one or not any.",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn783410search6",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/none_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Pronoun meaning not one of a group; not any.",
+            "search_extract": "not one of a group of people or things; not any",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn257396search14",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: no CEFR level evidence captured. The pronoun sense is clear, but the example uses none of + plural noun and plural agreement; that is acceptable in informal English, while formal style may prefer a singular verb.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0413",
@@ -11034,14 +11262,123 @@
         "example_sentence": "The ship arrived at the port this morning."
       },
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/uk/dictionary/english/ship"
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/ship",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/ship",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "A large boat that carries people or goods by sea.",
+          "source_cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford online wordlist lists ship noun at A2; this is headword/POS evidence, not an exact-sense CEFR label.",
+          "source_cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "evidence_status": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition accurately selects a large sea-going vessel."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "သင်္ဘော is the standard Myanmar equivalent."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "The example is grammatical and natural for the selected noun sense."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels this exact noun sense A2 and Oxford lists ship noun A2; this conflicts with the provisional B1 placement."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The same headword has a separate shipping verb; retain noun/verb boundaries and do not import the verb level."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Available publisher evidence points to A2, not B1; B1 is unsupported."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/ship",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "A large boat that carries people or goods by sea.",
+            "search_extract": "A2: a large boat that carries people or goods by sea",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn737729search8",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford 3000/5000 online wordlist",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "Oxford online wordlist lists ship noun at A2; this is headword/POS evidence, not an exact-sense CEFR label.",
+            "search_extract": "ship noun — A2",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn783410search4",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: the selected noun sense is labelled A2 by Cambridge and Oxford's headword/POS list; the B1 placement is unsupported by this evidence.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0414",
@@ -11058,15 +11395,123 @@
         "example_sentence": "That was the worst storm of the year."
       },
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/dictionary/learner-english/worst",
+        "https://dictionary.cambridge.org/us/dictionary/english/worst",
         "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/worst",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Adjective, superlative of bad: lowest quality or most unpleasant, difficult or severe.",
+          "source_cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford online wordlist lists worst adjective at A2; headword/POS evidence only.",
+          "source_cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "evidence_status": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition accurately captures the adjective superlative of bad."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "အဆိုးဆုံး is concise and accurate."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "The storm example is grammatical and naturally selects adjective use."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the adjective sense A2 and Oxford lists worst adjective A2; this conflicts with B1."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Worst also has noun and adverb uses with different CEFR levels; this record must remain adjective-only."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional B1 placement is contradicted by both captured publisher level markers."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/worst",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "Adjective, superlative of bad: lowest quality or most unpleasant, difficult or severe.",
+            "search_extract": "A2: superlative of bad; of the lowest quality, or the most unpleasant, difficult, or severe",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn396051search4",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford 3000/5000 online wordlist",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "Oxford online wordlist lists worst adjective at A2; headword/POS evidence only.",
+            "search_extract": "worst adjective — A2",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn106893search0",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: the selected adjective sense is labelled A2 by Cambridge and Oxford's headword/POS list; the B1 placement is unsupported by this evidence. Do not confuse adjective, adverb and noun levels.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0415",
@@ -11083,14 +11528,123 @@
         "example_sentence": "The band played at the school festival."
       },
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/us/dictionary/learner-english/band"
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/band",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/band",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "A group of musicians who play modern music together.",
+          "source_cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford 3000 by CEFR level lists band noun at A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "evidence_status": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition matches the music-group noun sense."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "တေးဂီတအဖွဲ့ is an accurate Myanmar gloss."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "The school-festival example is grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the music-group noun A1 and Oxford lists band noun A1; this conflicts with B1."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Band has separate strip/range/group senses and verb uses; keep the music-group noun sense explicit."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional B1 level is contradicted by the captured A1 evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/band",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "A group of musicians who play modern music together.",
+            "search_extract": "A1: a group of musicians who play modern music together",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn737729search12",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level PDF",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "Oxford 3000 by CEFR level lists band noun at A1; headword/POS evidence only.",
+            "search_extract": "band n. — A1",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn106893search62",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: the music-group noun sense is A1 in Cambridge and Oxford headword/POS evidence; the B1 placement is too high on current evidence.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0416",
@@ -11106,11 +11660,124 @@
         "burmese_meaning": "ပန်ကာ",
         "example_sentence": "She turned on the fan because the room was warm."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/fan?topic=enthusiasts",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a2&list=ox3000"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/fan?topic=enthusiasts",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "A device with blades that turn quickly to move air around.",
+          "source_cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a2&list=ox3000",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford online wordlist lists fan noun at A2; it does not disambiguate the device and admirer senses in this extract.",
+          "source_cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "evidence_status": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition accurately selects the air-moving device sense."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "ပန်ကာ is correct for the device sense and must not be confused with admirer."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "The example is grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the device sense B1, but Oxford lists the noun headword/POS A2 without sense disambiguation; this is a publisher conflict."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Fan has a distinct admirer sense; Oxford's headword/POS marker does not distinguish the two senses."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The B1 label has Cambridge exact-sense support but remains disputed by Oxford's A2 noun marker."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/fan?topic=enthusiasts",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "A device with blades that turn quickly to move air around.",
+            "search_extract": "B1: an electric device with blades that turn quickly, used to move the air around",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn737729search4",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford 3000/5000 online wordlist",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a2&list=ox3000",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "Oxford online wordlist lists fan noun at A2; it does not disambiguate the device and admirer senses in this extract.",
+            "search_extract": "fan noun — A2",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn189772search9",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge labels the device sense B1, while Oxford lists the noun headword/POS at A2; the Oxford marker does not disambiguate device versus admirer. Retain a publisher conflict hold.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0417",
@@ -11126,11 +11793,124 @@
         "burmese_meaning": "မလုံလောက်မှု၊ ချို့တဲ့မှု",
         "example_sentence": "A lack of sleep can make it difficult to concentrate."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/lack",
+        "https://www.oxfordlearnersdictionaries.com/us/wordlists/oxford3000-5000?cc=us&selLanguage=en"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/lack",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "The state of not having something or not having enough of it.",
+          "source_cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/wordlists/oxford3000-5000?cc=us&selLanguage=en",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford online wordlist lists lack noun at B1; headword/POS evidence only.",
+          "source_cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "evidence_status": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition matches the absence/not-having-enough noun sense."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "မလုံလောက်မှု and ချို့တဲ့မှု are appropriate noun glosses."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "A lack of sleep can make it difficult to concentrate is grammatical and idiomatic."
+          },
+          "exact_sense_cefr": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "Cambridge labels the noun sense B1 and Oxford lists lack noun B1; this is the strongest B1 alignment in this tranche, with Oxford limited to headword/POS evidence."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "The same headword has a separate B2 verb sense; keep this B1 noun record distinct from the verb."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The level evidence aligns, but Cambridge direct-page access was not confirmed and the second publisher is headword/POS-only."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/lack",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "The state of not having something or not having enough of it.",
+            "search_extract": "B1: not having something, or not having enough of something",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn396051search12",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford 3000/5000 online wordlist",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/us/wordlists/oxford3000-5000?cc=us&selLanguage=en",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "Oxford online wordlist lists lack noun at B1; headword/POS evidence only.",
+            "search_extract": "lack noun — B1",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn189772search10",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge's B1 noun sense and Oxford's B1 noun headword/POS marker align with the selected noun. Still hold because the project's legacy WordNet lineage and exhaustive named-entity screening are unresolved; AI assessment is not approval.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0418",
@@ -11146,11 +11926,124 @@
         "burmese_meaning": "တစ်ခုထက်ပိုသော၊ အများအပြားဖြစ်သော",
         "example_sentence": "The website supports multiple languages."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/multiple",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/multiple_1"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/multiple",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Adjective meaning involving many different people or things; no CEFR label was present in the captured extract.",
+          "source_cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED",
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/multiple_1",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Adjective meaning many in number or involving many different people or things; no CEFR label in captured entry extract.",
+          "source_cefr_label": null,
+          "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "LOW",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition broadly matches the adjective sense involving many different people or things."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "For multiple languages, ဘာသာစကားအများအပြား is more concise than the current multi-option gloss."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "The website-supports-multiple-languages example is grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "No CEFR label was captured in the Cambridge or Oxford dictionary extracts for the selected adjective sense."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Keep the adjective sense separate from the mathematical noun multiple; do not infer level from the noun."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional B1 level remains unsupported because no source label was captured."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/multiple",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Adjective meaning involving many different people or things; no CEFR label was present in the captured extract.",
+            "search_extract": "involving many different people or things, or many different types of people or things",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn737729search11",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/multiple_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Adjective meaning many in number or involving many different people or things; no CEFR label in captured entry extract.",
+            "search_extract": "many in number; involving many different people or things",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn257396search6",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: the captured Cambridge and Oxford dictionary entries support the broad adjective sense but supply no CEFR label. Do not infer B1 from a missing label.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0419",
@@ -11166,11 +12059,124 @@
         "burmese_meaning": "လုပ်ငန်းဆောင်ရွက်မှု",
         "example_sentence": "The warehouse operation begins at eight o'clock."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/operation",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/operation",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Operations: activities involved in a company producing goods or delivering services; the captured extract supplies no CEFR label.",
+          "source_cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_FOR_SELECTED_BUSINESS_SENSE",
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford online wordlist lists operation noun at B2; headword/POS evidence only.",
+          "source_cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "evidence_status": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "LOW",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The definition is too broad for a single exact sense and should distinguish ongoing business/warehouse activities from a planned operation or medical procedure."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "လုပ်ငန်းဆောင်ရွက်မှု is suitable but needs a clearer context cue for routine business operations."
+          },
+          "example_sentence": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The sentence is grammatical, but 'warehouse operations begin at eight' is more idiomatic for routine activities than the singular current example."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's B1 planned-activity sense is not the same as the selected ongoing business-operations sense; Oxford lists operation noun B2 at headword/POS scope."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Operation has medical, organized/planned activity, business-unit, ongoing-work and machine-function senses; these must not be merged."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The current B1 placement is not supported for the selected business-operations sense; Oxford's B2 marker is headword/POS-only."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/operation",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "NO_CEFR_LABEL_FOR_SELECTED_BUSINESS_SENSE",
+            "exact_sense_summary": "Operations: activities involved in a company producing goods or delivering services; the captured extract supplies no CEFR label.",
+            "search_extract": "the activities involved in a company producing goods or delivering services",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn737729search3",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford 3000/5000 online wordlist",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "Oxford online wordlist lists operation noun at B2; headword/POS evidence only.",
+            "search_extract": "operation noun — B2",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn189772search7",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge's B1 learner sense 'an activity intended to achieve a particular purpose' is not identical to this row's ongoing business/warehouse-operations sense. Oxford lists operation noun at B2 at headword/POS scope. The current B1 claim is not supported for the selected sense.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0420",
@@ -11186,11 +12192,124 @@
         "burmese_meaning": "အဖွဲ့အစည်း",
         "example_sentence": "The organization provides free classes for adults."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/organization",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/organization",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "A group of people who work together in an organized way for a shared purpose.",
+          "source_cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford online wordlist lists organization noun at A2; headword/POS evidence only.",
+          "source_cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "evidence_status": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition matches the group-of-people noun sense."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "အဖွဲ့အစည်း is accurate and natural for the selected group sense."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "The example is grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the selected group noun B1, while Oxford lists organization noun A2 at headword/POS scope; retain a publisher conflict hold."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Organization has separate group, arranging/planning and structure senses; do not treat the Oxford headword/POS marker as exact-sense proof."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or lineage is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan of this row was performed; exhaustive entity/title/brand screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Cambridge B1 and Oxford A2 disagree; this cannot be resolved by AI alone or by assuming either publisher is universally authoritative."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "169813f249008ef8a76a92fb518f7ddaedf31d22",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/organization",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "A group of people who work together in an organized way for a shared purpose.",
+            "search_extract": "B1: a group of people who work together in an organized way for a shared purpose",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn396051search2",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford 3000/5000 online wordlist",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "Oxford online wordlist lists organization noun at A2; headword/POS evidence only.",
+            "search_extract": "organization noun — A2",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "retrieval_ref": "turn189772search7",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge labels the selected group noun sense B1, while Oxford's current wordlist lists organization noun A2 at headword/POS scope. This is a real publisher-level discrepancy requiring editorial resolution.",
+        "limitations": [
+          "All publisher evidence was captured from official search-result/index extracts; direct dictionary/wordlist page opening was not verified in this run.",
+          "Oxford CEFR list labels are headword/POS evidence only and are not treated as exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete source-lineage audit is established for this row.",
+          "Named-entity screening is surface-level only; no exhaustive person/place/brand/title/organization scan is claimed.",
+          "This AI assessment is not independent human review, fluent-human Myanmar signoff, human audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0421",
