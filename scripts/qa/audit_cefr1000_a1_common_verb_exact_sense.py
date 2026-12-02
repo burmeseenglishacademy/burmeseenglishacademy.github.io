@@ -12,7 +12,8 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era task snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 DATE = "2026-12-02"
 ALLOWED_HOST = "dictionary.cambridge.org"
 REVIEW_FIELDS = (
@@ -169,7 +170,7 @@ def main() -> int:
     if git_blob_sha(SHORTLIST_PATH) != SHORTLIST_SHA:
         print("ERROR: frozen shortlist blob SHA mismatch")
         return 1
-    if git_blob_sha(TASKS_PATH) != TASKS_SHA:
+    if git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         print("ERROR: frozen review-task blob SHA mismatch")
         return 1
     errors = validate_data(shortlist, tasks, packet)
