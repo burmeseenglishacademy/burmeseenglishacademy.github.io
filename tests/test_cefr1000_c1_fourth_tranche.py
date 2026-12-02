@@ -144,6 +144,22 @@ class C1FourthTrancheTests(unittest.TestCase):
         obs["line_range_start"] = 0
         self.assertTrue(self.errors(v))
 
+
+    def test_oxford_5000_pdf_line_and_open_reference_are_pinned(self):
+        _, _, p, _ = self.fresh()
+        terrorism = next(r for r in p["records"] if r["headword"] == "terrorism")
+        pdf = next(o for o in terrorism["source_observations"] if o["resource"] == "The Oxford 5000 by CEFR level static PDF")
+        self.assertEqual(pdf["pdf_line"], 1851)
+        self.assertEqual(pdf["retrieval_ref"], "turn483084view0")
+        self.assertEqual(pdf["direct_open_ref"], "turn769929view0")
+
+    def test_oxford_5000_pdf_line_tampering_fails(self):
+        v = list(self.fresh())
+        v[2] = copy.deepcopy(v[2])
+        pdf = next(o for r in v[2]["records"] if r["headword"] == "terrorism" for o in r["source_observations"] if o["resource"] == "The Oxford 5000 by CEFR level static PDF")
+        pdf["pdf_line"] = 1850
+        self.assertTrue(self.errors(v))
+
     def test_treasury_missing_label_is_not_c2(self):
         v = self.fresh()
         treasury = next(x for x in v[2]["records"] if x["headword"] == "treasury")
