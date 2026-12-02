@@ -14,6 +14,17 @@ from validate_cefr1000_ai_review_register import (
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json"
 DATE = "2026-12-02"
 ALLOWED_OBSERVATION_DATES = {"2026-11-02", "2026-12-01", "2026-12-02"}
+OXFORD_PDF_LINES = {
+    "terrorism": (1851, "turn483084view0"),
+    "upgrade": (1951, "turn483084view1"),
+    "warrant": (2003, "turn483084view2"),
+    "legendary": (1072, "turn483084view3"),
+    "regulatory": (1530, "turn483084view4"),
+    "subsequently": (1773, "turn483084view5"),
+    "integration": (1003, "turn483084view6"),
+    "integrity": (1004, "turn483084view7"),
+}
+OXFORD_PDF_OPEN_REF = "turn769929view0"
 HISTORICAL_PACKETS = {
     "draft/CEFR-1000-C1-SIX-UPGRADE-LEGALLY-SLAVERY-PERMIT-WARRANT-CENSUS-2026-11-02.json": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070",
     "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json": "dbe59c40f7a20b760828250896ec01c7c7995777",
@@ -121,6 +132,10 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
                 errors.append(f"{word}: source observation cannot claim independent review")
             if obs.get("label_scope", "").endswith("NOT_CEFR") and obs.get("cefr_label") is not None:
                 errors.append(f"{word}: Oxford topic tags cannot be converted to CEFR labels")
+        pdf_obs = next((o for o in observations if o.get("resource") == "The Oxford 5000 by CEFR level static PDF"), None)
+        expected_line = OXFORD_PDF_LINES.get(word)
+        if expected_line is not None and (pdf_obs is None or pdf_obs.get("pdf_line") != expected_line[0] or pdf_obs.get("retrieval_ref") != expected_line[1] or pdf_obs.get("direct_open_ref") != OXFORD_PDF_OPEN_REF or pdf_obs.get("direct_page_access") != "CONFIRMED_DIRECT_PDF_OPEN"):
+            errors.append(f"{word}: Oxford 5000 PDF line/open provenance mismatch")
         cambridge = next((o for o in observations if o.get("publisher") == "Cambridge University Press"), None)
         if cambridge is None or cambridge.get("cefr_label") != expected_cambridge:
             errors.append(f"{word}: Cambridge exact-sense label mismatch")
