@@ -792,3 +792,29 @@ The test repair changes only expected audit-message strings; it does not weaken 
 ### Follow-up B1 test-message repair
 
 The first rerun on `eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69` reduced the B1 cross-publisher tranche's failures from three to one. The remaining failure was a second assertion in `test_wordnet_lineage_remains_unresolved` that still expected the previous message text `WordNet status`; the audit correctly emitted the more specific `historical WordNet surface finding`. That final assertion has now been aligned with the unchanged audit message. This is a test-expectation-only repair; the 33 validation cases and fail-closed conditions are unchanged. Fresh reruns are pending.
+
+
+## Latest verified staging QA and release blockers (2026-12-02)
+
+**Latest tested code commit:** `11295e4f3088a28b113252d68fc32c1e57760ac4` on `cefr-5000-bilingual-qa-staging`.
+
+- [Five-level structural QA — run 46792171840](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171840): **15/15 jobs passed** on the tested commit. A1/A2/B1/B2/C1 structural jobs, cross-level checks, and release-denial/audio-corruption checks passed.
+- [Desktop/mobile browser matrix — run 46792171987](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171987): **15/15 jobs passed**. Desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit passed; all five level-specific adversarial suites and provisional structural jobs passed. This is automated staging UI/browser simulation, not a physical iPhone Safari review and not final regression against an independently approved release manifest.
+- [Fail-closed release-readiness — run 46792171907](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171907): **22 research/structural preflight jobs passed**, including the new B1 cross-publisher job (33/33 adversarial tests plus audit) and whole-manifest checks (A1–C1 each 200, errors=[]). The final human/production evidence gate failed closed, so the run conclusion is failure by design until genuine evidence is supplied.
+- [Documentary go-live QC — run 46791743224](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743224): passed as a report-only check on the commit containing the updated B1 evidence note. Source URL/task-ID/observation/SHA validation passed and protected production paths were unchanged. It explicitly does not constitute deployment or release approval.
+- [Independent-evidence absence check — run 46792171907](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171907): the final gate confirms missing reviewer identities/signatures and no independent approval; no word was promoted.
+
+### Current release blockers confirmed by the final gate log
+
+1. **Independent review:** 0/1,000 approved. English definition, fluent Myanmar, original example, exact-sense/CEFR, pronunciation, named-entity, historical WordNet, cross-level and unsubstantiated-CEFR review fields still lack independent approval; reviewer identities and signed timestamps are missing.
+2. **George and Emma audio:** each voice still requires 1,000 headword plus 1,000 example clips (2,000 per voice; 4,000 total), British-English asset manifests/checksums and real human listening signoff for every clip. Verified final-shortlist clips and real listening receipts remain 0.
+3. **Physical iPhone Safari:** no real-device model/iOS/Safari/tester/date/routes/results evidence. Automated mobile WebKit is not a physical iPhone.
+4. **GitHub Pages hosting:** actual measurements are still missing: source repository bytes, published artifact bytes, deployment duration, forecast monthly bandwidth, builds in the last hour and whether the actual production publish path uses a custom Actions workflow. Dated measurement evidence and reviewer are also missing.
+5. **Production deployment:** no confirmed production deployment run, deployed release SHA, production URL/HTTP verification or deployment timestamp for the approved 1,000-word manifest.
+6. **Production preservation:** formal before/after hashes and receipt are missing for exactly 54 existing lessons, the separate IELTS 1,000-word bank and established George/Emma production audio. The staging diff check found no protected production paths changed in the documentary-QC commit, but that is not a substitute for the required preservation receipt.
+
+### GitHub Pages policy reference (checked 2026-12-02)
+
+GitHub's current official limits page states: source repositories are recommended to stay at or below **1 GB**; published sites may be no larger than **1 GB**; deployments time out after **10 minutes**; bandwidth has a **100 GB/month soft limit**; and builds have a **10/hour soft limit**, except when the site is built and published using a custom GitHub Actions workflow. [Official GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). These are documented policy thresholds only; the actual CEFR release repository/artifact size, deployment duration, bandwidth forecast and build rate have not yet been measured, so the hosting gate remains NOT_VERIFIED.
+
+**Release decision:** STAGING ONLY. No merge, public publish, main-branch modification or production deployment was performed. All 1,000 entries remain on editorial hold.

@@ -15,7 +15,11 @@
     },
     "browser_mobile_regression": {
       "status": "NOT_VERIFIED",
-      "required": "Passing regression evidence for desktop browsers and mobile browser layouts on the release commit, with run IDs, job conclusions, tester and dated evidence."
+      "required": "Passing regression evidence for desktop browsers and mobile browser layouts on the release commit, with run IDs, job conclusions, tester and dated evidence.",
+      "staging_browser_matrix_run_id": 46792171987,
+      "staging_browser_matrix_conclusion": "success",
+      "final_approved_manifest_regression": "NOT_VERIFIED",
+      "physical_iphone_safari": "NOT_VERIFIED"
     },
     "physical_iphone_safari": {
       "status": "NOT_VERIFIED",
@@ -24,7 +28,7 @@
     "github_pages_hosting": {
       "status": "NOT_VERIFIED",
       "reference_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
-      "reference_observed_on": "2026-12-01",
+      "reference_observed_on": "2026-12-02",
       "documented_limits": {
         "source_repository_recommended_max_bytes": 1073741824,
         "published_site_max_bytes": 1073741824,
@@ -33,7 +37,9 @@
         "soft_builds_per_hour": 10,
         "builds_per_hour_note": "The 10-build soft limit does not apply when building and publishing with a custom GitHub Actions workflow."
       },
-      "required": "Measure the actual production repository and published artifact; record build duration, expected monthly transfer and build rate; show headroom against documented limits."
+      "required": "Measure the actual production repository and published artifact; record build duration, expected monthly transfer and build rate; show headroom against documented limits.",
+      "official_limits_rechecked": true,
+      "actual_measurements_status": "NOT_MEASURED"
     },
     "production_deployment": {
       "status": "NOT_VERIFIED",
@@ -41,7 +47,10 @@
     },
     "production_asset_preservation": {
       "status": "NOT_VERIFIED",
-      "required": "Before/after checksums prove all 54 existing lessons, the separate IELTS 1,000-word bank, and established George/Emma production audio are preserved unchanged unless an explicitly approved migration says otherwise."
+      "required": "Before/after checksums prove all 54 existing lessons, the separate IELTS 1,000-word bank, and established George/Emma production audio are preserved unchanged unless an explicitly approved migration says otherwise.",
+      "staging_protected_path_diff_run_id": 46791743224,
+      "staging_protected_path_diff": "PASS_UNCHANGED",
+      "formal_before_after_hash_receipt": "NOT_VERIFIED"
     }
   },
   "current_observations": {
@@ -428,22 +437,14 @@
       "meaning": "The gate correctly asserted authenticated independent/production evidence is missing; it did not approve any word."
     },
     "latest_documentary_go_live_qc": {
-      "run_id": 46773777599,
-      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "run_id": 46791743224,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743224",
+      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
       "conclusion": "success",
-      "jobs_passed": 1,
-      "jobs_failed": 0,
-      "scope": "REPORT_ONLY_NO_DEPLOYMENT",
+      "scope": "REPORT_ONLY_NOT_DEPLOYMENT",
+      "evidence_note_validation": "PASS",
       "protected_production_path_diff": "PASS_UNCHANGED",
-      "blockers": [
-        "0/1000 independent word-review packets",
-        "no separately approved release manifest",
-        "no matched final desktop/mobile regression",
-        "no formal production preservation receipt",
-        "no production deployment"
-      ],
-      "artifact_id": 15552693339,
-      "artifact_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773777599/artifacts/15552693339"
+      "production_deployment_confirmed": false
     },
     "latest_browser_matrix": {
       "run_id": 46774951040,
@@ -526,9 +527,9 @@
       "note": "Release denial only; no deployment or approval."
     },
     "latest_staging_structural_qa": {
-      "run_id": 46791743108,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743108",
-      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
+      "run_id": 46792171840,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171840",
+      "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0,
@@ -541,18 +542,31 @@
       },
       "cross_level_checks": "success",
       "release_denial_checks": "success",
-      "audio_corruption_checks": "success",
-      "scope": "automated staging structural QA only"
+      "audio_corruption_checks": "success"
     },
     "latest_fail_closed_qa": {
-      "run_id": 46792005230,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792005230",
-      "head_sha": "eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69",
-      "status": "in_progress_at_last_read",
-      "conclusion": null,
-      "b1_cross_publisher_job_id": 143156514337,
-      "status_note": "Queued at last read; other B1 foundational and several A1/A2/B2/C1 research jobs passed.",
-      "release_allowed": false
+      "run_id": 46792171907,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171907",
+      "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
+      "conclusion": "failure_expected_fail_closed",
+      "research_and_structural_preflight_jobs_passed": 22,
+      "research_and_structural_preflight_jobs_failed": 0,
+      "b1_cross_publisher_job_id": 143157147997,
+      "b1_cross_publisher_job_conclusion": "success",
+      "b1_cross_publisher_tests_passed": 33,
+      "whole_manifest_structural_job_id": 143157571351,
+      "whole_manifest_structural_conclusion": "success",
+      "human_evidence_gate_job_id": 143157633884,
+      "human_evidence_gate_conclusion": "failure",
+      "release_allowed": false,
+      "blockers": [
+        "independent approvals and reviewer signatures",
+        "George/Emma British audio manifests and real listening for 4,000 clips",
+        "physical iPhone Safari evidence",
+        "actual GitHub Pages measurements",
+        "confirmed production deployment",
+        "formal hashes for 54 lessons, IELTS 1,000-word bank and production George/Emma audio"
+      ]
     },
     "latest_staging_structural_checks_attempt": {
       "run_id": 46774951039,
@@ -592,14 +606,15 @@
       "tests_blob_sha": "671c3729bacb2f2290ee58866355ddfc066e1713"
     },
     "latest_b1_cross_publisher_research": {
-      "run_id": 46792005230,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792005230",
-      "head_sha": "eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69",
-      "status": "test_only_repair_pending_rerun",
-      "tests_run": 33,
-      "tests_passed": 32,
-      "tests_failed": 1,
-      "failure": "One remaining assertion expected the old 'WordNet status' text; updated to the current 'historical WordNet surface finding' message.",
+      "run_id": 46792171907,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171907",
+      "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
+      "job_id": 143157147997,
+      "job_conclusion": "success",
+      "adversarial_tests_run": 33,
+      "adversarial_tests_passed": 33,
+      "audit": "PASS",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json",
       "independent_review": false,
       "approvals": 0
     },
@@ -613,24 +628,34 @@
       "meaning": "All five level-specific provisional/release negative regression jobs passed; no release approval was granted."
     },
     "latest_browser_mobile_matrix": {
-      "run_id": 46792005270,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792005270",
-      "head_sha": "eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69",
-      "status": "in_progress_at_last_read",
-      "desktop_chromium": "in_progress",
-      "mobile_chromium": "in_progress",
-      "desktop_webkit": "in_progress",
-      "mobile_webkit": "in_progress",
-      "full_adversarial_suites": "A1/A2/B1/B2/C1 failed on the single remaining B1 test-message assertion; fixed in this commit, fresh rerun pending.",
+      "run_id": 46792171987,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171987",
+      "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
+      "conclusion": "success",
+      "jobs_passed": 15,
+      "jobs_failed": 0,
+      "browser_jobs": {
+        "desktop_chromium": "success",
+        "desktop_webkit": "success",
+        "mobile_chromium": "success",
+        "mobile_webkit": "success"
+      },
+      "adversarial_level_jobs": {
+        "A1": "success",
+        "A2": "success",
+        "B1": "success",
+        "B2": "success",
+        "C1": "success"
+      },
+      "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
       "physical_iphone_safari_review": false
     },
     "latest_evidence_note_validator": {
-      "run_id": 46791280026,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280026",
-      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
-      "conclusion": "failure",
-      "job_id": 143154078529,
-      "reason": "The new B1 evidence note had no retained source URL. The note is being repaired with the ten Cambridge URLs, Oxford PDF URL and dated task-linked source table."
+      "run_id": 46791743224,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743224",
+      "job_id": 143155623604,
+      "conclusion": "success",
+      "scope": "source URLs, task IDs, observation dates, non-independent status and source SHA present"
     },
     "latest_go_live_documentary_qc": {
       "run_id": 46791280205,
@@ -639,6 +664,19 @@
       "conclusion": "failure",
       "job_id": 143154078693,
       "reason": "Evidence-note provenance validator stopped at the missing retained source URL. This was a documentary completeness failure; the human/production release gates remain unverified independently."
+    },
+    "latest_hosting_policy_reference": {
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "observed_on": "2026-12-02",
+      "documented_limits": {
+        "source_repository_recommended": "1 GB",
+        "published_site_maximum": "1 GB",
+        "deployment_timeout_seconds": 600,
+        "soft_monthly_bandwidth": "100 GB",
+        "soft_builds_per_hour": 10,
+        "custom_actions_workflow_build_limit_exception": true
+      },
+      "actual_measurements": "NOT_MEASURED"
     }
   },
   "additional_author_side_research": [
@@ -773,21 +811,24 @@
     }
   ],
   "latest_browser_mobile_regression_attempt": {
-    "run_id": 46774951040,
-    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774951040",
-    "tested_commit": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
-    "status": "COMPLETED_SUCCESS_STAGING_UI_ONLY",
+    "run_id": 46792171987,
+    "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
     "conclusion": "success",
     "jobs_passed": 15,
     "jobs_failed": 0,
-    "browser_tests": {
-      "desktop_chromium": 5,
-      "mobile_chromium": 5,
-      "desktop_webkit": 5,
-      "mobile_webkit": 5
+    "browser_jobs": {
+      "desktop_chromium": "success",
+      "desktop_webkit": "success",
+      "mobile_chromium": "success",
+      "mobile_webkit": "success"
     },
-    "browser_test_total": 20,
-    "adversarial_jobs_passed": 5,
+    "adversarial_level_jobs": {
+      "A1": "success",
+      "A2": "success",
+      "B1": "success",
+      "B2": "success",
+      "C1": "success"
+    },
     "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
     "physical_iphone_safari_review": false
   },
@@ -831,7 +872,8 @@
       "editorial_holds_removed": 0,
       "cambridge_direct_opens_http_403": 10,
       "oxford_pdf_directly_opened": true,
-      "adversarial_test_methods": 27
+      "adversarial_test_methods": 33,
+      "adversarial_tests_passed": 33
     },
     "independently_approved_by_level": {
       "A1": 0,
@@ -871,6 +913,44 @@
       "wordnet_surface_marker_found": false,
       "full_historical_wordnet_lineage_verified": false,
       "named_entity_full_screen_completed": false
+    },
+    "latest_verified_code_commit": "11295e4f3088a28b113252d68fc32c1e57760ac4",
+    "written_by_level": {
+      "A1": 200,
+      "A2": 200,
+      "B1": 200,
+      "B2": 200,
+      "C1": 200
+    },
+    "expected_audio_clips_per_voice": 2000,
+    "expected_audio_clips_total": 4000,
+    "george_verified_audio_clips": 0,
+    "emma_verified_audio_clips": 0,
+    "george_real_listening_signoffs": 0,
+    "emma_real_listening_signoffs": 0,
+    "staging_protected_production_path_diff_unchanged": {
+      "verified": true,
+      "run_id": 46791743224,
+      "scope": "staging diff/documentary QC only; not a before/after preservation hash receipt"
+    },
+    "github_pages_actual_measurements": {
+      "source_repository_bytes": null,
+      "published_site_bytes": null,
+      "deployment_duration_seconds": null,
+      "forecast_monthly_bandwidth_bytes": null,
+      "builds_last_hour": null,
+      "custom_actions_workflow": null,
+      "status": "NOT_MEASURED_NOT_VERIFIED",
+      "reference_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "reference_observed_on": "2026-12-02",
+      "documented_limits": {
+        "source_repository_recommended": "1 GB",
+        "published_site_maximum": "1 GB",
+        "deployment_timeout_seconds": 600,
+        "soft_monthly_bandwidth": "100 GB",
+        "soft_builds_per_hour": 10,
+        "custom_actions_build_exception": true
+      }
     }
   }
 }
