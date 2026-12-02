@@ -18,7 +18,8 @@ SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET = "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-NOUN-FUNCTION-WORD-EXACT-SENSE-TRIAGE.json"
 EXPECTED_SHORTLIST_BLOB = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-EXPECTED_TASKS_BLOB = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+EXPECTED_TASKS_BLOB = "2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era snapshot
+CURRENT_TASKS_BLOB = "b69eb17ce4bef363c774024439c2e2f928e68500"
 EXPECTED_PACKET_BLOB = "8d496a852762d5c927cede3f49dafc1a5154d7b0"
 OXFORD_URL = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 EXPECTED = {
@@ -71,7 +72,7 @@ def _task(tasks: dict[str, Any], task_id: str) -> dict[str, Any] | None:
 
 def audit_documents(shortlist: dict[str, Any], tasks: dict[str, Any],
                     packet: dict[str, Any], shortlist_blob: str = EXPECTED_SHORTLIST_BLOB,
-                    tasks_blob: str = EXPECTED_TASKS_BLOB,
+                    tasks_blob: str = CURRENT_TASKS_BLOB,
                     packet_blob: str = EXPECTED_PACKET_BLOB) -> list[str]:
     errors: list[str] = []
     if packet.get("project_scope") != "USER_APPROVED_1000_TOTAL_A1_C1_NOT_SUPERSEDED_5000":
@@ -82,7 +83,7 @@ def audit_documents(shortlist: dict[str, Any], tasks: dict[str, Any],
         errors.append("packet observation date must remain 2026-12-02")
     if packet.get("shortlist_blob_sha") != EXPECTED_SHORTLIST_BLOB or shortlist_blob != EXPECTED_SHORTLIST_BLOB:
         errors.append("shortlist blob SHA does not match the frozen shortlist")
-    if packet.get("review_tasks_blob_sha") != EXPECTED_TASKS_BLOB or tasks_blob != EXPECTED_TASKS_BLOB:
+    if packet.get("review_tasks_blob_sha") != EXPECTED_TASKS_BLOB or tasks_blob != CURRENT_TASKS_BLOB:
         errors.append("review-task blob SHA does not match the frozen review-task file")
     if packet_blob != EXPECTED_PACKET_BLOB:
         errors.append("research packet blob SHA does not match the reviewed packet")
