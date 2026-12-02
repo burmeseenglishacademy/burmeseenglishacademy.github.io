@@ -1740,3 +1740,63 @@ Research and safeguard commits:
 - Workflow path filters: b49e31d9db6e21118bb3447e2726c55f32c82718
 
 All 1,000 remain on editorial hold. No independent approval, audio listening, physical iPhone review, merge, publication, main-branch change or production deployment is claimed. **Staging only.**
+
+
+## 2026-12-03 A1 education, reading and social-noun cross-publisher supplement
+
+This run added a dated eight-record A1 research packet:
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-EDUCATION-READING-SOCIAL-NOUNS-TRIAGE.json` (blob `af78bdbac621024db8a5c7655c4a3d64caab2f0b`)
+- Companion note `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-EDUCATION-READING-SOCIAL-NOUNS-TRIAGE.md` (blob `ce8ea7b8f0bdb7a1721471e1f442ac2f8d90e489`)
+
+The eight records cover **home, house, school, teacher, student, book, friend and name**. Five overlap the 2026-11-30 A1 yes/no-to-not-exact-sense packet (home, school, teacher, student and book); this is a supplementary Oxford headword/POS and additional Cambridge-edition cross-check, not five new task records. Only **house, friend and name** are new task IDs in this tranche. The packet and auditor explicitly prevent double-counting.
+
+### Publisher evidence and editorial findings
+
+Cambridge official search-result extracts observed 2026-12-03 show A1 selected-sense labels for all eight records. Eight direct Cambridge dictionary page opens were inaccessible through the web reader, so these remain search-indexed publisher extracts, not direct page receipts. The Oxford University Press *Oxford 3000 by CEFR level* PDF was directly opened; it lists all eight A1 headword/POS entries, with exact PDF line locators (book 94/p.1; friend 317/p.2; home 375/p.2; house 383/p.2; name 511/p.2; school 676/p.3; student 751/p.3; teacher 772/p.3). Oxford evidence is **headword/POS only**, not sense-specific CEFR approval.
+
+- **home:** The frozen entry is a noun but “I go home after school” uses directional adverbial *home*. Cambridge labels the live/place noun A1 and the directional adverb A2. This mismatch had already been noted in the prior A1 packet; the new tranche adds the Oxford A1 n., adv. locator and a candidate noun example for reviewer consideration.
+- **house:** The A1 physical-building noun is distinct from *home* as a place of belonging. The Burmese gloss “အိမ်” may need refinement to “လူနေအိမ်” or “အိမ်အဆောက်အအုံ” to preserve that distinction.
+- **school:** The example selects the place/building sense; keep it distinct from school as a period/activity of education and from the time during a school day.
+- **teacher:** The frozen definition “a person who helps students learn” may be too broad; the publisher sense is someone whose job is to teach. Myanmar “ဆရာ၊ ဆရာမ” is natural but needs register/context review.
+- **student:** The Cambridge A1 sense includes school and university study. The Burmese gendered forms need a clear treatment for unspecified or mixed groups.
+- **book:** The A1 reading-text noun must remain distinct from a writing book and the verb *book* meaning reserve.
+- **friend:** The A1 person-you-know-and-like sense must remain distinct from A2 old friend, B1 be/make friends and the digital-network verb.
+- **name:** The frozen definition mentions only identifying someone, while the A1 publisher sense includes people, things and places. B1 name verbs and the B2 reputation sense are separate.
+
+The packet includes author-side Myanmar notes and candidate examples. No example originality/plagiarism check, independent English review or fluent Myanmar signoff is claimed.
+
+### Safeguards and CI boundary
+
+Added:
+- `scripts/qa/audit_cefr1000_a1_education_social_nouns.py` (blob `c12fc1534f44c25d131b1a611ec9a215100d46d3`)
+- `tests/test_cefr1000_a1_education_social_nouns.py` (blob `a016873f0f59f336595b98eb1ac8cba50437c845`), **43 adversarial test methods**
+- A parallel `a1-education-social-nouns-research-integrity` job in `.github/workflows/cefr-1000-release-readiness.yml`, also added as a dependency of the final release gate. Workflow integration commit: `8dcb54914bb8983ad2ad0b6a9bbe850a0a8c628f`.
+
+The audit pins the frozen shortlist/task blobs, the new packet, all eight task links, Cambridge exact-sense versus Oxford headword/POS evidence scopes, publisher access limits, the five-record overlap, Myanmar/example snapshots and the no-approval boundary. The canonical shortlist and independent-review task file were not edited.
+
+**New A1 job CI is NOT VERIFIED yet.** The latest test commit is `470953443c224291f7f7116cb385d546952af8b6`. The available GitHub Actions reader returned no push-run ID and no combined status records for that commit; therefore the 43 tests and new A1 audit are authored but not claimed as passed. The note is present in the repository, but shared evidence-note validation for the new note is also not yet confirmed by a new Actions log.
+
+### Verified staging baseline (older tested commit)
+
+These results are from commit `11295e4f3088a28b113252d68fc32c1e57760ac4`, **before** the new A1 research changes; they are baseline evidence, not verification of this new job:
+
+- [Five-level structural QA run 46792171840](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171840): **15/15 jobs succeeded**, including A1–C1 structural checks and release-denial regressions.
+- [Browser/mobile matrix run 46792171987](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171987): **15/15 jobs succeeded**. Desktop Chromium, mobile Chromium, desktop WebKit and mobile WebKit each passed **5/5** browser tests (20/20). This is staging simulation, not physical iPhone Safari QA or approved-manifest release-candidate signoff.
+- [Fail-closed release-readiness run 46792171907](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171907): 22 research/structural preflight jobs passed; final human-evidence job **143157633884 failed closed**. Its log confirms missing independent signoffs, George/Emma audio/listening receipts, final-manifest browser evidence, physical iPhone Safari, hosting measurements, confirmed deployment and formal preservation hashes. This is an expected release denial, not permission to publish.
+
+### Current inventory and release decision
+
+| Level | Written shortlist | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+All 1,000 entries remain on editorial hold. The separate AI Review Register remains 105 AI-reviewed / 105 HOLD / 895 pending / AI PASS 0. The three new task IDs are author-side evidence leads only; all human review dimensions remain PENDING, reviewer identities/signatures remain empty and approvals remain false.
+
+Outstanding gates remain unchanged: independent English/Myanmar/example/CEFR and risk signoffs; complete George/Emma British headword/example audio plus real listening receipts; final approved-manifest browser/mobile regression; physical iPhone Safari review; dated GitHub Pages measurements; confirmed production deployment; and formal hash-matched preservation receipts for 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy.
+
+No shortlist level was changed, no review task was approved, no main-branch change or merge occurred, and no audio listening, physical iPhone review, public publication or production deployment is claimed. **Staging only.**
