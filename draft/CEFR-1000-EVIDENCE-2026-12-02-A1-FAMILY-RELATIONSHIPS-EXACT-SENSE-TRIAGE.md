@@ -6,7 +6,7 @@
 
 Frozen shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 Frozen independent-review task blob SHA: `2a4a098a23910ebdf56d1507fe69e5d822848477`  
-Research packet blob SHA: `e09128be8d6d2a02b21d5ae7066b78d3259b4d8e`
+Research packet blob SHA: `08240ff6b3c2cb99d67f8c6a076acffac9a0d70e`
 
 ## Main findings
 
@@ -46,3 +46,46 @@ Research packet blob SHA: `e09128be8d6d2a02b21d5ae7066b78d3259b4d8e`
 Observed on 2026-12-02 from official Cambridge, Oxford and LanguageCert search-result extracts. Direct Cambridge/Oxford page and PDF opens were attempted but inaccessible in this run. The packet records exact URLs, observation dates, capture method and retrieval references. Oxford 3000 evidence is headword/POS-only; Oxford topic tags are not exact-sense CEFR labels; LanguageCert is a young-learners syllabus list.
 
 The frozen shortlist and independent-review task file were not changed. All twelve tasks remain pending independent review. No reviewer identity, signoff, independent approval, audio generation/listening, physical iPhone Safari review or production deployment is claimed.
+
+## Publisher source URLs
+
+### Cambridge University Press
+
+- https://dictionary.cambridge.org/dictionary/english/family
+- https://dictionary.cambridge.org/dictionary/learner-english/family
+- https://dictionary.cambridge.org/dictionary/english/mother
+- https://dictionary.cambridge.org/dictionary/english/father
+- https://dictionary.cambridge.org/dictionary/english/child
+- https://dictionary.cambridge.org/dictionary/learner-english/child
+- https://dictionary.cambridge.org/dictionary/learner-english/brother
+- https://dictionary.cambridge.org/dictionary/learner-english/sister
+- https://dictionary.cambridge.org/dictionary/english/son
+- https://dictionary.cambridge.org/dictionary/english/daughter
+- https://dictionary.cambridge.org/dictionary/english/grandmother
+- https://dictionary.cambridge.org/dictionary/english/grandfather
+- https://dictionary.cambridge.org/dictionary/english/uncle
+- https://dictionary.cambridge.org/dictionary/english/aunt
+- https://dictionary.cambridge.org/dictionary/english/parent
+- https://dictionary.cambridge.org/dictionary/english/mum
+- https://dictionary.cambridge.org/dictionary/english/dad
+
+### Oxford University Press
+
+- https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
+- https://www.oxfordlearnersdictionaries.com/definition/english/family_1
+- https://www.oxfordlearnersdictionaries.com/us/definition/english/brother_1
+- https://www.oxfordlearnersdictionaries.com/definition/english/sister
+- https://www.oxfordlearnersdictionaries.com/us/definition/english/son
+- https://www.oxfordlearnersdictionaries.com/definition/english/daughter
+- https://www.oxfordlearnersdictionaries.com/definition/english/grandmother
+- https://www.oxfordlearnersdictionaries.com/definition/english/grandfather
+- https://www.oxfordlearnersdictionaries.com/us/definition/english/uncle
+- https://www.oxfordlearnersdictionaries.com/definition/english/aunt
+- https://www.oxfordlearnersdictionaries.co.uk/definition/english/mum_1
+- https://www.oxfordlearnersdictionaries.com/definition/english/dad
+
+### LanguageCert
+
+- https://www.languagecert.org/-/media/languagecert/product-information/preparation-material/english/languagecert-young-learners-esol/languagecert-young-learners-vocabulary-list.ashx#page=34
+
+One of the twelve existing independent-review task records already contained a Cambridge URL and a 2026-11-30 observation date. Its original URL/date/source-blob provenance is snapshotted in the JSON packet and remains untouched in the review-task file. Existing source URLs are evidence leads only; they do not constitute independent signoff.
