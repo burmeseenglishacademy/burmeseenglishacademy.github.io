@@ -5,7 +5,7 @@
 **Status:** author-side research leads only; not independent verification.  
 **Frozen shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Frozen review-task blob before this research:** `2a4a098a23910ebdf56d1507fe69e5d822848477`  
-**JSON packet blob:** `be0dda7ad1b8525a01faefeb53d3d9922c6bdba6`
+**JSON packet blob:** `12b4b611350a13b0c74d24e97f8cb8fd242af80f`
 
 ## Main result
 
