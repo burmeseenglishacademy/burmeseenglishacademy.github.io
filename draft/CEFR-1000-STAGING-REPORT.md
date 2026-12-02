@@ -1615,3 +1615,8 @@ All 1,000 remain on editorial hold. AI Review Register: **105 AI-reviewed, 105 H
 The final release gate still reports these unverified items: independent English/Myanmar/example/source-backed CEFR signoffs and reviewer roster; George and Emma British English audio manifests with 1,000 headword plus 1,000 example clips each and real listening receipts for all 2,000 clips per voice; a complete release-evidence browser/mobile test_runs array; real physical iPhone Safari review; dated source/published Pages byte counts, deployment duration, forecast monthly bandwidth, builds/hour and Actions-workflow scope; confirmed production deployment; and hash-matched preservation receipts for exactly 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy. Automated browser tests and a protected-path diff check do not substitute for these release receipts.
 
 No shortlist or review-task entry was approved or re-levelled. No merge, publication, production deployment or main-branch modification was made. **Staging only.**
+
+
+### Browser matrix completion after the report snapshot
+
+The final research commit's [staging/browser regression run 46913987028](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913987028) subsequently completed **success, 16/16 jobs**. Desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit all concluded successfully, along with all five provisional structural checks and adversarial regressions. This remains automated browser evidence only; it does not attest to a physical iPhone Safari session or fill the release gate's separate signed browser/mobile evidence record.
