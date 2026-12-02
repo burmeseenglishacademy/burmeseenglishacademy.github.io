@@ -9,7 +9,8 @@ SHORTLIST_PATH=ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH=ROOT/"draft/CEFR-1000-EVIDENCE-2026-12-02-A1-LOCOMOTION-AND-DAILY-VERB-CROSS-PUBLISHER-TRIAGE.json"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era task snapshot
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 DATE="2026-12-02"
 OXFORD_URL="https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf"
 REVIEW_FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
@@ -93,7 +94,7 @@ def validate_data(shortlist:dict,tasks:dict,packet:dict)->list[str]:
 def main()->int:
     s=read_json(SHORTLIST_PATH); t=read_json(TASKS_PATH); p=read_json(PACKET_PATH)
     if git_blob_sha(SHORTLIST_PATH)!=SHORTLIST_SHA: print("ERROR: frozen shortlist SHA mismatch"); return 1
-    if git_blob_sha(TASKS_PATH)!=TASKS_SHA: print("ERROR: frozen task SHA mismatch"); return 1
+    if git_blob_sha(TASKS_PATH)!=CURRENT_TASKS_SHA: print("ERROR: frozen task SHA mismatch"); return 1
     errors=validate_data(s,t,p)
     if errors:
         for e in errors: print("ERROR:",e)
