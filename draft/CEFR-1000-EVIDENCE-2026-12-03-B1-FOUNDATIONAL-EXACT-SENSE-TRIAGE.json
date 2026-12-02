@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-03",
+  "status": "AUTHOR_SIDE_SOURCE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Six frozen B1 shortlist entries checked against Cambridge Dictionary exact-sense CEFR extracts. No shortlist or review decision changed.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500"
+  },
+  "provenance": {
+    "observed_on": "2026-12-03",
+    "researcher_role": "author-side research; not independent reviewer",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "cambridge_access": "Official Cambridge dictionary search-result extracts; direct source results available in this research session",
+    "limitations": [
+      "Oxford list placement not retrieved for these six items in this tranche; no Oxford claim is made.",
+      "No direct corpus frequency analysis or English Profile validation.",
+      "No historical WordNet lineage recovered.",
+      "Named-entity screening limited to these selected senses and is not exhaustive.",
+      "Myanmar wording and examples are author-side proposals requiring fluent independent review.",
+      "Example originality/plagiarism review not performed."
+    ],
+    "source_observation_refs": [
+      "turn318979search0",
+      "turn318979search5",
+      "turn318979search1",
+      "turn318979search6",
+      "turn469028search3",
+      "turn469028search5",
+      "turn469028search2",
+      "turn469028search12",
+      "turn469028search0",
+      "turn469028search6",
+      "turn469028search1",
+      "turn469028search7",
+      "turn469028search10"
+    ]
+  },
+  "interpretation": {
+    "publisher_scope": "Cambridge labels apply to selected dictionary senses/POS, not to every sense of a headword. Cross-level conflicts must be resolved at sense and construction level.",
+    "counts": {
+      "records": 6,
+      "cambridge_B1_selected_senses": 4,
+      "cambridge_B2_selected_senses": 2,
+      "clear_level_conflicts": 2,
+      "independent_approvals": 0
+    }
+  },
+  "records": [
+    {
+      "word": "direction",
+      "pos": "noun",
+      "selected_sense": "the position towards which someone or something moves or faces",
+      "shortlist_level": "B1",
+      "cambridge": "B1 [C] POSITION; directions meaning instructions is A2 plural; CONTROL is C1; DEVELOPMENT is C2",
+      "finding": "Selected positional sense aligns with Cambridge B1. Do not transfer A2 directions or C1/C2 senses.",
+      "myanmar": "ဦးတည်ရာ၊ သွားနေသည့်/မျက်နှာမူနေသည့် ဘက်",
+      "example": "The road changes direction after the bridge.",
+      "grammar": "count noun; changes direction; after + noun phrase",
+      "risk": "High polysemy across position, instructions, control and development."
+    },
+    {
+      "word": "independent",
+      "pos": "adjective",
+      "selected_sense": "not controlled by another person or organisation",
+      "shortlist_level": "B1",
+      "cambridge": "B2 NOT INFLUENCED / RULE; B1 NOT HELPED / NEED; Learner's B1 sense is not wanting or needing help",
+      "finding": "The shortlist definition matches the B2-controlled/rule sense more closely than the B1 self-reliance sense. Cross-level conflict; hold for exact-sense decision.",
+      "myanmar": "ကိုယ်တိုင်ရပ်တည်နိုင်သော၊ အခြားသူ၏ အကူအညီကို မလိုအပ်သော (B1 sense); လွတ်လပ်သော/အုပ်ချုပ်မှုမခံရသော (B2 sense)",
+      "example": "After a year of training, she became more independent.",
+      "grammar": "became + adjective complement; comparative more independent",
+      "risk": "Definition/translation currently conflates self-reliance with political or organisational independence."
+    },
+    {
+      "word": "wonder",
+      "pos": "verb",
+      "selected_sense": "to ask yourself questions or wish to know something",
+      "shortlist_level": "B1",
+      "cambridge": "B1 QUESTION; B1 polite request construction",
+      "finding": "Selected question/curiosity sense aligns with Cambridge B1. Polite-request construction is a related pragmatic use, not a separate headword.",
+      "myanmar": "သိချင်စိတ်ဖြင့် စဉ်းစားမေးခွန်းထုတ်သည်၊ သိချင်နေသည်",
+      "example": "I wonder why the shop is closed today.",
+      "grammar": "wonder + embedded wh-clause; indirect question uses statement word order",
+      "risk": "Do not confuse verb sense with noun wonder (admiration) or fixed polite request formula."
+    },
+    {
+      "word": "effort",
+      "pos": "noun",
+      "selected_sense": "physical or mental activity/energy needed to achieve something",
+      "shortlist_level": "B1",
+      "cambridge": "B1 [C or U] physical or mental activity needed to achieve something; learner dictionary also labels attempt and energy senses B1",
+      "finding": "Broad selected sense aligns with Cambridge B1. Countability changes by meaning/construction.",
+      "myanmar": "တစ်စုံတစ်ရာ အောင်မြင်စေရန် အသုံးပြုရသော ကိုယ်ကာယ သို့မဟုတ် စိတ်ပိုင်းဆိုင်ရာ အားထုတ်မှု",
+      "example": "Learning a new language takes time and effort.",
+      "grammar": "takes + object; effort uncountable in this general-energy use",
+      "risk": "Separate countable attempt (an effort) from uncountable energy (effort)."
+    },
+    {
+      "word": "imagine",
+      "pos": "verb",
+      "selected_sense": "to create a mental picture or idea",
+      "shortlist_level": "B1",
+      "cambridge": "B1 mental picture/idea; B2 believe probably true; B1 imagining something unreal",
+      "finding": "Selected mental-picture sense aligns with Cambridge B1; shortlist definition is suitable for this sense.",
+      "myanmar": "စိတ်ထဲတွင် ပုံရိပ် သို့မဟုတ် အတွေးတစ်ခုကို စိတ်ကူးပုံဖော်သည်",
+      "example": "Imagine living beside the sea.",
+      "grammar": "imperative + gerund-participial complement",
+      "risk": "Keep B2 inferential use (I imagine he is...) separate from B1 visualisation."
+    },
+    {
+      "word": "impact",
+      "pos": "noun",
+      "selected_sense": "a powerful effect on a situation or person",
+      "shortlist_level": "B1",
+      "cambridge": "B2 EFFECT; C2 collision FORCE",
+      "finding": "The selected effect sense is Cambridge B2, not B1. The shortlist definition matches B2; strong cross-level misplacement.",
+      "myanmar": "ပြင်းထန်သော သက်ရောက်မှု၊ အကျိုးသက်ရောက်မှု",
+      "example": "The new road had a major impact on local traffic.",
+      "grammar": "have an impact on + noun phrase; major modifies impact",
+      "risk": "Keep collision/physical force sense separate (Cambridge C2); avoid assigning effect sense B1."
+    }
+  ]
+}
