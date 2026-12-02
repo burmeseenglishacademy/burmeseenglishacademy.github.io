@@ -73,3 +73,8 @@ References:
 - [Cambridge English Dictionary](https://dictionary.cambridge.org/dictionary/english/)
 - [Cambridge Learner's Dictionary](https://dictionary.cambridge.org/dictionary/learner-english/)
 - [Council of Europe CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages/)
+
+
+## AI review register linkage (2 December 2026)
+
+This author-side packet now supplies the source observations for ten AI-only A1 common-verb assessments in `draft/CEFR-1000-AI-REVIEW-REGISTER.json`. The AI register pins this packet's Git blob SHA `acf3b455549f75614c28514c1488735d52c4ec9a`, preserves the Cambridge source URLs and observation dates, and keeps all ten verdicts at `AI_REVIEWED_HOLD`. The AI assessment does not change the canonical shortlist, editorial holds, independent-review tasks, reviewer identities or approval fields. The packet's search-index-only source-access limitation, absent WordNet mapping and partial named-entity scope remain in force.

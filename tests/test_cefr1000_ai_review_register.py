@@ -116,6 +116,11 @@ class AIReviewRegisterTests(unittest.TestCase):
         values[5]["records"][0]["source_observations"][0]["cefr_label"] = "C2"
         self.assertTrue(self.errors(values))
 
+    def test_a1_packet_path_is_frozen(self):
+        values = self.fresh()
+        values[4]["frozen_inputs"]["a1_common_verb_packet_path"] = "draft/other-packet.json"
+        self.assertTrue(self.errors(values))
+
     def test_release_flags_remain_false(self):
         s, t, sr, p, r, a1 = self.fresh()
         entry = next(x for x in s["entries"] if x["word"] == "motor" and x["level"] == "B2")
