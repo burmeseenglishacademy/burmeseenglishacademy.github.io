@@ -642,7 +642,7 @@ The 20-test browser matrix pass does not satisfy the final release gate because 
 
 ## Latest structural, release-gate and A2 research recheck — 2 December 2026
 
-Branch head immediately before this report refresh: `05ac69521d915898a6022e3c777d590bf7cd2c5f`.  
+Branch head immediately before this report refresh: `66b222787be2288d1bc13e9903de6f179d0f41bf`.  
 Main remains `dca0db7aa30118ecc18350db8dc406e6cac91554`.  
 Branch remains `cefr-5000-bilingual-qa-staging`.
 
@@ -682,8 +682,9 @@ The canonical shortlist and review-task JSON were not changed. The ten new recor
 - Test repair: `9a45a7dc65d1ee2625cea7e4102f279ab793b20e`
 - Parallel workflow integration: `bef8e045a2d2040b8c3a7fe7934184e71559eba6`
 - Release-gate evidence update: `05ac69521d915898a6022e3c777d590bf7cd2c5f`
+- Release-gate test-inventory correction: `66b222787be2288d1bc13e9903de6f179d0f41bf`
 
-The new A2 integrity job is wired into the parallel workflow and is a dependency of the final release-readiness gate. Its fresh Actions run and logs are not yet verified; no pass is claimed.
+The new A2 integrity job is wired into the parallel workflow and is a dependency of the final release-readiness gate. The packet has 54 adversarial test methods. Its fresh Actions run ID, job conclusion and logs remain NOT_VERIFIED; the commit-status query for gate-evidence commit `66b222787be2288d1bc13e9903de6f179d0f41bf` returned no status records. No pass is claimed.
 
 ### Actual GitHub Actions evidence
 
