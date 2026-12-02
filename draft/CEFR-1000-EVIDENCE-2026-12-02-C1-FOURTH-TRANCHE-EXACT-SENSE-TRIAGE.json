@@ -1,0 +1,845 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "C1 fourth-tranche exact-sense, Cambridge/Oxford level-conflict, Myanmar-gloss and example-grammar triage for task IDs C1-0821–0825 and C1-0836–0840.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "source_capture": "Official Cambridge and Oxford dictionary search-result extracts plus a directly opened Oxford 5000 static PDF. Cambridge and OALD direct page access was not confirmed; Oxford PDF wordlist lines were directly inspected."
+  },
+  "counts": {
+    "records": 10,
+    "cambridge_exact_sense_cefr_labels": 7,
+    "cambridge_unlabelled": 3,
+    "cambridge_below_c1_evidence": 4,
+    "cambridge_above_c1_evidence": 1,
+    "oxford_wordlist_markers": 9,
+    "oxford_topic_tags_not_cefr": 4,
+    "publisher_level_conflicts": 4,
+    "ai_register_updated": true,
+    "independent_approvals": 0
+  },
+  "limitations": [
+    "Cambridge observations are official dictionary search-result extracts; direct Cambridge dictionary-page access was not confirmed.",
+    "Oxford Advanced Learner's Dictionary entries were captured as official search-result extracts; direct OALD page access was not confirmed in this run.",
+    "Oxford 5000 PDF markers are headword/POS evidence only and are not exact-sense CEFR certification.",
+    "Oxford topic tags such as Money c2, Law and justice c1, Time b2 and People in society c1 are topic classifications, not CEFR labels.",
+    "Historical WordNet release/synset mapping and original shortlist lineage are not recovered.",
+    "Named-entity and homonym screening is surface-level only, not exhaustive.",
+    "No independent human review, fluent Myanmar signoff, audio listening, physical iPhone Safari testing or release approval is claimed."
+  ],
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0821",
+      "headword": "terrorism",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 260,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The use or threat of violence, often against civilians, to achieve political aims.",
+        "burmese_meaning": "အကြမ်းဖက်ဝါဒ",
+        "example_sentence": "The report examines the effects of terrorism on tourism."
+      },
+      "candidate_level_assessment": "The selected noun sense is labelled B2 by Cambridge and the Oxford 5000 headword/POS marker is B2; the provisional C1 placement is directly challenged.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/terrorism",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge Learner's Dictionary: the use of violence for political purposes; example 'an act of terrorism'. The selected sense is B2. The current shortlist adds 'threat' and 'often against civilians', which are not stated in this concise learner definition.",
+          "search_extract": "Cambridge Learner's Dictionary: the use of violence for political purposes; example 'an act of terrorism'. The selected sense is B2. The current shortlist adds 'threat' and 'often against civilians', which are not stated in this concise learner definition.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn911900search9",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/terrorism",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAGS_NOT_CEFR",
+          "exact_sense_summary": "OALD noun sense: violent action used to achieve political aims or force a government to act. Topics Crime and punishment b2 and War and conflict b2 are topic tags, not CEFR labels.",
+          "search_extract": "OALD noun sense: violent action used to achieve political aims or force a government to act. Topics Crime and punishment b2 and War and conflict b2 are topic tags, not CEFR labels.",
+          "topic_tags": [
+            "Crime and punishment b2",
+            "War and conflict b2"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search7",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at B2; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "1851: B2 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view3",
+          "independent_review": false,
+          "pdf_line": 1851,
+          "cefr_section": "B2"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အကြမ်းဖက်ဝါဒ",
+        "observation": "The gloss is concise and recognisable. Keep the political-purpose component in the teaching definition so the term is not reduced to violence in general."
+      },
+      "example_grammar_qa": {
+        "current_example": "The report examines the effects of terrorism on tourism.",
+        "observation": "Grammatical and natural; the mass-noun use is correct and the example does not imply that all violence is terrorism.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: both Cambridge exact-sense evidence and Oxford headword/POS list place the item at B2, below provisional C1. Reconsider level or document a project-specific rationale.",
+      "shortlist_sense": "The use or threat of violence, often against civilians, to achieve political aims.",
+      "shortlist_myanmar_meaning": "အကြမ်းဖက်ဝါဒ",
+      "shortlist_example": "The report examines the effects of terrorism on tourism.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0822",
+      "headword": "treasury",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 261,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The department that manages a government's money and finances.",
+        "burmese_meaning": "အစိုးရဘဏ္ဍာရေးဌာန",
+        "example_sentence": "The treasury released a new budget statement."
+      },
+      "candidate_level_assessment": "No exact-sense CEFR label was captured. Oxford's Money c2 topic tag is not a CEFR label; the Oxford 5000 static-list scan did not capture a treasury headword marker.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/treasury",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "exact_sense_summary": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "search_extract": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn911900search19",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/treasury",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAG_NOT_CEFR",
+          "exact_sense_summary": "OALD sense 1: 'the Treasury' is the government department controlling public money; the entry carries Topics Money c2, which is a topic tag, not a CEFR level.",
+          "search_extract": "OALD sense 1: 'the Treasury' is the government department controlling public money; the entry carries Topics Money c2, which is a topic tag, not a CEFR level.",
+          "topic_tags": [
+            "Money c2"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search4",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_HEADWORD_MARKER_CAPTURED_IN_STATIC_LIST_SCAN",
+          "exact_sense_summary": "A search for 'treasury n.' in the opened Oxford 5000 PDF returned no matching text; absence in this scan is not proof of a CEFR level.",
+          "search_extract": "No matching text found for 'treasury n.'",
+          "capture_method": "OFFICIAL_STATIC_PDF_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view4",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အစိုးရဘဏ္ဍာရေးဌာန",
+        "observation": "This is a clear functional gloss for the government-department sense. Keep separate from treasury meaning a store of valuables or public funds, and from named institutions such as HM Treasury."
+      },
+      "example_grammar_qa": {
+        "current_example": "The treasury released a new budget statement.",
+        "observation": "Grammatical, but 'the Treasury' can denote a specific named government department. For a generic country department, 'The country's treasury released its annual budget statement.' is clearer; lowercase treasury after sentence-initial The keeps common-noun status.",
+        "grammar": "AI syntax and context assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: exact-sense CEFR evidence is absent. Do not treat the Oxford Money c2 topic code as C2 or as support for C1.",
+      "shortlist_sense": "The department that manages a government's money and finances.",
+      "shortlist_myanmar_meaning": "အစိုးရဘဏ္ဍာရေးဌာန",
+      "shortlist_example": "The treasury released a new budget statement.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0823",
+      "headword": "upgrade",
+      "level": "C1",
+      "part_of_speech": "verb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 263,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "To improve something by replacing it with a newer or better version.",
+        "burmese_meaning": "အဆင့်မြှင့်တင်သည်",
+        "example_sentence": "We will upgrade the software next month."
+      },
+      "candidate_level_assessment": "Cambridge labels the selected improvement/replacement verb sense B2, while the Oxford 5000 headword/POS marker is C1. The publisher-level disagreement is unresolved.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/upgrade",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge Learner's Dictionary: to improve something so that it is of a higher quality or a newer model; the verb is B2.",
+          "search_extract": "Cambridge Learner's Dictionary: to improve something so that it is of a higher quality or a newer model; the verb is B2.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn386952search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at C1; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "1951: C1 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view5",
+          "independent_review": false,
+          "pdf_line": 1951,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အဆင့်မြှင့်တင်သည်",
+        "observation": "The gloss is concise and natural for software, equipment, service and process improvement. It does not need to imply literal replacement in every use."
+      },
+      "example_grammar_qa": {
+        "current_example": "We will upgrade the software next month.",
+        "observation": "Grammatical and natural. Software can be upgraded by improving or replacing it; replacement is not always required.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: Cambridge's exact verb sense is B2; Oxford's C1 marker is headword/POS only. The English definition is too narrow because improvement does not always require replacement.",
+      "shortlist_sense": "To improve something by replacing it with a newer or better version.",
+      "shortlist_myanmar_meaning": "အဆင့်မြှင့်တင်သည်",
+      "shortlist_example": "We will upgrade the software next month.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0824",
+      "headword": "warrant",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 264,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "An official legal document giving authority to take a particular action.",
+        "burmese_meaning": "တရားဝင်ဝရမ်း",
+        "example_sentence": "The police obtained a warrant to search the building."
+      },
+      "candidate_level_assessment": "Oxford 5000 places the noun headword at C1; Cambridge Learner's Dictionary and OALD confirm the legal-document sense but the captured entries supply no exact-sense CEFR label. OALD Law and justice c1 is a topic tag, not a CEFR label.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/warrant",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "exact_sense_summary": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "search_extract": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/warrant_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAG_NOT_CEFR",
+          "exact_sense_summary": "OALD sense 1: a legal document signed by a judge giving police authority to do something; Topics Law and justice c1 is a topic tag, not an exact-sense CEFR label.",
+          "search_extract": "OALD sense 1: a legal document signed by a judge giving police authority to do something; Topics Law and justice c1 is a topic tag, not an exact-sense CEFR label.",
+          "topic_tags": [
+            "Law and justice c1"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at C1; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "2003: C1 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view6",
+          "independent_review": false,
+          "pdf_line": 2003,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တရားဝင်ဝရမ်း",
+        "observation": "The gloss is understandable but 'တရားဝင်' is somewhat redundant with 'ဝရမ်း'. 'တရားရုံးက ထုတ်ပေးသော ဝရမ်း' better conveys the legal document in this example."
+      },
+      "example_grammar_qa": {
+        "current_example": "The police obtained a warrant to search the building.",
+        "observation": "Grammatical and idiomatic. The pattern 'a warrant to do something' matches the Oxford example pattern.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: Oxford headword/POS evidence supports C1 but no exact-sense CEFR label is captured. Refine the Myanmar gloss and keep the legal noun separate from verb uses such as 'warrant punishment'.",
+      "shortlist_sense": "An official legal document giving authority to take a particular action.",
+      "shortlist_myanmar_meaning": "တရားဝင်ဝရမ်း",
+      "shortlist_example": "The police obtained a warrant to search the building.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0825",
+      "headword": "actively",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 266,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "In a way that involves direct action or participation.",
+        "burmese_meaning": "တက်ကြွစွာ",
+        "example_sentence": "Students actively participated in the discussion."
+      },
+      "candidate_level_assessment": "Cambridge labels a related adverb sense B2; Oxford marks the headword in Oxford 3000 A2. The Oxford entry's 'in a way that involves doing something' sense aligns more closely with the current example than Cambridge's captured 'in a way that causes something to happen' B2 sense. The C1 placement is not supported.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/actively",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge Learner's Dictionary: in a way that causes something to happen; example 'He actively encourages me to spend money'.",
+          "search_extract": "Cambridge Learner's Dictionary: in a way that causes something to happen; example 'He actively encourages me to spend money'.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/actively",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "OALD gives senses including 'in a way that involves doing something' and 'in a way that involves making a determined effort'; the entry explicitly says From the Word list: Oxford 3000 A2.",
+          "search_extract": "OALD gives senses including 'in a way that involves doing something' and 'in a way that involves making a determined effort'; the entry explicitly says From the Word list: Oxford 3000 A2.",
+          "topic_tags": [],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search8",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တက်ကြွစွာ",
+        "observation": "The gloss is natural for energetic or deliberate participation. Depending on context, တက်တက်ကြွကြွ may sound more conversational."
+      },
+      "example_grammar_qa": {
+        "current_example": "Students actively participated in the discussion.",
+        "observation": "Grammatical and natural. It selects active participation, which is closer to the broad Oxford A2 definition than the narrower Cambridge B2 'causes something to happen' sense.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: provisional C1 is challenged by Cambridge B2 and Oxford 3000 A2 headword evidence; the exact usage sense needs disambiguation before any level decision.",
+      "shortlist_sense": "In a way that involves direct action or participation.",
+      "shortlist_myanmar_meaning": "တက်ကြွစွာ",
+      "shortlist_example": "Students actively participated in the discussion.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0836",
+      "headword": "legendary",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 280,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Very famous and admired, often because of achievements.",
+        "burmese_meaning": "ဒဏ္ဍာရီလာလို ထင်ရှားကျော်ကြားသော",
+        "example_sentence": "The legendary singer performed one final concert."
+      },
+      "candidate_level_assessment": "Cambridge exact adjective sense is C1 and the Oxford 5000 headword/POS marker is C1. Level alignment is comparatively strong, but the Myanmar gloss and definition nuance need refinement.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/legendary",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge defines the famous/admirable adjective sense as very famous and admired or spoken about; this is C1.",
+          "search_extract": "Cambridge defines the famous/admirable adjective sense as very famous and admired or spoken about; this is C1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn911900search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/legendary",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_ENTRY",
+          "exact_sense_summary": "OALD sense 1: very famous and talked about a lot by people; sense 2 refers to stories from ancient times. The captured entry does not show a CEFR label.",
+          "search_extract": "OALD sense 1: very famous and talked about a lot by people; sense 2 refers to stories from ancient times. The captured entry does not show a CEFR label.",
+          "topic_tags": [],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn298882search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at C1; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "1072: C1 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view0",
+          "independent_review": false,
+          "pdf_line": 1072,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဒဏ္ဍာရီလာလို ထင်ရှားကျော်ကြားသော",
+        "observation": "The phrase may suggest mythical or ancient-legend status. For the famous-and-admired sense, 'အလွန်ကျော်ကြားပြီး လူအများလေးစားပြောဆိုကြသော' is clearer; keep the ancient-story sense separate."
+      },
+      "example_grammar_qa": {
+        "current_example": "The legendary singer performed one final concert.",
+        "observation": "Grammatical and natural. 'Legendary singer' selects the famous-and-admired sense, not the ancient-story sense. It is a common-noun adjective phrase, not a named-entity claim.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD for editorial refinement even though Cambridge C1 and Oxford 5000 C1 headword/POS evidence align; do not convert this AI assessment into approval.",
+      "shortlist_sense": "Very famous and admired, often because of achievements.",
+      "shortlist_myanmar_meaning": "ဒဏ္ဍာရီလာလို ထင်ရှားကျော်ကြားသော",
+      "shortlist_example": "The legendary singer performed one final concert.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0837",
+      "headword": "regulatory",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 281,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Related to official rules that control an activity or industry.",
+        "burmese_meaning": "စည်းမျဉ်းစည်းကမ်းထိန်းကြပ်ရေးဆိုင်ရာ",
+        "example_sentence": "The company must meet regulatory requirements."
+      },
+      "candidate_level_assessment": "Oxford 5000 lists the adjective headword at C1. Cambridge confirms the controlling/official-rules meaning but the captured entry has no exact-sense CEFR label. Exact-sense placement is therefore not fully source-verified.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/regulatory",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "exact_sense_summary": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "search_extract": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/regulatory",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_ENTRY",
+          "exact_sense_summary": "OALD: having the power to control an area of business or industry and ensure fair operation; examples include regulatory bodies/authorities/agencies. No CEFR marker is shown in the captured entry.",
+          "search_extract": "OALD: having the power to control an area of business or industry and ensure fair operation; examples include regulatory bodies/authorities/agencies. No CEFR marker is shown in the captured entry.",
+          "topic_tags": [],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search9",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at C1; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "1530: C1 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view8",
+          "independent_review": false,
+          "pdf_line": 1530,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "စည်းမျဉ်းစည်းကမ်းထိန်းကြပ်ရေးဆိုင်ရာ",
+        "observation": "The gloss is semantically clear but formal and dense. It fits regulatory requirements/agency; a fluent Myanmar reviewer should check register and whether 'စည်းမျဉ်းလိုက်နာမှုကို ကြီးကြပ်သော' is clearer in learner-facing context."
+      },
+      "example_grammar_qa": {
+        "current_example": "The company must meet regulatory requirements.",
+        "observation": "Grammatical and idiomatic. 'Regulatory' correctly modifies 'requirements'; no article is needed before the plural noun.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: Oxford C1 headword/POS evidence is useful, but no Cambridge/OALD exact-sense CEFR label was captured and the Myanmar register needs fluent review.",
+      "shortlist_sense": "Related to official rules that control an activity or industry.",
+      "shortlist_myanmar_meaning": "စည်းမျဉ်းစည်းကမ်းထိန်းကြပ်ရေးဆိုင်ရာ",
+      "shortlist_example": "The company must meet regulatory requirements.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0838",
+      "headword": "subsequently",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 283,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "After something else has happened.",
+        "burmese_meaning": "နောက်ပိုင်းတွင်၊ ထို့နောက်",
+        "example_sentence": "The design was tested and subsequently improved."
+      },
+      "candidate_level_assessment": "Cambridge labels the exact adverb sense C1, but Oxford 5000 lists the adverb headword at B2. This is a direct publisher-level headword/exact-sense conflict and must remain unresolved.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/subsequently",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge exact adverb sense: after something else; labelled C1.",
+          "search_extract": "Cambridge exact adverb sense: after something else; labelled C1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn386952search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/subsequently",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAG_NOT_CEFR",
+          "exact_sense_summary": "OALD: afterwards; later; after something else has happened. Topics Time b2 is a topic tag, not an exact-sense CEFR label.",
+          "search_extract": "OALD: afterwards; later; after something else has happened. Topics Time b2 is a topic tag, not an exact-sense CEFR label.",
+          "topic_tags": [
+            "Time b2"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn911900search12",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at B2; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "1773: B2 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view9",
+          "independent_review": false,
+          "pdf_line": 1773,
+          "cefr_section": "B2"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "နောက်ပိုင်းတွင်၊ ထို့နောက်",
+        "observation": "Both glosses are natural. 'နောက်ပိုင်းတွင်' is formal and works well for the adverb; keep it distinct from 'subsequent' as an adjective."
+      },
+      "example_grammar_qa": {
+        "current_example": "The design was tested and subsequently improved.",
+        "observation": "Grammatical and natural. The adverb modifies the later action 'improved'; the coordinated passive verbs share 'was'.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: Cambridge C1 exact-sense label conflicts with Oxford B2 headword/POS marker. Do not treat the Oxford Time b2 topic tag as a CEFR label.",
+      "shortlist_sense": "After something else has happened.",
+      "shortlist_myanmar_meaning": "နောက်ပိုင်းတွင်၊ ထို့နောက်",
+      "shortlist_example": "The design was tested and subsequently improved.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0839",
+      "headword": "integration",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 329,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The process of combining separate parts into a connected whole.",
+        "burmese_meaning": "ပေါင်းစည်းခြင်း၊ စနစ်တစ်ခုအဖြစ် ချိတ်ဆက်ပေါင်းစည်းမှု",
+        "example_sentence": "The integration of the two systems reduced duplicate work."
+      },
+      "candidate_level_assessment": "Cambridge labels the combining-things noun sense C1 and the Oxford 5000 headword/POS marker is C1. Oxford OALD sense 1 confirms the same combining sense; its People in society c1 topic tag applies to a separate social-integration sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/integration",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge labels both social integration and the process of combining two or more things effectively as C1.",
+          "search_extract": "Cambridge labels both social integration and the process of combining two or more things effectively as C1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search10",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/integration",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAG_APPLIES_TO_SEPARATE_SENSE",
+          "exact_sense_summary": "OALD sense 1 is combining two or more things so they work together. The displayed People in society c1 tag belongs to the social-integration sense 2, not proof for the systems sense.",
+          "search_extract": "OALD sense 1 is combining two or more things so they work together. The displayed People in society c1 tag belongs to the social-integration sense 2, not proof for the systems sense.",
+          "topic_tags": [
+            "People in society c1"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn120086search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at C1; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "1003: C1 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view1",
+          "independent_review": false,
+          "pdf_line": 1003,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပေါင်းစည်းခြင်း၊ စနစ်တစ်ခုအဖြစ် ချိတ်ဆက်ပေါင်းစည်းမှု",
+        "observation": "The second phrase repeats the idea of combining. A more concise learner gloss could be 'အစိတ်အပိုင်းများကို ပေါင်းစည်း၍ တစ်စနစ်တည်းအဖြစ် လုပ်ဆောင်စေခြင်း'; check naturalness with a fluent reviewer."
+      },
+      "example_grammar_qa": {
+        "current_example": "The integration of the two systems reduced duplicate work.",
+        "observation": "Grammatical and natural. 'Integration of A and B' is a standard noun pattern and selects the combining-systems sense.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD for Myanmar gloss refinement and unresolved provenance/screening. The selected systems sense has good C1 support; do not borrow the Oxford social-topic tag as its CEFR proof.",
+      "shortlist_sense": "The process of combining separate parts into a connected whole.",
+      "shortlist_myanmar_meaning": "ပေါင်းစည်းခြင်း၊ စနစ်တစ်ခုအဖြစ် ချိတ်ဆက်ပေါင်းစည်းမှု",
+      "shortlist_example": "The integration of the two systems reduced duplicate work.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0840",
+      "headword": "integrity",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 330,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The quality of being honest and following strong moral principles.",
+        "burmese_meaning": "ဖြောင့်မတ်ရိုးသားမှု၊ ကိုယ်ကျင့်တရားခိုင်မာမှု",
+        "example_sentence": "A leader's integrity matters when difficult decisions arise."
+      },
+      "candidate_level_assessment": "Cambridge labels the honesty/moral-principles noun sense C2, while Oxford 5000 lists the headword/POS at C1 and OALD shows a Personal qualities c1 topic tag. The exact-sense publisher discrepancy challenges the provisional C1 placement.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/integrity?q=integrity_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Cambridge labels the honesty/strong moral principles noun sense C2 approving; the entry also has a separate whole/completeness sense.",
+          "search_extract": "Cambridge labels the honesty/strong moral principles noun sense C2 approving; the entry also has a separate whole/completeness sense.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn298882search16",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/integrity",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAG_NOT_CEFR",
+          "exact_sense_summary": "OALD sense 1 matches honesty and strong moral principles; Topics Personal qualities c1 is a topic tag, not a CEFR label. Sense 2 is wholeness/unity and must be kept separate.",
+          "search_extract": "OALD sense 1 matches honesty and strong moral principles; Topics Personal qualities c1 is a topic tag, not a CEFR label. Sense 2 is wholeness/unity and must be kept separate.",
+          "topic_tags": [
+            "Personal qualities c1"
+          ],
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn386952search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The Oxford 5000 lists the headword/POS at C1; this is headword/POS corroboration, not exact-sense CEFR proof.",
+          "search_extract": "1004: C1 headword/POS marker",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "retrieval_ref": "turn981162view2",
+          "independent_review": false,
+          "pdf_line": 1004,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဖြောင့်မတ်ရိုးသားမှု၊ ကိုယ်ကျင့်တရားခိုင်မာမှု",
+        "observation": "The meaning is understandable. 'ကိုယ်ကျင့်တရားဖြောင့်မတ်မှု' is more compact for the selected honesty sense; keep the technical wholeness/data-integrity sense separate."
+      },
+      "example_grammar_qa": {
+        "current_example": "A leader's integrity matters when difficult decisions arise.",
+        "observation": "Grammatical and natural. The possessive phrase 'a leader's integrity' selects personal honesty, not technical data or structural integrity.",
+        "grammar": "AI syntax and sense-alignment assessment only; not independent language review."
+      },
+      "recommendation": "HOLD: Cambridge C2 exact-sense label conflicts with Oxford C1 headword/POS marker. The selected honesty sense must not be conflated with whole/completeness senses.",
+      "shortlist_sense": "The quality of being honest and following strong moral principles.",
+      "shortlist_myanmar_meaning": "ဖြောင့်မတ်ရိုးသားမှု၊ ကိုယ်ကျင့်တရားခိုင်မာမှု",
+      "shortlist_example": "A leader's integrity matters when difficult decisions arise.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
