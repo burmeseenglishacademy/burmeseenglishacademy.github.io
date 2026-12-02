@@ -72,3 +72,26 @@
 - Packet commit: `abaa40c27175bad374958344d3c39d356804bd70`
 
 The dedicated author-side auditor and adversarial tests are wired separately; until their GitHub Actions run completes, they are authored but not claimed as passed.
+
+## Publisher source URLs retained in this note
+
+Observation date for this tranche: **2026-12-03**. Cambridge URLs below identify the dictionary entry pages whose search-result extracts were captured; direct page access was not confirmed. Oxford URL identifies the official Oxford 5000 PDF opened for headword/POS comparison only.
+
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/consistently
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/conversion
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/exclusively
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/naval
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/neutral
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/popularity
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/suspension
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/charter
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/invasion
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/syndrome
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/continuous
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/evaluation
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/imperial
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/vulnerable
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/precisely
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/diagnosis
+- Cambridge: https://dictionary.cambridge.org/dictionary/english/transformation
+- Oxford University Press: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf
