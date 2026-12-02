@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "project": "BEA user-approved CEFR-1000 A1-C1",
+  "observed_on": "2026-12-03",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+  "status": "AUTHOR_SIDE_SOURCE_TRIAGE_ONLY_NOT_INDEPENDENT_REVIEW",
+  "records": [
+    {
+      "task_id": "CEFR1000-B1-0443",
+      "headword": "notice",
+      "pos": "noun",
+      "shortlist_sense": "Details / a written message giving information or instructions.",
+      "shortlist_level": "B1",
+      "publisher_evidence": [
+        {
+          "publisher": "Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/notice",
+          "observation_date": "2026-12-03",
+          "evidence": "The noun INFORMATION sense is explicitly A2 [C], with examples of a notice on a wall and in a newspaper. Separate WARNING and ATTENTION noun senses are B1 [U].",
+          "scope": "Exact-sense labels; warning/attention senses do not support the shortlist's written-information sense."
+        },
+        {
+          "publisher": "Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/notice",
+          "observation_date": "2026-12-03",
+          "evidence": "Noun SIGN sense is defined as a sign giving information; WARNING and ATTENTION are separately presented.",
+          "scope": "Learner sense distinctions; the displayed extract does not attach a CEFR label to every noun sense."
+        }
+      ],
+      "triage": "MATERIAL LEVEL-SENSE CONFLICT: the shortlist definition/example ('A notice on the door gives the opening hours.') selects the A2 information/sign sense, not Cambridge's B1 warning or attention senses. Do not count the B1 label as evidence for this selected sense. Hold for independent editorial decision: change selected sense/level or replace the headword.",
+      "myanmar_note": "စာဖြင့်/ဆိုင်းဘုတ်ဖြင့် အသိပေးထားသော အကြောင်းအရာ ဆိုသည့် sense သည် 'အသိပေးစာ/ကြေညာချက်' နှင့် ကိုက်ညီသည်။ 'ကြိုတင်အသိပေးခြင်း' သည် B1 warning/notice period sense ဘက်သို့ ရွေ့နိုင်သဖြင့် မရောထွေးစေရန်လိုသည်။",
+      "author_example": "A notice beside the lift says that it is out of service.",
+      "grammar_note": "Singular count noun requires an article; 'beside the lift' gives a natural location; present simple 'says' agrees with singular subject.",
+      "originality": "Newly authored in this research packet; no independent originality/plagiarism check claimed.",
+      "unresolved": [
+        "Oxford exact-sense level not collected in this tranche",
+        "Independent fluent Myanmar review pending",
+        "Historical WordNet lineage and exhaustive named-entity screening not performed"
+      ]
+    },
+    {
+      "task_id": "CEFR1000-B1-0445",
+      "headword": "basic",
+      "pos": "adjective",
+      "shortlist_sense": "Including or providing only the things most necessary.",
+      "shortlist_level": "B1",
+      "publisher_evidence": [
+        {
+          "publisher": "Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/basic",
+          "observation_date": "2026-12-03",
+          "evidence": "Explicit B1 adjective sense: 'including or providing only the things that are most necessary'; examples include basic training/services/skills.",
+          "scope": "Direct selected-sense CEFR alignment."
+        },
+        {
+          "publisher": "Cambridge Essential British English Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/basic",
+          "observation_date": "2026-12-03",
+          "evidence": "Explicit B1 adjective sense for main/most important part and very simple with nothing special added.",
+          "scope": "Independent Cambridge dictionary product corroboration; related but not identical sub-senses."
+        }
+      ],
+      "triage": "SOURCE-SUPPORTED B1 LEAD for the shortlist's necessary/minimum-provision adjective sense. This is publisher evidence, not universal CEFR certification or independent approval.",
+      "myanmar_note": "'အခြေခံ' တစ်လုံးတည်းထက် 'အရေးအကြီးဆုံး/မရှိမဖြစ်လိုအပ်သည့် အချက်များသာ ပါဝင်သော' ဟု context အလိုက် ပြန်ဆိုလျှင် selected sense ပိုတိကျနိုင်သည်။",
+      "author_example": "The first-aid kit contains only basic supplies.",
+      "grammar_note": "Attributive adjective before plural count noun 'supplies'; 'only' scopes the limited contents naturally.",
+      "originality": "Newly authored in this research packet; no independent originality/plagiarism check claimed.",
+      "unresolved": [
+        "Oxford exact-sense level not collected in this tranche",
+        "Independent fluent Myanmar review pending",
+        "Historical WordNet lineage and exhaustive named-entity screening not performed"
+      ]
+    }
+  ],
+  "global_limitations": {
+    "wordnet": "No historical WordNet version/synset lineage recovered or claimed.",
+    "named_entities": "No exhaustive named-entity/homonym screening performed.",
+    "independence": "No reviewer identity, signature, independent check, or approval claimed.",
+    "editorial_hold": "Both entries remain on hold; shortlist and review-task statuses are unchanged."
+  }
+}
