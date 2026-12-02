@@ -1351,3 +1351,12 @@ The packet contains 14 A2 task-linked snapshots, Cambridge exact-sense/other-sen
 
 The new audit/tests were wired into both the AI review-register workflow and the five-level fail-closed release-readiness workflow. The new A2 research-integrity job is a prerequisite of the final release-readiness job; it cannot approve or promote any word.
 
+
+### Latest A2 tranche integration and CI verification boundary
+
+The A2 foundational level/sense packet and its audit/test corrections are integrated on the staging branch. The latest source/audit code commit is `49e66bdbac40fe83bd121356763fd5a6bfc101d3`. The packet now records four Cambridge A2 selected-sense leads, four Cambridge B1 selected-sense challenges, four Cambridge A1 selected-sense challenges, one unresolved multi-sense life entry, and one spatial through sense without a Cambridge CEFR label; Oxford has ten A1 and four A2 headword/POS placements. The packet audit explicitly distinguishes selected senses from alternate senses and non-matching POS/constructions.
+
+For `49e66bdbac40fe83bd121356763fd5a6bfc101d3`, the repository combined commit-status read returned no status records, and the available workflow-run reader returned no runs because it exposes only pull-request-triggered runs. No push-run ID, job conclusions or logs could be verified through the available GitHub connection. Therefore the new A2 audit/tests and the integrated workflow jobs are **NOT_VERIFIED in CI**; they are not reported as passed. The workflow files were fetched after the edits and contain the new A2 paths, test/audit steps, and a release-readiness dependency, but no runner result is claimed.
+
+The canonical shortlist and review-task blobs remain unchanged (`475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `2a4a098a23910ebdf56d1507fe69e5d822848477`). The 1,000 editorial holds and zero independent approvals remain unchanged. No merge, main-branch write, production deployment, audio generation, physical iPhone QA or protected production asset modification was performed.
+
