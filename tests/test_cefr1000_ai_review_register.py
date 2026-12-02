@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from validate_cefr1000_ai_review_register import (
-    A1_PACKET_PATH, A2_PACKET_PATH, B1_PACKET_PATH, C1_PACKET_PATH, C1_NEXT_PACKET_PATH, C1_THIRD_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
+    A1_PACKET_PATH, A2_PACKET_PATH, B1_PACKET_PATH, C1_PACKET_PATH, C1_NEXT_PACKET_PATH, C1_THIRD_PACKET_PATH, C1_FOURTH_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
     SOURCE_REGISTER_PATH, TASKS_PATH, read, validate_data
 )
 
@@ -26,6 +26,7 @@ class AIReviewRegisterTests(unittest.TestCase):
         cls.c1_packet = read(C1_PACKET_PATH)
         cls.c1_next_packet = read(C1_NEXT_PACKET_PATH)
         cls.c1_third_packet = read(C1_THIRD_PACKET_PATH)
+        cls.c1_fourth_packet = read(C1_FOURTH_PACKET_PATH)
         cls.register = read(REGISTER_PATH)
 
     def fresh(self):
@@ -34,9 +35,10 @@ class AIReviewRegisterTests(unittest.TestCase):
             self.register, self.a1_packet, self.a2_packet, self.b1_packet, self.c1_packet, self.c1_next_packet, self.c1_third_packet
         ))
 
-    def errors(self, values):
+    def errors(self, values, c1_fourth_packet=None):
         s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third = values
-        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third)
+        fourth = copy.deepcopy(c1_fourth_packet if c1_fourth_packet is not None else self.c1_fourth_packet)
+        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, fourth)
 
     def test_register_is_valid_and_not_release_ready(self):
         self.assertEqual(self.errors(self.fresh()), [])
@@ -47,15 +49,15 @@ class AIReviewRegisterTests(unittest.TestCase):
             self.assertEqual(sum(x["level"] == level for x in s["entries"]), 200)
             self.assertEqual(sum(x["level"] == level for x in r["entries"]), 200)
 
-    def test_sixty_five_records_are_ai_reviewed_across_all_five_levels(self):
+    def test_eighty_five_records_are_ai_reviewed_across_all_five_levels(self):
         _, _, _, _, r, _, _, _, _, _, _ = self.fresh()
         reviewed = [x for x in r["entries"] if x["ai_review_status"] != "PENDING_AI_REVIEW"]
-        self.assertEqual(len(reviewed), 75)
+        self.assertEqual(len(reviewed), 85)
         self.assertEqual(sum(x["level"] == "A1" for x in reviewed), 10)
         self.assertEqual(sum(x["level"] == "A2" for x in reviewed), 15)
         self.assertEqual(sum(x["level"] == "B1" for x in reviewed), 10)
         self.assertEqual(sum(x["level"] == "B2" for x in reviewed), 10)
-        self.assertEqual(sum(x["level"] == "C1" for x in reviewed), 30)
+        self.assertEqual(sum(x["level"] == "C1" for x in reviewed), 40)
         self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in reviewed))
 
     def test_a1_review_rows_are_bound_to_the_a1_common_verb_packet(self):
@@ -249,6 +251,43 @@ class AIReviewRegisterTests(unittest.TestCase):
         entry = next(x for x in s["entries"] if x["word"] == "motor" and x["level"] == "B2")
         self.assertIs(entry["release_approved"], False)
         self.assertIs(entry["editorial_hold"], True)
+
+
+    def test_c1_fourth_review_rows_are_bound_to_fourth_packet(self):
+        _, _, _, _, r, _, _, _, _, _, _ = self.fresh()
+        packet_ids = {x["task_id"] for x in self.c1_fourth_packet["records"]}
+        rows = [x for x in r["entries"] if x["task_id"] in packet_ids]
+        self.assertEqual({x["task_id"] for x in rows}, packet_ids)
+        self.assertEqual(len(rows), 10)
+        self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in rows))
+        self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json") for x in rows))
+
+    def test_c1_fourth_packet_observation_tampering_fails(self):
+        packet = copy.deepcopy(self.c1_fourth_packet)
+        packet["records"][0]["source_observations"][0]["cefr_label"] = "C1"
+        self.assertTrue(self.errors(self.fresh(), packet))
+
+    def test_c1_fourth_packet_path_is_frozen(self):
+        values = self.fresh()
+        values[4]["frozen_inputs"]["c1_fourth_tranche_packet_path"] = "draft/other-packet.json"
+        self.assertTrue(self.errors(values))
+
+    def test_c1_fourth_packet_sha_is_frozen(self):
+        values = self.fresh()
+        values[4]["frozen_inputs"]["c1_fourth_tranche_packet_blob_sha"] = "0" * 40
+        self.assertTrue(self.errors(values))
+
+    def test_c1_fourth_ai_cannot_claim_independent_approval(self):
+        values = self.fresh()
+        row = next(x for x in values[4]["entries"] if x["task_id"] == "CEFR1000-C1-0821")
+        row["ai_review"]["approval"] = True
+        self.assertTrue(self.errors(values))
+
+    def test_c1_fourth_human_task_stays_pending(self):
+        values = self.fresh()
+        task = next(x for x in values[1]["tasks"] if x["task_id"] == "CEFR1000-C1-0821")
+        task["reviewer_identity"] = "invented"
+        self.assertTrue(self.errors(values))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
