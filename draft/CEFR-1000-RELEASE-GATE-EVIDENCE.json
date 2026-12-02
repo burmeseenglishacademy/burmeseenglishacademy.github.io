@@ -873,6 +873,57 @@
         "somewhat": "Cambridge C1 formal degree adverb versus Oxford 3000 B2 adverb headword/POS.",
         "surely": "Cambridge B2 certainty/surprise uses versus Oxford 3000 B1 adverb headword/POS."
       }
+    },
+    {
+      "observed_on": "2026-12-03",
+      "tranche": "A1 education, reading and social-noun cross-publisher supplement",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-03-A1-EDUCATION-READING-SOCIAL-NOUNS-TRIAGE.json",
+      "packet_blob_sha": "af78bdbac621024db8a5c7655c4a3d64caab2f0b",
+      "companion_note_path": "draft/CEFR-1000-EVIDENCE-2026-12-03-A1-EDUCATION-READING-SOCIAL-NOUNS-TRIAGE.md",
+      "companion_note_blob_sha": "ce8ea7b8f0bdb7a1721471e1f442ac2f8d90e489",
+      "audit_path": "scripts/qa/audit_cefr1000_a1_education_social_nouns.py",
+      "audit_blob_sha": "c12fc1534f44c25d131b1a611ec9a215100d46d3",
+      "tests_path": "tests/test_cefr1000_a1_education_social_nouns.py",
+      "tests_blob_sha": "a016873f0f59f336595b98eb1ac8cba50437c845",
+      "workflow_path": ".github/workflows/cefr-1000-release-readiness.yml",
+      "workflow_commit": "8dcb54914bb8983ad2ad0b6a9bbe850a0a8c628f",
+      "records": 8,
+      "task_ids": [
+        "CEFR1000-A1-0023",
+        "CEFR1000-A1-0062",
+        "CEFR1000-A1-0027",
+        "CEFR1000-A1-0028",
+        "CEFR1000-A1-0029",
+        "CEFR1000-A1-0030",
+        "CEFR1000-A1-0077",
+        "CEFR1000-A1-0078"
+      ],
+      "supplemental_existing_task_ids": [
+        "CEFR1000-A1-0023",
+        "CEFR1000-A1-0027",
+        "CEFR1000-A1-0028",
+        "CEFR1000-A1-0029",
+        "CEFR1000-A1-0030"
+      ],
+      "new_task_ids": [
+        "CEFR1000-A1-0062",
+        "CEFR1000-A1-0077",
+        "CEFR1000-A1-0078"
+      ],
+      "prior_packet_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json",
+      "prior_packet_blob_sha": "3cbd317b291d22d2976efcf60a283b828750e262",
+      "publisher_observations": 16,
+      "distinct_urls_in_packet": 9,
+      "adversarial_test_methods": 43,
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": false,
+      "named_entity_screening": "NOT_PERFORMED",
+      "historical_wordnet_mapping": false,
+      "project_wide_cross_level_review": false,
+      "actions_verification": "NOT_VERIFIED_NO_PUSH_RUN_ID_OR_STATUS_RECORD_RETURNED_FOR_NEW_A1_JOB",
+      "note": "Five records supplement existing A1 Cambridge research; only house, friend and name are new task IDs. Do not double-count the five overlaps."
     }
   ],
   "latest_browser_mobile_regression_attempt": {
@@ -1017,5 +1068,69 @@
         "custom_actions_build_exception": true
       }
     }
+  },
+  "latest_release_readiness_run": {
+    "run_id": 46792171907,
+    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171907",
+    "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
+    "status": "completed",
+    "conclusion": "failure_expected_fail_closed",
+    "research_and_structural_preflight_jobs_passed": 22,
+    "research_and_structural_preflight_jobs_failed": 0,
+    "human_gate_job_id": 143157633884,
+    "human_gate_conclusion": "failure",
+    "release_allowed": false,
+    "blockers": [
+      "independent English, Myanmar, example, exact-sense CEFR, pronunciation, named-entity, historical WordNet and cross-level review signoffs missing",
+      "George and Emma British audio manifests and real listening receipts for 2,000 clips per voice missing",
+      "final approved-manifest browser/mobile test_runs evidence missing",
+      "physical iPhone Safari evidence missing",
+      "GitHub Pages actual hosting measurements missing",
+      "confirmed production deployment missing",
+      "formal preservation hashes/receipt missing for exactly 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy"
+    ]
+  },
+  "latest_verified_staging_structural_qa": {
+    "run_id": 46792171840,
+    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171840",
+    "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
+    "conclusion": "success",
+    "jobs_total": 15,
+    "jobs_success": 15,
+    "jobs_failed": 0,
+    "per_level": {
+      "A1": "success",
+      "A2": "success",
+      "B1": "success",
+      "B2": "success",
+      "C1": "success"
+    },
+    "cross_level_checks": "success",
+    "release_denial_checks": "success",
+    "audio_corruption_checks": "success"
+  },
+  "latest_verified_staging_browser_matrix": {
+    "run_id": 46792171987,
+    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46792171987",
+    "head_sha": "11295e4f3088a28b113252d68fc32c1e57760ac4",
+    "conclusion": "success",
+    "jobs_total": 15,
+    "jobs_success": 15,
+    "jobs_failed": 0,
+    "browser_tests": {
+      "desktop_chromium": 5,
+      "mobile_chromium": 5,
+      "desktop_webkit": 5,
+      "mobile_webkit": 5
+    },
+    "adversarial_level_jobs": {
+      "A1": "success",
+      "A2": "success",
+      "B1": "success",
+      "B2": "success",
+      "C1": "success"
+    },
+    "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
+    "physical_iphone_safari_review": false
   }
 }
