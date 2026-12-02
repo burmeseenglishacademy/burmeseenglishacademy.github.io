@@ -21,6 +21,7 @@ LEVELS = ("A1", "A2", "B1", "B2", "C1")
 DIMENSIONS = ("english_definition", "myanmar_meaning", "example_sentence", "exact_sense_cefr",
               "cross_level_conflict", "legacy_wordnet_provenance", "named_entity_risk",
               "unsubstantiated_cefr_risk")
+BLOCKING_PASS_STATUSES = {"HOLD", "REVISE", "UNVERIFIED", "SURFACE_SCAN_ONLY", "NOT_REVIEWED", "UNKNOWN", "MISSING", "REVIEWED_WITH_LIMITATION"}
 REVIEWED_BY_PACKET = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": {
         "CEFR1000-B2-0625", "CEFR1000-B2-0626", "CEFR1000-B2-0627", "CEFR1000-B2-0628",
@@ -114,6 +115,7 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
     reviewed_counts = Counter()
     pending_counts = Counter()
     hold_counts = Counter()
+    pass_counts = Counter()
     seen_senses = set()
 
     for task_id, task in task_by_id.items():
@@ -177,9 +179,17 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
         ai_review = record.get("ai_review")
         if task_id in REVIEWED_IDS:
             reviewed_counts[task.get("level")] += 1
-            hold_counts[task.get("level")] += 1
-            if status != "AI_REVIEWED_HOLD" or not isinstance(ai_review, dict):
-                errors.append(f"{task_id}: expected an AI_REVIEWED_HOLD record")
+            if status == "AI_REVIEWED_HOLD":
+                hold_counts[task.get("level")] += 1
+                expected_verdict = "HOLD"
+            elif status == "AI_REVIEWED_PASS":
+                pass_counts[task.get("level")] += 1
+                expected_verdict = "PASS"
+            else:
+                errors.append(f"{task_id}: reviewed row must be AI_REVIEWED_HOLD or AI_REVIEWED_PASS")
+                continue
+            if not isinstance(ai_review, dict):
+                errors.append(f"{task_id}: reviewed row requires an AI assessment object")
                 continue
             if ai_review.get("reviewer_kind") != "AI_MODEL" or ai_review.get("model_name") != "GPT-6":
                 errors.append(f"{task_id}: AI reviewer/model provenance missing")
@@ -188,8 +198,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
             for field in ("independent_review", "human_signoff", "approval", "release_eligible"):
                 if ai_review.get(field) is not False:
                     errors.append(f"{task_id}: AI review must not claim {field}")
-            if ai_review.get("overall_verdict") != "HOLD":
-                errors.append(f"{task_id}: first-tranche AI verdict must remain HOLD")
+            if ai_review.get("overall_verdict") != expected_verdict:
+                errors.append(f"{task_id}: AI verdict does not match AI review status")
             expected_packet_path = next((path for path, ids in REVIEWED_BY_PACKET.items() if task_id in ids), None)
             if expected_packet_path is None:
                 errors.append(f"{task_id}: reviewed task has no registered source packet")
@@ -222,6 +232,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
                     errors.append(f"{task_id}: missing AI finding for {dimension}")
                 elif detail.get("status") in ("APPROVED", "INDEPENDENTLY_APPROVED", "HUMAN_APPROVED"):
                     errors.append(f"{task_id}: AI must not write an approval status")
+                elif status == "AI_REVIEWED_PASS" and detail.get("status") in BLOCKING_PASS_STATUSES:
+                    errors.append(f"{task_id}: AI pass cannot contain unresolved {dimension} status {detail.get('status')}")
             if not isinstance(ai_review.get("limitations"), list) or not ai_review["limitations"]:
                 errors.append(f"{task_id}: AI limitations must be explicit")
             if not isinstance(ai_review.get("editorial_recommendation"), str) or not ai_review["editorial_recommendation"].strip():
@@ -241,15 +253,16 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
             errors.append(f"{level}: expected 200 shortlist entries and tasks")
     expected_counts = register.get("counts_by_level", {})
     for level in LEVELS:
-        expected = {"total":200,"ai_reviewed":reviewed_counts[level],"pending":pending_counts[level],"hold":hold_counts[level]}
+        expected = {"total":200,"ai_reviewed":reviewed_counts[level],"pending":pending_counts[level],"hold":hold_counts[level],"pass":pass_counts[level]}
         if expected_counts.get(level) != expected:
             errors.append(f"{level}: AI review counts do not match register rows")
     summary = register.get("summary", {})
     total_reviewed = sum(reviewed_counts.values())
     total_pending = sum(pending_counts.values())
     total_holds = sum(hold_counts.values())
+    total_passes = sum(pass_counts.values())
     expected_summary = {"total":1000,"ai_reviewed":total_reviewed,"pending_ai_review":total_pending,
-                        "ai_reviewed_hold":total_holds,"ai_reviewed_pass":0,"release_eligible":0}
+                        "ai_reviewed_hold":total_holds,"ai_reviewed_pass":total_passes,"release_eligible":0}
     if summary != expected_summary:
         errors.append("AI register summary counts mismatch")
     if set(reviewed_counts) - {"A1", "A2", "B2"}:
@@ -282,7 +295,7 @@ def main() -> int:
         for error in errors:
             print("FAIL:", error)
         return 1
-    print("PASS: 1,000 rows are bound to the frozen CEFR-1000 shortlist/tasks; 10 A1, 10 A2 and 10 B2 entries have source-packet-bound AI-only HOLD assessments; 970 remain pending; no human or release approvals were written.")
+    print(f"PASS: 1,000 rows are bound to the frozen CEFR-1000 shortlist/tasks; {total_reviewed} source-packet-bound AI assessments ({total_holds} HOLD, {total_passes} PASS); {total_pending} pending; no human or release approvals were written.")
     return 0
 
 if __name__ == "__main__":

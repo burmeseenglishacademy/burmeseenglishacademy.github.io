@@ -70,6 +70,22 @@ class AIReviewRegisterTests(unittest.TestCase):
         self.assertEqual({x["task_id"] for x in rows}, packet_ids)
         self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json") for x in rows))
 
+    def test_ai_pass_requires_all_dimensions_resolved(self):
+        values = self.fresh()
+        register = values[4]
+        row = next(x for x in register["entries"] if x["task_id"] == "CEFR1000-A1-0031")
+        row["ai_review_status"] = "AI_REVIEWED_PASS"
+        row["ai_review"]["overall_verdict"] = "PASS"
+        for dimension in row["ai_review"]["dimensions"].values():
+            dimension["status"] = "PASS"
+        register["counts_by_level"]["A1"]["hold"] = 9
+        register["counts_by_level"]["A1"]["pass"] = 1
+        register["summary"]["ai_reviewed_hold"] = 29
+        register["summary"]["ai_reviewed_pass"] = 1
+        self.assertEqual(self.errors(values), [])
+        row["ai_review"]["dimensions"]["legacy_wordnet_provenance"]["status"] = "UNVERIFIED"
+        self.assertTrue(self.errors(values))
+
     def test_ai_cannot_claim_independent_review(self):
         values = self.fresh()
         row = next(x for x in values[4]["entries"] if x["ai_review"] is not None)
