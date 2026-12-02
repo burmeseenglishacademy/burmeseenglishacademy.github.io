@@ -638,3 +638,16 @@ Current staging head before this report refresh: d8c5f362edcd38b251ac110b8fc1e7e
 - [Run 46773981577](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46773981577) remains the latest completed documentary go-live QC: report-only 1/1 passed; protected production paths were unchanged by the staging migration, but formal preservation receipts and deployment remain absent.
 
 The 20-test browser matrix pass does not satisfy the final release gate because it is not the final approved manifest, is not a physical iPhone Safari review, and has no independent human signoff. All 1,000 remain on editorial hold.
+
+
+## Latest structural and browser recheck — 2 December 2026
+
+Current staging head before this report refresh: 02fd09e1fef6cf912acd0d25cb9bdfcc3ebcb21f.
+
+- [Run 46775275968](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775275968) on commit d8c5f362edcd38b251ac110b8fc1e7e1592c0da9 completed **15/15 jobs passed**: five-level structural checks, cross-level Node checks, corruption rejection, release-denial and audio-evidence adversarial checks, and C1 B2-source audit.
+- [Run 46775275956](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775275956) on the same commit remains in progress. Desktop and mobile Chromium passed five tests each; WebKit and some adversarial jobs remain in progress.
+- [Run 46775276422](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775276422) on the same commit remains in progress. The A2 POS/sense job passed all 49 tests and its audit; the A2 contextual-nouns job passed all 61 tests and its audit. Other research/structural jobs are completing; the human evidence gate has not yet completed.
+- [Run 46775123956](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775123956) on commit 13f21767df7e7b1096e024bd1fc757382f1be472 completed with the expected fail-closed result. All source/research and whole-manifest structural jobs passed; only the human evidence/production release gate failed because the required independent reviews, voice/listening, physical iPhone, hosting, preservation and deployment evidence is absent.
+- [Run 46774951040](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774951040) completed 15/15 jobs successfully, with 20 staging browser tests passing across desktop/mobile Chromium and WebKit and all five adversarial structural jobs passing. This is not physical iPhone QA or approved-manifest final signoff.
+
+No release gate has been bypassed. The current branch remains staging-only.

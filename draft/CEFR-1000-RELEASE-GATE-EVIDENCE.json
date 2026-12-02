@@ -119,8 +119,8 @@
     "final_shortlist_audio_verified_clips": 0,
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
-    "browser_mobile_regression_run_id": 46775124009,
-    "browser_mobile_regression_status": "CURRENT_RUN_IN_PROGRESS; PREVIOUS_STAGING_MATRIX_46774951040_PASSED_20_TESTS; NO_PHYSICAL_IPHONE_EVIDENCE",
+    "browser_mobile_regression_run_id": 46775275956,
+    "browser_mobile_regression_status": "CURRENT_MATRIX_IN_PROGRESS; PREVIOUS_20_TEST_STAGING_MATRIX_PASSED; NO_PHYSICAL_IPHONE_EVIDENCE",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -171,11 +171,11 @@
       }
     },
     "latest_release_readiness_run": {
-      "run_id": 46775123956,
-      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "run_id": 46775276422,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
       "status": "in_progress",
-      "research_and_whole_manifest_structural_jobs_passed": true,
-      "human_evidence_gate": "queued",
+      "research_and_structural_jobs_passed_so_far": true,
+      "human_evidence_gate": "not_yet_completed",
       "release_allowed": false
     },
     "latest_documentary_go_live_qc": {
@@ -232,11 +232,11 @@
       "canonical_review_tasks_modified": false,
       "canonical_review_task_changes": "No canonical task fields changed; dated source URLs and observation dates remain in the separate research packet."
     },
-    "current_staging_head": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
-    "latest_verified_ci_commit": "13f21767df7e7b1096e024bd1fc757382f1be472",
+    "current_staging_head": "02fd09e1fef6cf912acd0d25cb9bdfcc3ebcb21f",
+    "latest_verified_ci_commit": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
     "latest_staging_structural_qa": {
-      "run_id": 46775123910,
-      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "run_id": 46775275968,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0
@@ -464,18 +464,18 @@
       "repair": "Change test root to Path(__file__).resolve().parents[1] in this commit; fresh verification pending."
     },
     "latest_a2_pos_sense_conflict": {
-      "run_id": 46775123956,
-      "job_id": 143098555869,
-      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "run_id": 46775276422,
+      "job_id": 143099151479,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
       "conclusion": "success",
       "tests": 49,
       "audit": "PASS: ten A2 author-side records, Cambridge/Oxford provenance, bilingual/example notes and no-approval boundary.",
       "independent_approval": 0
     },
     "latest_a2_contextual_nouns": {
-      "run_id": 46775123956,
-      "job_id": 143098556151,
-      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "run_id": 46775276422,
+      "job_id": 143099151702,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
       "conclusion": "success",
       "tests": 61,
       "audit": "PASS: eight A2 publisher-source records, exact task linkage, frozen bilingual snapshots and pending approval boundary."
@@ -511,19 +511,19 @@
       "note": "Release denial only; no deployment or approval."
     },
     "latest_staging_structural_qa": {
-      "run_id": 46775123910,
-      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "run_id": 46775275968,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0
     },
     "latest_fail_closed_qa": {
-      "run_id": 46775123956,
-      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "run_id": 46775276422,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
       "status": "in_progress",
       "jobs_total": 22,
-      "research_and_structural_jobs_passed": 21,
-      "human_evidence_gate_job_id": 143099020272,
+      "a2_pos_sense_job": "success_49_tests_and_audit",
+      "a2_contextual_job": "success_61_tests_and_audit",
       "human_evidence_gate_status": "queued",
       "release_allowed": false
     },
@@ -534,8 +534,8 @@
       "note": "Several level-specific structural jobs passed; cross-level/release-refusal jobs still running."
     },
     "latest_browser_matrix_attempt": {
-      "run_id": 46775124009,
-      "head_sha": "13f21767df7e7b1096e024bd1fc757382f1be472",
+      "run_id": 46775275956,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
       "status": "in_progress",
       "browser_jobs": {
         "desktop_chromium": "success_5_tests",
@@ -544,10 +544,10 @@
         "mobile_webkit": "in_progress"
       },
       "adversarial_jobs": {
-        "A1": "success",
-        "A2": "success",
-        "B1": "success",
-        "B2": "success",
+        "A1": "in_progress",
+        "A2": "in_progress",
+        "B1": "in_progress",
+        "B2": "in_progress",
         "C1": "success"
       },
       "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
