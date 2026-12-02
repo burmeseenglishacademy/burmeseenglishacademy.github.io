@@ -15,8 +15,8 @@
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 15 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
-| C1 | 200 | 40 | 40 | 0 | 0 | 0 | 42 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **127** |
+| C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **144** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -45,7 +45,7 @@ The AI-reviewed first-release choice removes independent human vocabulary review
 [AI-reviewed release-readiness run 46838827400](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838827400) passed the updated source-binding/no-approval checks, all five level-structure jobs and the staging-only fail-closed assertion. Its AI release test suite passed 17 tests, including synthetic full-evidence acceptance, missing signoff/device negatives, incomplete 3,992-file/4,000-use listening coverage, and incomplete iPhone route coverage. The final release evidence gate was skipped, as expected for a staging push. No real listening or physical iPhone signoff is present yet. The preceding run [46838548549](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838548549) exposed two synthetic-test-fixture omissions after the stricter listening-coverage gate was added; the fixture was corrected in commit `0c7fd4a7acb2fc134be319d82c427d175f1bc026`, and run 46838827400 passed.
 
 
-The review-task file contains 1,000 tasks, 274 source-URL references (193 unique URLs) across 137 tasks. Per-level source-lead task counts and URL references are A1 42/72, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 288 source-URL references (201 unique URLs) across 144 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 59/133. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -1679,3 +1679,63 @@ These runs predate the new B2 publisher-conflict auditor/workflow job. They do n
 Research/code commits on the staging branch include: task evidence pointer `6577d943278a821d51021c7f8b4847335ca45613`; workflow integration `4bc7f2821d5c09b5edeaaddf8b1e93e4ae4cd112`; final B2 auditor `8a5c76c06ae27455f222abaf72f09af5de71742d`; release-gate evidence update `b48e54a1d95a383ea76b497c736f0b2ef8fa2616`. The B2 packet/notes are separately pinned by the hashes above.
 
 All 1,000 entries remain on editorial hold. No shortlist level was changed, no independent review or approval was manufactured, and no audio listening, physical iPhone review, merge, publication, main-branch modification or production deployment is claimed. **Staging only.**
+
+
+## 2026-12-03 update — C1 publisher-level and exact-sense conflict tranche
+
+Latest packet: draft/CEFR-1000-EVIDENCE-2026-12-03-C1-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.json (blob 2990e8fc7dd9b6ddd6cb0eb209ba5b852547e7d3) with a companion Markdown note. It records 17 existing C1 shortlist entries: **consistently, conversion, exclusively, naval, neutral, popularity, suspension, charter, invasion, syndrome, continuous, evaluation, imperial, vulnerable, precisely, diagnosis, transformation**.
+
+### Research findings
+
+- **Four Cambridge selected-sense labels above the provisional C1 target:** consistently (C2), conversion (C2), naval (C2), vulnerable (C2).
+- **Four Cambridge selected-sense labels below the provisional C1 target:** popularity (B2), invasion (B2 military sense), continuous (B2 uninterrupted sense), precisely (B2 exactness sense). Cambridge's C1 use of *precisely* is a separate conversational agreement response; its C2 uses of *invasion* are separate figurative senses.
+- **Four Cambridge C1 selected-sense labels:** exclusively, neutral, evaluation, transformation. Oxford 5000 gives C1 headword/POS markers for exclusively and transformation but B2 markers for neutral and evaluation.
+- **Five Cambridge captures without a visible CEFR label:** suspension, charter, syndrome, imperial and diagnosis. Oxford 5000 marks suspension, charter, syndrome and diagnosis C1 at headword/POS level; imperial was not found in the searchable PDF text. These observations do not independently substantiate exact-sense C1.
+- **Two broad publisher alignments, not approvals:** exclusively and transformation.
+- Oxford 5000 PDF markers: 9 C1, 5 B2, 3 searchable-text non-matches. They are headword/POS evidence only. Cambridge captures are official search-result extracts; direct Cambridge page access was not confirmed. The Oxford 5000 PDF was directly opened and exact line ranges retained.
+- Previously documented C1 entries **actively, legendary, sacred and regulatory** were deliberately excluded to avoid duplicating earlier C1 research packets.
+
+### Bilingual and example triage
+
+- **charter:** the current Myanmar gloss may be too legalistic/narrow for an organisation's statement of aims and values.
+- **vulnerable:** the Myanmar gloss captures physical harm but may not fully express susceptibility to influence or attack.
+- **conversion, imperial and precisely:** the Myanmar wording needs fluent review for semantic scope and possible redundancy.
+- **precisely:** the existing measurement example is grammatical but selects the B2 exactness sense, not the C1 agreement response.
+- **syndrome:** the example is grammatical; “the syndrome” assumes the condition is already identifiable in context.
+- The other examples were checked for basic grammar and sense fit on an author-side first pass. No corpus/plagiarism or example-originality check, independent English review or fluent Myanmar signoff is claimed.
+
+### Files and safeguards
+
+- Added the 17-record JSON packet and companion Markdown note; no shortlist entry or CEFR level was changed.
+- Added Cambridge and Oxford source URLs plus the 2026-12-03 observation date to 17 task rows. A single author-side evidence pointer links those task IDs. Review dimensions remain PENDING; reviewer assignments, identities and signatures remain null; approvals remain false.
+- Added scripts/qa/audit_cefr1000_c1_publisher_level_sense_conflicts.py and tests/test_cefr1000_c1_publisher_level_sense_conflicts.py with **42 adversarial tests**. The auditor pins the frozen shortlist/task/source blobs, 17 task IDs, bilingual/example snapshots, publisher labels and scopes, Oxford PDF line ranges, unresolved conflicts, source dates/URLs and the no-approval boundary.
+- Added parallel job c1-publisher-level-sense-conflict-research-integrity to .github/workflows/cefr-1000-release-readiness.yml and added the new artifacts to its path filters. The job is a dependency of the final fail-closed release-readiness gate.
+- **CI execution is not yet verified for this new job:** the GitHub connector returned no workflow-run record for workflow integration commits e83638f9023bc5821e106ea27c1eaf22057fb811 and b49e31d9db6e21118bb3447e2726c55f32c82718. The 42 tests and audit are authored, not claimed as passed.
+
+### Current inventory and release decision
+
+| Level | Written shortlist | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+AI Review Register remains **105 AI-reviewed, 105 HOLD; 895 pending; AI PASS 0** (A1 20, A2 15, B1 20, B2 10, C1 40). Current author-side source leads are **144 tasks / 288 URL references / 201 unique URLs**: A1 32/52, A2 15/32, B1 15/17, B2 23/54, C1 59/133.
+
+Remaining gates are unchanged: genuine independent review and signoffs; full George/Emma British headword/example audio plus real listening receipts; final-manifest browser/mobile evidence; physical iPhone Safari review; dated GitHub Pages size/build/bandwidth measurements; confirmed production deployment; and hash-matched preservation receipts for 54 lessons, the separate IELTS 1,000-word bank, established production audio and privacy.
+
+Research and safeguard commits:
+- Task evidence update: 7ca39f852fbe969c17f784705b6f79210aec5d56
+- Packet initial creation: abaa40c27175bad374958344d3c39d356804bd70
+- Corrected packet counts/conflict scope: 52d49b1458e3da6d3df846bb0c5ba6c2103361ed
+- Companion note hash refresh: 7be0a31378a063f8a6d664019348c0d4ae3e3713
+- Auditor initial commit: ba0daf771c93189cbf552b410352915eb965a0bd
+- Auditor shortlist-identity fix: d37db2d8381bf122b548f665d66e1a7735e1a9d8
+- Adversarial tests: c4bd0b004027bcb896af81803f4a5302d4ee3022
+- Workflow job integration: e83638f9023bc5821e106ea27c1eaf22057fb811
+- Workflow path filters: b49e31d9db6e21118bb3447e2726c55f32c82718
+
+All 1,000 remain on editorial hold. No independent approval, audio listening, physical iPhone review, merge, publication, main-branch change or production deployment is claimed. **Staging only.**
