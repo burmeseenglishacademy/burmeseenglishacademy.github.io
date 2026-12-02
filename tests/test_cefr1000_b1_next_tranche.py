@@ -84,7 +84,7 @@ class B1NextTrancheTests(unittest.TestCase):
         _, _, p, _ = self.fresh()
         r = next(x for x in p["records"] if x["headword"] == "lack")
         self.assertIn("B1", r["candidate_level_assessment"])
-        self.assertTrue(any("B2 verb" in x for x in r["cross_level_and_sense_risks"]))
+        self.assertTrue(any("verb sense B2" in x for x in r["cross_level_and_sense_risks"]))
 
     def test_multiple_missing_label_is_not_inferred(self):
         _, _, p, _ = self.fresh()
