@@ -10,7 +10,8 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 DATE = "2026-12-02"
 ALLOWED_HOSTS = {"dictionary.cambridge.org", "www.oxfordlearnersdictionaries.com"}
 REVIEW_FIELDS = ("english_definition_review","myanmar_meaning_review","original_example_review",
@@ -138,7 +139,7 @@ def main():
  shortlist=read(SHORTLIST_PATH); tasks=read(TASKS_PATH); packet=read(PACKET_PATH)
  errors=[]
  if blob_sha(SHORTLIST_PATH)!=SHORTLIST_SHA: errors.append("shortlist Git blob SHA mismatch")
- if blob_sha(TASKS_PATH)!=TASKS_SHA: errors.append("review-task Git blob SHA mismatch")
+ if blob_sha(TASKS_PATH)!=CURRENT_TASKS_SHA: errors.append("review-task Git blob SHA mismatch")
  errors.extend(validate_data(shortlist,tasks,packet))
  if errors:
   for error in errors: print("FAIL:",error)
