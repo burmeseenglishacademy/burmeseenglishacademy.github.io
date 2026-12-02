@@ -1328,3 +1328,26 @@ The five-level matrix remains A1/A2/B1/B2/C1 with fail-fast disabled. The AI reg
 For the latest code commit `a3883f7bb78bc7c8f4e0892b3ce245a93cf2136f`, the repository's combined commit-status read returned no status/check records, and no workflow-run record or job logs were available for that commit. The new 85-row validator/tests and C1 fourth-tranche audit are therefore **NOT_VERIFIED in CI**; they are not reported as passed. The workflows are configured to run on staging-branch pushes and manual dispatch, but the latest run's job conclusions remain unconfirmed. The previously cited 75-row runs remain historical only.
 
 The latest source/integration commit is on the staging branch; the main branch remains at `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, production write, public deployment or protected-asset modification was made.
+
+## Additional substantive A2 level/sense research added this run — 2 December 2026
+
+A fourteen-record author-side packet was added for **life, through, part, better, must, show, group, system, case, enough, later, service, season and however**:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.md`
+- `scripts/qa/audit_cefr1000_a2_foundational_level_sense_conflicts.py`
+- `tests/test_cefr1000_a2_foundational_level_sense_conflicts.py`
+
+Cambridge official search-result extracts observed 2026-12-02 and a directly opened Oxford 3000 by CEFR level PDF were compared. Cambridge direct dictionary/grammar page access was not confirmed; those observations remain search-indexed extracts. Oxford PDF line/page evidence is stored per record and is headword/POS placement only, not exact-sense CEFR certification.
+
+Key results:
+- Cambridge A2 exact-sense evidence: **must, enough, however, later**. Oxford lists these headword/POS entries under A1, so retain the publisher difference rather than automatically changing the shortlist.
+- Cambridge B1 selected-sense challenges: **case, season, service, system**. Their Oxford headword/POS placements are A2. The selected examples/definitions need sense-specific review; notably, the service definition and shuttle-service example currently select different senses.
+- Cambridge A1 selected-sense challenges: **part, better, show, group**. The A2 entries currently select A1 senses. For show, Cambridge A2 is a noun sense and B1 is a different verb sense.
+- **life** remains ambiguous across Cambridge A1 lifetime, B1 way-of-living and B2 existence senses; its current definition/example do not uniquely identify one.
+- **through** is Oxford A1; the Cambridge spatial grammar extract gives no CEFR label for that selected sense. Cambridge B1 labels for other through senses are not transferred.
+
+The packet contains 14 A2 task-linked snapshots, Cambridge exact-sense/other-sense distinctions, Oxford PDF line evidence, Myanmar gloss observations and example grammar notes. Historical WordNet lineage remains unmapped and named-entity/homograph screening remains non-exhaustive. The canonical shortlist and independent-review task file were not modified; all 14 review tasks remain pending, editorial holds remain, and independent approvals remain 0. The separate source-lead task counts in the table above therefore remain unchanged.
+
+The new audit/tests were wired into both the AI review-register workflow and the five-level fail-closed release-readiness workflow. The new A2 research-integrity job is a prerequisite of the final release-readiness job; it cannot approve or promote any word.
+
