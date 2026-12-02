@@ -10,11 +10,11 @@
   "profile_disclosures": {
     "public_label": "AI-reviewed",
     "independent_human_review_required": false,
-    "human_listening_required": false,
-    "physical_iphone_safari_required": false,
+    "human_listening_required": true,
+    "physical_iphone_safari_required": true,
     "must_disclose_no_independent_human_review": true,
     "must_disclose_machine_audio_is_not_human_listening": true,
-    "must_disclose_no_physical_iphone_safari_review": true
+    "must_disclose_physical_iphone_safari_status": true
   },
   "frozen_inputs": {
     "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
@@ -45,17 +45,20 @@
       ],
       "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved",
       "latest_integrity_run": {
-        "run_id": 46818903667,
-        "job_id": 143247376229,
+        "run_id": 46836657694,
+        "job_id": 143306660224,
+        "url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836657694",
         "conclusion": "success",
-        "tested_commit_sha": "e9af05c29af2eb90e71f610ec7900f1f844b4e89",
-        "ai_register_adversarial_tests": 26,
+        "tested_commit_sha": "35df31887b63a27c68596e77e39e326f1859cb8d",
+        "ai_register_adversarial_tests": 32,
         "b2_source_integrity_tests": 28,
         "a1_source_integrity_tests": 32,
         "a2_source_integrity_tests": 47,
         "b1_source_integrity_tests": 24,
         "c1_source_integrity_tests": 10,
+        "c1_third_tranche_tests": 13,
         "c1_source_audit": "PASS",
+        "c1_third_tranche_audit": "PASS",
         "human_or_release_approvals_written": 0
       }
     },
@@ -110,8 +113,8 @@
         "mobile_webkit"
       ],
       "test_runs": [],
-      "physical_iphone_safari_required": false,
-      "disclosure": "Automated mobile WebKit is not physical iPhone Safari.",
+      "physical_iphone_safari_required": true,
+      "disclosure": "Automated mobile WebKit is not physical iPhone Safari; a separate real-device iPhone Safari review is mandatory before release.",
       "staging_matrix": {
         "run_id": 46811140782,
         "url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811140782",
@@ -186,6 +189,30 @@
       "http_status": null,
       "deployed_at": null,
       "served_manifest_sha256": null
+    },
+    "human_audio_listening": {
+      "status": "NOT_VERIFIED",
+      "expected_unique_mp3_files_total": 3992,
+      "verified_unique_mp3_files": 0,
+      "expected_voice_use_slots_total": 4000,
+      "verified_voice_use_slots_total": 0,
+      "signoffs": [],
+      "required": "Real listening signoff covering all 3,992 unique George/Emma British-English MP3 assets and all 4,000 headword/example voice-use slots; retain reviewer identity, timezone-aware signed timestamp, evidence URL and SHA-256."
+    },
+    "physical_iphone_safari": {
+      "status": "NOT_VERIFIED",
+      "device_type": null,
+      "physical_device_confirmed": false,
+      "device_model": null,
+      "ios_version": null,
+      "safari_version": null,
+      "tester_identity": null,
+      "tested_at": null,
+      "tested_routes": [],
+      "results": [],
+      "evidence_url": null,
+      "evidence_sha256": null,
+      "required": "Physical iPhone (not simulator) Safari review with device model, iOS/Safari versions, tester, date, tested routes, pass/fail results and evidence URL plus SHA-256."
     }
   },
   "current_blockers": [
@@ -194,7 +221,9 @@
     "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
     "Before/after hashes are missing for 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets.",
-    "No authorised production deployment evidence exists."
+    "No authorised production deployment evidence exists.",
+    "Real human listening signoff covering all 3,992 unique MP3 files and all 4,000 George/Emma headword/example uses is missing.",
+    "Physical iPhone Safari review evidence from a real device (model, iOS/Safari versions, tester, date, routes and results) is missing."
   ],
   "latest_preflight_run": null,
   "current_observations": {
@@ -254,7 +283,9 @@
       ],
       "all_ai_hold": true,
       "release_eligible": 0,
-      "independent_approvals": 0
+      "independent_approvals": 0,
+      "integrity_run_id": 46836657694,
+      "integrity_run_conclusion": "success"
     }
   }
 }
