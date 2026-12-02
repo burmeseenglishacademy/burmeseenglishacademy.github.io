@@ -36,7 +36,7 @@ Fourteen A2 shortlist entries were checked against official Cambridge search-res
 
 - Cambridge observations: official Cambridge search-result extracts observed 2026-12-02; direct page access not confirmed. Each record stores its exact source URL, label scope, extract and capture reference.
 - Oxford evidence: official PDF directly opened; page and line are stored per record. A1 section: lines 4–918; A2 section: lines 919–1938; B1 begins at line 1939.
-- Oxford CEFR explanation: https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr
+- Oxford CEFR explanation: https://www.oxfordlearnersdictionaries.com/us/about/wordlists/oxford3000-5000.html
 - Oxford PDF: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf
 
 ## Safeguards and remaining work
