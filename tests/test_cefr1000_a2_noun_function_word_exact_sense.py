@@ -278,7 +278,7 @@ class A2NounFunctionWordExactSenseTests(unittest.TestCase):
 
     def test_source_access_limitation_is_explicit(self):
         self.assert_rejected(lambda s, t, p: p["source_access_limitations"].update(
-            cambridge="Direct pages all succeeded"), "Cambridge direct")
+            cambridge="Direct pages all succeeded"), "Cambridge direct-page access limitation")
 
     def test_independent_approval_count_is_not_changed(self):
         self.assert_rejected(lambda s, t, p: p["release_boundary"].update(independent_approvals=10),
