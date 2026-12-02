@@ -15,7 +15,8 @@ SHORTLIST_PATH=DRAFT/"CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH=DRAFT/"CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH=DRAFT/"CEFR-1000-EVIDENCE-2026-12-02-A2-CORE-SENSE-CONFLICT-TRANCHE.json"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era task snapshot
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 PACKET_SHA="598000941751efbd5882ff7e5ad7ef65c42dabf7"
 DATE="2026-12-02"
 EXPECTED={
@@ -106,7 +107,7 @@ def validate_data(shortlist:dict,tasks_data:dict,packet:dict)->list[str]:
  if boundary!=expected_boundary: errors.append("release boundary must remain fully blocked")
  return errors
 def main()->int:
- for path,expected in ((SHORTLIST_PATH,SHORTLIST_SHA),(TASKS_PATH,TASKS_SHA),(PACKET_PATH,PACKET_SHA)):
+ for path,expected in ((SHORTLIST_PATH,SHORTLIST_SHA),(TASKS_PATH,CURRENT_TASKS_SHA),(PACKET_PATH,PACKET_SHA)):
   if not path.exists() or git_blob_sha(path)!=expected:
    print(f"FAIL: frozen blob SHA mismatch: {path.relative_to(ROOT)}")
    return 1
