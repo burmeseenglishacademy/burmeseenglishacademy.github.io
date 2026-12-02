@@ -123,7 +123,7 @@ class AIReviewRegisterTests(unittest.TestCase):
             dimension["status"] = "PASS"
         register["counts_by_level"]["A1"]["hold"] = 9
         register["counts_by_level"]["A1"]["pass"] = 1
-        register["summary"]["ai_reviewed_hold"] = 44
+        register["summary"]["ai_reviewed_hold"] = 54
         register["summary"]["ai_reviewed_pass"] = 1
         self.assertEqual(self.errors(values), [])
         row["ai_review"]["dimensions"]["legacy_wordnet_provenance"]["status"] = "UNVERIFIED"
