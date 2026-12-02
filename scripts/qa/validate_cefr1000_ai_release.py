@@ -357,7 +357,7 @@ def main() -> int:
         return 1
     summary = register.get("summary", {})
     if args.release:
-        print("PASS: AI-reviewed release gates verified. This profile does not claim independent human review, human listening or physical iPhone Safari testing.")
+        print("PASS: AI-reviewed release gates verified. No independent human vocabulary review is claimed; real audio listening and physical iPhone Safari evidence are verified.")
     else:
         print(f"PASS: staging remains fail-closed; AI review {summary.get('ai_reviewed', 0)}/1,000; {summary.get('ai_reviewed_hold', 0)} HOLD; {summary.get('pending_ai_review', 0)} pending; no deployment claimed.")
     return 0
