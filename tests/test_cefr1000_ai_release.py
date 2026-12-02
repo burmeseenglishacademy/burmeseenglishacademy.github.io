@@ -30,6 +30,11 @@ class AIReleaseGateTests(unittest.TestCase):
         s, r, e = self.fresh()
         self.assertTrue(validate_ai_release(s, r, e, release=True))
 
+    def test_frozen_input_blob_sha_mismatch_blocks(self):
+        s, r, e = self.fresh()
+        actual = {"shortlist_blob_sha":"0"*40,"review_tasks_blob_sha":e["frozen_inputs"]["review_tasks_blob_sha"],"ai_review_register_blob_sha":e["frozen_inputs"]["ai_review_register_blob_sha"]}
+        self.assertTrue(validate_ai_release(s, r, e, actual_blob_shas=actual))
+
     def ready(self):
         s, r, e = self.fresh()
         for row in r["entries"]:

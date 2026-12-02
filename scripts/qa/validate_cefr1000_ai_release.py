@@ -2,6 +2,7 @@
 """Fail-closed AI-reviewed release gate. Does not require human listening or physical iPhone review."""
 from __future__ import annotations
 import argparse
+import hashlib
 import json
 from collections import Counter
 from pathlib import Path
@@ -9,6 +10,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
+TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 REGISTER_PATH = ROOT / "draft/CEFR-1000-AI-REVIEW-REGISTER.json"
 EVIDENCE_PATH = ROOT / "draft/CEFR-1000-AI-RELEASE-GATE-EVIDENCE.json"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
@@ -27,8 +29,13 @@ def sha_text(value: Any) -> bool:
 def nonempty(value: Any) -> bool:
     return isinstance(value, str) and bool(value.strip())
 
+def git_blob_sha(path: Path) -> str:
+    payload = path.read_bytes()
+    return hashlib.sha1(b"blob " + str(len(payload)).encode("ascii") + b"\\0" + payload).hexdigest()
+
 def validate_ai_release(shortlist: dict[str, Any], register: dict[str, Any],
-                        evidence: dict[str, Any], release: bool = False) -> list[str]:
+                        evidence: dict[str, Any], release: bool = False,
+                        actual_blob_shas: dict[str, str] | None = None) -> list[str]:
     errors: list[str] = []
     if shortlist.get("scope_target") != {level: 200 for level in LEVELS}:
         errors.append("shortlist target must remain exactly 200 per level")
@@ -132,10 +139,22 @@ def validate_ai_release(shortlist: dict[str, Any], register: dict[str, Any],
             errors.append(f"{level}: AI register level counts mismatch")
 
     frozen = evidence.get("frozen_inputs", {})
+    expected_paths = {
+        "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+        "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+        "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json"
+    }
+    for field, expected_path in expected_paths.items():
+        if frozen.get(field) != expected_path:
+            errors.append(f"AI release evidence has incorrect frozen input path: {field}")
     for field in ("shortlist_blob_sha", "review_tasks_blob_sha", "ai_review_register_blob_sha"):
         value = frozen.get(field)
         if not isinstance(value, str) or len(value) != 40 or any(c not in "0123456789abcdef" for c in value):
             errors.append(f"AI release evidence has invalid frozen input SHA: {field}")
+    if actual_blob_shas is not None:
+        for field, actual in actual_blob_shas.items():
+            if frozen.get(field) != actual:
+                errors.append(f"AI release evidence frozen blob SHA mismatch: {field}")
     current_counts = evidence.get("gates", {}).get("ai_editorial_review", {}).get("current_counts", {})
     if current_counts != {
         "total": 1000,
@@ -271,7 +290,12 @@ def main() -> int:
     shortlist = read(SHORTLIST_PATH)
     register = read(REGISTER_PATH)
     evidence = read(EVIDENCE_PATH)
-    errors = validate_ai_release(shortlist, register, evidence, release=args.release)
+    actual_blob_shas = {
+        "shortlist_blob_sha": git_blob_sha(SHORTLIST_PATH),
+        "review_tasks_blob_sha": git_blob_sha(TASKS_PATH),
+        "ai_review_register_blob_sha": git_blob_sha(REGISTER_PATH)
+    }
+    errors = validate_ai_release(shortlist, register, evidence, release=args.release, actual_blob_shas=actual_blob_shas)
     if errors:
         for error in errors:
             print("FAIL:", error)
