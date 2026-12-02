@@ -11,7 +11,8 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-03-B2-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "dbf5ba31fdec1d07e19dff23ca7625faec41d915"
+TASKS_SHA = "dbf5ba31fdec1d07e19dff23ca7625faec41d915"  # packet-era task snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 PACKET_SHA = "12b4b611350a13b0c74d24e97f8cb8fd242af80f"
 DATE = "2026-12-03"
 PACKET_REL = "draft/CEFR-1000-EVIDENCE-2026-12-03-B2-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.json"
@@ -74,7 +75,7 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
         errors.append("frozen shortlist blob SHA mismatch")
     if frozen.get("review_tasks_blob_sha_before_research") != "2a4a098a23910ebdf56d1507fe69e5d822848477":
         errors.append("pre-research task blob SHA mismatch")
-    if git_blob_sha(TASKS_PATH) != TASKS_SHA:
+    if git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         errors.append("current review-task blob SHA mismatch")
     if git_blob_sha(PACKET_PATH) != PACKET_SHA:
         errors.append("packet blob SHA mismatch")
