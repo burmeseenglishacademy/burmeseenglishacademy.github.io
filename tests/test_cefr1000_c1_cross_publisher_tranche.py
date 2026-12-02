@@ -54,17 +54,17 @@ class C1CrossPublisherTrancheTests(unittest.TestCase):
 
     def test_human_review_cannot_be_marked_approved(self):
         values=self.fresh()
-        values[1]["tasks"][825]["approval"]=True
+        next(x for x in values[1]["tasks"] if x["task_id"]=="CEFR1000-C1-0826")["approval"]=True
         self.assertTrue(self.errors(values))
 
     def test_ai_cannot_claim_independent_signoff(self):
         values=self.fresh()
-        values[3]["entries"][825]["ai_review"]["independent_review"]=True
+        next(x for x in values[3]["entries"] if x["task_id"]=="CEFR1000-C1-0826")["ai_review"]["independent_review"]=True
         self.assertTrue(self.errors(values))
 
     def test_ai_cannot_claim_release_eligibility(self):
         values=self.fresh()
-        values[3]["entries"][825]["ai_review"]["release_eligible"]=True
+        next(x for x in values[3]["entries"] if x["task_id"]=="CEFR1000-C1-0826")["ai_review"]["release_eligible"]=True
         self.assertTrue(self.errors(values))
 
     def test_source_observation_date_is_required(self):
