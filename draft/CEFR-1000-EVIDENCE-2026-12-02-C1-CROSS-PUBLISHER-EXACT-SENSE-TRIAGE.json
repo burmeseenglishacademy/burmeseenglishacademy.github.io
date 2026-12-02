@@ -1,0 +1,768 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Ten C1 provisional entries were assessed against official Cambridge Dictionary search extracts and Oxford 3000/5000 dictionary/wordlist evidence. The packet records exact-sense and POS scope, lower-level or publisher disagreements, Myanmar and example risks, and unresolved provenance. It does not approve or relevel entries.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe4794e0dcd76551",
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge Dictionary search-result extracts and Oxford static PDF/online wordlist extracts. Cambridge direct dictionary-page access was not confirmed; the Oxford static PDF was directly inspected. No source extract is represented as independent verification.",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true,
+    "direct_page_access": "CAMBRIDGE_NOT_CONFIRMED_OXFORD_STATIC_PDF_CONFIRMED"
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/",
+    "oxford_wordlists": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_static_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+    "wordnet": "https://wordnet.princeton.edu/"
+  },
+  "counts": {
+    "records": 10,
+    "clear_c1_alignment": 1,
+    "lower_level_or_publisher_conflicts": 7,
+    "records_without_captured_cambridge_exact_sense_cefr_label": 2,
+    "records_with_example_or_gloss_revision_prompt": 5,
+    "independent_approvals": 0,
+    "unique_packet_source_urls": 12
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "No historical WordNet release, synset offset or original source lineage is established for these rows. Do not infer CEFR from synset order, sense frequency or version-specific ordering."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "No project-wide named-entity, title, brand or homonym scan is claimed. Surface-level common-noun notes are not a completed screen."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "conflicts": [
+      "asset",
+      "civilian",
+      "controversial",
+      "discipline",
+      "dominant",
+      "furthermore",
+      "invasion"
+    ],
+    "rule": "Only this ten-entry C1 tranche was assessed; this is not a project-wide duplicate or cross-level conflict audit."
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0826",
+      "headword": "asset",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 267,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "Something valuable or useful that a person or organisation owns or has.",
+      "shortlist_myanmar_meaning": "ပိုင်ဆိုင်မှု၊ တန်ဖိုးရှိသောအရာ",
+      "shortlist_example": "Reliable staff are an important asset to the company.",
+      "candidate_level_assessment": "HOLD: Cambridge labels selected valuable-quality/business noun senses C1, while Oxford lists the noun headword at B2. The current definition says an organisation owns or has the asset, but the example treats reliable staff as an asset; a person is not owned. The definition and Myanmar gloss need a broader valuable-resource/quality/person treatment.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/asset",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "C1 noun senses include a useful or valuable quality, skill or person and a valuable thing belonging to a person or organisation.",
+          "search_extract": "C1: a useful or valuable quality, skill, or person; business sense: something valuable belonging to a person or organization",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn785988search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The asset noun headword appears in the Oxford B2 section (PDF line 41); headword/POS evidence, not exact-sense proof.",
+          "search_extract": "asset n. — B2",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837383view4",
+          "independent_review": false,
+          "pdf_line": 41,
+          "cefr_section": "B2"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပိုင်ဆိုင်မှု၊ တန်ဖိုးရှိသောအရာ",
+        "observation": "`ပိုင်ဆိုင်မှု` fits owned property, but the example uses people as a company's valuable resource. `အားသာချက်` or `တန်ဖိုးရှိသော အရင်းအမြစ်` may better fit that sense; one gloss may not cover every noun sense.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "Reliable staff are an important asset to the company.",
+        "grammar": "The sentence is grammatical and idiomatic. However, reliable staff are a valuable human resource, not something the company owns; the current definition is too narrow for the example.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge C1 exact noun senses versus Oxford B2 noun headword/POS marker; do not treat Oxford as exact-sense proof.",
+        "Cambridge separates valuable quality/person, business assets, computing resources and intelligence-source senses.",
+        "Definition says owns or has but example applies to people; definition/example alignment needs revision."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Something valuable or useful that a person or organisation owns or has.",
+        "burmese_meaning": "ပိုင်ဆိုင်မှု၊ တန်ဖိုးရှိသောအရာ",
+        "example_sentence": "Reliable staff are an important asset to the company."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0827",
+      "headword": "burden",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 268,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "A responsibility or problem that is difficult to carry or deal with.",
+      "shortlist_myanmar_meaning": "ဝန်ထုပ်ဝန်ပိုး",
+      "shortlist_example": "The extra cost placed a burden on small firms.",
+      "candidate_level_assessment": "HOLD: the selected difficult/unpleasant responsibility or problem sense is labelled C1 by Cambridge and the noun headword is in Oxford C1. The example is grammatical and uses the natural collocation place a burden on. Keep held until historical WordNet lineage and full homograph/named-entity checks are resolved; publisher alignment alone is not release approval.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/burden",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A difficult or unpleasant thing someone has to deal with or worry about; the selected responsibility/problem sense.",
+          "search_extract": "C1: something difficult or unpleasant that you have to deal with or worry about",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn785988search15",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The burden noun headword appears in the Oxford C1 section (PDF line 864); headword/POS evidence only.",
+          "search_extract": "burden n. — C1",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view0",
+          "independent_review": false,
+          "pdf_line": 864,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဝန်ထုပ်ဝန်ပိုး",
+        "observation": "`ဝန်ထုပ်ဝန်ပိုး` သည် အခက်အခဲ သို့မဟုတ် တာဝန်ဝတ္တရားတစ်ခုကို ထမ်းဆောင်ရခြင်းဆိုတဲ့ အဓိပ္ပာယ်အတွက် သဘာဝကျသည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The extra cost placed a burden on small firms.",
+        "grammar": "Grammatical and natural. Place a burden on small firms is a standard collocation; the example selects the financial/responsibility burden sense.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge C1 exact selected sense and Oxford C1 noun headword/POS align, but Oxford is not exact-sense proof.",
+        "Burden also has a literal load sense and verb forms; keep the target noun sense distinct.",
+        "Historical WordNet/source lineage and full named-entity screening remain unresolved."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A responsibility or problem that is difficult to carry or deal with.",
+        "burmese_meaning": "ဝန်ထုပ်ဝန်ပိုး",
+        "example_sentence": "The extra cost placed a burden on small firms."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0828",
+      "headword": "charter",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 270,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "A formal written document that sets out an organisation's rights or aims.",
+      "shortlist_myanmar_meaning": "ပဋိညာဉ်စာတမ်း၊ ဖွဲ့စည်းပုံစာတမ်း",
+      "shortlist_example": "The members approved a new charter for the association.",
+      "candidate_level_assessment": "HOLD: Oxford lists charter noun at C1, but Cambridge confirms the selected rights/organisation document sense without a CEFR label in the captured extract. The level is supported only by Oxford headword/POS guidance, not two exact-sense labels. The example is grammatical; Myanmar ဖွဲ့စည်းပုံစာတမ်း may be confused with a constitution and needs a simpler context-specific gloss.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/charter",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "Formal statement of the rights of a country's people, an organisation or social group, agreed by or demanded from a ruler or government.",
+          "search_extract": "a formal statement of the rights of a country's people, or of an organization or a particular social group",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn132102search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The charter noun headword appears in the Oxford C1 section (PDF line 890); headword/POS evidence only.",
+          "search_extract": "charter n. — C1",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view1",
+          "independent_review": false,
+          "pdf_line": 890,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပဋိညာဉ်စာတမ်း၊ ဖွဲ့စည်းပုံစာတမ်း",
+        "observation": "`ပဋိညာဉ်စာတမ်း` က အဓိပ္ပာယ်ကို ပိုနီးစပ်စွာ ဖော်ပြသည်။ `ဖွဲ့စည်းပုံစာတမ်း` သည် constitution နှင့် ရောထွေးနိုင်သည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The members approved a new charter for the association.",
+        "grammar": "Grammatical and natural. A new charter for the association is a suitable document context.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge exact document sense has no captured CEFR label; Oxford C1 is headword/POS only.",
+        "Charter has separate renting/chartering senses and verb uses; do not blend them into this noun entry.",
+        "Myanmar ဖွဲ့စည်းပုံစာတမ်း may imply constitution; prefer a rights/aims charter gloss."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A formal written document that sets out an organisation's rights or aims.",
+        "burmese_meaning": "ပဋိညာဉ်စာတမ်း၊ ဖွဲ့စည်းပုံစာတမ်း",
+        "example_sentence": "The members approved a new charter for the association."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0829",
+      "headword": "civilian",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 271,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "A person who is not a member of the armed forces or police.",
+      "shortlist_myanmar_meaning": "အရပ်သား",
+      "shortlist_example": "The shelter was opened for civilian families.",
+      "candidate_level_assessment": "HOLD: Cambridge labels the selected civilian noun sense C2, while Oxford lists civilian noun/adjective at C1. This is a publisher-level mismatch. More importantly, the example uses civilian as an adjective modifying families, not as the selected noun; revise the example to use civilians or reassess the POS.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/civilian",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A person who is not a member of the police or the armed forces; selected noun sense.",
+          "search_extract": "C2: a person who is not a member of the police or the armed forces",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn132102search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford lists civilian noun and adjective in the C1 section (PDF line 897); headword/POS marker, not exact-sense certification.",
+          "search_extract": "civilian n., adj. — C1",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view2",
+          "independent_review": false,
+          "pdf_line": 897,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အရပ်သား",
+        "observation": "`အရပ်သား` သည် noun sense အတွက် တိကျပြီး သဘာဝကျသည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The shelter was opened for civilian families.",
+        "grammar": "The sentence is grammatical, but civilian is an adjective in civilian families. The shortlist labels the word as a noun. A noun example such as The shelter provided food for civilians would match the selected POS.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge C2 exact noun sense versus Oxford C1 headword/POS; publisher disagreement must remain explicit.",
+        "Current example uses civilian adjectivally, while selected entry POS is noun.",
+        "Civilian also has adjective and informal ordinary-person senses; keep noun sense distinct."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A person who is not a member of the armed forces or police.",
+        "burmese_meaning": "အရပ်သား",
+        "example_sentence": "The shelter was opened for civilian families."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0830",
+      "headword": "coalition",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 272,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "An alliance of groups working together toward a shared aim.",
+      "shortlist_myanmar_meaning": "မဟာမိတ်အဖွဲ့၊ ပူးပေါင်းအဖွဲ့",
+      "shortlist_example": "Several parties formed a coalition after the election.",
+      "candidate_level_assessment": "HOLD: Oxford lists coalition noun at C1 and the selected political-group sense matches its entry; Cambridge confirms the selected political-party/group definition but no CEFR label was captured. C1 is therefore not cross-publisher exact-sense confirmed. The example is grammatical and natural; retain the temporary/issue-specific grouping nuance.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/coalition",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "Joining together of different political parties or groups for a particular purpose, usually for a limited time, or a government formed this way.",
+          "search_extract": "the joining together of different political parties or groups for a particular purpose, usually for a limited time",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn132102search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The coalition noun headword appears in the Oxford C1 section (PDF line 905); headword/POS evidence only.",
+          "search_extract": "coalition n. — C1",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view3",
+          "independent_review": false,
+          "pdf_line": 905,
+          "cefr_section": "C1"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "မဟာမိတ်အဖွဲ့၊ ပူးပေါင်းအဖွဲ့",
+        "observation": "`မဟာမိတ်အဖွဲ့` သည် နိုင်ငံရေးပါတီများ သို့မဟုတ် အဖွဲ့များ ပူးပေါင်းထားသည့် အဓိပ္ပာယ်အတွက် သင့်တော်သည်။ `ပူးပေါင်းအဖွဲ့` သည် ပိုကျယ်ပြန့်သည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "Several parties formed a coalition after the election.",
+        "grammar": "Grammatical and natural. The example clearly selects the political-party coalition sense.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge confirms the exact political-group sense but no CEFR label was captured; Oxford C1 is headword/POS only.",
+        "Coalition often refers to a temporary or purpose-specific alliance; the current definition omits that nuance.",
+        "Do not conflate coalition with a permanent alliance or a federation."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An alliance of groups working together toward a shared aim.",
+        "burmese_meaning": "မဟာမိတ်အဖွဲ့၊ ပူးပေါင်းအဖွဲ့",
+        "example_sentence": "Several parties formed a coalition after the election."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0831",
+      "headword": "controversial",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 273,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "Causing strong disagreement among people.",
+      "shortlist_myanmar_meaning": "အငြင်းပွားဖွယ်ဖြစ်သော",
+      "shortlist_example": "The proposal remains controversial.",
+      "candidate_level_assessment": "HOLD: Cambridge assigns B2 to the selected adjective sense and Oxford lists controversial adjective at B2. The provisional C1 placement is contradicted by both publisher markers. The English definition and example are sound; the Myanmar gloss is understandable, though အမြင်ကွဲလွဲမှုဖြစ်စေသော may be clearer for learners.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/controversial",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Causing disagreement or discussion; selected adjective sense.",
+          "search_extract": "B2: causing disagreement or discussion",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn353618search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The controversial adjective headword appears in the Oxford B2 section (PDF line 131); headword/POS evidence only.",
+          "search_extract": "controversial adj. — B2",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view4",
+          "independent_review": false,
+          "pdf_line": 131,
+          "cefr_section": "B2"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အငြင်းပွားဖွယ်ဖြစ်သော",
+        "observation": "`အငြင်းပွားဖွယ်ဖြစ်သော` နားလည်ရလွယ်သည်။ `အမြင်ကွဲလွဲမှုဖြစ်စေသော` သည် အဓိပ္ပာယ်ကို ပိုရှင်းစေနိုင်သည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The proposal remains controversial.",
+        "grammar": "Grammatical and natural; remains controversial is a normal adjective complement.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B2 exact adjective sense and Oxford B2 adjective headword/POS both point below provisional C1.",
+        "Do not infer C1 from abstract subject matter; the word's CEFR evidence points to B2.",
+        "No historical WordNet mapping or comprehensive named-entity screening is established."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Causing strong disagreement among people.",
+        "burmese_meaning": "အငြင်းပွားဖွယ်ဖြစ်သော",
+        "example_sentence": "The proposal remains controversial."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0832",
+      "headword": "discipline",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 274,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "The practice of controlling behaviour to follow rules or achieve goals.",
+      "shortlist_myanmar_meaning": "စည်းကမ်းလိုက်နာမှု၊ ကိုယ့်ကိုယ်ကိုထိန်းချုပ်မှု",
+      "shortlist_example": "Learning a language requires patience and discipline.",
+      "candidate_level_assessment": "HOLD: Cambridge labels the selected training/self-control noun sense B2; Oxford also lists discipline noun at B2. The current definition blends rule-based training with self-discipline, while the example specifically selects the ability to control oneself to achieve a goal. The C1 placement is unsupported by the captured publisher evidence.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/discipline",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Training that makes people more willing to obey or better able to control themselves; a separate noun sense is self-control.",
+          "search_extract": "B2: training that makes people more willing to obey or more able to control themselves",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn353618search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 online wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford online wordlist lists discipline noun at B2; headword/POS evidence only.",
+          "search_extract": "discipline noun — B2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn327195search13",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "စည်းကမ်းလိုက်နာမှု၊ ကိုယ့်ကိုယ်ကိုထိန်းချုပ်မှု",
+        "observation": "`စည်းကမ်းလိုက်နာမှု` သည် rule-based sense အတွက်၊ `ကိုယ့်ကိုယ်ကို ထိန်းချုပ်နိုင်မှု` သည် self-discipline sense အတွက် သင့်တော်သည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "Learning a language requires patience and discipline.",
+        "grammar": "Grammatical and natural. Requires patience and discipline selects self-control rather than punishment or imposed training; the definition should make this target sense explicit.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B2 selected training/self-control noun and Oxford B2 noun marker contradict provisional C1.",
+        "The word has several noun senses (training, self-control, academic field) and verb senses; the entry should choose one.",
+        "Current example selects self-discipline more specifically than the first half of the definition."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The practice of controlling behaviour to follow rules or achieve goals.",
+        "burmese_meaning": "စည်းကမ်းလိုက်နာမှု၊ ကိုယ့်ကိုယ်ကိုထိန်းချုပ်မှု",
+        "example_sentence": "Learning a language requires patience and discipline."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0833",
+      "headword": "dominant",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 275,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "More powerful, important, or noticeable than others.",
+      "shortlist_myanmar_meaning": "လွှမ်းမိုးထားသော၊ အဓိကနေရာယူထားသော",
+      "shortlist_example": "One company became dominant in the local market.",
+      "candidate_level_assessment": "HOLD: Oxford lists dominant adjective at B2. The captured Cambridge dictionary definition and Business English usage align semantically with the shortlist but no Cambridge CEFR marker was captured in the source extract. The C1 level is not supported by the evidence in this tranche.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/dominant",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "More important, strong or noticeable than others; Business English also describes a company or player that is more important, powerful or successful.",
+          "search_extract": "more important, strong, or noticeable than anything else of the same type",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn132102search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The dominant adjective headword appears in the Oxford B2 section (PDF line 191); headword/POS evidence only.",
+          "search_extract": "dominant adj. — B2",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view6",
+          "independent_review": false,
+          "pdf_line": 191,
+          "cefr_section": "B2"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "လွှမ်းမိုးထားသော၊ အဓိကနေရာယူထားသော",
+        "observation": "`လွှမ်းမိုးထားသော` သည် အဓိပ္ပာယ်အတွက် သင့်တော်သည်။ `အဓိကနေရာယူထားသော` သည် most noticeable/important sense ကို ပိုရှင်းစေနိုင်သည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "One company became dominant in the local market.",
+        "grammar": "Grammatical and natural. Became dominant in the local market is an idiomatic market-position use.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Oxford B2 adjective headword/POS marker is below provisional C1; Cambridge definition extract has no CEFR label.",
+        "Cambridge distinguishes power/control from being the largest or most noticeable; the selected definition combines related but not identical nuances.",
+        "The adjective is not the verb dominate; POS must remain distinct."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "More powerful, important, or noticeable than others.",
+        "burmese_meaning": "လွှမ်းမိုးထားသော၊ အဓိကနေရာယူထားသော",
+        "example_sentence": "One company became dominant in the local market."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0834",
+      "headword": "furthermore",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 278,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "Used to add another reason or piece of information.",
+      "shortlist_myanmar_meaning": "ထို့အပြင်",
+      "shortlist_example": "The plan is costly; furthermore, it will take months to finish.",
+      "candidate_level_assessment": "HOLD: Cambridge labels the additive/emphatic linking adverb B2. No Oxford CEFR marker was located in the static Oxford 5000 PDF scan; absence from that list is not evidence of a level. The current definition misses Cambridge's more importantly emphasis, although the example is grammatical and punctuation is correct.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/furthermore",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Formal linking adverb meaning in addition; more importantly.",
+          "search_extract": "B2: in addition; more importantly",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn353618search7",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_LABEL_CAPTURED_IN_STATIC_LIST_SCAN",
+          "exact_sense_summary": "The word was not located in the inspected Oxford 5000 static PDF text. This is a limited list-scan observation only; absence is not evidence for or against a CEFR level.",
+          "search_extract": "No furthermore match in the inspected Oxford 5000 PDF text.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SCAN",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view7",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ထို့အပြင်",
+        "observation": "`ထို့အပြင်` သည် addition အတွက် သဘာဝကျသည်။ Cambridge sense ထဲက more importantly အလေးပေးမှုကို သင်ပေးလိုပါက context ထဲတွင် ပိုအရေးကြီးသည်မှာ ဟု ပြနိုင်သည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The plan is costly; furthermore, it will take months to finish.",
+        "grammar": "Grammatical. The semicolon before furthermore and comma after it are correct for a conjunctive adverb linking two independent clauses.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B2 exact linking-adverb sense is below provisional C1.",
+        "The current definition omits the more importantly nuance in Cambridge's captured definition.",
+        "No Oxford CEFR marker was found in this static PDF scan; this is not a level signal."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Used to add another reason or piece of information.",
+        "burmese_meaning": "ထို့အပြင်",
+        "example_sentence": "The plan is costly; furthermore, it will take months to finish."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0835",
+      "headword": "invasion",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 279,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4a73109778991b6fdc"
+      },
+      "shortlist_sense": "An act of entering a country or area by force, especially with an army.",
+      "shortlist_myanmar_meaning": "ကျူးကျော်ဝင်ရောက်မှု",
+      "shortlist_example": "The invasion forced many residents to leave their homes.",
+      "candidate_level_assessment": "HOLD: Cambridge labels the selected military-entry noun sense B2; Oxford lists invasion noun in its B2 section. Cambridge separately labels figurative unwanted-arrival and privacy senses C2, which must not be confused with the selected military sense. The provisional C1 level is contradicted for this exact sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/invasion",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "An occasion when an army or country uses force to enter and take control of another country; separate figurative senses are C2.",
+          "search_extract": "B2: an occasion when an army or country uses force to enter and take control of another country",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn353618search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 5000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "The invasion noun headword appears in the Oxford B2 section (PDF line 362); headword/POS evidence only.",
+          "search_extract": "invasion n. — B2",
+          "capture_method": "OFFICIAL_STATIC_PDF",
+          "direct_page_access": "CONFIRMED",
+          "retrieval_ref": "turn837018view8",
+          "independent_review": false,
+          "pdf_line": 362,
+          "cefr_section": "B2"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကျူးကျော်ဝင်ရောက်မှု",
+        "observation": "`ကျူးကျော်ဝင်ရောက်မှု` သည် စစ်ရေး သို့မဟုတ် နိုင်ငံတစ်နိုင်ငံကို အင်အားသုံးဝင်ရောက်ခြင်းဆိုတဲ့ noun sense အတွက် တိကျသည်။",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The invasion forced many residents to leave their homes.",
+        "grammar": "Grammatical and natural. The sentence clearly selects the military invasion sense.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B2 exact military sense and Oxford B2 noun headword/POS contradict provisional C1.",
+        "Cambridge also has C2 figurative unwanted-arrival and privacy-invasion senses; keep them separate from the military sense.",
+        "Do not use the C2 figurative labels to justify the military sense's level."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An act of entering a country or area by force, especially with an army.",
+        "burmese_meaning": "ကျူးကျော်ဝင်ရောက်မှု",
+        "example_sentence": "The invasion forced many residents to leave their homes."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
