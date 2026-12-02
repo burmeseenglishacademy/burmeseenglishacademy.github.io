@@ -295,7 +295,8 @@ def main() -> int:
         for error in errors:
             print("FAIL:", error)
         return 1
-    print(f"PASS: 1,000 rows are bound to the frozen CEFR-1000 shortlist/tasks; {total_reviewed} source-packet-bound AI assessments ({total_holds} HOLD, {total_passes} PASS); {total_pending} pending; no human or release approvals were written.")
+    summary = register.get("summary", {})
+    print(f"PASS: 1,000 rows are bound to the frozen CEFR-1000 shortlist/tasks; {summary.get('ai_reviewed', 0)} source-packet-bound AI assessments ({summary.get('ai_reviewed_hold', 0)} HOLD, {summary.get('ai_reviewed_pass', 0)} PASS); {summary.get('pending_ai_review', 0)} pending; no human or release approvals were written.")
     return 0
 
 if __name__ == "__main__":
