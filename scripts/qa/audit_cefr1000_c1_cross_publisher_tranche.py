@@ -132,7 +132,7 @@ def validate_c1_data(shortlist: dict[str, Any], tasks: dict[str, Any], packet: d
             errors.append(f"{word}: AI review dimensions incomplete")
     if packet.get("counts", {}).get("records") != 10 or packet.get("counts", {}).get("independent_approvals") != 0:
         errors.append("C1 packet counts/approval boundary mismatch")
-    if register.get("counts_by_level", {}).get("C1") != {"total":200,"ai_reviewed":30,"pending":170,"hold":30,"pass":0}:
+    if register.get("counts_by_level", {}).get("C1") != {"total":200,"ai_reviewed":40,"pending":160,"hold":40,"pass":0}:
         errors.append("C1 AI register counts mismatch")
     return errors
 
