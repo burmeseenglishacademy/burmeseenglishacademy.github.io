@@ -1229,3 +1229,13 @@ The next AI-review run exposed one additional stale summary assertion in the exi
 - [AI-reviewed release readiness run 46827931534](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827931534) — still running at report time; no final pass is claimed.
 
 The corrected B1 audit is queued for verification in the next workflow run. Current counts remain 65 AI reviewed, all 65 HOLD, 935 pending, 0 PASS, 0 independently approved and 0 release-eligible.
+
+
+## C1 cross-packet count assertion repair — 2 December 2026
+
+The first post-integration AI-register run also found an outdated count in the existing C1 cross-publisher audit: it expected only the earlier ten C1 records. The shared register now correctly contains 20 C1 AI assessments (20 HOLD, 180 pending, 0 PASS), so the C1 audit's aggregate count assertion has been updated. The original ten-row C1 packet test remains scoped to its own ten task IDs.
+
+- [AI register integrity run 46828050890](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46828050890) — failed because the existing C1 audit still expected 10 reviewed C1 rows after the new ten-row tranche was integrated.
+- [AI-reviewed release readiness run 46828050857](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46828050857) — in progress at report time; source-bound AI-register job had not completed.
+
+The corrected C1 audit is queued for the next CI run. Overall register remains 65 AI reviewed, all HOLD, 935 pending, 0 PASS, 0 independently approved, 0 release-eligible.
