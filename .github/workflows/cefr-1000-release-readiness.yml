@@ -139,6 +139,10 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-03-B2-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_b2_publisher_level_sense_conflicts.py"
       - "tests/test_cefr1000_b2_publisher_level_sense_conflicts.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-03-C1-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-03-C1-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_c1_publisher_level_sense_conflicts.py"
+      - "tests/test_cefr1000_c1_publisher_level_sense_conflicts.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
   workflow_dispatch:
 
