@@ -2,7 +2,7 @@
   "schema": 1,
   "scope": "CEFR-1000 ONLY",
   "updated_on": "2026-12-02",
-  "release_status": "STAGING_ONLY",
+  "release_status": "STAGING_HOLD_NOT_RELEASE_READY",
   "release_authorized_only_after_all_gates": true,
   "gates": {
     "independent_human_review": {
@@ -534,21 +534,30 @@
       "note": "Release denial only; no deployment or approval."
     },
     "latest_staging_structural_qa": {
-      "run_id": 46775275968,
-      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
+      "run_id": 46778248409,
+      "head_sha": "67d27e86677e7c38cb498959f512270d57900194",
       "conclusion": "success",
       "jobs_passed": 15,
-      "jobs_failed": 0
+      "jobs_failed": 0,
+      "per_level_structural_jobs": {
+        "A1": "success; errors=[]",
+        "A2": "success; errors=[]",
+        "B1": "success; errors=[]",
+        "B2": "success; errors=[]",
+        "C1": "success; errors=[]"
+      },
+      "scope": "staging structural/cross-level checks only; no independent review"
     },
     "latest_fail_closed_qa": {
-      "run_id": 46775276422,
-      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
-      "status": "in_progress",
+      "run_id": 46778210340,
+      "head_sha": "66b222787be2288d1bc13e9903de6f179d0f41bf",
+      "status": "completed",
+      "conclusion": "failure_expected_fail_closed",
       "jobs_total": 22,
-      "a2_pos_sense_job": "success_49_tests_and_audit",
-      "a2_contextual_job": "success_61_tests_and_audit",
-      "human_evidence_gate_status": "queued",
-      "release_allowed": false
+      "research_and_structural_jobs_passed": 21,
+      "human_evidence_gate_status": "failure",
+      "release_allowed": false,
+      "note": "This is the latest observed fail-closed run, on the preceding staging commit; the final gate correctly rejected missing human and production evidence."
     },
     "latest_staging_structural_checks_attempt": {
       "run_id": 46774951039,
@@ -586,6 +595,16 @@
       "independent_review": false,
       "approvals": 0,
       "tests_blob_sha": "671c3729bacb2f2290ee58866355ddfc066e1713"
+    },
+    "latest_b1_cross_publisher_research": {
+      "workflow_path": ".github/workflows/cefr-1000-release-readiness.yml",
+      "status": "PENDING_FRESH_ACTIONS_VERIFICATION",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json",
+      "audit_path": "scripts/qa/audit_cefr1000_b1_cross_publisher_conflicts.py",
+      "test_path": "tests/test_cefr1000_b1_cross_publisher_conflicts.py",
+      "adversarial_test_methods": 26,
+      "independent_review": false,
+      "approvals": 0
     }
   },
   "additional_author_side_research": [
@@ -686,6 +705,36 @@
         "cambridge_direct_opens_http_403": 10,
         "oxford_pdf_directly_opened": true
       }
+    },
+    {
+      "observed_on": "2026-12-02",
+      "tranche": "B1 Cambridge/Oxford cross-publisher exact-sense, CEFR and Oxford version-conflict triage",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json",
+      "task_ids": [
+        "CEFR1000-B1-0401",
+        "CEFR1000-B1-0402",
+        "CEFR1000-B1-0403",
+        "CEFR1000-B1-0404",
+        "CEFR1000-B1-0405",
+        "CEFR1000-B1-0406",
+        "CEFR1000-B1-0407",
+        "CEFR1000-B1-0408",
+        "CEFR1000-B1-0409",
+        "CEFR1000-B1-0410"
+      ],
+      "records": 10,
+      "challenged_b1_lane_entries": 8,
+      "cross_publisher_level_disagreements": 5,
+      "oxford_static_vs_current_online_version_disagreements": 1,
+      "clear_b1_alignment": 1,
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": true,
+      "reviewer_fields_changed": false,
+      "editorial_holds_removed": 0,
+      "cambridge_direct_opens_http_403": 10,
+      "oxford_pdf_directly_opened": true
     }
   ],
   "latest_browser_mobile_regression_attempt": {
@@ -706,5 +755,66 @@
     "adversarial_jobs_passed": 5,
     "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
     "physical_iphone_safari_review": false
+  },
+  "currentObservations": {
+    "source_lead_tasks": 132,
+    "source_lead_tasks_by_level": {
+      "A1": 32,
+      "A2": 15,
+      "B1": 20,
+      "B2": 23,
+      "C1": 42
+    },
+    "source_url_references": 280,
+    "unique_source_urls": 193,
+    "latest_author_side_research": {
+      "observed_on": "2026-12-02",
+      "tranche": "B1 Cambridge/Oxford cross-publisher exact-sense, CEFR and Oxford version-conflict triage",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json",
+      "task_ids": [
+        "CEFR1000-B1-0401",
+        "CEFR1000-B1-0402",
+        "CEFR1000-B1-0403",
+        "CEFR1000-B1-0404",
+        "CEFR1000-B1-0405",
+        "CEFR1000-B1-0406",
+        "CEFR1000-B1-0407",
+        "CEFR1000-B1-0408",
+        "CEFR1000-B1-0409",
+        "CEFR1000-B1-0410"
+      ],
+      "records": 10,
+      "challenged_b1_lane_entries": 8,
+      "cross_publisher_level_disagreements": 5,
+      "oxford_static_vs_current_online_version_disagreements": 1,
+      "clear_b1_alignment": 1,
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": true,
+      "reviewer_fields_changed": false,
+      "editorial_holds_removed": 0,
+      "cambridge_direct_opens_http_403": 10,
+      "oxford_pdf_directly_opened": true
+    },
+    "independently_approved_by_level": {
+      "A1": 0,
+      "A2": 0,
+      "B1": 0,
+      "B2": 0,
+      "C1": 0
+    },
+    "independently_checked_by_level": {
+      "A1": 0,
+      "A2": 0,
+      "B1": 0,
+      "B2": 0,
+      "C1": 0
+    },
+    "final_shortlist_audio_verified_clips": 0,
+    "real_both_voice_listening_signoffs": 0,
+    "physical_iphone_safari_evidence": false,
+    "production_deployment_confirmed": false,
+    "formal_production_preservation_receipt": false
   }
 }
