@@ -235,6 +235,8 @@ def validate_ai_release(shortlist: dict[str, Any], register: dict[str, Any],
             if not isinstance(signoff, dict) or signoff.get("result") != "PASS":
                 errors.append(f"human listening signoff {index + 1} is not a passing record")
                 continue
+            if signoff.get("verified_unique_mp3_files") != 3992 or signoff.get("verified_voice_use_slots_total") != 4000:
+                errors.append(f"human listening signoff {index + 1} does not attest complete 3,992-file/4,000-use coverage")
             if not nonempty(signoff.get("reviewer_identity")):
                 errors.append(f"human listening signoff {index + 1} lacks reviewer identity")
             if not timezone_aware_timestamp(signoff.get("signed_at")):
@@ -280,6 +282,11 @@ def validate_ai_release(shortlist: dict[str, Any], register: dict[str, Any],
         errors.append("physical iPhone evidence needs tested routes and route results")
     elif any(not isinstance(item, dict) or item.get("result") != "PASS" for item in results):
         errors.append("physical iPhone Safari route results must all pass")
+    else:
+        route_names = [item for item in routes if isinstance(item, str) and item.strip()]
+        result_routes = [item.get("route") for item in results if isinstance(item, dict)]
+        if len(route_names) != len(routes) or len(set(route_names)) != len(route_names) or set(result_routes) != set(route_names):
+            errors.append("physical iPhone Safari results must cover each tested route exactly once")
     if not nonempty(iphone.get("evidence_url")) or not iphone["evidence_url"].startswith("https://"):
         errors.append("physical iPhone evidence URL is missing or not HTTPS")
     if not sha_text(iphone.get("evidence_sha256")):
