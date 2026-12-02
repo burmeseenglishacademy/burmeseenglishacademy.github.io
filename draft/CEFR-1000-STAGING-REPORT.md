@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Observed:** 2026-12-02  
+**Latest update:** 2026-12-03  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -1620,3 +1620,62 @@ No shortlist or review-task entry was approved or re-levelled. No merge, publica
 ### Browser matrix completion after the report snapshot
 
 The final research commit's [staging/browser regression run 46913987028](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913987028) subsequently completed **success, 16/16 jobs**. Desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit all concluded successfully, along with all five provisional structural checks and adversarial regressions. This remains automated browser evidence only; it does not attest to a physical iPhone Safari session or fill the release gate's separate signed browser/mobile evidence record.
+
+
+## 2026-12-03 update — B2 publisher-level and exact-sense conflict tranche
+
+Latest research packet: `draft/CEFR-1000-EVIDENCE-2026-12-03-B2-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.json` (blob `12b4b611350a13b0c74d24e97f8cb8fd242af80f`) with a Markdown companion. The packet is dated 2026-12-03 and covers ten existing B2 shortlist entries: **absolute, advertising, constant, personality, relief, resistance, retail, shame, somewhat, surely**.
+
+### Research findings
+
+- **Eight unresolved publisher/sense conflicts:** advertising (Cambridge B2 vs Oxford A2 headword/POS), personality (Cambridge B2 character sense vs Oxford A2 headword/POS), constant (Cambridge B2 frequent sense vs C2 unchanged-state sense), resistance (Cambridge C2 broad noun entry vs Oxford C1 topic/headword evidence), retail (Cambridge C1 noun vs Oxford B2 headword/POS), shame (selected C1 feeling sense vs separate A2 disappointment sense and Oxford B2 headword/POS), somewhat (Cambridge C1 vs Oxford B2 headword/POS), surely (Cambridge B2 vs Oxford B1 headword/POS).
+- **Two broad B2 alignments, not approvals:** absolute and relief.
+- Cambridge observations are official search-index extracts; direct Cambridge page opens were inaccessible and are not claimed as direct inspection. The official Oxford 3000 PDF was directly opened; its labels are headword/POS evidence only. Oxford 5000 and Oxford dictionary extracts remain search-index evidence. URLs, 2026-12-03 observation dates, capture methods and retrieval references are retained in the packet.
+- English/Burmese editorial observations identify the constant definition's B2/C2 sense merge, the shame guilt-versus-disappointment distinction, resistance's possible over-physical Burmese gloss, somewhat's `တစ်စိတ်တစ်ပိုင်း` versus degree nuance, retail/wholesale contrast, and the rhetorical stance in surely. All ten example grammar notes are author-side; **example originality was not checked** and no independent English or fluent Myanmar signoff is claimed.
+- Historical WordNet lineage/synset mapping was not recovered. Named-entity screening is not exhaustive; the capitalized historical/political “the Resistance” and the separate famous-person sense of personality are flagged.
+
+### Files and safeguards changed
+
+- Added the dated JSON and Markdown research packet without changing any shortlist row or level.
+- Added one author-side evidence-update pointer to the independent-review task file. The ten task rows retain their prior source URL/date snapshots; review dimensions remain `PENDING`, reviewer identity/signature remain null, approvals remain false, and the 1,000-entry task inventory remains intact.
+- Added a dedicated B2 auditor and **43 adversarial tests**. The auditor pins the frozen shortlist, current task file, packet blob, exact task IDs, source dates/hosts/label scopes, bilingual/example snapshots, unresolved conflicts and no-approval boundary. It rejects fabricated direct access, independent signoff, WordNet clearance, named-entity clearance and production evidence.
+- Wired `b2-publisher-level-sense-conflict-research-integrity` into `.github/workflows/cefr-1000-release-readiness.yml`, including the job in the final release-readiness dependency list. The existing parallel A1–C1 structural matrix remains in place.
+- New B2 Actions verification is **NOT YET VERIFIED**: no run ID/job log for the new B2 job has been returned as of this report update. The 43 tests and auditor are authored, not claimed as passed.
+
+### Current manifest and AI register
+
+| Level | Written shortlist | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+AI Review Register: **105 AI-reviewed, all 105 HOLD; 895 pending; AI PASS 0** (A1 20, A2 15, B1 20, B2 10, C1 40). AI assessments remain author-side assistance only, not independent checks.
+
+### Latest inspected CI evidence (historical to the new B2 workflow change)
+
+- [Five-level structural QA 46913986579](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986579): **success, 16/16 jobs**.
+- [Staging structural QA 46913986332](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986332): **success, 15/15 jobs**.
+- [Staging structural checks 46913986471](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986471): **success, 8/8 jobs**.
+- [Automated browser/mobile matrix 46913987028](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913987028): **success, 16/16 jobs**; desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit all succeeded. This is staging browser simulation, not a physical iPhone Safari attestation or final approved-manifest release-candidate signoff.
+- [Fail-closed release-readiness 46913986791](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986791): **33/34 jobs succeeded; only final human-evidence/production gate job 143578128904 failed closed**. Its inspected log reports no independent reviewer roster/signoffs; no George/Emma British audio manifests or real listening receipts for 2,000 clips per voice; missing matched release-evidence browser/mobile `test_runs`; no physical iPhone Safari attestation; missing dated Pages measurements; no confirmed production deployment; and incomplete hash-matched preservation receipts.
+- [Go-live documentary QC 46913986444](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986444): **success as report-only blocker audit**, not release approval or deployment; protected production-path diff check passed.
+
+These runs predate the new B2 publisher-conflict auditor/workflow job. They do not validate the new 43-test tranche.
+
+### Remaining release blockers
+
+1. Independent reviewer roster and dated signoffs for English, fluent Myanmar, original example grammar, exact-sense CEFR, pronunciation, named-entity, historical WordNet and cross-level risk remain absent. Independent checks/approvals remain zero.
+2. George and Emma British English audio manifests/checksums and real listening receipts remain absent for the full headword/example set (1,000 headwords + 1,000 examples per voice; 2,000 voice-use clips per voice). No listening is claimed.
+3. Final approved-manifest browser/mobile regression evidence is absent. The successful staging matrix is not physical iPhone QA.
+4. Physical iPhone Safari evidence is absent; simulator/WebKit cannot substitute.
+5. GitHub Pages actual source/published bytes, deployment duration, monthly bandwidth forecast, builds/hour and Actions workflow scope are not measured. Documented limits remain 1 GB repository/site, 600-second deployment, 100 GB/month soft bandwidth and 10 builds/hour soft limit (with the custom Actions workflow exception).
+6. Confirmed production deployment evidence is absent.
+7. Formal before/after hash receipts are absent for exactly 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy. A protected-path diff pass is not a complete preservation receipt.
+
+Research/code commits on the staging branch include: task evidence pointer `6577d943278a821d51021c7f8b4847335ca45613`; workflow integration `4bc7f2821d5c09b5edeaaddf8b1e93e4ae4cd112`; final B2 auditor `8a5c76c06ae27455f222abaf72f09af5de71742d`; release-gate evidence update `b48e54a1d95a383ea76b497c736f0b2ef8fa2616`. The B2 packet/notes are separately pinned by the hashes above.
+
+All 1,000 entries remain on editorial hold. No shortlist level was changed, no independent review or approval was manufactured, and no audio listening, physical iPhone review, merge, publication, main-branch modification or production deployment is claimed. **Staging only.**
