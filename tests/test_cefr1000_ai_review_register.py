@@ -204,7 +204,7 @@ class AIReviewRegisterTests(unittest.TestCase):
         self.assertTrue(self.errors(values))
 
     def test_release_flags_remain_false(self):
-        s, t, sr, p, r, a1, a2, b1 = self.fresh()
+        s, t, sr, p, r, a1, a2, b1, c1 = self.fresh()
         entry = next(x for x in s["entries"] if x["word"] == "motor" and x["level"] == "B2")
         self.assertIs(entry["release_approved"], False)
         self.assertIs(entry["editorial_hold"], True)
