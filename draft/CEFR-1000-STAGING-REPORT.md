@@ -15,10 +15,10 @@
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 15 |
 | B1 | 200 | 10 | 10 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
-| C1 | 200 | 30 | 30 | 0 | 0 | 0 | 42 |
-| **Total** | **1,000** | **75** | **75** | **0** | **0** | **0** | **127** |
+| C1 | 200 | 40 | 40 | 0 | 0 | 0 | 42 |
+| **Total** | **1,000** | **85** | **85** | **0** | **0** | **0** | **127** |
 
-The separate AI Review Register now contains **75 source-packet-bound AI assessments**: A1 10, A2 15, B1 10, B2 10 and C1 30. All 75 remain **HOLD**; 925 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
+The separate AI Review Register now contains **85 source-packet-bound AI assessments**: A1 10, A2 15, B1 10, B2 10 and C1 40. All 85 remain **HOLD**; 915 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
 ## Latest verified AI-review and release-preflight CI — 2 December 2026
 
@@ -1275,3 +1275,33 @@ The integrated AI-reviewed release preflight successfully validated the 65-row A
 - [Five-level structural run 46828168611](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46828168611) — success; all 15 jobs passed.
 
 The count-schema repair is queued for a fresh run. Audio/ASR, final-manifest automated browser QA, hosting measurements, preservation hashes and production deployment remain outstanding.
+
+
+## Current C1 fourth-tranche research and AI register update — 2 December 2026
+
+A new ten-record C1 exact-sense packet was added for **terrorism, treasury, upgrade, warrant, actively, legendary, regulatory, subsequently, integration, integrity** (task IDs C1-0821–0825 and C1-0836–0840):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.md`
+- `scripts/qa/audit_cefr1000_c1_fourth_tranche.py`
+- `tests/test_cefr1000_c1_fourth_tranche.py`
+
+The official Cambridge search-result extracts and Oxford dictionary/wordlist observations are dated 2026-12-02. The Oxford 5000 PDF was directly opened and its headword/POS lines were inspected; Cambridge and OALD dictionary-page opens were not confirmed. Oxford wordlist levels are headword/POS corroboration only. Oxford topic tags (Money c2, Law and justice c1, Time b2, People in society c1) are topic labels, not CEFR levels.
+
+Important level conflicts and sense risks:
+- **terrorism:** Cambridge exact noun B2 and Oxford 5000 B2; C1 is challenged.
+- **upgrade:** Cambridge verb B2 versus Oxford 5000 headword/POS C1; publisher conflict. The current definition is too narrow because improvement need not require literal replacement.
+- **actively:** Cambridge B2 sense versus Oxford 3000 A2 headword marker; the current example selects a broad participation sense that needs disambiguation.
+- **subsequently:** Cambridge C1 exact adverb versus Oxford 5000 B2 headword/POS; direct conflict.
+- **integrity:** Cambridge C2 honesty sense versus Oxford 5000 C1 headword/POS; C1 is challenged.
+- **treasury:** no exact-sense CEFR label was captured; Oxford Money c2 is only a topic tag and no Oxford 5000 marker was captured in the static-list scan.
+- **warrant:** Oxford 5000 C1 headword/POS marker exists, but no exact-sense CEFR label was captured; Law and justice c1 is a topic tag.
+- **legendary:** Cambridge C1 and Oxford 5000 C1 headword/POS align, but the Myanmar gloss risks suggesting only mythical/ancient stories.
+- **regulatory:** Oxford 5000 C1 headword/POS marker exists, but Cambridge/OALD exact entries captured no exact-sense CEFR label.
+- **integration:** Cambridge C1 exact combining sense and Oxford 5000 C1 align; Oxford People in society c1 belongs to the separate social-integration sense.
+
+The AI register now has **85/1,000** source-packet-bound assessments: A1 10, A2 15, B1 10, B2 10, C1 40. All **85 are AI_REVIEWED_HOLD**, 915 are pending, AI PASS 0, release-eligible 0. Per-level written counts remain exactly 200 each. Independent checks and approvals remain 0/1,000. The canonical shortlist and independent-review task file were not changed; every human review dimension, identity, signature and approval remains pending/empty/false.
+
+The C1 fourth-tranche audit/tests and the complete AI-register validator/tests were added to the staging release-readiness workflow's shared source-integrity job. CI results for the new integration must be verified from the resulting run's actual job conclusions and logs before claiming these tests passed.
+
+**Current blockers remain:** 915 AI assessments pending; all 85 completed assessments held; no final George/Emma audio generation or ASR verification; no real listening signoff; no final-manifest browser/mobile regression; no physical iPhone Safari evidence; no Pages hosting measurements; no formal protected-asset hash receipt; and no production deployment. Staging only.
