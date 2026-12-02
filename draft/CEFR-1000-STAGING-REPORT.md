@@ -975,3 +975,70 @@ All five retain the same Cambridge direct-access limitation (official search ext
 The additional five A2 AI assessments were committed in `d5731e7738ff119636d9713c3db7b6fbc6bcf3e2`; a test-fixture hold-count mismatch was corrected in `e1d613a7a21d8f6190af341dcab00ef6c7d885c8`. The corrected [AI register run 46812104137](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46812104137) passed 1/1 job, including 20 AI-register tests and the 47-test A2 source-packet suite. The corrected [AI-profile preflight 46812104112](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46812104112) passed all required staging checks (7 success, 1 final-release job skipped by design).
 
 A newer staging browser/structural run `46812104125` on the current code commit was still in progress at report time. Until it completes, the latest fully verified browser matrix remains run `46811140782` (16/16 jobs, 20/20 browser tests) on the earlier staging commit `c7c5fe8b42b2d3d2d7a941f4fd9b8541aa8578ab`. Neither run is final AI-manifest release-candidate QA.
+
+
+---
+
+## Latest AI-reviewed staging update — 2 December 2026
+
+**Observed:** 2026-12-02  
+**Current staging snapshot at report preparation:** branch head `bbe0a9e6df8c18abe1b21ddc3abc7ee2029d2485`.  
+**Release state:** `STAGING_HOLD_NOT_RELEASE_READY`.
+
+### B1 next-tranche research and AI assessment
+
+A new ten-record packet covers B1 provisional tasks `CEFR1000-B1-0411`–`CEFR1000-B1-0420`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.md`
+- Audit: `scripts/qa/audit_cefr1000_b1_next_tranche.py`
+- Adversarial tests: `tests/test_cefr1000_b1_next_tranche.py`
+
+The packet retains 18 unique Cambridge/Oxford source URLs and 2 December observation dates. Evidence was captured from official search-index or indexed dictionary/wordlist extracts; direct page opening was not verified. Oxford wordlist labels are recorded as headword/POS evidence only, never exact-sense proof.
+
+The ten entries are **civil, none, ship, worst, band, fan, lack, multiple, operation** and **organization**. Findings: ship and worst are A2 in both captured publisher markers; band is A1; fan has a Cambridge B1 device-sense label versus Oxford A2 noun/POS; lack has B1 noun alignment (while a separate Cambridge verb sense is B2); operation's current business-operations sense is not the Cambridge B1 planned-activity sense and Oxford lists the noun at B2; organization has Cambridge B1 versus Oxford A2; civil, none and multiple have no captured exact-sense CEFR label. The civil-rights example does not cleanly illustrate the selected civil adjective definition. The none example's plural agreement is acceptable informally, but the note records the formal-style variation.
+
+All ten B1 rows were added to the separate AI review register as `AI_REVIEWED_HOLD`. No canonical shortlist or independent-review task was changed. No human reviewer, independent signoff, WordNet mapping or exhaustive named-entity screening is claimed.
+
+### Current exact AI-review counts
+
+| Level | Written | AI reviewed | AI HOLD | AI PASS | Pending AI review | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| A2 | 200 | 15 | 15 | 0 | 185 | 0 |
+| B1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| B2 | 200 | 10 | 10 | 0 | 190 | 0 |
+| C1 | 200 | 0 | 0 | 0 | 200 | 0 |
+| **Total** | **1,000** | **45** | **45** | **0** | **955** | **0** |
+
+The 1,000 canonical entries remain on editorial hold. The 45 AI assessments are separate author-side AI editorial assessments, not independent approval or release eligibility.
+
+### Automation and CI changes
+
+The source-bound AI register validator and tests now include the B1 packet SHA/path and all ten B1 AI HOLD rows. A dedicated B1 audit/test suite checks frozen shortlist/task identity, publisher label scope, observation dates, no-approval boundaries, and WordNet/named-entity limitations. The AI-register workflow, AI release preflight and fail-closed staging workflow now invoke the B1 checks; the final legacy release job also depends on the B1 research-integrity job.
+
+Historical issues found during integration were repaired:
+- A first B1 audit run exposed a typo in the frozen review-task blob SHA and an insufficiently explicit Oxford fan headword/POS scope. Both were corrected in the packet and register binding.
+- A B1 test assertion for the separate lack verb sense was corrected to match the packet's exact wording.
+- The evidence-note guard rejected the first Markdown packet because it lacked a machine-readable ISO observation date; `Observed: 2026-12-02` was added.
+- The AI release preflight rejected a stale AI-register blob SHA and stale 35-entry counts; the AI release evidence file was rebound to the current register and updated to 45 HOLD / 955 pending.
+
+At report preparation, the corrected current-head workflows were still queued or pending, so no final conclusion is claimed for them:
+- [AI review register integrity run 46813726483](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46813726483) — queued; includes the B1-specific audit and tests.
+- [AI-reviewed release readiness run 46813726486](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46813726486) — pending; final release gate remains conditional and fail-closed.
+- [Fail-closed QA run 46813726526](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46813726526) — pending.
+- [Structural/browser regression run 46813726568](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46813726568) — queued; its desktop/mobile jobs are staging regression only, not physical iPhone testing.
+- [Whole-manifest structural run 46813726532](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46813726532) — queued.
+
+Earlier run [46813474872](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46813474872) passed the generic AI-register integrity job before the B1-specific audit job was integrated; it is not treated as final verification of this B1 tranche.
+
+### Remaining blockers
+
+1. 955 entries remain pending AI assessment; all 45 assessed entries remain HOLD and 0 are AI PASS.
+2. Final George/Emma British-English audio, unique-file/use manifests, media integrity and ASR are not generated or verified.
+3. Final release-candidate desktop/mobile regression has not passed against a completed AI-reviewed manifest.
+4. GitHub Pages size, build-duration, bandwidth and build-rate measurements remain missing.
+5. Before/after preservation hashes for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets remain missing.
+6. No production deployment evidence exists.
+
+No production assets were changed, no merge or deployment was made, and `main` was not modified. The current browser automation is not physical iPhone Safari. The release remains staging-only and fail-closed.
