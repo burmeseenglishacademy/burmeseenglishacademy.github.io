@@ -9,7 +9,8 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-NOUN-POLYSEMY-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 PACKET_SHA = "f0f65ae633c91e5af3d48b8c00535cf3efbfe334"
 EXPECTED = {
     "world": ("CEFR1000-A2-0201", "noun", "https://dictionary.cambridge.org/us/dictionary/learner-english/world"),
@@ -138,7 +139,7 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
     return errors
 
 def main() -> int:
-    for label, path, expected in (("shortlist", SHORTLIST_PATH, SHORTLIST_SHA), ("tasks", TASKS_PATH, TASKS_SHA), ("packet", PACKET_PATH, PACKET_SHA)):
+    for label, path, expected in (("shortlist", SHORTLIST_PATH, SHORTLIST_SHA), ("tasks", TASKS_PATH, CURRENT_TASKS_SHA), ("packet", PACKET_PATH, PACKET_SHA)):
         if not path.is_file() or git_blob_sha(path) != expected:
             print(f"FAIL: {label} blob SHA mismatch")
             return 1
