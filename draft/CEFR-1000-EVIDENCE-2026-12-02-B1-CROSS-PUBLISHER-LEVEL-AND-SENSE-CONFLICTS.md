@@ -56,3 +56,12 @@ The ten corresponding review tasks now carry dated source URLs. Their English, M
 - Parallel `b1-cross-publisher-level-sense-research-integrity` GitHub Actions job, included as a dependency of the fail-closed release-readiness job.
 
 These checks validate frozen bilingual/example snapshots, source URL/date provenance, exact task linkage, publisher label scope, static/current Oxford discrepancy, and the no-review/no-approval boundary. They do not perform independent human review.
+
+
+## Frozen source inputs and task-file boundary
+
+- Provisional shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Canonical independent-review task blob SHA: `2a4a098a23910ebdf56d1507fe69e5d822848477`
+- Original editorial starter blob SHA: `b04dd85db5cfae131c25aa4c73109778991b6fdc`
+
+The ten task IDs are linked from the packet records, and all dated source URLs are preserved in those records. The canonical review-task JSON is intentionally left byte-identical to its frozen blob because existing cross-level and source-provenance audits pin that file. No task review, reviewer, approval or editorial-hold field is changed.

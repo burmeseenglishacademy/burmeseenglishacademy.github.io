@@ -3,12 +3,12 @@
   "scope": "CEFR-1000 ONLY",
   "created_on": "2026-12-02",
   "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
-  "purpose": "Ten B1 provisional entries were checked for exact Cambridge senses, Oxford headword/POS levels, English/Burmese sense alignment, example grammar and cross-level/version conflicts. This packet records evidence and reviewer prompts only; it does not change shortlist levels or approval state.",
+  "purpose": "Ten B1 provisional entries were checked against Cambridge exact senses, Oxford headword/POS levels and Oxford source-version observations. The packet records evidence and reviewer prompts only; neither the canonical shortlist nor the canonical review-task JSON is modified.",
   "frozen_inputs": {
     "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
     "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
-    "review_tasks_blob_sha": "5950bdf90672958231a294aa42235df5c1f2548b",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
     "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
     "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
   },
@@ -744,6 +744,7 @@
     "reviewer_identity_added": false,
     "reviewer_signature_added": false,
     "approvals_added": 0,
-    "editorial_holds_removed": 0
+    "editorial_holds_removed": 0,
+    "canonical_review_tasks_modified": false
   }
 }

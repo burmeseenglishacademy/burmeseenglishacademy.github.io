@@ -11,7 +11,7 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json"
 SOURCE_PATH = ROOT / "draft/A2-C1-EDITORIAL-STARTER.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "5950bdf90672958231a294aa42235df5c1f2548b"
+TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
 SOURCE_SHA = "b04dd85db5cfae131c25aa4c73109778991b6fdc"
 OBSERVED = "2026-12-02"
 PDF_URL = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
@@ -136,13 +136,12 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict
                 errors.append(f"{word}: task is not pending/unapproved")
             if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None:
                 errors.append(f"{word}: reviewer identity/assignment/signature must remain absent")
-            if task.get("source_observed_on") != OBSERVED:
-                errors.append(f"{word}: task observation date mismatch")
             for field in TASK_REVIEW_FIELDS:
                 if task.get(field) != "PENDING":
                     errors.append(f"{word}: task review field {field} is not pending")
-            if not set(rec.get("source_urls",[])).issubset(set(task.get("source_evidence_urls",[]))):
-                errors.append(f"{word}: new packet URLs are not linked to the review task")
+            for field in ("source_path","source_index","source_blob_sha"):
+                if task.get(field) != src.get(field):
+                    errors.append(f"{word}: task {field} pointer mismatch")
 
         observations = rec.get("source_observations",[])
         cam = next((o for o in observations if o.get("publisher") == "Cambridge University Press"),None)

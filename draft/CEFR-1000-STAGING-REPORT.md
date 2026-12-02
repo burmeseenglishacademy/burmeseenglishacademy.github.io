@@ -13,12 +13,12 @@
 |---|---:|---:|---:|---:|
 | A1 | 200 | 0 | 0 | 32 |
 | A2 | 200 | 0 | 0 | 15 |
-| B1 | 200 | 0 | 0 | 20 |
+| B1 | 200 | 0 | 0 | 15 |
 | B2 | 200 | 0 | 0 | 23 |
 | C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **132** |
+| **Total** | **1,000** | **0** | **0** | **127** |
 
-The review-task file contains 1,000 tasks, 280 source-URL references (192 unique URLs) across 132 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 20/43, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 254 source-URL references (183 unique URLs) across 127 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -720,6 +720,7 @@ All 1,000 entries remain on editorial hold. The 10 new research records do not c
 No merge, main update, public publish or production deployment was performed. Production lessons, IELTS bank and established production audio were not among the files changed in this tranche; a formal preservation receipt is still missing. **STAGING ONLY.**
 
 
+
 ## Additional substantive B1 research added this run (2026-12-02)
 
 A dated ten-record B1 cross-publisher packet was added:
@@ -727,54 +728,44 @@ A dated ten-record B1 cross-publisher packet was added:
 - `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json`
 - `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.md`
 
-The records are **direction, independent, weekend, wonder, cash, clearly, effort, imagine, impact, cancer**. Eight B1-lane entries are challenged by lower-level or cross-publisher evidence; five have current Cambridge/Oxford level disagreements; **wonder** has an Oxford static-PDF/current-online-wordlist discrepancy (legacy PDF B2 vs current search-index B1); **effort** is the clearest B1 alignment. Oxford labels are headword/POS-level only, not exact-sense certification.
+The records are **direction, independent, weekend, wonder, cash, clearly, effort, imagine, impact, cancer**. Eight B1-lane entries are challenged by lower-level or cross-publisher evidence; five have Cambridge/Oxford level disagreements; **wonder** has a static-PDF/current-online Oxford discrepancy (legacy PDF B2 vs current online search-index B1); **effort** is the clearest B1 alignment. Oxford labels are headword/POS-level evidence only, not exact-sense certification.
 
 Important editorial prompts:
-- **direction:** the singular positional sense is Cambridge B1; plural *directions* meaning instructions is A2. Keep `ဦးတည်ချက်` distinct from `လမ်းညွှန်ချက်များ`.
+- **direction:** singular positional sense is Cambridge B1; plural *directions* meaning instructions is A2. Keep `ဦးတည်ချက်` distinct from `လမ်းညွှန်ချက်များ`.
 - **independent:** Cambridge distinguishes B1 personal autonomy from B2 not-controlled/not-influenced. The frozen definition appears closer to B2; Myanmar wording should not collapse self-reliance and freedom from outside influence.
-- **weekend:** Cambridge and the Oxford static PDF both list the common noun at A1; the frozen example is grammatical British English but the B1 lane is unsupported by this selected sense.
-- **wonder:** the frozen verb and example fit Cambridge B1. The static Oxford PDF shows B2 while the current online wordlist search extract shows B1; direct online-page access was unavailable, so preserve both observations.
+- **weekend:** Cambridge and Oxford static PDF both list the common noun at A1; the frozen example is grammatical British English but the B1 lane is unsupported by this selected sense.
+- **wonder:** frozen verb/example fit Cambridge B1. Older static Oxford PDF shows B2 while current online search extract shows B1; direct online page access was unavailable, so preserve both observations.
 - **cash:** notes-and-coins sense is Cambridge/Oxford A2; Cambridge separately has B1 for money in any form.
 - **clearly:** `ရှင်းလင်းစွာ` and “speak clearly” select A2 intelligibility, not the B1 obvious/certain stance adverb.
 - **effort:** `ကြိုးစားအားထုတ်မှု` is natural; “regular effort” is uncountable in the example.
 - **imagine:** mental-picture sense is Cambridge B1; Oxford lists the headword/POS at A1. Keep separate from the B2 probably-true sense.
 - **impact:** powerful-effect noun sense is Cambridge B2; Oxford lists the noun headword/POS at B1. Physical-force noun and verb are distinct.
-- **cancer:** Cambridge disease noun sense is B1; Oxford headword/POS is B2. Capitalized Cancer also has a zodiac/constellation use, noted as a targeted collision only.
+- **cancer:** Cambridge disease noun sense is B1; Oxford headword/POS is B2. Capitalized Cancer also has a zodiac/constellation use; this is a targeted collision note only.
 
-Cambridge direct opens for all ten pages returned HTTP 403; the packet labels them search-result extracts only. The Oxford static PDF was directly opened and PDF line/page locators were pinned. Current Oxford online search extracts were recorded for seven words; those pages were not directly inspected. Historical WordNet mapping and comprehensive named-entity screening remain pending.
+Cambridge direct opens for all ten pages returned HTTP 403; those are search-result extracts only. The Oxford static PDF was directly opened and line/page locators were pinned. Current Oxford online wordlist search extracts were recorded for seven words, but those pages were not directly inspected. Historical WordNet mapping and comprehensive named-entity screening remain pending.
 
-The ten corresponding review tasks now have dated source URLs. Their review dimensions remain PENDING, reviewer identity/signature fields remain empty, approvals remain false and editorial holds remain true. The canonical shortlist was not modified.
+The ten task IDs are linked in the packet, which retains the dated source URLs and observation provenance. The canonical review-task JSON remains byte-identical to its frozen blob `2a4a098a23910ebdf56d1507fe69e5d822848477`; this preserves compatibility with existing cross-level source audits. All ten tasks remain pending, with no reviewer identity/signature, approval or editorial-hold changes. The canonical shortlist is unchanged.
 
 Safeguards added:
 - `scripts/qa/audit_cefr1000_b1_cross_publisher_conflicts.py`
-- `tests/test_cefr1000_b1_cross_publisher_conflicts.py` — 26 adversarial tests
-- Parallel `b1-cross-publisher-level-sense-research-integrity` workflow job, added to the final release-readiness dependency list.
+- `tests/test_cefr1000_b1_cross_publisher_conflicts.py` (**27 adversarial tests**)
+- Parallel `b1-cross-publisher-level-sense-research-integrity` job, included in the fail-closed release-readiness dependency list.
 
-### Actual Actions evidence observed before this research commit
+### CI findings and repair
 
-- [Run 46778248409](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46778248409), head `67d27e86677e7c38cb498959f512270d57900194`: **15/15 jobs passed**. The five A1/A2/B1/B2/C1 structural jobs each completed successfully; their logs show the level-specific validator ran and `errors: []`. Cross-level task-ID checks, audio-evidence corruption checks and staging release-denial checks also passed. This is structural/staging QA, not independent review or launch approval.
-- [Run 46778210340](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46778210340), head `66b222787be2288d1bc13e9903de6f179d0f41bf`: **21/22 jobs passed; the human evidence/production gate failed closed as intended**. The research and structural jobs passed; the final gate log lists missing independent approvals, 2,000 George plus 2,000 Emma audio clips and real listening receipts, physical iPhone evidence, Pages measurements, production deployment and preservation receipts. This run is on the preceding staging commit, not the latest report-only commit.
+The first push-triggered Actions batch after the temporary task-file edit exposed compatibility failures: several established audits and regression suites correctly rejected the changed frozen review-task blob or changed task observation dates. The canonical task JSON has now been restored exactly to its previous blob; the new dated source URLs remain in the separate B1 research packet. The C1 current-task pin is reset to the restored baseline, the B1 audit checks the immutable task snapshot rather than requiring new URLs to be copied into that file, and the research note now includes the frozen source SHAs required by the shared evidence-note validator.
 
-The new B1 job has been wired into the parallel workflow. Its fresh Actions run ID and logs are pending verification after this commit; no pass is claimed yet.
+The failed temporary-version run [46790599509](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790599509) is not treated as a pass. Fresh Actions verification after this restoration commit is pending.
 
-### Updated canonical source-link inventory
+### Canonical source-link inventory (review-task file)
 
-| Level | Tasks with author-side source leads | URL references |
+| Level | Tasks with existing author-side source leads | URL references |
 |---|---:|---:|
 | A1 | 32 | 52 |
 | A2 | 15 | 32 |
-| B1 | 20 | 43 |
+| B1 | 15 | 17 |
 | B2 | 23 | 54 |
 | C1 | 42 | 99 |
-| **Total** | **132** | **280** |
+| **Total** | **127** | **254** |
 
-There are **192 unique URLs** across these 132 source-lead tasks. These are author-side leads, not independent checks.
-
-
-### CI repair note after the 2026-12-02 research commit
-
-The first push-triggered Actions batch exposed a stale current-task-blob pin in `tools/audit_cefr1000_c1_dignity_harassment.py`: the source audit still expected the previous task-file blob `2a4a098a23910ebdf56d1507fe69e5d822848477`. The review-task file now legitimately includes ten additional dated source-link updates; no review or approval fields changed. The audit pin is updated to the new task blob `5950bdf90672958231a294aa42235df5c1f2548b`. The same repair commit corrects the new B1 audit's Git blob header separator to use an actual NUL byte.
-
-At the time of this report update, the new B1 research-integrity job in [run 46790599509](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790599509) is queued; the full fail-closed run has not produced conclusions yet. The provisional regression [run 46790598615](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598615) and structural/browser matrix [run 46790598731](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598731) are still in progress. No pass is claimed for these runs.
-
-Canonical source-link totals are corrected to **132 source-lead tasks, 280 URL references and 192 unique URLs** (A1 32/52, A2 15/32, B1 20/43, B2 23/54, C1 42/99).
+There are **183 unique URLs** across these 127 canonical task source leads. The ten new research records are a separate dated evidence packet and are not counted as changes to the canonical review-task source inventory.

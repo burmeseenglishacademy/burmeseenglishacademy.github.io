@@ -118,11 +118,19 @@ class B1CrossPublisherConflictTests(unittest.TestCase):
         labels={o["cefr_label"] for o in rec["source_observations"] if o["publisher"]=="Oxford University Press"}
         self.assertEqual(labels,{"B1","B2"})
 
-    def test_task_source_urls_include_packet_sources(self):
+    def test_packet_retains_source_urls_without_mutating_canonical_task(self):
         s,t,p=self.fresh()
-        task=next(x for x in t["tasks"] if x["task_id"]==p["records"][0]["task_id"])
-        task["source_evidence_urls"]=[]
-        self.assertTrue(any("not linked to the review task" in e for e in validate_data(s,t,p)))
+        rec=p["records"][0]
+        task=next(x for x in t["tasks"] if x["task_id"]==rec["task_id"])
+        self.assertTrue(rec["source_urls"])
+        self.assertEqual(task["review_status"],"PENDING_INDEPENDENT_REVIEW")
+        self.assertFalse(task["approval"])
+        self.assertEqual(validate_data(s,t,p),[])
+
+    def test_packet_source_url_list_is_required(self):
+        s,t,p=self.fresh()
+        p["records"][0]["source_urls"]=[]
+        self.assertTrue(any("source URL list does not exactly match observations" in e for e in validate_data(s,t,p)))
 
     def test_task_review_dimensions_remain_pending(self):
         s,t,p=self.fresh()
