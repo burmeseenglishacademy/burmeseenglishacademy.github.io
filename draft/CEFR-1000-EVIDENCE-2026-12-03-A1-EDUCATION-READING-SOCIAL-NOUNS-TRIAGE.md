@@ -2,17 +2,19 @@
 
 **Observed:** 2026-12-03  
 **Scope:** CEFR-1000 only; author-side research leads, not independent signoff.  
-**Status:** Not independently reviewed. All eight entries remain on editorial hold.
+**Status:** Not independently reviewed. All eight entries remain on editorial hold; only three task IDs are new to the research inventory in this tranche.
 
 ## Frozen inputs and provenance
 
 - Shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
 - Review-task blob SHA: `b69eb17ce4bef363c774024439c2e2f928e68500`
-- Research packet blob SHA: `7e330deaa8d38e887c6e5d5740ae9c622230a413`
+- Research packet blob SHA: `af78bdbac621024db8a5c7655c4a3d64caab2f0b`
 - Oxford University Press PDF: https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf
 - Cambridge sources are official publisher search-result extracts. Direct Cambridge page access was **not confirmed**; eight attempted opens were inaccessible through the web reader. The Oxford PDF was directly opened. Oxford list membership is headword/POS evidence only, not exact-sense CEFR verification.
 
-## Eight A1 task records
+## Eight A1 task records — five supplemental, three new task IDs
+
+Five records overlap the earlier A1 packet `draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json` (blob `3cbd317b291d22d2976efcf60a283b828750e262`): home, school, teacher, student and book. Their Cambridge A1 leads were already recorded on 2026-11-30. This tranche adds Oxford 3000 headword/POS corroboration, alternate Cambridge dictionary-edition extracts and editorial refinement; these five are **not new unique tasks**. The three new task IDs are house, friend and name. The packet labels this overlap record-by-record.
 
 | Headword | Task | Cambridge selected-sense label | Oxford 3000 list |
 |---|---|---|---|
