@@ -41,6 +41,9 @@ on:
       - 'draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json'
       - 'scripts/qa/audit_cefr1000_a1_body_parts.py'
       - 'tests/test_cefr1000_a1_body_parts.py'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A1-FAMILY-RELATIONSHIPS-EXACT-SENSE-TRIAGE.json'
+      - 'scripts/qa/audit_cefr1000_a1_family_relationships.py'
+      - 'tests/test_cefr1000_a1_family_relationships.py'
       - 'tools/validate_cefr1000_evidence_notes.py'
       - 'tests/test_cefr1000_evidence_notes.py'
       - 'cefr-vocabulary.js'
@@ -158,6 +161,21 @@ jobs:
         run: python tests/test_cefr1000_a1_body_parts.py
       - name: Validate frozen A1 Cambridge exact senses, Oxford A1 placements and pending review state
         run: python scripts/qa/audit_cefr1000_a1_body_parts.py
+
+  a1-family-relationships-research-audit:
+    name: A1 family/relationship source and no-approval integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Run A1 family/relationship adversarial tests
+        run: python tests/test_cefr1000_a1_family_relationships.py
+      - name: Audit Cambridge/Oxford exact-sense conflicts and pending review provenance
+        run: python scripts/qa/audit_cefr1000_a1_family_relationships.py
 
   a1-yes-no-exact-sense-research-audit:
     name: A1 yes/no/please/hello/goodbye and foundational noun/verb research packet integrity (author-side only)

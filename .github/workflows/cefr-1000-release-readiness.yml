@@ -11,6 +11,7 @@ on:
       - "scripts/qa/validate_cefr1000_ai_review_register.py"
       - "tests/test_cefr1000_ai_review_register.py"
       - "draft/CEFR-1000-RELEASE-GATE-EVIDENCE.json"
+      - "draft/CEFR-1000-STAGING-REPORT.md"
       - "scripts/qa/validate_cefr_1000_release.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-CROSS-PUBLISHER-TRIAGE-02.json"
       - "scripts/qa/audit_cefr1000_c1_second_pass.py"
@@ -314,6 +315,21 @@ jobs:
         run: python tests/test_cefr1000_a1_body_parts.py
       - name: Validate frozen Cambridge/Oxford body-part evidence and pending review state
         run: python scripts/qa/audit_cefr1000_a1_body_parts.py
+
+  a1-family-relationships-exact-sense-research-integrity:
+    name: A1 family/relationship exact-sense and bilingual evidence integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run A1 family/relationship source and no-approval adversarial tests
+        run: python tests/test_cefr1000_a1_family_relationships.py
+      - name: Validate Cambridge/Oxford conflicts and preserved pending task provenance
+        run: python scripts/qa/audit_cefr1000_a1_family_relationships.py
 
   a1-locomotion-sense-conflict-research-integrity:
     name: A1 locomotion and daily-verb cross-publisher evidence integrity (author-side only)

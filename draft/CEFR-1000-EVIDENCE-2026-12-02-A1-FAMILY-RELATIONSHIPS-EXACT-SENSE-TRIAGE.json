@@ -3,7 +3,7 @@
   "scope": "CEFR-1000 ONLY",
   "created_on": "2026-12-02",
   "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
-  "purpose": "Twelve frozen A1 family-and-relationship noun entries were compared against Cambridge exact-sense CEFR labels, Oxford 3000 headword/POS and Oxford Advanced Learner's Dictionary topic tags. The packet records Myanmar and example QA prompts, sense boundaries, source disagreements and unlisted related-headword leads only. It does not change, review or approve any shortlist row.",
+  "purpose": "Twelve frozen A1 family-and-relationship noun entries were compared against Cambridge exact-sense CEFR labels, Oxford 3000 headword/POS and Oxford Advanced Learner's Dictionary topic tags. The packet records Myanmar and example QA prompts, sense boundaries, source disagreements and unlisted related-headword leads only. It does not change, review or approve any shortlist row. Existing source URLs, observation dates and source blob provenance already present in the separate independent-review task file are snapshotted and preserved; their presence is not treated as independent review or approval.",
   "frozen_inputs": {
     "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
     "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
@@ -28,7 +28,8 @@
     "records_with_burmese_qa_prompts": 12,
     "records_with_example_grammar_prompts": 12,
     "adjacent_unlisted_candidates": 3,
-    "independent_approvals": 0
+    "independent_approvals": 0,
+    "existing_task_source_records_preserved": 1
   },
   "interpretation": {
     "cefr": "Cambridge A1/A2 labels are recorded for the selected noun senses. Oxford 3000 labels are headword/POS-level evidence only; Oxford Advanced Learner's Dictionary Family and relationships a1 tags are topic context, not exact-sense CEFR certification. LanguageCert's A1 band is limited to its Young Learners ESOL syllabus. These sources disagree for grandmother, grandfather, aunt and uncle; the project level remains unadjudicated.",
@@ -329,7 +330,20 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [
+          "https://dictionary.cambridge.org/us/dictionary/learner-english/family"
+        ],
+        "source_observed_on": "2026-11-30",
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0025",
@@ -378,7 +392,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0026",
@@ -427,7 +452,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0087",
@@ -506,7 +542,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0148",
@@ -571,7 +618,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0149",
@@ -636,7 +694,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0150",
@@ -701,7 +770,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0151",
@@ -765,7 +845,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0152",
@@ -845,7 +936,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0153",
@@ -925,7 +1027,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0154",
@@ -1006,7 +1119,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     },
     {
       "task_id": "CEFR1000-A1-0155",
@@ -1086,7 +1210,18 @@
       "independent_reviewer": null,
       "independent_signoff": false,
       "release_approval": false,
-      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "task_snapshot": {
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      }
     }
   ]
 }

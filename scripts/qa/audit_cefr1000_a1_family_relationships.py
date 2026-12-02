@@ -12,7 +12,7 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-FAMILY-RELATIONSHIPS-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
-PACKET_SHA = "e09128be8d6d2a02b21d5ae7066b78d3259b4d8e"
+PACKET_SHA = "08240ff6b3c2cb99d67f8c6a076acffac9a0d70e"
 DATE = "2026-12-02"
 EXPECTED = {
     "family": "CEFR1000-A1-0024",
@@ -53,7 +53,7 @@ def read_json(path):
 
 def git_blob_sha(path):
     raw = path.read_bytes()
-    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
 
 def validate_data(shortlist, tasks, packet):
     errors = []
@@ -129,8 +129,11 @@ def validate_data(shortlist, tasks, packet):
             continue
         if task.get("review_status") != "PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False:
             errors.append(f"{word}: task must remain pending/unapproved")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            errors.append(f"{word}: canonical review-task evidence fields must remain untouched")
+        task_snapshot = {key: task.get(key) for key in ("source_blob_sha","shortlist_blob_sha","source_evidence_urls","source_observed_on","review_status","reviewer_assigned","reviewer_identity","reviewer_signed_at","approval")}
+        if record.get("task_snapshot") != task_snapshot:
+            errors.append(f"{word}: pre-existing source URLs/dates/provenance or review-task snapshot changed")
+        if task.get("reviewer_assigned") is not None:
+            errors.append(f"{word}: reviewer assignment cannot be fabricated")
         if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None:
             errors.append(f"{word}: reviewer identity/signature cannot be fabricated")
         for field in REVIEW_FIELDS:

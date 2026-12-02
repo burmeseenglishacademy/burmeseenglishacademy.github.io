@@ -92,18 +92,24 @@ class A1FamilyRelationshipTests(unittest.TestCase):
                 self.assertIs(obs["independent_review"], False)
                 self.assertEqual(obs["direct_page_access"], "NOT_CONFIRMED_SEARCH_INDEX_ONLY")
 
-    def test_tasks_remain_pending_with_empty_canonical_evidence_fields(self):
+    def test_existing_task_source_urls_dates_and_provenance_are_preserved(self):
         _, tasks, packet = self.fresh()
         task_by_id = {t["task_id"]: t for t in tasks["tasks"]}
         for record in packet["records"]:
             task = task_by_id[record["task_id"]]
+            snapshot = {key: task.get(key) for key in ("source_blob_sha","shortlist_blob_sha","source_evidence_urls","source_observed_on","review_status","reviewer_assigned","reviewer_identity","reviewer_signed_at","approval")}
+            self.assertEqual(record["task_snapshot"], snapshot)
             self.assertEqual(task["review_status"], "PENDING_INDEPENDENT_REVIEW")
             self.assertIs(task["approval"], False)
-            self.assertEqual(task["source_evidence_urls"], [])
-            self.assertIsNone(task["source_observed_on"])
+            self.assertIsNone(task["reviewer_assigned"])
             self.assertIsNone(task["reviewer_identity"])
             self.assertIsNone(task["reviewer_signed_at"])
             self.assertTrue(all(task[k] == "PENDING" for k in ("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")))
+
+    def test_mutating_preexisting_task_source_provenance_is_rejected(self):
+        s, t, p = self.fresh()
+        t["tasks"][0]["source_observed_on"] = "2099-01-01"
+        self.assertTrue(validate_data(s, t, p))
 
     def test_wordnet_and_named_entity_clearance_are_not_claimed(self):
         _, _, packet = self.fresh()
