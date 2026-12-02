@@ -37,3 +37,22 @@ The first-person subject-pronoun sense is A1, but the canonical shortlist stores
 3. Resolve the a/an headword-versus-sense counting policy and uppercase I correction through an explicitly authorised canonical edit; do not change the frozen manifest in this packet.
 4. Complete historical WordNet lineage and named-entity/homonym screening with versioned provenance.
 5. Keep audio listening, device QA, hosting and release gates separate; none is evidenced by this packet.
+
+  
+## Retained source URLs and frozen provenance
+
+Cambridge references below are official indexed search-result extracts observed on 2026-12-02; direct Cambridge page access was not confirmed:
+- https://dictionary.cambridge.org/us/dictionary/english/a
+- https://dictionary.cambridge.org/dictionary/english/an
+- https://dictionary.cambridge.org/us/dictionary/english/be
+- https://dictionary.cambridge.org/us/dictionary/english/i
+
+Oxford reference directly opened and line-inspected (headword/POS placement only):
+- https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf
+
+Frozen source/provenance SHA-1 blob identifiers:
+- shortlist: 475e68ae17ab97bd937e73e5ce4794e0dcd76551
+- independent-review tasks: 2a4a098a23910ebdf56d1507fe69e5d822848477
+- A1 editorial starter: ff1e93f60828ef2f94c9146522ce94075183b0ae
+- prior Oxford A1 packet: 58f3e5f786c86f16979c562249c1688c63f5f2e1
+- AI Review Register (read-only): 6715f28206a8d3d000294e8cbfc27685b4e60890

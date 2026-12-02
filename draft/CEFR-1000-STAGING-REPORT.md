@@ -1505,3 +1505,16 @@ The four tasks remain PENDING_INDEPENDENT_REVIEW and PENDING_AI_REVIEW. The sour
 - [Fail-closed release QA run 46890397912](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46890397912) — **failure at the final Human evidence and production release gates job**, as required while evidence is missing. Its log explicitly reports absent independent signoff, complete George/Emma British audio manifests and real listening for 2,000 clips per voice, browser/mobile test-run evidence, physical iPhone Safari attestation, dated GitHub Pages measurements, confirmed deployment and preservation receipts for 54 lessons plus the separate IELTS bank and established George/Emma production audio. The whole-manifest structural job in this run passed and logged A1=200, A2=200, B1=200, B2=200, C1=200. This failure is a truthful release blocker, not a structural-test failure.
 
 These CI runs predate the new four-entry A1 research packet and its dedicated workflow job. The next push must verify the new audit/test job in an actual run. All 1,000 entries remain on editorial hold; independently checked=0; independently approved=0; AI PASS=0; release-eligible=0.
+
+  
+## Provenance-validator correction and A1 regression integration — 2 December 2026
+
+The first CI run of the new A1 note exposed a genuine documentation-integrity failure: the shared evidence-note validator requires retained source URLs and at least one 40-character provenance SHA in each Markdown note. The JSON packet had both, but the Markdown note did not. The note now explicitly lists the four Cambridge URLs, the directly inspected Oxford PDF URL and five frozen blob SHAs. Cambridge is still labelled as search-extract-only; no direct-page verification is claimed.
+
+The new A1 author-side workflow job now also runs the pre-existing 10-word A1 pronoun/determiner packet audit and adversarial tests. This closes a previous CI integration gap: that older packet/test existed but was not part of the fail-closed release-readiness workflow.
+
+Observed failures that prompted the correction:
+- [Staging structural checks run 46893244153](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46893244153), job “Fail-closed provisional review provenance” (job 143502670469), failed only at the shared evidence-note validator because the new Markdown note lacked a retained source URL and 40-character SHA. The log had already reported provisional intake consistency and zero independent approvals.
+- [Go-live evidence QC run 46893244311](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46893244311), job “documentary-launch-gate” (job 143502671480), also stopped at the same missing-URL/SHA note validation. No deployment was attempted.
+
+The corrected note and integrated A1 audit/tests are in the next staging commit; their post-fix CI outcome must be read from the subsequent run before claiming a pass.

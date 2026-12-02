@@ -124,6 +124,9 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-ARTICLES-COPULA-FIRST-PERSON-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a1_articles_copula_first_person.py"
       - "tests/test_cefr1000_a1_articles_copula_first_person.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-PRONOUNS-DETERMINERS-EXACT-SENSE-TRIAGE.json"
+      - "tools/audit_cefr1000_a1_pronouns_determiners.py"
+      - "tests/test_cefr1000_a1_pronouns_determiners.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
   workflow_dispatch:
 
@@ -591,3 +594,7 @@ jobs:
         run: python tests/test_cefr1000_a1_articles_copula_first_person.py
       - name: Validate frozen Cambridge/Oxford A1 evidence and pending review state
         run: python scripts/qa/audit_cefr1000_a1_articles_copula_first_person.py
+      - name: Run existing A1 pronoun/determiner adversarial tests
+        run: PYTHONPATH=. python tests/test_cefr1000_a1_pronouns_determiners.py
+      - name: Validate existing A1 pronoun/determiner source packet
+        run: python tools/audit_cefr1000_a1_pronouns_determiners.py
