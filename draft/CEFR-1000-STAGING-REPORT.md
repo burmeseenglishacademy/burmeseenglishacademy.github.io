@@ -1110,3 +1110,24 @@ At report preparation, corrected current-head runs were still queued/pending; no
 6. No production deployment evidence exists.
 
 No merge, production deployment, main-branch change or production asset modification was made. This remains staging-only and fail-closed.
+
+
+## Corrected C1 integrity pass — latest snapshot (2 December 2026)
+
+**Branch head before this report update:** `e4ecac634daa69690678ca5d3e7da9166e8d137c`  
+**Main:** `dca0db7aa30118ecc18350db8dc406e6cac91554` (unchanged)  
+**Current register blob:** `c2128cd26e2602d57ee67c8813234b327dce921e`  
+**C1 packet blob:** `3d695d060cc9757320bf23e1ddf818e366f63195`.
+
+A C1 tranche audit exposed two provenance mistakes in the new packet: the review-task SHA and starter-source SHA had been transcribed incorrectly, and the adversarial test expected unpadded task IDs while the canonical IDs are zero-padded (0826–0835). The packet's frozen task/source SHAs and all ten row source SHAs were corrected; the C1 audit now checks the actual frozen starter SHA; the task-ID test now expects the exact canonical IDs. The AI register's C1 packet binding and the AI release evidence's register SHA were then refreshed.
+
+The first C1 test run (run `46818699612`) failed on those two test/audit issues; that failure is retained as history and is not counted as a passing run. A separate integration run (run `46818313784`) also exposed a stale B1 audit invariant hard-coded to 45 AI holds/955 pending. That invariant was corrected to 55 holds/945 pending in `scripts/qa/audit_cefr1000_b1_next_tranche.py`. In the subsequent run `46818699612`, the B1 next-tranche tests and audit both passed, but the C1 tranche tests failed as described above.
+
+**Corrected current-head checks were still queued/pending at report preparation; no final success is claimed:**
+- [AI review-register integrity run 46818903667](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818903667) — queued on the corrected C1 packet/register.
+- [AI-reviewed release-readiness run 46818908206](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818908206) — pending; AI source-binding plus A1–C1 structural jobs queued.
+- [Browser/structural regression run 46818908300](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818908300) — queued; browser suites not yet concluded.
+- [Five-level structural QA run 46818908303](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818908303) — queued.
+- [Fail-closed QA run 46818903639](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818903639) — pending.
+
+Current editorial counts remain unchanged: A1 10 AI HOLD/190 pending; A2 15/185; B1 10/190; B2 10/190; C1 10/190. Total 55 AI HOLD, 945 pending, 0 AI PASS, 0 independently approved. No shortlist/task approval flags, main branch, production assets, merge or deployment were changed.
