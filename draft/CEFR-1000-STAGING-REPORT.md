@@ -23,13 +23,25 @@ The separate AI Review Register now contains **75 source-packet-bound AI assessm
 ## Latest verified AI-review and release-preflight CI — 2 December 2026
 
 - [AI review-register integrity run 46836657694](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836657694) — **success** on commit `35df31887b63a27c68596e77e39e326f1859cb8d`. The source-bound validator reported 75 AI assessments (75 HOLD, 0 PASS), 925 pending, and no human/release approvals. The AI-register adversarial suite passed 32 tests; B2 28; A1 common-verb 32; A2 cross-publisher 47; B1 next-tranche 24; C1 cross-publisher 10; C1 third-tranche 13. Both C1 third-tranche audit and B1 source audit passed.
-- [AI-reviewed release-readiness run 46837064953](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46837064953) — **success** on commit `ac45ae401b70193d0f2021888066ec15e97510ab`. AI source-binding integrity, all five parallel A1–C1 structural jobs and the AI-profile staging-only assertion passed. The final AI-reviewed release evidence gate was **skipped** because this was a push/preflight run, not an authorized final verification.
+- [AI-reviewed release-readiness run 46837912709](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46837912709) — **success** on commit `7fc03f905ba97aedfe99e171a6ef515ca9f79979`. AI source-binding integrity, all five parallel A1–C1 structural jobs and the AI-profile staging-only assertion passed. The final AI-reviewed release evidence gate was **skipped** because this was a push/preflight run, not an authorized final verification.
 - [Five-level staging structural QA run 46836316353](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836316353) — **success** on commit `f6fae93b78af71d0bab2fb032bcd903f957b4213`.
 - [Intermediate AI release workflow run 46836786132](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836786132) failed because the workflow referenced C1 next-tranche test/audit files that do not exist. Those nonexistent targets were removed; the corrected workflow run 46837064953 passed.
 
 The latest C1 third-tranche audit now explicitly requires the packet to retain limitations that historical WordNet lineage is unrecovered, named-entity/homonym screening is not exhaustive, and independent human/audio/device/release signoff is not claimed. The B1 next-tranche audit's stale global count assertion was corrected from 65/935 to 75/925. The C1 third-tranche tests and audit were added to the AI-register workflow; C1 next- and third-tranche evidence checks are included only where actual scripts/tests exist.
 
 **Current release blockers remain:** 925 AI assessments pending; all 75 completed AI assessments held; 0 independently checked/approved; no final shortlist George/Emma audio candidates or ASR verification; no physical iPhone Safari evidence; no final-manifest browser regression; no measured Pages artifact/build/bandwidth headroom; no formal production-preservation hash receipt; no production deployment. Automated browser simulations do not establish physical iPhone testing.
+
+## AI-reviewed profile boundary: vocabulary review versus device/audio signoff — 2 December 2026
+
+The AI-reviewed first-release choice removes independent human vocabulary review as a launch prerequisite; it does **not** waive the user's separate real-audio-listening or physical-iPhone requirements. The policy and validator now make this distinction explicit:
+
+- AI vocabulary assessment remains author-side and non-independent. The public label must be **AI-reviewed**; no human vocabulary approval is claimed.
+- A real listener must sign off all **3,992 unique George/Emma MP3 files** covering **4,000 headword/example voice-use slots**, with reviewer identity, timezone-aware timestamp, evidence URL and SHA-256.
+- A separate **physical iPhone Safari** review is mandatory (not simulator), with device model, iOS/Safari versions, tester, date, routes, pass/fail results and evidence URL/SHA-256.
+- The AI release validator now rejects a release candidate if either signoff is missing. Machine ASR and mobile WebKit cannot substitute for those checks.
+
+[AI-reviewed release-readiness run 46837912709](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46837912709) passed the updated source-binding/no-approval checks, all five level-structure jobs and the staging-only fail-closed assertion. Its AI release test suite passed 15 tests, including synthetic full-evidence acceptance and negative tests for missing real listening and physical iPhone evidence. The final release evidence gate was skipped, as expected for a staging push. No real listening or physical iPhone signoff is present yet.
+
 
 The review-task file contains 1,000 tasks, 254 source-URL references (183 unique URLs) across 127 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
