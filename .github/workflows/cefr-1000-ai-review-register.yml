@@ -10,6 +10,10 @@ on:
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.md'
+      - 'scripts/qa/audit_cefr1000_a2_foundational_level_sense_conflicts.py'
+      - 'tests/test_cefr1000_a2_foundational_level_sense_conflicts.py'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.md'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json'
@@ -57,6 +61,10 @@ jobs:
         run: python tests/test_cefr1000_a2_cross_publisher.py
       - name: Audit A2 cross-publisher packet provenance and pending-state boundary
         run: python scripts/qa/audit_cefr1000_a2_cross_publisher.py
+      - name: Run A2 foundational level/sense conflict adversarial tests
+        run: python tests/test_cefr1000_a2_foundational_level_sense_conflicts.py
+      - name: Audit A2 foundational Cambridge/Oxford level conflicts and pending-state boundary
+        run: python scripts/qa/audit_cefr1000_a2_foundational_level_sense_conflicts.py
       - name: Run B1 next-tranche source integrity suite
         run: python tests/test_cefr1000_b1_next_tranche.py
       - name: Audit B1 next-tranche exact-sense evidence and AI HOLD bindings
