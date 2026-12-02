@@ -34,6 +34,27 @@ class A1EducationSocialNounTests(unittest.TestCase):
         self.assertEqual(len(p["records"]), 8)
         self.assertEqual({r["headword"] for r in p["records"]}, set(EXPECTED))
 
+    def test_five_records_are_explicitly_supplemental_not_new(self):
+        _, _, p = self.fresh()
+        overlap = p["prior_research_overlap"]
+        self.assertEqual(set(overlap["overlap_task_ids"]), {"CEFR1000-A1-0023", "CEFR1000-A1-0027", "CEFR1000-A1-0028", "CEFR1000-A1-0029", "CEFR1000-A1-0030"})
+        self.assertEqual(len(overlap["overlap_task_ids"]), 5)
+
+    def test_only_house_friend_name_are_new_task_ids(self):
+        _, _, p = self.fresh()
+        self.assertEqual(set(p["prior_research_overlap"]["new_task_ids"]), {"CEFR1000-A1-0062", "CEFR1000-A1-0077", "CEFR1000-A1-0078"})
+        self.assertEqual(len(p["prior_research_overlap"]["new_task_ids"]), 3)
+
+    def test_prior_packet_blob_sha_is_pinned(self):
+        _, _, p = self.fresh()
+        self.assertEqual(p["prior_research_overlap"]["prior_packet_blob_sha"], "3cbd317b291d22d2976efcf60a283b828750e262")
+
+    def test_record_level_overlap_flags_match_the_prior_packet(self):
+        _, _, p = self.fresh()
+        prior = {"home", "school", "teacher", "student", "book"}
+        for r in p["records"]:
+            self.assertIs(r["prior_research_overlap"]["prior_task_record"], r["headword"] in prior)
+
     def test_all_eight_are_frozen_a1_noun_tasks(self):
         _, _, p = self.fresh()
         for r in p["records"]:
