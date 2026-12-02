@@ -1239,3 +1239,14 @@ The first post-integration AI-register run also found an outdated count in the e
 - [AI-reviewed release readiness run 46828050857](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46828050857) — in progress at report time; source-bound AI-register job had not completed.
 
 The corrected C1 audit is queued for the next CI run. Overall register remains 65 AI reviewed, all HOLD, 935 pending, 0 PASS, 0 independently approved, 0 release-eligible.
+
+
+## AI release evidence-count schema repair — 2 December 2026
+
+The integrated AI-reviewed release preflight successfully validated the 65-row AI register and all five level-specific structural jobs, but its fail-closed staging assertion found that the gate-evidence count object omitted the required `total: 1000` field. The evidence object has been corrected to exactly mirror the register validator's expected shape: total 1,000; AI reviewed 65; pending 935; HOLD 65; PASS 0. The release gate remains STAGING_HOLD_NOT_RELEASE_READY; no deployment or release approval is asserted.
+
+- [AI-reviewed release readiness run 46828168721](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46828168721) — AI source-binding/no-approval job succeeded and all five A1–C1 structural jobs succeeded; the staging fail-closed assertion failed only because the evidence count object lacked total 1,000. Final release verification was skipped as designed.
+- [AI review register integrity run 46828168690](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46828168690) — success, including the 65-row source-bound register validator, adversarial AI-review tests, and B1/C1 tranche integrity checks.
+- [Five-level structural run 46828168611](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46828168611) — success; all 15 jobs passed.
+
+The count-schema repair is queued for a fresh run. Audio/ASR, final-manifest automated browser QA, hosting measurements, preservation hashes and production deployment remain outstanding.
