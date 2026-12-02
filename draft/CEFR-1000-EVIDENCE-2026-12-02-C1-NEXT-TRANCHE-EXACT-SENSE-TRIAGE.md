@@ -1,6 +1,9 @@
 # C1 next-tranche exact-sense and CEFR triage
 
 **Observed:** 2 December 2026  
+**Observation date (ISO):** 2026-12-02  
+**Provenance SHA:** a691a354310aca9b2580963e2f30cfa0f3a21dea  
+**Source URLs:** https://dictionary.cambridge.org/dictionary/english/ ; https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000  
 **Scope:** CEFR1000-C1-0801–0810  
 **Status:** author-side research only; not independent review or approval
 

@@ -1178,3 +1178,17 @@ No audio candidate generation/ASR, final-manifest browser pass, hosting measurem
 A new author-side packet covers CEFR1000-C1-0801–0810: tribute, trigger, racism, signature, abortion, consistently, conversion, copyright, diverse and exclusively. It records Cambridge exact-sense labels where captured, Oxford wordlist headword/POS labels, dictionary definition URLs, retrieval references, Myanmar gloss observations and example grammar notes. Four publisher-level conflicts were found; trigger and copyright have no Cambridge CEFR label in the returned extract; racism and diverse are B2/B2. The C1/C1 cases abortion and exclusively remain held pending historical WordNet/source-lineage and exhaustive named-entity/homonym checks.
 
 This packet is author-side research only and is not yet integrated into the AI Review Register. Therefore the AI register count remains **55/1,000 reviewed, 55 HOLD, 945 pending, 0 PASS, 0 independently approved**. The canonical shortlist and review tasks remain unchanged. Cambridge pages were not confirmed open; Oxford labels are headword/POS only. No CI success is claimed for this new packet until its audit is wired into the workflow and run.
+
+
+## CI evidence and provenance-note repair — 2 December 2026
+
+On commit `ff3d2f4620467e1907969afea0f3f9e07629c7fa`, the new evidence note was picked up by the existing evidence-note validator. The first run correctly rejected the Markdown note because it lacked an ISO observation date, retained source URL and 40-character provenance SHA. Those fields have now been added to the C1 packet Markdown; the next staging run must confirm the repair.
+
+- [Independent evidence gate run 46827105618](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105618) — **success**; it correctly asserted that authenticated release evidence is missing and verified controlled release denial. Artifact: [15576289973](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105618/artifacts/15576289973).
+- [Go-live evidence QC run 46827105665](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105665) — **failure**, specifically because the new Markdown note lacked the three provenance fields listed above; no deployment occurred.
+- [Staging structural checks run 46827105605](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105605) — **failure** in the provisional evidence-note provenance job for the same reason; all five level-structure jobs and the release-preflight default-deny check succeeded.
+- [Fail-closed QA run 46827105623](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105623) — at report time, 4/24 jobs had completed successfully, including A2, B1 and existing C1 research-integrity checks; remaining jobs were still running.
+- [Browser/staging regression run 46827105690](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105690) — 16 jobs were still in progress at report time; no final pass is claimed.
+- [Five-level structural run 46827105731](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105731) — queued at report time.
+
+The new C1 packet is still research-only and not integrated into the AI Review Register; AI register totals remain 55 assessed, 55 HOLD, 945 pending, 0 PASS and 0 independently approved. No main-branch or production assets were modified.
