@@ -5,6 +5,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parents[2]
 S=ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"; T=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"; R=ROOT/"draft/CEFR-1000-AI-REVIEW-REGISTER.json"; P=ROOT/"draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json"
+PACKET_TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 EXPECTED={"independent":("CEFR1000-B1-0402","B2"),"wonder":("CEFR1000-B1-0404","B1"),"clearly":("CEFR1000-B1-0406","A2"),"imagine":("CEFR1000-B1-0408","B1"),"cancer":("CEFR1000-B1-0410","B1"),"protect":("CEFR1000-B1-0421","B1"),"secret":("CEFR1000-B1-0422","B1"),"address":("CEFR1000-B1-0423","A1"),"learning":("CEFR1000-B1-0425","B2"),"anyway":("CEFR1000-B1-0426","A2")}
 FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
 def read(p): return json.loads(p.read_text(encoding="utf-8"))
@@ -15,7 +17,7 @@ def validate(s,t,p,r):
  if p.get("scope")!="CEFR-1000 ONLY" or p.get("status")!="AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION": e.append("packet scope/status")
  if p.get("created_on")!="2026-12-02" or prov.get("observed_on")!="2026-12-02": e.append("observation date")
  if prov.get("independent_reviewer") is not None or prov.get("independent_signoff") is not False: e.append("independent signoff boundary")
- if frozen.get("shortlist_blob_sha")!=blob(S) or frozen.get("review_tasks_blob_sha")!=blob(T): e.append("frozen shortlist/task SHA")
+ if frozen.get("shortlist_blob_sha")!=blob(S) or frozen.get("review_tasks_blob_sha")!=PACKET_TASKS_SHA or blob(T)!=CURRENT_TASKS_SHA: e.append("packet-era/current shortlist-task SHA boundary")
  rows=p.get("records",[])
  if len(rows)!=10 or {x.get("headword") for x in rows}!=set(EXPECTED): e.append("exact ten-word set")
  ss={(x["level"],x["word"]):x for x in s["entries"]}; tt={x["task_id"]:x for x in t["tasks"]}; rr={x["task_id"]:x for x in r["entries"]}
