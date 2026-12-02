@@ -1131,3 +1131,43 @@ The first C1 test run (run `46818699612`) failed on those two test/audit issues;
 - [Fail-closed QA run 46818903639](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818903639) — pending.
 
 Current editorial counts remain unchanged: A1 10 AI HOLD/190 pending; A2 15/185; B1 10/190; B2 10/190; C1 10/190. Total 55 AI HOLD, 945 pending, 0 AI PASS, 0 independently approved. No shortlist/task approval flags, main branch, production assets, merge or deployment were changed.
+
+
+## Verified AI-register integrity and latest release-preflight queue — 2 December 2026
+
+**Staging branch head before this report update:** `8c5c9e2fa01721c3ed25fc3687d2c310fdee9d92`  
+**Main branch:** `dca0db7aa30118ecc18350db8dc406e6cac91554` (unchanged).
+
+<badge>PASS — AI register integrity</badge> [Run 46818903667](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818903667) completed successfully on commit `e9af05c29af2eb90e71f610ec7900f1f844b4e89`. The job validated 55 source-packet-bound AI assessments (55 HOLD, 0 PASS), 945 pending and no human/release approval writes. All steps passed:
+- AI register adversarial tests: 26/26
+- B2 third-tranche source tests: 28/28
+- A1 common-verb source tests: 32/32
+- A2 cross-publisher source tests: 47/47
+- B1 next-tranche source tests: 24/24
+- C1 cross-publisher tranche tests: 10/10
+- C1 source/AI-HOLD audit: PASS
+- B1 source/AI-HOLD audit: PASS
+- A2 source/provenance audit: PASS
+
+The run's result was recorded in `draft/CEFR-1000-AI-RELEASE-GATE-EVIDENCE.json` with job ID `143247376229`. This validates the AI register and its source/approval boundaries only; it does not make any entry AI PASS or release-ready.
+
+### Current editorial counts (unchanged)
+
+| Level | Written | AI reviewed | AI HOLD | AI PASS | Pending AI review | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| A2 | 200 | 15 | 15 | 0 | 185 | 0 |
+| B1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| B2 | 200 | 10 | 10 | 0 | 190 | 0 |
+| C1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| **Total** | **1,000** | **55** | **55** | **0** | **945** | **0** |
+
+### Remaining current-head CI
+
+The AI-reviewed release-preflight and structural/browser jobs have not concluded at report preparation:
+- [AI-reviewed release readiness run 46819182625](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46819182625) — pending; AI source binding and A1–C1 structural matrix.
+- [Staging structural/browser run 46819182427](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46819182427) — queued.
+- [Five-level structural run 46819182446](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46819182446) — queued.
+- [Fail-closed QA run 46819062736](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46819062736) — pending.
+
+No audio candidate generation/ASR, final-manifest browser pass, hosting measurement, preservation receipt or production deployment has been verified. The 54 lessons, separate IELTS bank, existing production audio and privacy assets remain untouched. No merge or main-branch change was made. Status remains **STAGING ONLY — NOT RELEASE READY**.
