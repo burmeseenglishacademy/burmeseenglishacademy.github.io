@@ -1219,3 +1219,13 @@ The first integrated AI-register run on commit `71b79e9c17bada85726b6d3917f21644
 - [Staging structural QA run 46827748333](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827748333) — source-bound AI-register job also encountered the same stale tests; browser jobs were still running at report time.
 
 Current register: 65 AI reviewed, 65 HOLD, 935 pending, 0 PASS, 0 independently approved; release-eligible remains zero.
+
+
+## Cross-packet AI-count assertion repair — 2 December 2026
+
+The next AI-review run exposed one additional stale summary assertion in the existing B1 next-tranche audit: it still expected the previous register total of 55 HOLD / 945 pending. The C1 integration correctly increased the shared register to 65 HOLD / 935 pending, so the B1 audit was updated to assert the current global total while keeping its B1-specific 10/190 counts unchanged.
+
+- [AI register integrity run 46827931546](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827931546) — failed in the B1 next-tranche source-integrity test because of that stale global-count assertion; the C1-integrated AI register source-binding job in [run 46827931532](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827931532) completed its source-bound register job successfully.
+- [AI-reviewed release readiness run 46827931534](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827931534) — still running at report time; no final pass is claimed.
+
+The corrected B1 audit is queued for verification in the next workflow run. Current counts remain 65 AI reviewed, all 65 HOLD, 935 pending, 0 PASS, 0 independently approved and 0 release-eligible.
