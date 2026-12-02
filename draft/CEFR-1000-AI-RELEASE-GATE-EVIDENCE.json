@@ -22,7 +22,7 @@
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
     "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
     "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
-    "ai_review_register_blob_sha": "12007cf05dcc55cfb361187fc683577445722ea5"
+    "ai_review_register_blob_sha": "e7879ec2279b5b3cddc1822c5d7f23b493c76afb"
   },
   "gates": {
     "ai_editorial_review": {
@@ -30,9 +30,9 @@
       "required_assessments": 1000,
       "current_counts": {
         "total": 1000,
-        "ai_reviewed": 65,
-        "pending": 935,
-        "hold": 65,
+        "ai_reviewed": 75,
+        "pending": 925,
+        "hold": 75,
         "pass": 0
       },
       "source_packet_paths": [
@@ -40,7 +40,8 @@
         "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
       ],
       "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved",
       "latest_integrity_run": {
@@ -188,7 +189,7 @@
     }
   },
   "current_blockers": [
-    "Only 65 of 1,000 entries have AI assessments; all 65 remain HOLD and 935 are pending.",
+    "Only 75 of 1,000 entries have AI assessments; all 75 remain HOLD and 925 are pending.",
     "George and Emma final British-English audio has not been generated; complete manifests, media-integrity reports and ASR reports are missing.",
     "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
@@ -228,28 +229,28 @@
       },
       "C1": {
         "total": 200,
-        "ai_reviewed": 20,
-        "pending": 180,
-        "hold": 20,
+        "ai_reviewed": 30,
+        "pending": 170,
+        "hold": 30,
         "pass": 0
       }
     },
     "latest_ai_register_integration": {
       "observed_on": "2026-12-02",
-      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
-      "packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
+      "packet_blob_sha": "b764aeb913d64daeebf3abc7dd53e4c227d27181",
       "records_added": 10,
       "task_ids": [
-        "CEFR1000-C1-0801",
-        "CEFR1000-C1-0802",
-        "CEFR1000-C1-0803",
-        "CEFR1000-C1-0804",
-        "CEFR1000-C1-0805",
-        "CEFR1000-C1-0806",
-        "CEFR1000-C1-0807",
-        "CEFR1000-C1-0808",
-        "CEFR1000-C1-0809",
-        "CEFR1000-C1-0810"
+        "CEFR1000-C1-0811",
+        "CEFR1000-C1-0812",
+        "CEFR1000-C1-0813",
+        "CEFR1000-C1-0814",
+        "CEFR1000-C1-0815",
+        "CEFR1000-C1-0816",
+        "CEFR1000-C1-0817",
+        "CEFR1000-C1-0818",
+        "CEFR1000-C1-0819",
+        "CEFR1000-C1-0820"
       ],
       "all_ai_hold": true,
       "release_eligible": 0,
