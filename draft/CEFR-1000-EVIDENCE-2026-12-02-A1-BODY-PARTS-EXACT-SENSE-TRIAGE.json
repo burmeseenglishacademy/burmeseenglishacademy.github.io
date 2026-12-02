@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Nine frozen A1 body-part noun entries were checked against Cambridge exact-sense CEFR labels and Oxford A1 headword/POS list placements. The packet records source scope, Myanmar and example QA prompts, and cross-level/sense risks only; it does not edit or approve any shortlist row.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge Dictionary search-result extracts and the official Oxford static CEFR PDF search-index extracts. Direct opens were inaccessible through the current reader; no direct dictionary-page or PDF inspection is claimed.",
+    "cambridge_direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+    "oxford_pdf_direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "counts": {
+    "records": 9,
+    "cambridge_a1_exact_sense_records": 9,
+    "oxford_a1_headword_pos_records": 9,
+    "records_with_both_publisher_a1_leads": 9,
+    "independent_approvals": 0
+  },
+  "interpretation": {
+    "cefr": "Cambridge A1 labels apply to the selected anatomical/body-part noun senses. Oxford's A1-by-CEFR list corroborates the noun headword/POS placement only; it does not certify every sense. Neither publisher list is a universal CEFR certification.",
+    "scope": "The evidence applies only to the body-part or head-hair senses described per record. Polysemous, idiomatic, countability, measurement, verb and object-part senses must remain distinct.",
+    "limitations": [
+      "Cambridge observations are official search-result extracts; direct dictionary-page inspection was not confirmed.",
+      "Oxford evidence comes from a legacy static A1-by-CEFR PDF surfaced through official search-index extracts; direct PDF inspection was not confirmed in this run.",
+      "No independent English or fluent Myanmar review was performed.",
+      "No independent review of original example grammar or originality was performed.",
+      "No historical WordNet release, synset offset or original source lineage was inspected.",
+      "Named-entity screening was not performed; these common-noun records are not entity-cleared.",
+      "Cross-level notes cover only the nine selected body-part entries, not the full 1,000-word manifest."
+    ]
+  },
+  "reference_sources": {
+    "cambridge_english_dictionary": "https://dictionary.cambridge.org/dictionary/english/",
+    "oxford_3000_by_cefr_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "oxford_cefr_wordlist_explanation": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+    "council_of_europe_cefr": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from WordNet synset order, sense frequency or historical version-specific ordering. Recover actual source lineage before making any historical provenance claim."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "No project-wide or per-entry exhaustive proper-name, brand, title or homonym clearance is claimed."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "conflicts": [
+      "head",
+      "hand",
+      "eye",
+      "ear",
+      "nose",
+      "mouth",
+      "face",
+      "hair",
+      "foot"
+    ],
+    "rule": "Only the documented sense/countability/inflection contrasts in these nine records were assessed; no project-wide cross-level duplicate/conflict audit is claimed."
+  },
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_or_task_fields_changed": false,
+    "audio_generated_or_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0170",
+      "headword": "head",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The part of the body above the neck.",
+        "burmese_meaning": "ခေါင်း၊ ဦးခေါင်း",
+        "example_sentence": "He has a hat on his head."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/head",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "The anatomical head: the body part above the neck containing the brain, eyes, ears, nose and mouth.",
+          "search_extract": "Cambridge labels the anatomical head noun sense A1; leadership, mind and top-position senses are separate.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search10",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 2,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ခေါင်း၊ ဦးခေါင်း",
+        "observation": "ခေါင်း is the everyday term; ဦးခေါင်း is more formal or anatomical. A fluent Myanmar editor should confirm whether both are needed for a beginner gloss.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "He has a hat on his head.",
+        "grammar": "The sentence uses have + object + location phrase and is grammatical and natural. The final phrase selects the anatomical body-part sense.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Head can mean a leader or person in charge, a mind/intellect, or the top/front of an object; these are not automatically the A1 body-part sense.",
+        "The example clearly selects the anatomical sense; keep capitalised Head in names/titles out of the common-noun record.",
+        "The CEFR evidence is sense-specific in Cambridge but only headword/POS-level in Oxford."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0171",
+      "headword": "hand",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The part of the body at the end of the arm.",
+        "burmese_meaning": "လက်",
+        "example_sentence": "Please wash your hands."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/hand",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "The hand as the body part at the end of the arm, including the fingers and used for holding, touching and handling objects.",
+          "search_extract": "Cambridge labels the body-part noun sense A1; clock hands, card-game hands and the verb are distinct uses.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search4",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 2,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "လက်",
+        "observation": "လက် is the natural everyday equivalent, but can overlap with the broader arm area in some contexts. Do not substitute လက်ဖဝါး, which means palm and is narrower.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "Please wash your hands.",
+        "grammar": "A polite imperative with the base verb wash and plural object hands; natural everyday English. The plural example still demonstrates the singular headword sense.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Hand also names clock/watch pointers, a set of cards, a worker/person, and a verb meaning give or pass; keep the anatomical noun sense.",
+        "Burmese လက် may cover a broader area than the English hand; native review should check the boundary with arm = လက်မောင်း.",
+        "The Oxford A1 placement is headword/POS evidence, not a separate sense label."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0172",
+      "headword": "eye",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The part of the body used for seeing.",
+        "burmese_meaning": "မျက်လုံး",
+        "example_sentence": "I have two eyes."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/eye",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "One of the two organs in the face used for seeing.",
+          "search_extract": "Cambridge labels the anatomical eye noun sense A1; the plant, needle-hole and verb senses are distinct.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 2,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "မျက်လုံး",
+        "observation": "မျက်လုံး is the direct everyday equivalent. Check the natural Burmese counting phrase separately from the English plural eyes.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "I have two eyes.",
+        "grammar": "The sentence is grammatical, uses the simple present and a cardinal number, and selects the two anatomical organs.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Eye can also mean a potato bud, the hole in a needle, or a verb meaning look at with interest; these are separate senses.",
+        "Do not use the A1 body-part label to justify every compound or figurative use of eye.",
+        "The Cambridge A1 label is exact-sense evidence only for the anatomical noun."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0173",
+      "headword": "ear",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The part of the body used for hearing.",
+        "burmese_meaning": "နား",
+        "example_sentence": "She has a small ear."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/ear",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "Either of the two organs on the sides of the head through which people or animals hear.",
+          "search_extract": "Cambridge labels the hearing organ noun sense A1; an ear of corn is a different botanical sense.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search7",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 1,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn574181search12",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "နား",
+        "observation": "နား is the normal Burmese word for the hearing organ. A native editor should confirm that the gloss does not inadvertently imply listening as an action rather than the body part.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "She has a small ear.",
+        "grammar": "The sentence is grammatically possible, but small ear is not the most natural beginner example. A more idiomatic original alternative is My left ear hurts; retain the frozen sentence until authorised editing.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Ear also means the seed-bearing head of a cereal plant, as in an ear of corn; that is a different sense.",
+        "The current example is understandable but weakly idiomatic; independent English review should consider replacing it with a more natural body-part sentence.",
+        "Cambridge A1 and Oxford A1 list evidence support the organ sense, not the cereal sense."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0174",
+      "headword": "nose",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The part of the face used for smelling and breathing.",
+        "burmese_meaning": "နှာခေါင်း",
+        "example_sentence": "My nose is cold."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/nose",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "The part of the face that projects above the mouth and is used for breathing and smelling.",
+          "search_extract": "Cambridge labels the anatomical nose noun sense A1; vehicle-front and wine-smell uses are separate.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 3,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search5",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "နှာခေါင်း",
+        "observation": "နှာခေါင်း is the standard, direct Burmese equivalent for the body part. No obvious register issue is seen, but a fluent reviewer must still confirm it.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My nose is cold.",
+        "grammar": "The simple-present clause is grammatical and natural. It selects the anatomical nose, although cold is a temporary physical condition rather than a definition cue.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Nose can refer to the front of an aircraft/vehicle or to a wine's smell; neither is the A1 anatomical sense.",
+        "Idioms such as under your nose should not be conflated with the literal body-part definition.",
+        "Oxford's A1 placement is noun headword/POS-level evidence only."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0175",
+      "headword": "mouth",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The part of the face used for eating and speaking.",
+        "burmese_meaning": "ပါးစပ်",
+        "example_sentence": "Open your mouth, please."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/mouth",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "The opening in a person's or animal's face, including the lips and the space containing the teeth and tongue, used for eating and speaking.",
+          "search_extract": "Cambridge labels the body-part/opening noun sense A1; openings of rivers, caves and containers are separate senses.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 2,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ပါးစပ်",
+        "observation": "ပါးစပ် is the natural Burmese equivalent. Keep it distinct from နှုတ်ခမ်း (lips), which is only the outer lip structure.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "Open your mouth, please.",
+        "grammar": "A natural imperative using the base verb open and a direct object; please softens the request. The example selects the anatomical opening.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Mouth can mean the opening of a river, cave, hole or container; Cambridge marks the container/geographical opening sense C1.",
+        "The body-part sense is an opening, not simply the lips; avoid translating it as နှုတ်ခမ်း.",
+        "Oxford's A1 noun placement does not assign separate levels to all mouth senses."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0176",
+      "headword": "face",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The front part of the head.",
+        "burmese_meaning": "မျက်နှာ",
+        "example_sentence": "Wash your face."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/face",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "The front part of a person's or animal's head, where the eyes, nose and mouth are.",
+          "search_extract": "Cambridge labels the front-of-head noun sense A1 and separately labels a facial-expression sense A1; object-front and verb senses are distinct.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 2,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "မျက်နှာ",
+        "observation": "မျက်နှာ is the direct everyday equivalent. Review should keep the human/animal front-of-head meaning separate from the expression or surface of an object.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "Wash your face.",
+        "grammar": "A short imperative with a possessive determiner and direct object; natural and grammatical. It selects the body-part noun.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge also labels facial expression as A1; the frozen definition and example instead select the front-of-head anatomical sense.",
+        "Face can mean the front/surface of an object and a verb meaning deal with a difficult situation; do not merge these with the A1 noun.",
+        "The Oxford A1 placement is headword/POS-level only."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0177",
+      "headword": "hair",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The thin strands growing on a person's head.",
+        "burmese_meaning": "ဆံပင်",
+        "example_sentence": "Her hair is long."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/hair",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "The mass of fine strands growing on a person's head.",
+          "search_extract": "Cambridge labels head hair A1; an individual hair or strand is a distinct countable sense shown at a higher level in learner material.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search8",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 2,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ဆံပင်",
+        "observation": "ဆံပင် accurately names hair on the head. Burmese uses different wording for animal fur/body hair, so the intended head-hair scope should remain explicit.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "Her hair is long.",
+        "grammar": "The sentence is natural and grammatical. Hair is an uncountable mass noun here and correctly takes the singular verb is.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Hair as a mass of head hair is distinct from one countable hair/strand; Cambridge Learner's Dictionary labels the individual-piece sense B2.",
+        "The frozen English definition says thin strands, which may sound countable; consider clarifying it as the mass of fine strands growing on the head.",
+        "Do not merge head hair with animal fur or general body hair."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0178",
+      "headword": "foot",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The part of the body at the end of a leg.",
+        "burmese_meaning": "ခြေဖဝါး၊ ခြေထောက်",
+        "example_sentence": "My left foot hurts."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/foot",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "The body part at the bottom of the leg on which a person or animal stands.",
+          "search_extract": "Cambridge labels the anatomical foot noun sense A1; measurement and bottom/end-of-object senses are separate.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn299672search6",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level static PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "This noun headword/POS appears in the Oxford A1 section; the list does not assign a separate CEFR label to this body-part sense.",
+          "capture_method": "OFFICIAL_STATIC_PDF_SEARCH_INDEX_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "pdf_page": 2,
+          "cefr_section": "A1",
+          "version_note": "Legacy static snapshot indexed approximately six years ago; exact publication date is not established from this observation.",
+          "retrieval_ref": "turn759506search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_AND_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ခြေဖဝါး၊ ခြေထောက်",
+        "observation": "ခြေဖဝါး means the sole specifically, while ခြေထောက် can refer more broadly to the leg/foot. A fluent Myanmar reviewer should choose the most exact beginner equivalent, possibly ခြေ, from the intended body-part scope.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My left foot hurts.",
+        "grammar": "The simple-present sentence is grammatical and idiomatic. Left selects one foot and hurts agrees with the singular subject.",
+        "review_prompt": "An independent English editor must check grammar, idiomaticity, originality, level suitability and whether the sentence selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Foot has a measurement sense equal to twelve inches and a bottom/end sense, as in the foot of a page or cliff; do not treat these as the anatomical sense.",
+        "The irregular plural is feet, which must be covered in pronunciation/inflection QA.",
+        "The current Burmese pair may be over-broad: ခြေဖဝါး is the sole, while ခြေထောက် may include the leg."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    }
+  ]
+}

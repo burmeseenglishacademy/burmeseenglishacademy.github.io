@@ -34,6 +34,10 @@ on:
       - "draft/CEFR-1000-EVIDENCE-2026-12-01-A1-FOOD-AND-ANIMAL-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a1_food_animal_exact_sense.py"
       - "tests/test_cefr1000_a1_food_animal_exact_sense.py"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-BODY-PARTS-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-BODY-PARTS-EXACT-SENSE-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_a1_body_parts.py"
+      - "tests/test_cefr1000_a1_body_parts.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.md"
@@ -292,6 +296,21 @@ jobs:
         run: python tests/test_cefr1000_a1_home_room_nouns.py
       - name: Validate frozen Cambridge/Oxford noun evidence and pending review state
         run: python scripts/qa/audit_cefr1000_a1_home_room_nouns.py
+
+  a1-body-parts-exact-sense-research-integrity:
+    name: A1 body-part exact-sense research integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run A1 body-part source and approval-boundary adversarial tests
+        run: python tests/test_cefr1000_a1_body_parts.py
+      - name: Validate frozen Cambridge/Oxford body-part evidence and pending review state
+        run: python scripts/qa/audit_cefr1000_a1_body_parts.py
 
   a1-locomotion-sense-conflict-research-integrity:
     name: A1 locomotion and daily-verb cross-publisher evidence integrity (author-side only)
