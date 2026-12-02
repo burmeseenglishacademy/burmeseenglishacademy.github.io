@@ -11,6 +11,8 @@ on:
       - 'draft/CEFR-1000-EVIDENCE-*.md'
       - 'draft/CEFR-1000-EVIDENCE-*.json'
       - 'tools/audit_cefr1000_c1_racism_spy_treasury.py'
+      - 'scripts/qa/audit_cefr1000_c1_fourth_tranche.py'
+      - 'tests/test_cefr1000_c1_fourth_tranche.py'
       - 'tools/audit_cefr1000_c1_cambridge_0801_0810.py'
       - 'tools/audit_cefr1000_c1_cefr_morphology_conflicts.py'
       - 'tools/audit_cefr1000_c1_civilian_coalition_controversial.py'
@@ -191,6 +193,21 @@ jobs:
         run: |
           python tools/audit_cefr1000_c1_racism_spy_treasury.py
           python -m unittest discover -s tests -p 'test_cefr1000_c1_racism_spy_treasury.py' -v
+
+  c1-fourth-tranche-research-audit:
+    name: C1 fourth-tranche historical publisher evidence and AI HOLD integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Run C1 fourth-tranche adversarial source and no-approval tests
+        run: python tests/test_cefr1000_c1_fourth_tranche.py
+      - name: Audit C1 fourth-tranche exact-sense, historical dates and named-entity provenance
+        run: python scripts/qa/audit_cefr1000_c1_fourth_tranche.py
 
   c1-obfuscate-research-audit:
     name: C1 obfuscate exact-sense and CEFR source audit (author-side only)
