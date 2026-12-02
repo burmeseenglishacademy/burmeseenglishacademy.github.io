@@ -18,7 +18,9 @@
     "independent_reviewer": null,
     "independent_signoff": false,
     "source_capture": "Official Cambridge and Oxford dictionary search-result extracts plus a directly opened Oxford 5000 static PDF. Cambridge and OALD direct page access was not confirmed; Oxford PDF wordlist lines were directly inspected.",
-    "historical_source_reconciliation": "The 2026-12-02 tranche supplements earlier author-side packets observed 2026-11-02 and 2026-12-01 for upgrade, warrant, treasury and legendary; earlier direct Oxford warrant page inspection is retained with its original date and line range. These are provenance supplements, not independent review."
+    "historical_source_reconciliation": "The 2026-12-02 tranche supplements earlier author-side packets observed 2026-11-02 and 2026-12-01 for upgrade, warrant, treasury and legendary; earlier direct Oxford warrant page inspection is retained with its original date and line range. These are provenance supplements, not independent review.",
+    "oxford_5000_pdf_direct_open_ref": "turn769929view0",
+    "oxford_5000_line_evidence": "The 2026-12-02 direct PDF find results identify the exact headword/POS rows: terrorism 1851; upgrade 1951; warrant 2003; legendary 1072; regulatory 1530; subsequently 1773; integration 1003; integrity 1004."
   },
   "counts": {
     "records": 10,
@@ -104,10 +106,11 @@
           "search_extract": "1851: B2 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view3",
+          "retrieval_ref": "turn483084view0",
           "independent_review": false,
           "pdf_line": 1851,
-          "cefr_section": "B2"
+          "cefr_section": "B2",
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "myanmar_qa": {
@@ -188,8 +191,8 @@
           "search_extract": "No matching text found for 'treasury n.'",
           "capture_method": "OFFICIAL_STATIC_PDF_FIND",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view4",
-          "independent_review": false
+          "independent_review": false,
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Cambridge University Press",
@@ -308,10 +311,11 @@
           "search_extract": "1951: C1 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view5",
+          "retrieval_ref": "turn483084view1",
           "independent_review": false,
           "pdf_line": 1951,
-          "cefr_section": "C1"
+          "cefr_section": "C1",
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Cambridge University Press",
@@ -408,10 +412,11 @@
           "search_extract": "2003: C1 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view6",
+          "retrieval_ref": "turn483084view2",
           "independent_review": false,
           "pdf_line": 2003,
-          "cefr_section": "C1"
+          "cefr_section": "C1",
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Oxford University Press",
@@ -578,10 +583,11 @@
           "search_extract": "1072: C1 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view0",
+          "retrieval_ref": "turn483084view3",
           "independent_review": false,
           "pdf_line": 1072,
-          "cefr_section": "C1"
+          "cefr_section": "C1",
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Cambridge University Press",
@@ -694,10 +700,11 @@
           "search_extract": "1530: C1 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view8",
+          "retrieval_ref": "turn483084view4",
           "independent_review": false,
           "pdf_line": 1530,
-          "cefr_section": "C1"
+          "cefr_section": "C1",
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "myanmar_qa": {
@@ -778,10 +785,11 @@
           "search_extract": "1773: B2 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view9",
+          "retrieval_ref": "turn483084view5",
           "independent_review": false,
           "pdf_line": 1773,
-          "cefr_section": "B2"
+          "cefr_section": "B2",
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "myanmar_qa": {
@@ -862,10 +870,11 @@
           "search_extract": "1003: C1 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view1",
+          "retrieval_ref": "turn483084view6",
           "independent_review": false,
           "pdf_line": 1003,
-          "cefr_section": "C1"
+          "cefr_section": "C1",
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "myanmar_qa": {
@@ -946,10 +955,11 @@
           "search_extract": "1004: C1 headword/POS marker",
           "capture_method": "OFFICIAL_STATIC_PDF",
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-          "retrieval_ref": "turn981162view2",
+          "retrieval_ref": "turn483084view7",
           "independent_review": false,
           "pdf_line": 1004,
-          "cefr_section": "C1"
+          "cefr_section": "C1",
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "myanmar_qa": {
