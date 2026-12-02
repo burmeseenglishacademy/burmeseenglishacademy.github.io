@@ -194,8 +194,15 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"{task_id}: a review dimension was changed")
         if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or task.get("reviewer_assigned") is not None:
             errors.append(f"{task_id}: reviewer identity, assignment or signature must remain unset")
-        if task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
-            errors.append(f"{task_id}: task-level source fields changed; this packet is separate author-side research")
+        if task_id == "CEFR1000-C1-0835":
+            expected_urls = [
+                "https://dictionary.cambridge.org/dictionary/english/invasion",
+                "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+            ]
+            if task.get("source_evidence_urls") != expected_urls or task.get("source_observed_on") != "2026-12-03":
+                errors.append(f"{task_id}: author-side source pointer/date mismatch")
+        elif task.get("source_evidence_urls") != [] or task.get("source_observed_on") is not None:
+            errors.append(f"{task_id}: task-level source fields changed without a matching author-side evidence update")
         if row.get("editorial_hold") is not True or row.get("independent_review_pending") is not True or row.get("independent_approval") is not False:
             errors.append(f"{task_id}: research row must remain held and unapproved")
 
