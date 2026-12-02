@@ -24,7 +24,7 @@ REVIEW_FIELDS=("english_definition_review","myanmar_meaning_review","original_ex
 def read(p): return json.loads(p.read_text(encoding="utf-8"))
 def blob_sha(p):
  data=p.read_bytes()
- return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\\0"+data).hexdigest()
+ return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
 def validate_data(shortlist,tasks,packet):
  errors=[]
  if packet.get("scope")!="CEFR-1000 ONLY": errors.append("wrong project scope")
@@ -82,6 +82,6 @@ def main():
  s=read(SHORTLIST_PATH); t=read(TASKS_PATH); p=read(PACKET_PATH)
  errors=validate_data(s,t,p)
  if errors:
-  print("FAIL"); print("\\n".join(errors)); raise SystemExit(1)
+  print("FAIL"); print("\n".join(errors)); raise SystemExit(1)
  print("PASS: six A2 source packets, frozen snapshots and no-approval boundary verified")
 if __name__=="__main__": main()
