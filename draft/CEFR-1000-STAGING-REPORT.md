@@ -1541,3 +1541,38 @@ Current verified code commit before this report-only update: c524dc716b63b2b9607
 - [Go-live documentary evidence QC run 46893529204](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46893529204) — **success as a report-only blocker audit**, not a release approval. It listed missing independent signoff, complete George/Emma audio/listening, desktop/mobile Chromium and WebKit regression, physical iPhone Safari, hosting measurements, preservation evidence and formal release-candidate approval. It separately passed the protected-production-assets diff check; no deployment occurred.
 
 The A1 source packet is four research records, not four AI-reviewed or approved words. AI Review Register remains A1 20, A2 15, B1 20, B2 10, C1 40: **105 AI-reviewed, all 105 HOLD; 895 pending; AI PASS 0; independent checks 0; independent approvals 0; release-eligible 0**. Canonical shortlist and independent-review task files remain unchanged and all 1,000 remain on editorial hold.
+
+
+## A1 body-part publisher evidence and CI correction — 2 December 2026
+
+Current staging code commit for this tranche: `7f478b39b79169d29437c9a4a9a1e70a98ffe187`. The branch remains `cefr-5000-bilingual-qa-staging`; no production branch or deployment was changed.
+
+- Added nine separate author-side research records for the frozen A1 noun tasks: **head, hand, eye, ear, nose, mouth, face, hair, foot**. Packet: `draft/CEFR-1000-EVIDENCE-2026-12-02-A1-BODY-PARTS-EXACT-SENSE-TRIAGE.json`, with a companion Markdown provenance note.
+- Each record retains the Cambridge dictionary URL, the 2026-12-02 observation date and an official search-result extract reporting the selected anatomical/body-part noun sense at A1. The Oxford 3000-by-CEFR static PDF supplies a second A1 headword/POS placement only; it is **not** represented as exact-sense CEFR proof. Cambridge pages and the Oxford PDF were not directly inspected in this run; direct access is explicitly unconfirmed.
+- Editorial risks retained for later independent review: `ear` example “She has a small ear.” is grammatically possible but weakly idiomatic; `hair` must distinguish uncountable head hair from the higher-level countable single-strand sense; `foot` Burmese gloss may overstate the scope because ခြေဖဝါး is the sole while ခြေထောက် can include the leg; `hand` လက်/arm boundary also needs fluent Myanmar review. No shortlist wording or example was silently changed.
+- Added a dedicated fail-closed Python auditor and 28 adversarial tests, wired into both the five-level structural QA and release-readiness workflows. The audit pins the frozen shortlist/task blob SHAs, exact task IDs, publisher URLs, source dates, Oxford page references, snapshots, and the still-pending reviewer/approval fields. It rejects fabricated direct-page access, WordNet mapping, named-entity clearance, project-wide conflict screening, listening, iPhone review and deployment.
+- Initial packet commit `a9a12f6dd5d4e10696e4ceeba29c1dd31cbf83f6` exposed a Git-blob SHA calculation bug in the new auditor: the 28 tests passed, but the SHA audit failed. The bug was corrected in `7f478b39b79169d29437c9a4a9a1e70a98ffe187`; the corrected run then passed all **28/28** tests and printed the expected audit PASS. The initial failure was not hidden.
+
+### Verified workflow evidence
+
+- [Five-level structural QA run 46904372156](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46904372156) — **success, 15/15 jobs** on corrected commit `7f478b39b79169d29437c9a4a9a1e70a98ffe187`. All five structural-level jobs and the existing author-side research/release-denial jobs concluded successfully. New A1 body-part job **143542382732** passed **28/28** tests and the pinned evidence audit.
+- The earlier five-level run **46904173194** on `a9a12f6` failed only at the newly added A1 body-part auditor because of the SHA calculation defect; the test suite itself passed 28/28. The fix is on the branch and the corrected run above passed.
+- [Fail-closed QA run 46904371962](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46904371962) on `7f478b39` was still queued/pending at report capture. Its new A1 body-part job **143543207762** had concluded **success**; other jobs were still queued or in progress. No overall conclusion is claimed yet.
+- [Go-live documentary evidence QC run 46904173648](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46904173648) — **success as a report-only blocker audit, not release approval**. It logged 200 provisional written entries in each level and zero independent English, Myanmar, example, exact-sense CEFR or fully checked entries; both-voice listening receipts were zero and actual production was false. Its protected-production-assets diff check passed.
+- That go-live audit explicitly blocked on: the independently approved 1,000-entry manifest; independent review packets and per-level signoffs; complete British George/Emma audio plus real listening; matched desktop/mobile Chromium and WebKit regression evidence; physical iPhone Safari and British-audio evidence; actual measured Pages size/bandwidth/deployment limits; preservation receipts for the 54 lessons, separate IELTS bank, established George/Emma audio and privacy; and formal release-candidate approval. The documented Pages policy ceilings were checked (1 GB site size, 100 GB monthly bandwidth, 600-second deployment, native 10 builds/hour with the scoped Actions exception), but actual site measurements remain absent.
+- Browser regression workflow **46904173694** on the earlier staging commit had desktop Chromium, desktop WebKit and mobile Chromium completed successfully; mobile WebKit was still in progress at report capture. This is not a complete matched browser/mobile signoff and is not physical iPhone Safari evidence.
+
+### Manifest and release state at report capture
+
+| Level | Written shortlist | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+AI Review Register remains **105 AI-reviewed, all 105 HOLD; 895 pending; AI PASS 0; release-eligible 0** (A1 20, A2 15, B1 20, B2 10, C1 40). The central source register remains 34 records (A1 2, A2 15, B1 5, B2 2, C1 10; 23 explicit-label matches, 7 mismatches, 4 without explicit labels); the new nine-word body-part packet is separate and is not added to that register's count.
+
+All 1,000 entries remain on editorial hold. Independent approvals remain zero. No CEFR-1000 George/Emma listening signoff, physical iPhone Safari review, actual Pages measurement, formal release approval or confirmed production deployment is present. Existing protected production assets were not changed. **Staging only; no merge, publication or deployment.**
