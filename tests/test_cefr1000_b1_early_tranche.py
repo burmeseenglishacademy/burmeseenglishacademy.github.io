@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import copy,unittest
+import copy,sys,unittest
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/"scripts"/"qa"))
 from audit_cefr1000_b1_early_tranche import EXPECTED,S,T,P,R,read,validate
 class B1EarlyTrancheTests(unittest.TestCase):
  @classmethod
