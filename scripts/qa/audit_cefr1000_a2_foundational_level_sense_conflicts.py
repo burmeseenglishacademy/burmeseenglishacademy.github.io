@@ -130,7 +130,7 @@ def validate_data(shortlist, tasks, packet):
                 errors.append(f"{word}: Cambridge observation date/independence mismatch")
             if o.get("direct_page_access") != "NOT_CONFIRMED":
                 errors.append(f"{word}: Cambridge direct access must remain NOT_CONFIRMED")
-            if o.get("label_scope") not in {"EXACT_SENSE_CEFR","OTHER_SENSE_ONLY","OTHER_PART_OF_SPEECH","CONSTRUCTION_NOT_SELECTED_ADJECTIVE_SENSE","NO_CEFR_LABEL_FOR_SELECTED_SPATIAL_SENSE"}:
+            if o.get("label_scope") not in {"EXACT_SENSE_CEFR","OTHER_SENSE_ONLY","OTHER_PART_OF_SPEECH","CONSTRUCTION_NOT_SELECTED_ADJECTIVE_SENSE","NO_CEFR_LABEL_FOR_SELECTED_SPATIAL_SENSE","ALTERNATE_SENSE_CEFR","OTHER_SENSE_CEFR"}:
                 errors.append(f"{word}: invalid Cambridge label scope")
             if o.get("source_url") is None or urlparse(o["source_url"]).hostname != "dictionary.cambridge.org":
                 errors.append(f"{word}: Cambridge URL host mismatch")
@@ -148,7 +148,8 @@ def validate_data(shortlist, tasks, packet):
         "records":14,
         "cambridge_a2_exact_sense_records":4,
         "cambridge_b1_selected_sense_challenges":4,
-        "cambridge_a1_selected_sense_challenges":5,
+        "cambridge_a1_selected_sense_challenges":4,
+        "cambridge_life_sense_ambiguity_records":1,
         "cambridge_spatial_through_without_cefr":1,
         "oxford_a1_headword_pos_placements":10,
         "oxford_a2_headword_pos_placements":4,
