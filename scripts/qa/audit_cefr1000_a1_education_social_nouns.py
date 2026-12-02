@@ -172,8 +172,9 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
     if "adverb" not in " ".join(home.get("cross_level_and_sense_risks", [])).lower() or "adverb" not in home.get("example_grammar_qa", {}).get("grammar", "").lower():
         errors.append("home: noun/POS versus directional-adverb example mismatch must be explicit")
     name = by_word.get("name", {})
-    if "thing or place" not in " ".join(name.get("cross_level_and_sense_risks", [])).lower():
-        errors.append("name: person-only definition scope risk must be explicit")
+    risks = " ".join(name.get("cross_level_and_sense_risks", [])).lower()
+    if "thing or place" not in risks and "things and places" not in risks:
+        errors.append("name: person-only definition scope risk must explicitly include the non-person scope")
     teacher = by_word.get("teacher", {})
     if "mentor" not in " ".join(teacher.get("cross_level_and_sense_risks", [])).lower():
         errors.append("teacher: over-broad definition risk must be explicit")
