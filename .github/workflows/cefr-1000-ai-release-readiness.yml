@@ -13,6 +13,9 @@ on:
       - 'scripts/qa/validate_cefr1000_ai_release.py'
       - 'tests/test_cefr1000_ai_review_register.py'
       - 'tests/test_cefr1000_ai_release.py'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json'
+      - 'scripts/qa/audit_cefr1000_b1_next_tranche.py'
+      - 'tests/test_cefr1000_b1_next_tranche.py'
       - '.github/workflows/cefr-1000-ai-release-readiness.yml'
   workflow_dispatch:
     inputs:
@@ -42,6 +45,10 @@ jobs:
         run: python scripts/qa/validate_cefr1000_ai_review_register.py
       - name: Run AI review register adversarial tests
         run: python tests/test_cefr1000_ai_review_register.py
+      - name: Run B1 next-tranche evidence adversarial tests
+        run: python tests/test_cefr1000_b1_next_tranche.py
+      - name: Audit B1 next-tranche source and AI HOLD bindings
+        run: python scripts/qa/audit_cefr1000_b1_next_tranche.py
 
   level-structure:
     name: ${{ matrix.level }} structural QA
