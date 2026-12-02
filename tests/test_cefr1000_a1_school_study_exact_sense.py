@@ -54,6 +54,10 @@ class SchoolStudyEvidenceTests(unittest.TestCase):
             self.assertTrue(e["editorial_hold"])
             self.assertFalse(e["release_approved"])
 
+    def test_task_manifest_remains_frozen_without_author_side_pointer_edits(self):
+        self.assertEqual(self.tasks["CEFR1000-A1-0027"]["source_evidence_urls"], [])
+        self.assertIsNone(self.tasks["CEFR1000-A1-0027"]["source_observed_on"])
+
     def test_oxford_is_not_treated_as_exact_sense_certificate(self):
         self.assertTrue(all(r["oxford"]["scope"] == "headword/POS level only" for r in self.packet["records"]))
 
