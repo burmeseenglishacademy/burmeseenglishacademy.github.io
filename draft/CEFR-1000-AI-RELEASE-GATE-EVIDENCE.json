@@ -22,7 +22,7 @@
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
     "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
     "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
-    "ai_review_register_blob_sha": "b8ed6d24e0a9750975698331e6e48db590cb241d"
+    "ai_review_register_blob_sha": "44381d7aeea343a71907a09f1626d1796ef25373"
   },
   "gates": {
     "ai_editorial_review": {
@@ -30,15 +30,16 @@
       "required_assessments": 1000,
       "current_counts": {
         "total": 1000,
-        "ai_reviewed": 35,
-        "pending": 965,
-        "hold": 35,
+        "ai_reviewed": 45,
+        "pending": 955,
+        "hold": 45,
         "pass": 0
       },
       "source_packet_paths": [
         "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
-        "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"
       ],
       "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved",
       "latest_integrity_run": {
@@ -179,7 +180,7 @@
     }
   },
   "current_blockers": [
-    "Only 35 of 1,000 entries have AI assessments; all 35 remain HOLD and 965 are pending.",
+    "Only 45 of 1,000 entries have AI assessments; all 45 remain HOLD and 955 are pending.",
     "George and Emma final British-English audio has not been generated; complete manifests, media-integrity reports and ASR reports are missing.",
     "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
