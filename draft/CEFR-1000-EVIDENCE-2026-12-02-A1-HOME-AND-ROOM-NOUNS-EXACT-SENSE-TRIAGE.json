@@ -1,0 +1,693 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "A1 exact-sense Cambridge/Oxford evidence and bilingual/editorial triage for ten existing provisional household and room nouns. This packet does not alter shortlist wording or levels and does not approve any entry.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a86e300f5dcb5d63dd4d3250113305c600853e8"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge Learner's Dictionary search-result extracts captured on 2026-12-02; direct opens of all ten Cambridge pages returned HTTP 403. The official Oxford 3000 by CEFR level PDF was opened and the listed A1 noun headword/POS lines were inspected.",
+    "direct_page_access": "CAMBRIDGE_NOT_CONFIRMED_HTTP_403_OXFORD_PDF_OPENED",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "interpretation": {
+    "cefr": "Cambridge A1 labels are publisher-specific exact-sense evidence leads. Oxford 3000 A1 entries corroborate headword/POS placement only; they do not certify the exact selected sense. Neither publisher list is an independent approval or universal CEFR certification.",
+    "scope": "Evidence applies only to the physical noun senses and POS stated in each record. Alternate senses, compounds, idioms and regional meanings may have different labels or usage.",
+    "limitations": [
+      "All ten Cambridge dictionary-page opens returned HTTP 403 on 2026-12-02; Cambridge evidence is retained as official search-result extracts, not direct page inspection.",
+      "Oxford PDF was directly opened; its A1 entries are headword/POS evidence only, not exact-sense labels.",
+      "No Princeton WordNet synset mapping or historical WordNet source lineage was performed.",
+      "No comprehensive named-entity/canonical-form screening was performed.",
+      "Cross-level notes are limited to the explicitly recorded alternate senses; no project-wide cross-level audit is claimed.",
+      "No independent human English or Myanmar review, audio listening, physical-device QA or release signoff was performed."
+    ]
+  },
+  "reference_sources": {
+    "cambridge_learner": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "oxford_3000_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "oxford_wordlist_methodology": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+    "cefr_context": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from WordNet synset order, sense frequency or historical WordNet data. Record the exact WordNet version and synset provenance before any later mapping."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "These are lowercase common-noun shortlist entries, but no exhaustive person/place/brand/title/organization or canonical-form screening is claimed."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "rule": "Only the alternate senses explicitly listed in each record have been noted; no project-wide cross-level duplicate/conflict audit is claimed."
+  },
+  "records": [
+    {
+      "headword": "table",
+      "task_id": "CEFR1000-A1-0094",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a piece of furniture with four legs, used for eating off, putting things on, etc.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/table?q=table_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a piece of furniture with four legs, used for eating off, putting things on, etc.",
+          "search_extract": "a piece of furniture with a flat top and legs, used for eating, working or placing objects",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; table n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 3,
+          "pdf_text_line": 767,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "စားပွဲ",
+        "observation": "စားပွဲ is the natural everyday noun. Keep the furniture sense separate from table meaning an information grid, a meeting proposal, or the people seated at a table.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The book is on the table.",
+        "grammar": "The book is on the table is grammatical; the definite article assumes an identifiable table and on marks its surface/location.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The selected A1 furniture noun is distinct from the B1 information-table noun and B1 set/lay the table collocation.",
+        "Table is also a verb; US and UK uses of table a proposal differ.",
+        "The noun can refer to people seated at a table in collective use; that is not the selected furniture sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A piece of furniture with a flat top and legs.",
+        "burmese_meaning": "စားပွဲ",
+        "example_sentence": "The book is on the table."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "chair",
+      "task_id": "CEFR1000-A1-0095",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a seat for one person, with a back, usually four legs, and sometimes two arms.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/chair",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a seat for one person, with a back, usually four legs, and sometimes two arms.",
+          "search_extract": "a seat for one person with a back, usually supported by legs",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; chair n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 1,
+          "pdf_text_line": 137,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ထိုင်ခုံ",
+        "observation": "ထိုင်ခုံ is broad and natural; ကုလားထိုင် is a more specific everyday option for a chair with a back. A fluent reviewer should choose the desired register and regional preference.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Please sit on the chair.",
+        "grammar": "Please sit on the chair is a grammatical polite imperative. The preposition on is idiomatic for sitting on a chair.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The A1 furniture noun is distinct from chair meaning the person who controls a meeting or an academic position.",
+        "Chair is also a verb meaning to lead a meeting.",
+        "The example selects a physical seat, not a role or title."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A piece of furniture for one person to sit on.",
+        "burmese_meaning": "ထိုင်ခုံ",
+        "example_sentence": "Please sit on the chair."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "door",
+      "task_id": "CEFR1000-A1-0096",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; the part of a building, room, vehicle, or piece of furniture that you open or close to get inside it or out of it.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/door",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; the part of a building, room, vehicle, or piece of furniture that you open or close to get inside it or out of it.",
+          "search_extract": "the movable part of an entrance that opens or closes to allow people to enter or leave",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; door n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 1,
+          "pdf_text_line": 219,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "တံခါး",
+        "observation": "တံခါး is concise and accurate for the physical door. Avoid defining it only as a panel because doors may have different constructions and materials.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Close the door, please.",
+        "grammar": "Close the door, please is a grammatical imperative with please softening the request. Close is transitive with door as its object.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge also records door for the opening or space in a wall; that doorway sense is not identical to the movable door itself.",
+        "Idioms such as behind closed doors are figurative and not the basic physical noun.",
+        "The example clearly selects the movable physical object."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A movable panel used to open and close an entrance.",
+        "burmese_meaning": "တံခါး",
+        "example_sentence": "Close the door, please."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "window",
+      "task_id": "CEFR1000-A1-0097",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a space in the wall of a building or vehicle that has glass in it, used for letting light and air inside and for looking through.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/window",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a space in the wall of a building or vehicle that has glass in it, used for letting light and air inside and for looking through.",
+          "search_extract": "an opening in a building or vehicle fitted with glass to admit light and air and allow people to look out",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; window n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 3,
+          "pdf_text_line": 893,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ပြတင်းပေါက်",
+        "observation": "ပြတင်းပေါက် is the standard everyday equivalent. The current gloss is clear; adding air as well as light would make the English definition more complete.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Open the window, please.",
+        "grammar": "Open the window, please is a natural polite imperative. Open is transitive and the window is its direct object.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The selected A1 physical window is distinct from the B1 computer-screen window.",
+        "Figurative uses such as a window of opportunity are separate senses.",
+        "The example unambiguously selects the physical opening."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An opening with glass in a wall to let in light.",
+        "burmese_meaning": "ပြတင်းပေါက်",
+        "example_sentence": "Open the window, please."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "bed",
+      "task_id": "CEFR1000-A1-0164",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a piece of furniture that you sleep on.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/bed",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a piece of furniture that you sleep on.",
+          "search_extract": "a piece of furniture used for sleeping",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; bed n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 1,
+          "pdf_text_line": 70,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "အိပ်ရာ၊ ကုတင်",
+        "observation": "အိပ်ရာ is broad and natural for a place to sleep; ကုတင် specifically denotes the bed furniture.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The cat sleeps on my bed.",
+        "grammar": "The cat sleeps on my bed is grammatical present simple. On my bed describes the surface/location where the cat sleeps.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The selected A1 furniture noun is distinct from flower bed, riverbed and seabed senses.",
+        "The example selects the furniture sense.",
+        "Do not infer horticultural or geological senses from this entry."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A piece of furniture used for sleeping.",
+        "burmese_meaning": "အိပ်ရာ၊ ကုတင်",
+        "example_sentence": "The cat sleeps on my bed."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "room",
+      "task_id": "CEFR1000-A1-0165",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a part of the inside of a building, separated from other parts by walls, floors and ceilings.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/room",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a part of the inside of a building, separated from other parts by walls, floors and ceilings.",
+          "search_extract": "a part of the inside of a building separated from other parts by walls, floor and ceiling",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; room n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 3,
+          "pdf_text_line": 667,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "အခန်း",
+        "observation": "အခန်း is concise and accurate. The current example uses a personal room in a home.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "My room is small.",
+        "grammar": "My room is small is a grammatical present-simple statement. My identifies the room; small is a predicative adjective after is.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels room meaning available space or capacity B1, as in enough room or room for improvement; that is not the A1 building-part sense.",
+        "The word also appears in idioms and can be used as a verb in US usage.",
+        "My room is small clearly selects a physical room."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An enclosed space inside a building.",
+        "burmese_meaning": "အခန်း",
+        "example_sentence": "My room is small."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "kitchen",
+      "task_id": "CEFR1000-A1-0166",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a room used to prepare and cook food in.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/kitchen",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a room used to prepare and cook food in.",
+          "search_extract": "a room in which food is prepared and cooked",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; kitchen n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 2,
+          "pdf_text_line": 426,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "မီးဖိုခန်း",
+        "observation": "မီးဖိုခန်း is understandable. မီးဖိုချောင် is also common and may sound more idiomatic in everyday use; native review should choose consistently.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "My mother is in the kitchen.",
+        "grammar": "My mother is in the kitchen is grammatical. In expresses location inside the room; the singular subject takes is.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The entry selects the literal room noun, not kitchen used attributively in compounds such as kitchen table.",
+        "The example is a location statement and does not test specialist restaurant or commercial-kitchen senses."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The room where food is prepared and cooked.",
+        "burmese_meaning": "မီးဖိုခန်း",
+        "example_sentence": "My mother is in the kitchen."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "bathroom",
+      "task_id": "CEFR1000-A1-0167",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a room with a bath, sink, and often a toilet.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/bathroom",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a room with a bath, sink, and often a toilet.",
+          "search_extract": "a room equipped for bathing and washing, commonly with a bath or shower and often a toilet",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; bathroom n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 1,
+          "pdf_text_line": 64,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "ရေချိုးခန်း၊ အိမ်သာပါသောအခန်း",
+        "observation": "The current gloss risks equating bathroom with a toilet room. In British English, bathroom normally refers to a room with a bath or shower; a separate room with only a toilet is usually a toilet. US usage can use bathroom for the toilet room. Consider ရေချိုးခန်း (ရေချိုးကန် သို့မဟုတ် shower ပါသောအခန်း) and explain regional usage separately.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The bathroom is clean.",
+        "grammar": "The bathroom is clean is grammatical. The definite article assumes a known bathroom; clean is a predicative adjective after is.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "British and US regional usage differs: US bathroom can mean a room containing a toilet even without a bath; British usage more commonly distinguishes a toilet/WC.",
+        "Do not collapse bathroom, toilet, washroom and shower room into one universal sense.",
+        "The current Myanmar gloss may overgeneralise the British bathroom sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A room with a toilet or facilities for washing.",
+        "burmese_meaning": "ရေချိုးခန်း၊ အိမ်သာပါသောအခန်း",
+        "example_sentence": "The bathroom is clean."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "clock",
+      "task_id": "CEFR1000-A1-0168",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a piece of equipment that shows you what time it is, usually in a house or on a building.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/clock",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a piece of equipment that shows you what time it is, usually in a house or on a building.",
+          "search_extract": "a device that displays the time",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; clock n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 1,
+          "pdf_text_line": 153,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "နာရီ (အချိန်ပြကိရိယာ)",
+        "observation": "နာရီ is natural but can also refer broadly to a watch. The parenthetical အချိန်ပြကိရိယာ helps distinguish a clock from a wristwatch.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The clock is on the wall.",
+        "grammar": "The clock is on the wall is grammatical. The definite article identifies a particular clock; on the wall is a locative phrase.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The A1 timepiece noun is distinct from vehicle mileage uses such as a car having miles on the clock.",
+        "Clock is also a verb in timing, speed-measurement and informal hitting senses.",
+        "The example clearly selects the time-display device."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A device that shows the time.",
+        "burmese_meaning": "နာရီ (အချိန်ပြကိရိယာ)",
+        "example_sentence": "The clock is on the wall."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "desk",
+      "task_id": "CEFR1000-A1-0169",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A1; a table that you sit at to write or work, often with drawers.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/desk",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "A1; a table that you sit at to write or work, often with drawers.",
+          "search_extract": "a table-like piece of furniture used for writing or working, often with drawers",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "A1 section; desk n.",
+          "capture_method": "OFFICIAL_PDF_OPEN_AND_LINE_CAPTURE",
+          "direct_page_access": "CONFIRMED_OPEN_PDF_LINES",
+          "pdf_page": 1,
+          "pdf_text_line": 202,
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SENSE_PLUS_OXFORD_A1_HEADWORD_POS_AUTHOR_SIDE_LEAD_ONLY",
+      "myanmar_qa": {
+        "current_gloss": "စာရေးစားပွဲ၊ အလုပ်စားပွဲ",
+        "observation": "စာရေးစားပွဲ is the more precise concise gloss for the selected study/work furniture. အလုပ်စားပွဲ is understandable but broad.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and regional usage. This observation is not an approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "My books are on the desk.",
+        "grammar": "My books are on the desk is grammatical. The plural subject books takes are; on the desk marks location.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, level-appropriateness and whether the sentence unambiguously selects the intended sense."
+      },
+      "cross_level_and_sense_risks": [
+        "The selected A1 furniture noun is distinct from reception/information desk and specialist newspaper or finance desk senses.",
+        "The example selects a physical work surface, not a service counter or organisational department.",
+        "Keep desk separate from table: both are furniture, but desk is specifically for writing or work."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A table used for studying or office work.",
+        "burmese_meaning": "စာရေးစားပွဲ၊ အလုပ်စားပွဲ",
+        "example_sentence": "My books are on the desk."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}

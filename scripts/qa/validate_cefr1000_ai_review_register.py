@@ -15,6 +15,7 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 SOURCE_REGISTER_PATH = ROOT / "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
 A1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json"
+A1_HOME_NOUNS_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json"
 A2_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
 B1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"
 C1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
@@ -60,11 +61,13 @@ REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SE
 REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"] = {"CEFR1000-C1-0811", "CEFR1000-C1-0812", "CEFR1000-C1-0813", "CEFR1000-C1-0814", "CEFR1000-C1-0815", "CEFR1000-C1-0816", "CEFR1000-C1-0817", "CEFR1000-C1-0818", "CEFR1000-C1-0819", "CEFR1000-C1-0820"}
 REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json"] = {"CEFR1000-C1-0821", "CEFR1000-C1-0822", "CEFR1000-C1-0823", "CEFR1000-C1-0824", "CEFR1000-C1-0825", "CEFR1000-C1-0836", "CEFR1000-C1-0837", "CEFR1000-C1-0838", "CEFR1000-C1-0839", "CEFR1000-C1-0840"}
 REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json"] = {"CEFR1000-B1-0402","CEFR1000-B1-0404","CEFR1000-B1-0406","CEFR1000-B1-0408","CEFR1000-B1-0410","CEFR1000-B1-0421","CEFR1000-B1-0422","CEFR1000-B1-0423","CEFR1000-B1-0425","CEFR1000-B1-0426"}
+REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json"] = {"CEFR1000-A1-0094", "CEFR1000-A1-0095", "CEFR1000-A1-0096", "CEFR1000-A1-0097", "CEFR1000-A1-0164", "CEFR1000-A1-0165", "CEFR1000-A1-0166", "CEFR1000-A1-0167", "CEFR1000-A1-0168", "CEFR1000-A1-0169"}
 REVIEWED_IDS = set().union(*REVIEWED_BY_PACKET.values())
 PACKET_SHA_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_next_tranche_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "b2_third_tranche_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": "a1_common_verb_packet_blob_sha",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json": "a1_home_nouns_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "b1_next_tranche_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "c1_cross_publisher_packet_blob_sha",
@@ -76,6 +79,7 @@ PACKET_PATH_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_next_tranche_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "b2_third_tranche_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": "a1_common_verb_packet_path",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json": "a1_home_nouns_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "b1_next_tranche_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "c1_cross_publisher_packet_path",
@@ -103,7 +107,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
                   c1_next_packet: dict[str, Any] | None = None,
                   c1_third_packet: dict[str, Any] | None = None,
                   c1_fourth_packet: dict[str, Any] | None = None,
-                  b1_early_packet: dict[str, Any] | None = None) -> list[str]:
+                  b1_early_packet: dict[str, Any] | None = None,
+                  a1_home_nouns_packet: dict[str, Any] | None = None) -> list[str]:
     errors: list[str] = []
     packet_docs = {PACKET_PATH.relative_to(ROOT).as_posix(): packet}
     if a1_packet is not None:
@@ -122,6 +127,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
         packet_docs[C1_FOURTH_PACKET_PATH.relative_to(ROOT).as_posix()] = c1_fourth_packet
     if b1_early_packet is not None:
         packet_docs[B1_EARLY_PACKET_PATH.relative_to(ROOT).as_posix()] = b1_early_packet
+    if a1_home_nouns_packet is not None:
+        packet_docs[A1_HOME_NOUNS_PACKET_PATH.relative_to(ROOT).as_posix()] = a1_home_nouns_packet
     if register.get("scope") != "CEFR-1000 ONLY":
         errors.append("AI register scope must be CEFR-1000 ONLY")
     if register.get("status") != "AI_REVIEW_IN_PROGRESS_NOT_RELEASE_READY":
@@ -335,14 +342,16 @@ def main() -> int:
     c1_third_packet = read(C1_THIRD_PACKET_PATH)
     c1_fourth_packet = read(C1_FOURTH_PACKET_PATH)
     b1_early_packet = read(B1_EARLY_PACKET_PATH)
+    a1_home_nouns_packet = read(A1_HOME_NOUNS_PACKET_PATH)
     register = read(REGISTER_PATH)
-    errors = validate_data(shortlist, tasks, source_register, packet, register, a1_packet, a2_packet, b1_packet, c1_packet, c1_next_packet, c1_third_packet, c1_fourth_packet, b1_early_packet)
+    errors = validate_data(shortlist, tasks, source_register, packet, register, a1_packet, a2_packet, b1_packet, c1_packet, c1_next_packet, c1_third_packet, c1_fourth_packet, b1_early_packet, a1_home_nouns_packet)
     expected_hashes = {
         "shortlist_blob_sha": (SHORTLIST_PATH, register.get("frozen_inputs", {}).get("shortlist_blob_sha")),
         "review_tasks_blob_sha": (TASKS_PATH, register.get("frozen_inputs", {}).get("review_tasks_blob_sha")),
         "source_register_blob_sha": (SOURCE_REGISTER_PATH, register.get("frozen_inputs", {}).get("source_register_blob_sha")),
         "b2_third_tranche_packet_blob_sha": (PACKET_PATH, register.get("frozen_inputs", {}).get("b2_third_tranche_packet_blob_sha")),
         "a1_common_verb_packet_blob_sha": (A1_PACKET_PATH, register.get("frozen_inputs", {}).get("a1_common_verb_packet_blob_sha")),
+        "a1_home_nouns_packet_blob_sha": (A1_HOME_NOUNS_PACKET_PATH, register.get("frozen_inputs", {}).get("a1_home_nouns_packet_blob_sha")),
         "a2_cross_publisher_packet_blob_sha": (A2_PACKET_PATH, register.get("frozen_inputs", {}).get("a2_cross_publisher_packet_blob_sha")),
         "b1_next_tranche_packet_blob_sha": (B1_PACKET_PATH, register.get("frozen_inputs", {}).get("b1_next_tranche_packet_blob_sha")),
         "c1_cross_publisher_packet_blob_sha": (C1_PACKET_PATH, register.get("frozen_inputs", {}).get("c1_cross_publisher_packet_blob_sha")),

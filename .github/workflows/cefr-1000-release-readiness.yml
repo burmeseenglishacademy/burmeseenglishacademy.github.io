@@ -35,6 +35,10 @@ on:
       - "scripts/qa/audit_cefr1000_a1_food_animal_exact_sense.py"
       - "tests/test_cefr1000_a1_food_animal_exact_sense.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_a1_home_room_nouns.py"
+      - "tests/test_cefr1000_a1_home_room_nouns.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a1_common_verb_exact_sense.py"
       - "tests/test_cefr1000_a1_common_verb_exact_sense.py"
@@ -262,6 +266,22 @@ jobs:
         run: python scripts/qa/audit_cefr1000_a1_common_verb_exact_sense.py
 
 
+
+  a1-home-nouns-exact-sense-research-integrity:
+    name: A1 home/room noun exact-sense research integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run A1 home/room noun source and no-approval adversarial tests
+        run: python tests/test_cefr1000_a1_home_room_nouns.py
+      - name: Validate frozen Cambridge/Oxford noun evidence and pending review state
+        run: python scripts/qa/audit_cefr1000_a1_home_room_nouns.py
+
   a1-locomotion-sense-conflict-research-integrity:
     name: A1 locomotion and daily-verb cross-publisher evidence integrity (author-side only)
     runs-on: ubuntu-latest
@@ -423,7 +443,7 @@ jobs:
 
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity, a2-verb-noun-pos-sense-conflict-research-integrity, a2-noun-function-word-exact-sense-research-integrity, a2-foundational-level-sense-conflicts-research-integrity, b1-cross-publisher-level-sense-research-integrity, b1-next-tranche-research-integrity, b1-early-tranche-research-integrity, b1-foundational-level-sense-conflicts-research-integrity, b2-third-tranche-research-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, a1-home-nouns-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity, a2-verb-noun-pos-sense-conflict-research-integrity, a2-noun-function-word-exact-sense-research-integrity, a2-foundational-level-sense-conflicts-research-integrity, b1-cross-publisher-level-sense-research-integrity, b1-next-tranche-research-integrity, b1-early-tranche-research-integrity, b1-foundational-level-sense-conflicts-research-integrity, b2-third-tranche-research-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:

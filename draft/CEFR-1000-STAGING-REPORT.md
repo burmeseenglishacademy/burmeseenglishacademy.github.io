@@ -11,14 +11,14 @@
 
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 200 | 10 | 10 | 0 | 0 | 0 | 32 |
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 42 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 15 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 42 |
-| **Total** | **1,000** | **95** | **95** | **0** | **0** | **0** | **127** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **137** |
 
-The separate AI Review Register now contains **95 source-packet-bound AI assessments**: A1 10, A2 15, B1 20, B2 10 and C1 40. All 95 remain **HOLD**; 905 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
+The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
 ## Previously verified CI before the C1 fourth tranche — 2 December 2026
 
@@ -31,7 +31,7 @@ These runs predate the current C1 fourth-tranche integration and validate an ear
 
 The latest C1 third-tranche audit now explicitly requires the packet to retain limitations that historical WordNet lineage is unrecovered, named-entity/homonym screening is not exhaustive, and independent human/audio/device/release signoff is not claimed. The B1 next-tranche audit's stale global count assertion was corrected from 65/935 to 75/925. The C1 third-tranche tests and audit were added to the AI-register workflow; C1 next- and third-tranche evidence checks are included only where actual scripts/tests exist.
 
-**Current release blockers remain:** 915 AI assessments pending; all 85 completed AI assessments held; 0 independently checked/approved; no final shortlist George/Emma audio candidates or ASR verification; no physical iPhone Safari evidence; no final-manifest browser regression; no measured Pages artifact/build/bandwidth headroom; no formal production-preservation hash receipt; no production deployment. Automated browser simulations do not establish physical iPhone testing.
+**Current release blockers remain:** 895 AI assessments pending; all 105 completed AI assessments held; 0 independently checked/approved; no final shortlist George/Emma audio candidates or ASR verification; no physical iPhone Safari evidence; no final-manifest browser regression; no measured Pages artifact/build/bandwidth headroom; no formal production-preservation hash receipt; no production deployment. Automated browser simulations do not establish physical iPhone testing.
 
 ## AI-reviewed profile boundary: vocabulary review versus device/audio signoff — 2 December 2026
 
@@ -45,7 +45,7 @@ The AI-reviewed first-release choice removes independent human vocabulary review
 [AI-reviewed release-readiness run 46838827400](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838827400) passed the updated source-binding/no-approval checks, all five level-structure jobs and the staging-only fail-closed assertion. Its AI release test suite passed 17 tests, including synthetic full-evidence acceptance, missing signoff/device negatives, incomplete 3,992-file/4,000-use listening coverage, and incomplete iPhone route coverage. The final release evidence gate was skipped, as expected for a staging push. No real listening or physical iPhone signoff is present yet. The preceding run [46838548549](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838548549) exposed two synthetic-test-fixture omissions after the stricter listening-coverage gate was added; the fixture was corrected in commit `0c7fd4a7acb2fc134be319d82c427d175f1bc026`, and run 46838827400 passed.
 
 
-The review-task file contains 1,000 tasks, 254 source-URL references (183 unique URLs) across 127 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 274 source-URL references (193 unique URLs) across 137 tasks. Per-level source-lead task counts and URL references are A1 42/72, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -1402,3 +1402,33 @@ The B1 foundational packet overlaps five words now included in the new early-tra
 The AI release-readiness workflow exposed a stale evidence-manifest count (75/925) after the separate AI register advanced to 95/905. The AI release-gate evidence file now binds to the current register blob SHA `1a1ffba6446621822b5d45621da1968efe6c2aff`, records 95 HOLD / 905 pending, and lists the nine source packets represented in the 95 AI assessments. Per-level counts are A1 10/190, A2 15/185, B1 20/180, B2 10/190 and C1 40/160 (reviewed/pending); all 95 remain HOLD and zero PASS. The canonical review-task file remains byte-for-byte unchanged; author-side URLs remain in the research packet and AI register. The early-tranche audit no longer incorrectly requires packet URLs to be copied into the frozen administrative task file.
 
 Earlier failures: AI release readiness [46876039659](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46876039659) reported stale release-evidence counts; fail-closed QA [46876039357](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46876039357) reported the task-source mismatch. Re-run results are pending; no release gate has been waived.
+
+
+## Additional substantive A1 household and room noun research (2 December 2026)
+
+A dated ten-record A1 exact-sense packet was added for table, chair, door, window, bed, room, kitchen, bathroom, clock and desk.
+
+- draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json
+- draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.md
+
+Official Cambridge Learner's Dictionary search-result extracts show A1 for the selected physical noun senses. All ten direct Cambridge page opens returned HTTP 403 on 2 December; the packet records the extracts and URLs but does not claim direct Cambridge page inspection. The Oxford 3000 by CEFR level PDF was opened directly and lists all ten as A1 nouns; its evidence is restricted to headword/POS corroboration, not exact-sense certification. Oxford PDF line/page pointers are table 767/p.3, chair 137/p.1, door 219/p.1, window 893/p.3, bed 70/p.1, room 667/p.3, kitchen 426/p.2, bathroom 64/p.1, clock 153/p.1 and desk 202/p.1.
+
+Important bilingual and sense observations:
+- chair: ထိုင်ခုံ is broad; ကုလားထိုင် may more specifically denote a chair with a back.
+- kitchen: မီးဖိုခန်း is understandable; မီးဖိုချောင် may be more idiomatic everyday Myanmar.
+- bathroom: the current gloss may merge British bathroom (bath/shower room, often with a toilet) and US bathroom (which can mean a toilet room). This remains HOLD.
+- table, room and window: the A1 furniture/building senses must remain separate from B1 information-table, available-space and computer-window senses.
+- chair, door, bed, clock and desk: meeting-role/verb, doorway, flower/seabed, vehicle/verb and service/specialist senses are separately noted.
+- All ten current examples are grammatical simple statements or a polite imperative. Their independent originality, learner suitability and Myanmar fluency remain unverified.
+
+Ten corresponding review tasks now carry Cambridge and Oxford source URLs with observation date 2026-12-02. All review dimensions remain PENDING, reviewer identities/signatures remain null, task approvals remain false and shortlist editorial holds remain true. Ten AI-only assessments were added as AI_REVIEWED_HOLD; none is independent approval or release eligibility.
+
+New safeguards:
+- scripts/qa/audit_cefr1000_a1_home_room_nouns.py
+- tests/test_cefr1000_a1_home_room_nouns.py
+- The central AI register validator now binds the ten A1 rows to the packet SHA and updated review-task SHA.
+- The AI-register workflow and parallel release-readiness workflow now run the new audit/tests. The A1 job is included in the release-readiness dependency set.
+
+The new workflow jobs have not yet been executed on the resulting commit at the time this report revision was prepared. Their actual conclusions and logs must be checked before claiming CI success. Historical successful runs listed above predate this tranche.
+
+The review-task source-lead totals now calculate to 137 tasks, 274 URL references and 193 unique URLs: A1 42/72, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side leads only.

@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from validate_cefr1000_ai_review_register import (
-    A1_PACKET_PATH, A2_PACKET_PATH, B1_PACKET_PATH, B1_EARLY_PACKET_PATH, C1_PACKET_PATH, C1_NEXT_PACKET_PATH, C1_THIRD_PACKET_PATH, C1_FOURTH_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
+    A1_PACKET_PATH, A1_HOME_NOUNS_PACKET_PATH, A2_PACKET_PATH, B1_PACKET_PATH, B1_EARLY_PACKET_PATH, C1_PACKET_PATH, C1_NEXT_PACKET_PATH, C1_THIRD_PACKET_PATH, C1_FOURTH_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
     SOURCE_REGISTER_PATH, TASKS_PATH, read, validate_data
 )
 
@@ -21,6 +21,7 @@ class AIReviewRegisterTests(unittest.TestCase):
         cls.source_register = read(SOURCE_REGISTER_PATH)
         cls.packet = read(PACKET_PATH)
         cls.a1_packet = read(A1_PACKET_PATH)
+        cls.a1_home_nouns_packet = read(A1_HOME_NOUNS_PACKET_PATH)
         cls.a2_packet = read(A2_PACKET_PATH)
         cls.b1_packet = read(B1_PACKET_PATH)
         cls.b1_early_packet = read(B1_EARLY_PACKET_PATH)
@@ -33,13 +34,13 @@ class AIReviewRegisterTests(unittest.TestCase):
     def fresh(self):
         return tuple(copy.deepcopy(value) for value in (
             self.shortlist, self.tasks, self.source_register, self.packet,
-            self.register, self.a1_packet, self.a2_packet, self.b1_packet, self.c1_packet, self.c1_next_packet, self.c1_third_packet
+            self.register, self.a1_packet, self.a2_packet, self.b1_packet, self.c1_packet, self.c1_next_packet, self.c1_third_packet, self.a1_home_nouns_packet
         ))
 
     def errors(self, values, c1_fourth_packet=None):
-        s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third = values
+        s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, a1_home = values
         fourth = copy.deepcopy(c1_fourth_packet if c1_fourth_packet is not None else self.c1_fourth_packet)
-        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, fourth, copy.deepcopy(self.b1_early_packet))
+        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, fourth, copy.deepcopy(self.b1_early_packet), a1_home)
 
     def test_register_is_valid_and_not_release_ready(self):
         self.assertEqual(self.errors(self.fresh()), [])
@@ -50,11 +51,11 @@ class AIReviewRegisterTests(unittest.TestCase):
             self.assertEqual(sum(x["level"] == level for x in s["entries"]), 200)
             self.assertEqual(sum(x["level"] == level for x in r["entries"]), 200)
 
-    def test_ninety_five_records_are_ai_reviewed_across_all_five_levels(self):
+    def test_one_hundred_five_records_are_ai_reviewed_across_all_five_levels(self):
         _, _, _, _, r, _, _, _, _, _, _ = self.fresh()
         reviewed = [x for x in r["entries"] if x["ai_review_status"] != "PENDING_AI_REVIEW"]
-        self.assertEqual(len(reviewed), 95)
-        self.assertEqual(sum(x["level"] == "A1" for x in reviewed), 10)
+        self.assertEqual(len(reviewed), 105)
+        self.assertEqual(sum(x["level"] == "A1" for x in reviewed), 20)
         self.assertEqual(sum(x["level"] == "A2" for x in reviewed), 15)
         self.assertEqual(sum(x["level"] == "B1" for x in reviewed), 20)
         self.assertEqual(sum(x["level"] == "B2" for x in reviewed), 10)
@@ -64,7 +65,7 @@ class AIReviewRegisterTests(unittest.TestCase):
     def test_a1_review_rows_are_bound_to_the_a1_common_verb_packet(self):
         _, _, _, _, r, a1, _, _, _, _, _ = self.fresh()
         packet_ids = {x["task_id"] for x in a1["records"]}
-        rows = [x for x in r["entries"] if x["level"] == "A1" and x["ai_review"] is not None]
+        rows = [x for x in r["entries"] if x["task_id"] in packet_ids and x["ai_review"] is not None]
         self.assertEqual({x["task_id"] for x in rows}, packet_ids)
         self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json") for x in rows))
 
@@ -175,9 +176,9 @@ class AIReviewRegisterTests(unittest.TestCase):
         row["ai_review"]["overall_verdict"] = "PASS"
         for dimension in row["ai_review"]["dimensions"].values():
             dimension["status"] = "PASS"
-        register["counts_by_level"]["A1"]["hold"] = 9
+        register["counts_by_level"]["A1"]["hold"] = 19
         register["counts_by_level"]["A1"]["pass"] = 1
-        register["summary"]["ai_reviewed_hold"] = 94
+        register["summary"]["ai_reviewed_hold"] = 104
         register["summary"]["ai_reviewed_pass"] = 1
         self.assertEqual(self.errors(values), [])
         row["ai_review"]["dimensions"]["legacy_wordnet_provenance"]["status"] = "UNVERIFIED"
@@ -255,6 +256,28 @@ class AIReviewRegisterTests(unittest.TestCase):
     def test_a2_packet_path_is_frozen(self):
         values = self.fresh()
         values[4]["frozen_inputs"]["a2_cross_publisher_packet_path"] = "draft/other-packet.json"
+        self.assertTrue(self.errors(values))
+
+
+    def test_a1_home_noun_rows_are_bound_to_the_home_nouns_packet(self):
+        _, _, _, _, r, _, _, _, _, _, _, home = self.fresh()
+        ids = {x["task_id"] for x in home["records"]}
+        rows = [x for x in r["entries"] if x["task_id"] in ids and x["ai_review"] is not None]
+        self.assertEqual({x["task_id"] for x in rows}, ids)
+        self.assertEqual(len(rows), 10)
+        self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in rows))
+
+    def test_a1_home_noun_oxford_scope_tampering_fails(self):
+        values = self.fresh()
+        values[11]["records"][0]["source_observations"][1]["label_scope"] = "EXACT_SENSE_CEFR"
+        self.assertTrue(self.errors(values))
+
+    def test_a1_home_noun_packet_path_and_sha_are_frozen(self):
+        values = self.fresh()
+        values[4]["frozen_inputs"]["a1_home_nouns_packet_path"] = "draft/other-packet.json"
+        self.assertTrue(self.errors(values))
+        values = self.fresh()
+        values[4]["frozen_inputs"]["a1_home_nouns_packet_blob_sha"] = "0" * 40
         self.assertTrue(self.errors(values))
 
     def test_release_flags_remain_false(self):
