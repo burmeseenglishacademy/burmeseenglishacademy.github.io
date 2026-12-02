@@ -78,7 +78,7 @@ class C1FourthTrancheTests(unittest.TestCase):
     def test_source_date_tampering_fails(self):
         v = list(self.fresh())
         v[2] = copy.deepcopy(v[2])
-        v[2]["records"][0]["source_observations"][0]["observed_on"] = "2026-12-01"
+        v[2]["records"][0]["source_observations"][0]["observed_on"] = "2026-12-03"
         self.assertTrue(self.errors(v))
 
     def test_wordnet_limitation_cannot_be_removed(self):
@@ -115,6 +115,33 @@ class C1FourthTrancheTests(unittest.TestCase):
         v = list(self.fresh())
         v[1] = copy.deepcopy(v[1])
         next(x for x in v[1]["tasks"] if x["task_id"] == "CEFR1000-C1-0821")["english_definition_review"] = "APPROVED"
+        self.assertTrue(self.errors(v))
+
+
+    def test_historical_observation_dates_are_preserved(self):
+        _, _, p, _ = self.fresh()
+        dates = {o["observed_on"] for r in p["records"] for o in r["source_observations"]}
+        self.assertEqual(dates, {"2026-11-02", "2026-12-01", "2026-12-02"})
+
+    def test_historical_packet_sha_tampering_fails(self):
+        v = list(self.fresh())
+        v[2] = copy.deepcopy(v[2])
+        obs = next(o for r in v[2]["records"] for o in r["source_observations"] if o.get("historical_packet_path"))
+        obs["historical_packet_blob_sha"] = "0" * 40
+        self.assertTrue(self.errors(v))
+
+    def test_treasury_named_institution_surface_is_required(self):
+        v = list(self.fresh())
+        v[2] = copy.deepcopy(v[2])
+        obs = next(o for r in v[2]["records"] if r["headword"] == "treasury" for o in r["source_observations"] if o.get("surface_form") == "the Treasury")
+        obs["surface_form"] = "treasury"
+        self.assertTrue(self.errors(v))
+
+    def test_warrant_historical_direct_open_line_range_is_required(self):
+        v = list(self.fresh())
+        v[2] = copy.deepcopy(v[2])
+        obs = next(o for r in v[2]["records"] if r["headword"] == "warrant" for o in r["source_observations"] if o.get("line_range_start") == 88)
+        obs["line_range_start"] = 0
         self.assertTrue(self.errors(v))
 
     def test_treasury_missing_label_is_not_c2(self):
