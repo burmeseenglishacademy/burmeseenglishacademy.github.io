@@ -818,3 +818,57 @@ The first rerun on `eb9fcded51979c9f32e2ec8b29f260bc5f4fbf69` reduced the B1 cro
 GitHub's current official limits page states: source repositories are recommended to stay at or below **1 GB**; published sites may be no larger than **1 GB**; deployments time out after **10 minutes**; bandwidth has a **100 GB/month soft limit**; and builds have a **10/hour soft limit**, except when the site is built and published using a custom GitHub Actions workflow. [Official GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). These are documented policy thresholds only; the actual CEFR release repository/artifact size, deployment duration, bandwidth forecast and build rate have not yet been measured, so the hosting gate remains NOT_VERIFIED.
 
 **Release decision:** STAGING ONLY. No merge, public publish, main-branch modification or production deployment was performed. All 1,000 entries remain on editorial hold.
+
+
+## AI-reviewed release profile — progress (2 December 2026)
+
+The user selected an AI-reviewed first-release path so the project does not wait for manual human review, manual audio listening or a physical iPhone check. The existing human/production release gate has **not** been weakened; a separate AI-reviewed profile is being built with explicit disclosure that it is not independently human-reviewed.
+
+### AI review coverage
+
+A separate, read-only register is now present:
+
+- `draft/CEFR-1000-AI-REVIEW-REGISTER.json`
+- `draft/CEFR-1000-AI-REVIEW-2026-12-02-B2-THIRD-TRANCHE.md`
+- Validator: `scripts/qa/validate_cefr1000_ai_review_register.py`
+- Adversarial tests: `tests/test_cefr1000_ai_review_register.py`
+- Staging workflow: `.github/workflows/cefr-1000-ai-review-register.yml`
+
+| Level | Total | AI-reviewed | Pending AI review | AI-reviewed holds | AI-reviewed pass |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 0 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 200 | 0 | 0 |
+| B2 | 200 | 10 | 190 | 10 | 0 |
+| C1 | 200 | 0 | 200 | 0 | 0 |
+| **Total** | **1,000** | **10** | **990** | **10** | **0** |
+
+The first AI tranche covers **broad, heavily, hide, print, reporting, closely, constantly, contest, hardly** and **motor**. All ten are deliberately on AI editorial hold: the tranche found exact-sense CEFR conflicts, a missing CEFR label, source-access limitations, or bilingual refinements that should be resolved before release. The AI review records English-definition, Myanmar-meaning, example, exact-sense CEFR, cross-level, WordNet-provenance, named-entity and unsubstantiated-CEFR findings. None is release-eligible.
+
+The AI register is bound to these frozen Git blobs:
+
+- Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Review tasks: `2a4a098a23910ebdf56d1507fe69e5d822848477`
+- Source evidence register: `0d2f469fa6a79e91725c73a1d7cda3a7518dddac`
+- B2 third-tranche packet: `ef03f7c52b5b62e8102247502269b411758e05d5`
+
+All 1,000 canonical shortlist entries remain on editorial hold. The separate AI register does not write human review fields, reviewer identities, independent signatures or release approvals.
+
+### Verified automation on the new staging work
+
+- [AI review register integrity — run 46795366022](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46795366022), validator commit `2fad1586764784ad0cbd3aa825202133a21357a0`: **1/1 job passed**. The log reports the 1,000-row binding check passed, **13 AI-register adversarial tests passed**, and **28/28 B2 third-tranche integrity tests passed**.
+- [Staging structural/browser regression — run 46795280813](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46795280813), tested commit `b6e5de7a384de586d30714ddb454e5decfa0c6ef`: **15/15 jobs passed**. Five level-specific structural jobs and five adversarial jobs passed. Desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit each passed **5/5** browser tests (20/20 total).
+- [Whole-manifest structural regression — run 46795280833](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46795280833), commit `b6e5de7a384de586d30714ddb454e5decfa0c6ef`: **15/15 jobs passed**, including the per-level structural and fail-closed checks.
+- [Legacy fail-closed release-readiness — run 46795280804](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46795280804): research and structural jobs passed, but the final human/production gate failed as expected because its human-review, human-listening, physical-iPhone, hosting, preservation and deployment evidence is absent. This is not evidence that an AI-reviewed release is ready.
+
+### Audio design correction for the AI profile
+
+The existing staging generator maps the 1,000-word list to **1,996 distinct text passages** because some headword/example strings are exact duplicates. With George and Emma, that is **3,992 unique physical recordings**, while the manifest must map all **2,000 headword/example uses per voice** (4,000 voice-use slots). The current human gate's flat 4,000-physical-clip expectation should be replaced in the AI profile by unique-file counts plus complete use-to-file mapping; it must not generate duplicate MP3s just to satisfy a misleading count.
+
+The existing full-audio candidate workflow is staging-only and technically validates MP3 format, decode and SHA-256. No new audio candidate has been generated in this run. The AI profile still needs an automated speech-recognition/transcript and media-integrity gate. Such checks are not the same as a human listening signoff and must be labelled accordingly.
+
+### AI-reviewed release policy
+
+The separate policy is recorded in `draft/CEFR-1000-AI-RELEASE-POLICY.md`. Manual independent review, human listening and physical iPhone review are not prerequisites for the selected AI-reviewed profile, but their absence must be disclosed. Automated editorial coverage, machine audio QA, desktop/mobile browser regression, actual GitHub Pages measurements, production-asset preservation hashes and deployment verification remain required. No merge, public deployment, main-branch change or production-asset modification was performed.
+
+**Current decision:** STAGING ONLY. AI review is 10/1,000; 10 holds remain unresolved; 990 entries are still pending AI review; 0 entries are release-eligible.
