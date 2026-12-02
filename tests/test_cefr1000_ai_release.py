@@ -81,7 +81,7 @@ class AIReleaseGateTests(unittest.TestCase):
             "expected_voice_use_slots_total":4000,"verified_voice_use_slots_total":4000,
             "signoffs":[{"result":"PASS","reviewer_identity":"Synthetic test fixture only",
                 "signed_at":"2026-12-02T00:00:00Z","evidence_url":"https://example.test/listening.json",
-                "evidence_sha256":"7"*64}]
+                "evidence_sha256":"7"*64,"verified_unique_mp3_files":3992,"verified_voice_use_slots_total":4000}]
         }
         e["gates"]["physical_iphone_safari"]={
             "status":"VERIFIED","device_type":"PHYSICAL_IPHONE","physical_device_confirmed":True,
@@ -122,6 +122,16 @@ class AIReleaseGateTests(unittest.TestCase):
     def test_missing_real_listening_signoff_blocks_release(self):
         s,r,e=self.ready()
         e["gates"]["human_audio_listening"]["signoffs"]=[]
+        self.assertTrue(validate_ai_release(s,r,e,release=True))
+
+    def test_partial_human_listening_coverage_blocks_release(self):
+        s,r,e=self.ready()
+        e["gates"]["human_audio_listening"]["signoffs"][0]["verified_unique_mp3_files"]=3991
+        self.assertTrue(validate_ai_release(s,r,e,release=True))
+
+    def test_physical_iphone_results_must_cover_each_route(self):
+        s,r,e=self.ready()
+        e["gates"]["physical_iphone_safari"]["results"].pop()
         self.assertTrue(validate_ai_release(s,r,e,release=True))
 
     def test_missing_physical_iphone_safari_evidence_blocks_release(self):
