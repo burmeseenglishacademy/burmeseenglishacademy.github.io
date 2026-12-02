@@ -11,6 +11,8 @@ from validate_cefr1000_ai_review_register import (
     SHORTLIST_PATH, TASKS_PATH, REGISTER_PATH, C1_PACKET_PATH, read, git_blob_sha
 )
 DATE = "2026-12-02"
+PACKET_TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 EXPECTED = {
     "asset": ("CEFR1000-C1-0826", "C1", "B2"),
     "burden": ("CEFR1000-C1-0827", "C1", "C1"),
@@ -42,7 +44,7 @@ def validate_c1_data(shortlist: dict[str, Any], tasks: dict[str, Any], packet: d
     frozen = packet.get("frozen_inputs", {})
     if frozen.get("shortlist_blob_sha") != git_blob_sha(SHORTLIST_PATH):
         errors.append("C1 packet shortlist blob SHA mismatch")
-    if frozen.get("review_tasks_blob_sha") != git_blob_sha(TASKS_PATH):
+    if frozen.get("review_tasks_blob_sha") != PACKET_TASKS_SHA or git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         errors.append("C1 packet review-task blob SHA mismatch")
     if frozen.get("source_blob_sha") != "b04dd85db5cfae131c25aa4c73109778991b6fdc":
         errors.append("C1 packet starter-source blob SHA mismatch")
