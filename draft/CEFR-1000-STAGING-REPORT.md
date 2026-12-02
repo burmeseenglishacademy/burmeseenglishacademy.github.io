@@ -1854,3 +1854,22 @@ Research files:
 - [B1 Myanmar and editorial notes](CEFR-1000-EVIDENCE-2026-12-03-B1-FOUNDATIONAL-EXACT-SENSE-TRIAGE.md)
 
 The six records include author-side Myanmar proposals, original example drafts, grammar notes, source URLs, observation date 2026-12-03, and source-result provenance. They are not independent verification, example originality clearance, or approval. Oxford placements were not retrieved for this tranche; historical WordNet lineage and exhaustive named-entity screening remain unverified. The packet is separate from the review-task manifest, so the existing 144 source-bearing review tasks / 288 URL references / 201 unique URLs remain unchanged. New research packet records: 6; Cambridge source observations: 12; unique URLs in packet: 8. All six words remain editorial hold.
+
+
+## Additional B1 exact-sense research — notice / basic (3 December 2026)
+
+A two-record source packet was added:
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-B1-NOTICE-BASIC-SENSE-CONFLICTS.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-B1-NOTICE-BASIC-SENSE-CONFLICTS.md`
+
+**notice** (task `CEFR1000-B1-0443`): the shortlist selects the noun meaning a written information/sign message. Cambridge explicitly labels that INFORMATION/SIGN sense A2; its distinct WARNING and ATTENTION noun senses are B1. This is a material exact-sense mismatch, not evidence that the selected A2 sense is B1. The example must not borrow the CEFR label of a different sense. Editorial decision remains open.
+
+**basic** (task `CEFR1000-B1-0445`): Cambridge Learner's Dictionary explicitly labels the selected “only the things most necessary” adjective sense B1. Cambridge Essential British English gives B1 for related main/important and simple senses. This is a source-supported B1 lead, not universal CEFR certification.
+
+The packet includes original author-side example drafts, grammar notes, Myanmar sense distinctions, source URLs and observation dates. It records that Oxford exact-sense corroboration, independent Myanmar review, historical WordNet lineage and exhaustive named-entity screening remain incomplete. No task review field, reviewer identity, approval, or shortlist entry was changed.
+
+A fail-closed packet auditor and 10 adversarial tests were added:
+- `scripts/qa/audit_cefr1000_b1_notice_basic.py`
+- `tests/test_cefr1000_b1_notice_basic.py`
+
+The new packet, auditor and tests are included in the release-readiness workflow's push path filters. The report's inventory remains unchanged: 200 written per level, 0 independently checked, 0 approved; all 1,000 remain on editorial hold. The new auditor/test job has not yet produced a verified Actions run in this update.
