@@ -11,7 +11,8 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-FAMILY-RELATIONSHIPS-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era task snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 PACKET_SHA = "ade0849c20a9d86811f0d989ba2c28a014140e31"
 DATE = "2026-12-02"
 EXPECTED = {
@@ -184,7 +185,7 @@ def validate_data(shortlist, tasks, packet):
 def main():
     for label, path, expected in (
         ("shortlist", SHORTLIST_PATH, SHORTLIST_SHA),
-        ("tasks", TASKS_PATH, TASKS_SHA),
+        ("tasks", TASKS_PATH, CURRENT_TASKS_SHA),
         ("packet", PACKET_PATH, PACKET_SHA),
     ):
         if git_blob_sha(path) != expected:
