@@ -12,7 +12,7 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-03-A1-EDUCATION-READING-SOCIAL-NOUNS-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
-PACKET_SHA = "7e330deaa8d38e887c6e5d5740ae9c622230a413"
+PACKET_SHA = "af78bdbac621024db8a5c7655c4a3d64caab2f0b"
 DATE = "2026-12-03"
 OXFORD_URL = "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
@@ -52,6 +52,15 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
     frozen = packet.get("frozen_inputs", {})
     if frozen.get("shortlist_blob_sha") != SHORTLIST_SHA or frozen.get("review_tasks_blob_sha") != TASKS_SHA:
         errors.append("frozen shortlist/task SHA mismatch")
+    overlap = packet.get("prior_research_overlap", {})
+    prior_ids = {"CEFR1000-A1-0023", "CEFR1000-A1-0027", "CEFR1000-A1-0028", "CEFR1000-A1-0029", "CEFR1000-A1-0030"}
+    new_ids = {"CEFR1000-A1-0062", "CEFR1000-A1-0077", "CEFR1000-A1-0078"}
+    if overlap.get("prior_packet_path") != "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json" or overlap.get("prior_packet_blob_sha") != "3cbd317b291d22d2976efcf60a283b828750e262":
+        errors.append("prior A1 packet overlap provenance mismatch")
+    if set(overlap.get("overlap_task_ids", [])) != prior_ids or set(overlap.get("new_task_ids", [])) != new_ids:
+        errors.append("five supplemental and three new task IDs must be distinguished")
+    if "not count the five overlaps as new unique tasks" not in overlap.get("accounting_note", "").lower():
+        errors.append("overlap accounting note must prevent double-counting")
     if shortlist.get("scope_target") != {level: 200 for level in LEVELS} or len(shortlist.get("entries", [])) != 1000:
         errors.append("shortlist must remain exactly 1,000 entries / 200 per level")
     if len(tasks.get("tasks", [])) != 1000 or tasks.get("source_shortlist_blob_sha") != SHORTLIST_SHA:
@@ -142,6 +151,14 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
             errors.append(f"{word}: record must remain not reviewed")
         if record.get("independent_reviewer") is not None or record.get("independent_signoff") is not False or record.get("release_approval") is not False:
             errors.append(f"{word}: reviewer/signoff/approval cannot be fabricated")
+        expected_overlap = word in {"home", "school", "teacher", "student", "book"}
+        prior = record.get("prior_research_overlap", {})
+        if prior.get("prior_task_record") is not expected_overlap:
+            errors.append(f"{word}: prior research overlap classification mismatch")
+        if expected_overlap and (prior.get("prior_packet_blob_sha") != "3cbd317b291d22d2976efcf60a283b828750e262" or prior.get("prior_packet_path") != overlap.get("prior_packet_path")):
+            errors.append(f"{word}: prior research packet pointer mismatch")
+        if not expected_overlap and (prior.get("prior_packet_blob_sha") is not None or prior.get("prior_packet_path") is not None):
+            errors.append(f"{word}: new task must not claim prior packet coverage")
         if record.get("myanmar_qa", {}).get("current_gloss") != entry.get("burmese_meaning") or not record.get("myanmar_qa", {}).get("observation"):
             errors.append(f"{word}: Myanmar snapshot/editorial note missing")
         example = record.get("example_grammar_qa", {})
