@@ -64,7 +64,8 @@ A successful release under this profile must be labelled **AI-reviewed**. It mus
 
 As of 2 December 2026:
 
-- AI review: 10/1,000 completed; all 10 are HOLD; 990 pending; 0 release-eligible.
+- AI review: 30/1,000 completed; all 30 are HOLD; 970 pending; 0 release-eligible.
+- A2 cross-publisher tranche: 10 additional entries source-bound to the dated Cambridge/Oxford packet; all ten remain HOLD.
 - Independent human approvals: 0/1,000.
 - Final George/Emma candidate audio: not yet generated.
 - Machine ASR audio QA: not yet implemented or run.
@@ -72,3 +73,8 @@ As of 2 December 2026:
 - Hosting measurements, formal preservation hashes and production deployment: not verified.
 
 The current release state is **STAGING ONLY — NOT RELEASE READY**.
+
+
+## 7. Automated AI-profile gate
+
+A separate staging-only validator evaluates the AI-reviewed profile without weakening the legacy human-gated release workflow. It requires 1,000 AI pass entries with zero pending/HOLD before release, machine-checked George/Emma British-English audio and ASR, exact-candidate desktop/mobile regression, measured Pages headroom, before/after protected-asset hashes and a confirmed deployment. It explicitly does **not** require human listening or physical iPhone Safari for this profile, and requires public disclosure of those limitations. The gate performs no merge, deployment or production writes.

@@ -1,0 +1,87 @@
+name: CEFR-1000 AI-reviewed release readiness
+
+on:
+  push:
+    branches: [cefr-5000-bilingual-qa-staging]
+    paths:
+      - 'draft/CEFR-1000-PROVISIONAL-SHORTLIST.json'
+      - 'draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json'
+      - 'draft/CEFR-1000-AI-REVIEW-REGISTER.json'
+      - 'draft/CEFR-1000-AI-RELEASE-GATE-EVIDENCE.json'
+      - 'draft/CEFR-1000-AI-RELEASE-POLICY.md'
+      - 'scripts/qa/validate_cefr1000_ai_review_register.py'
+      - 'scripts/qa/validate_cefr1000_ai_release.py'
+      - 'tests/test_cefr1000_ai_review_register.py'
+      - 'tests/test_cefr1000_ai_release.py'
+      - '.github/workflows/cefr-1000-ai-release-readiness.yml'
+  workflow_dispatch:
+    inputs:
+      verify_release:
+        description: 'Run the final AI-reviewed release gate after all evidence is complete'
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cefr-1000-ai-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  ai-register-integrity:
+    name: AI review source-binding and no-approval integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source-bound AI register
+        run: python scripts/qa/validate_cefr1000_ai_review_register.py
+      - name: Run AI review register adversarial tests
+        run: python tests/test_cefr1000_ai_review_register.py
+
+  level-structure:
+    name: ${{ matrix.level }} structural QA
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [A1, A2, B1, B2, C1]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate exact level count, sense uniqueness and task linkage
+        run: python scripts/qa/validate_cefr_1000_release.py --level "${{ matrix.level }}"
+
+  staging-only-assertion:
+    name: AI profile staging remains fail-closed
+    needs: [ai-register-integrity, level-structure]
+    if: github.event_name == 'push' || inputs.verify_release != true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Assert no premature AI-profile release
+        run: python scripts/qa/validate_cefr1000_ai_release.py --assert-blocked
+      - name: Run AI-profile release-gate adversarial tests
+        run: python tests/test_cefr1000_ai_release.py
+
+  final-ai-release-verification:
+    name: Final AI-reviewed release evidence gate
+    needs: [ai-register-integrity, level-structure]
+    if: github.event_name == 'workflow_dispatch' && inputs.verify_release == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate every AI-profile release gate
+        run: python scripts/qa/validate_cefr1000_ai_release.py --release

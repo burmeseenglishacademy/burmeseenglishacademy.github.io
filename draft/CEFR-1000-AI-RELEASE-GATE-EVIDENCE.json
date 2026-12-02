@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "profile": "AI_REVIEWED",
+  "updated_on": "2026-12-02",
+  "release_status": "STAGING_HOLD_NOT_RELEASE_READY",
+  "release_authorized_only_after_all_gates": true,
+  "candidate_commit_sha": null,
+  "final_ai_manifest_sha256": null,
+  "profile_disclosures": {
+    "public_label": "AI-reviewed",
+    "independent_human_review_required": false,
+    "human_listening_required": false,
+    "physical_iphone_safari_required": false,
+    "must_disclose_no_independent_human_review": true,
+    "must_disclose_machine_audio_is_not_human_listening": true,
+    "must_disclose_no_physical_iphone_safari_review": true
+  },
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
+    "ai_review_register_blob_sha": "5ff17f57b2cbb045a46ece419f252b9533a5985d"
+  },
+  "gates": {
+    "ai_editorial_review": {
+      "status": "NOT_VERIFIED",
+      "required_assessments": 1000,
+      "current_counts": {
+        "total": 1000,
+        "ai_reviewed": 30,
+        "pending": 970,
+        "hold": 30,
+        "pass": 0
+      },
+      "source_packet_paths": [
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
+      ],
+      "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved"
+    },
+    "machine_audio_qa": {
+      "status": "NOT_VERIFIED",
+      "expected_unique_text_passages": 1996,
+      "expected_unique_mp3_files_total": 3992,
+      "expected_voice_use_slots_total": 4000,
+      "voices": {
+        "George": {
+          "locale": "en-GB",
+          "headword_uses_required": 1000,
+          "example_uses_required": 1000,
+          "unique_files_expected": 1996,
+          "generated": false,
+          "manifest_url": null,
+          "manifest_sha256": null,
+          "integrity_report_url": null,
+          "integrity_report_sha256": null,
+          "asr_report_url": null,
+          "asr_report_sha256": null,
+          "asr_passed_unique_files": 0,
+          "asr_failed_unique_files": 0,
+          "unresolved_pronunciation_risks": null,
+          "source_text_manifest_sha256": null
+        },
+        "Emma": {
+          "locale": "en-GB",
+          "headword_uses_required": 1000,
+          "example_uses_required": 1000,
+          "unique_files_expected": 1996,
+          "generated": false,
+          "manifest_url": null,
+          "manifest_sha256": null,
+          "integrity_report_url": null,
+          "integrity_report_sha256": null,
+          "asr_report_url": null,
+          "asr_report_sha256": null,
+          "asr_passed_unique_files": 0,
+          "asr_failed_unique_files": 0,
+          "unresolved_pronunciation_risks": null,
+          "source_text_manifest_sha256": null
+        }
+      }
+    },
+    "browser_mobile_regression": {
+      "status": "NOT_VERIFIED",
+      "required_suites": [
+        "desktop_chromium",
+        "desktop_webkit",
+        "mobile_chromium",
+        "mobile_webkit"
+      ],
+      "test_runs": [],
+      "physical_iphone_safari_required": false,
+      "disclosure": "Automated mobile WebKit is not physical iPhone Safari."
+    },
+    "github_pages_hosting": {
+      "status": "NOT_VERIFIED",
+      "reference_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "reference_observed_on": "2026-12-02",
+      "limits": {
+        "source_repository_recommended_max_bytes": 1073741824,
+        "published_site_max_bytes": 1073741824,
+        "deployment_timeout_seconds": 600,
+        "soft_monthly_bandwidth_bytes": 107374182400,
+        "soft_builds_per_hour": 10
+      },
+      "measurements": {
+        "source_repository_bytes": null,
+        "published_site_bytes": null,
+        "deployment_duration_seconds": null,
+        "forecast_monthly_bandwidth_bytes": null,
+        "builds_last_hour": null,
+        "custom_actions_workflow": null,
+        "observed_on": null,
+        "evidence_url": null
+      }
+    },
+    "production_asset_preservation": {
+      "status": "NOT_VERIFIED",
+      "receipt_url": null,
+      "assets": {
+        "lessons_54": {
+          "expected_count": 54,
+          "before_sha256": null,
+          "after_sha256": null
+        },
+        "ielts_1000_word_bank": {
+          "expected_count": 1000,
+          "before_sha256": null,
+          "after_sha256": null
+        },
+        "george_production_audio": {
+          "before_sha256": null,
+          "after_sha256": null
+        },
+        "emma_production_audio": {
+          "before_sha256": null,
+          "after_sha256": null
+        },
+        "privacy_sensitive_assets": {
+          "before_sha256": null,
+          "after_sha256": null
+        }
+      }
+    },
+    "production_deployment": {
+      "status": "NOT_VERIFIED",
+      "run_id": null,
+      "deployed_commit_sha": null,
+      "production_url": null,
+      "http_status": null,
+      "deployed_at": null,
+      "served_manifest_sha256": null
+    }
+  },
+  "current_blockers": [
+    "Only 30 of 1,000 entries have AI assessments; all 30 remain HOLD and 970 are pending.",
+    "George and Emma final British-English audio has not been generated; complete manifests, media-integrity reports and ASR reports are missing.",
+    "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
+    "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
+    "Before/after hashes are missing for 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets.",
+    "No authorised production deployment evidence exists."
+  ]
+}
