@@ -16,6 +16,7 @@ SOURCE_REGISTER_PATH = ROOT / "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
 A1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json"
 A2_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
+B1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"
 REGISTER_PATH = ROOT / "draft/CEFR-1000-AI-REVIEW-REGISTER.json"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 DIMENSIONS = ("english_definition", "myanmar_meaning", "example_sentence", "exact_sense_cefr",
@@ -38,18 +39,25 @@ REVIEWED_BY_PACKET = {
         "CEFR1000-A2-0217", "CEFR1000-A2-0222", "CEFR1000-A2-0229", "CEFR1000-A2-0233",
         "CEFR1000-A2-0238", "CEFR1000-A2-0239", "CEFR1000-A2-0242", "CEFR1000-A2-0254",
         "CEFR1000-A2-0265", "CEFR1000-A2-0269", "CEFR1000-A2-0298"
+    },
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": {
+        "CEFR1000-B1-0411", "CEFR1000-B1-0412", "CEFR1000-B1-0413", "CEFR1000-B1-0414",
+        "CEFR1000-B1-0415", "CEFR1000-B1-0416", "CEFR1000-B1-0417", "CEFR1000-B1-0418",
+        "CEFR1000-B1-0419", "CEFR1000-B1-0420"
     }
 }
 REVIEWED_IDS = set().union(*REVIEWED_BY_PACKET.values())
 PACKET_SHA_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "b2_third_tranche_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": "a1_common_verb_packet_blob_sha",
-    "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_blob_sha"
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_blob_sha",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "b1_next_tranche_packet_blob_sha"
 }
 PACKET_PATH_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "b2_third_tranche_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": "a1_common_verb_packet_path",
-    "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_path"
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_path",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "b1_next_tranche_packet_path"
 }
 
 def read(path: Path) -> dict[str, Any]:
@@ -65,13 +73,16 @@ def git_blob_sha(path: Path) -> str:
 def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_register: dict[str, Any],
                   packet: dict[str, Any], register: dict[str, Any],
                   a1_packet: dict[str, Any] | None = None,
-                  a2_packet: dict[str, Any] | None = None) -> list[str]:
+                  a2_packet: dict[str, Any] | None = None,
+                  b1_packet: dict[str, Any] | None = None) -> list[str]:
     errors: list[str] = []
     packet_docs = {PACKET_PATH.relative_to(ROOT).as_posix(): packet}
     if a1_packet is not None:
         packet_docs[A1_PACKET_PATH.relative_to(ROOT).as_posix()] = a1_packet
     if a2_packet is not None:
         packet_docs[A2_PACKET_PATH.relative_to(ROOT).as_posix()] = a2_packet
+    if b1_packet is not None:
+        packet_docs[B1_PACKET_PATH.relative_to(ROOT).as_posix()] = b1_packet
     if register.get("scope") != "CEFR-1000 ONLY":
         errors.append("AI register scope must be CEFR-1000 ONLY")
     if register.get("status") != "AI_REVIEW_IN_PROGRESS_NOT_RELEASE_READY":
@@ -266,8 +277,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
                         "ai_reviewed_hold":total_holds,"ai_reviewed_pass":total_passes,"release_eligible":0}
     if summary != expected_summary:
         errors.append("AI register summary counts mismatch")
-    if set(reviewed_counts) - {"A1", "A2", "B2"}:
-        errors.append("AI-reviewed rows may only come from the registered A1, A2 and B2 source packets")
+    if set(reviewed_counts) - {"A1", "A2", "B1", "B2"}:
+        errors.append("AI-reviewed rows may only come from registered A1, A2, B1 and B2 source packets")
     if register.get("policy", {}).get("release_requires_all_1000_ai_reviewed_and_all_holds_resolved") is not True:
         errors.append("AI release policy must require complete coverage and resolved holds")
     return errors
@@ -279,15 +290,17 @@ def main() -> int:
     packet = read(PACKET_PATH)
     a1_packet = read(A1_PACKET_PATH)
     a2_packet = read(A2_PACKET_PATH)
+    b1_packet = read(B1_PACKET_PATH)
     register = read(REGISTER_PATH)
-    errors = validate_data(shortlist, tasks, source_register, packet, register, a1_packet, a2_packet)
+    errors = validate_data(shortlist, tasks, source_register, packet, register, a1_packet, a2_packet, b1_packet)
     expected_hashes = {
         "shortlist_blob_sha": (SHORTLIST_PATH, register.get("frozen_inputs", {}).get("shortlist_blob_sha")),
         "review_tasks_blob_sha": (TASKS_PATH, register.get("frozen_inputs", {}).get("review_tasks_blob_sha")),
         "source_register_blob_sha": (SOURCE_REGISTER_PATH, register.get("frozen_inputs", {}).get("source_register_blob_sha")),
         "b2_third_tranche_packet_blob_sha": (PACKET_PATH, register.get("frozen_inputs", {}).get("b2_third_tranche_packet_blob_sha")),
         "a1_common_verb_packet_blob_sha": (A1_PACKET_PATH, register.get("frozen_inputs", {}).get("a1_common_verb_packet_blob_sha")),
-        "a2_cross_publisher_packet_blob_sha": (A2_PACKET_PATH, register.get("frozen_inputs", {}).get("a2_cross_publisher_packet_blob_sha"))
+        "a2_cross_publisher_packet_blob_sha": (A2_PACKET_PATH, register.get("frozen_inputs", {}).get("a2_cross_publisher_packet_blob_sha")),
+        "b1_next_tranche_packet_blob_sha": (B1_PACKET_PATH, register.get("frozen_inputs", {}).get("b1_next_tranche_packet_blob_sha"))
     }
     for label, (path, expected) in expected_hashes.items():
         if git_blob_sha(path) != expected:
