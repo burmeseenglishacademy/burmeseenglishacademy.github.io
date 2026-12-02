@@ -65,14 +65,14 @@ jobs:
         run: python tests/test_cefr1000_c1_cross_publisher_tranche.py
       - name: Audit C1 cross-publisher evidence and AI HOLD bindings
         run: python scripts/qa/audit_cefr1000_c1_cross_publisher_tranche.py
-       - name: Run C1 next-tranche source evidence tests
-         run: python tests/test_cefr1000_c1_next_tranche.py
-       - name: Audit C1 next-tranche source and AI HOLD bindings
-         run: python scripts/qa/audit_cefr1000_c1_next_tranche.py
-       - name: Run C1 third-tranche source evidence tests
-         run: python tests/test_cefr1000_c1_third_tranche.py
-       - name: Audit C1 third-tranche source and AI HOLD bindings
-         run: python scripts/qa/audit_cefr1000_c1_third_tranche.py
+      - name: Run C1 next-tranche source evidence tests
+        run: python tests/test_cefr1000_c1_next_tranche.py
+      - name: Audit C1 next-tranche source and AI HOLD bindings
+        run: python scripts/qa/audit_cefr1000_c1_next_tranche.py
+      - name: Run C1 third-tranche source evidence tests
+        run: python tests/test_cefr1000_c1_third_tranche.py
+      - name: Audit C1 third-tranche source and AI HOLD bindings
+        run: python scripts/qa/audit_cefr1000_c1_third_tranche.py
 
   level-structure:
     name: ${{ matrix.level }} structural QA
