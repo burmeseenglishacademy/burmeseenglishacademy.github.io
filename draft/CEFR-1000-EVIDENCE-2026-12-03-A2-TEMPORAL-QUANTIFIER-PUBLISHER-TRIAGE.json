@@ -1,0 +1,513 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-03",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Six existing provisional A2 entries triaged against Cambridge exact-sense CEFR labels and Oxford 3000 headword/POS placements. This packet records source leads and editorial prompts only; it does not change shortlist wording, level, editorial hold, review or approval fields.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-03",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "source_capture": "Official Cambridge Dictionary search-result extracts observed 2026-12-03; direct Cambridge dictionary page opens were inaccessible. The official Oxford 3000 by CEFR level PDF was directly opened and exact headword/POS lines inspected.",
+    "direct_cambridge_page_access": "NOT_CONFIRMED",
+    "direct_oxford_pdf_access": "CONFIRMED_DIRECT_OPENED",
+    "source_capture_refs": [
+      "turn479145search3",
+      "turn860915search1",
+      "turn479145search13",
+      "turn614593search3",
+      "turn614593search4",
+      "turn614593search12",
+      "turn940068view0",
+      "turn765231view0",
+      "turn765231view1",
+      "turn765231view2",
+      "turn765231view4",
+      "turn765231view7",
+      "turn765231view8"
+    ]
+  },
+  "interpretation": {
+    "cefr": "Cambridge CEFR labels apply to the selected dictionary senses and parts of speech in the search extracts. Oxford 3000 rows provide publisher headword/POS placements only, not an independent CEFR label for each sense. Publisher differences are review leads, not proof that either level is universally correct.",
+    "scope": "The six records are selected A2 shortlist senses. Do not transfer labels across parts of speech, alternate senses or constructions.",
+    "counts": {
+      "records": 6,
+      "cambridge_a2_exact_sense_records": 5,
+      "cambridge_b1_exact_sense_records": 1,
+      "oxford_a1_headword_pos_placements": 5,
+      "oxford_a2_headword_pos_placements": 1,
+      "publisher_level_differences": 5,
+      "broad_publisher_alignment": 1,
+      "independent_approvals": 0
+    },
+    "limitations": [
+      "Cambridge pages could not be opened directly; evidence is limited to official publisher search-result extracts.",
+      "Oxford 3000 PDF was directly opened. Its rows are headword/POS list placements, not exact-sense certification.",
+      "The frozen shortlist and independent-review task manifest were not edited. Task IDs and snapshots are linked in this packet only.",
+      "No independent English review, fluent Myanmar review, reviewer assignment, example originality/plagiarism check or signoff was performed.",
+      "No historical WordNet synset mapping or original source lineage was recovered.",
+      "Named-entity and homograph screening is surface-level only and not exhaustive.",
+      "The six records do not constitute a project-wide CEFR conflict audit."
+    ]
+  },
+  "reference_sources": {
+    "cambridge_dictionary": "https://dictionary.cambridge.org/dictionary/english/",
+    "cambridge_learner_dictionary": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "cambridge_grammar_ago": "https://dictionary.cambridge.org/grammar/british-grammar/ago",
+    "cambridge_grammar_maybe": "https://dictionary.cambridge.org/grammar/british-grammar/maybe-or-may-be",
+    "cambridge_grammar_less": "https://dictionary.cambridge.org/grammar/british-grammar/less-and-fewer",
+    "cambridge_grammar_hope": "https://dictionary.cambridge.org/grammar/british-grammar/expect-hope-wait",
+    "oxford_3000_cefr_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "oxford_cefr_explanation": "https://www.oxfordlearnersdictionaries.com/us/about/wordlists/oxford3000-5000.html"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from historical WordNet synset order, sense frequency or version-specific sense ordering."
+  },
+  "named_entity_screening": {
+    "status": "SURFACE_SCAN_ONLY_NOT_EXHAUSTIVE",
+    "rule": "The six generic headwords were not exhaustively screened against people, organisations, brands, titles or named-entity senses."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_PUBLISHER_DIFFERENCES_ONLY",
+    "conflicts": [
+      "ago",
+      "maybe",
+      "hope",
+      "local",
+      "video"
+    ],
+    "alignment": [
+      "less"
+    ],
+    "rule": "These are publisher-specific differences or broad alignments for selected headword/POS senses. They are not project-wide conflict findings or approvals."
+  },
+  "records": [
+    {
+      "headword": "ago",
+      "task_id": "CEFR1000-A2-0246",
+      "level": "A2",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "Cambridge marks the selected adverb sense A2; Oxford places the headword/POS in A1. This is a publisher-level difference, not a universal CEFR verdict.",
+      "candidate_level_assessment": "Cambridge marks the selected adverb sense A2; Oxford places the headword/POS in A1. This is a publisher-level difference, not a universal CEFR verdict.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/ago",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "back in time from the present",
+          "search_extract": "back in time from the present",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn479145search3"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "ago adv. is listed under Oxford A1; this is headword/POS placement only, not exact-sense CEFR certification.",
+          "search_extract": "ago adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 1,
+          "pdf_line": 22,
+          "independent_review": false,
+          "capture_ref": "turn940068view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ယခုအချိန်မတိုင်မီက",
+        "observation": "ယခုအချိန်မတိုင်မီက သည် အဓိပ္ပါယ်မှန်သော်လည်း အချိန်ကာလဖော်ပြချက်နောက်တွင်သာ သုံးလေ့ရှိကြောင်းနှင့် အတိတ်ကာလဝါကျနှင့် တွဲဖက်ပုံကို reviewer စစ်ဆေးရန်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I met her two years ago.",
+        "grammar": "I met her two years ago is grammatical. ago follows the time expression two years and the clause uses the past simple. Do not place ago before the time expression.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge marks the selected adverb sense A2; Oxford places the headword/POS in A1. This is a publisher-level difference, not a universal CEFR verdict.",
+        "Keep ago after a completed time expression; do not confuse it with for or since."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 346,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "At a time before the present.",
+        "burmese_meaning": "ယခုအချိန်မတိုင်မီက",
+        "example_sentence": "I met her two years ago."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "maybe",
+      "task_id": "CEFR1000-A2-0237",
+      "level": "A2",
+      "part_of_speech": "adverb",
+      "exact_sense_summary": "Cambridge marks the selected possibility adverb A2; Oxford lists the headword/POS under A1.",
+      "candidate_level_assessment": "Cambridge marks the selected possibility adverb A2; Oxford lists the headword/POS under A1.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/maybe",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "possibly; used to show that something is possible or might be true",
+          "search_extract": "possibly; used to show that something is possible or might be true",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn860915search1"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "maybe adv. is listed under Oxford A1; this is headword/POS placement only, not exact-sense CEFR certification.",
+          "search_extract": "maybe adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 473,
+          "independent_review": false,
+          "capture_ref": "turn940068view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဖြစ်နိုင်သည်၊ ဖြစ်ကောင်းဖြစ်မည်",
+        "observation": "ဖြစ်နိုင်သည်၊ ဖြစ်ကောင်းဖြစ်မည် သည် သဘာဝကျသော်လည်း ဝါကျအစတွင် maybe ကို မြန်မာလို အခြေအနေအလိုက် 'ဖြစ်နိုင်ရင်' သို့မဟုတ် 'ဖြစ်ကောင်းဖြစ်မယ်' ဟု ပြန်ဆိုရနိုင်သည်။ may be နှင့် စာလုံးပေါင်း/ဝါကျဖွဲ့စည်းပုံ မရောထွေးစေရန်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Maybe we can visit the museum on Sunday.",
+        "grammar": "Maybe we can visit the museum on Sunday is grammatical; sentence-initial maybe scopes over the possibility of the whole proposition. Keep one-word adverb maybe distinct from modal may + be.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge marks the selected possibility adverb A2; Oxford lists the headword/POS under A1.",
+        "Do not confuse maybe (one-word adverb) with may be (modal verb plus be).",
+        "Oxford headword/POS placement is not a sense-specific certificate."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 292,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Possibly; used when something is not certain.",
+        "burmese_meaning": "ဖြစ်နိုင်သည်၊ ဖြစ်ကောင်းဖြစ်မည်",
+        "example_sentence": "Maybe we can visit the museum on Sunday."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "less",
+      "task_id": "CEFR1000-A2-0234",
+      "level": "A2",
+      "part_of_speech": "determiner",
+      "exact_sense_summary": "Cambridge A2 exact determiner/quantity sense and Oxford A2 headword/POS placement broadly align.",
+      "candidate_level_assessment": "Cambridge A2 exact determiner/quantity sense and Oxford A2 headword/POS placement broadly align.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/less",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a smaller amount (of), or to a smaller degree; selected determiner use with an uncountable noun",
+          "search_extract": "a smaller amount (of), or to a smaller degree; selected determiner use with an uncountable noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn479145search13"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "less det./pron., adv. is listed under Oxford A2; this is headword/POS placement only, not exact-sense CEFR certification.",
+          "search_extract": "less det./pron., adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 5,
+          "pdf_line": 1367,
+          "independent_review": false,
+          "capture_ref": "turn940068view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပိုနည်းသော၊ လျော့နည်းသော",
+        "observation": "ပိုနည်းသော၊ လျော့နည်းသော သည် အဓိပ္ပါယ်ကို ဖော်ပြနိုင်သည်။ သို့သော် countable plural nouns နှင့် fewer ကို သုံးရသည့် ကွာခြားချက်ကို မြန်မာဘာသာဖြင့် ရှင်းလင်းစေရန်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Please add less sugar to my tea.",
+        "grammar": "Please add less sugar to my tea is grammatical because sugar is uncountable here. For plural countable nouns, standard usage normally prefers fewer, not less.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A2 exact determiner/quantity sense and Oxford A2 headword/POS placement broadly align.",
+        "Keep less + singular uncountable noun distinct from fewer + plural countable noun; colloquial less with plural count nouns is a separate usage note."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 288,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A smaller amount of something that cannot usually be counted.",
+        "burmese_meaning": "ပိုနည်းသော၊ လျော့နည်းသော",
+        "example_sentence": "Please add less sugar to my tea."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "hope",
+      "task_id": "CEFR1000-A2-0240",
+      "level": "A2",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "Cambridge marks this verb sense A2 while Oxford lists hope v. under A1; retain as an unresolved publisher difference.",
+      "candidate_level_assessment": "Cambridge marks this verb sense A2 while Oxford lists hope v. under A1; retain as an unresolved publisher difference.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/hope",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "to want something to happen or to be true, and usually have a good reason to think that it might",
+          "search_extract": "to want something to happen or to be true, and usually have a good reason to think that it might",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn614593search3"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "hope v. is listed under Oxford A1; this is headword/POS placement only, not exact-sense CEFR certification.",
+          "search_extract": "hope v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 379,
+          "independent_review": false,
+          "capture_ref": "turn940068view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "မျှော်လင့်သည်",
+        "observation": "မျှော်လင့်သည် သည် သဘာဝကျပြီး ကြိယာအဓိပ္ပါယ်ကို ဖော်ပြနိုင်သည်။ hope + that-clause / hope + to-infinitive / hope for တို့ကို သီးခြားစစ်ဆေးရန်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "I hope the rain stops before our trip.",
+        "grammar": "I hope the rain stops before our trip is grammatical. The present simple stops is natural in the that-clause even though it refers to the future. Do not replace it mechanically with will stop.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge marks this verb sense A2 while Oxford lists hope v. under A1; retain as an unresolved publisher difference.",
+        "Distinguish hope + clause / to-infinitive from hope as a noun and from wish or expect."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 295,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "To want something to happen and believe that it might.",
+        "burmese_meaning": "မျှော်လင့်သည်",
+        "example_sentence": "I hope the rain stops before our trip."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "local",
+      "task_id": "CEFR1000-A2-0243",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "Cambridge labels the selected area adjective B1, while Oxford lists local adj. under A1. This is a large publisher difference requiring independent level review.",
+      "candidate_level_assessment": "Cambridge labels the selected area adjective B1, while Oxford lists local adj. under A1. This is a large publisher difference requiring independent level review.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/local",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "from, existing in, serving, or responsible for a small area, especially of a country",
+          "search_extract": "from, existing in, serving, or responsible for a small area, especially of a country",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn614593search4"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "local adj. is listed under Oxford A1; this is headword/POS placement only, not exact-sense CEFR certification.",
+          "search_extract": "local adj.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 2,
+          "pdf_line": 453,
+          "independent_review": false,
+          "capture_ref": "turn940068view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဒေသဆိုင်ရာ၊ အနီးအနားဒေသ၏",
+        "observation": "ဒေသဆိုင်ရာ သည် အသုံးများသော်လည်း အနီးအနားဒေသ၏ သည် တချို့အခြေအနေတွင် မသဘာဝကျနိုင်ပါ။ local shop သည် ဆိုင်တည်ရှိရာဒေသနှင့် ဆက်နွယ်မှုကို ဆိုလိုသလား၊ ဒေသခံပိုင်ဆိုင်မှုကို ဆိုလိုသလား စစ်ဆေးရန်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "We bought fresh fruit from a local shop.",
+        "grammar": "We bought fresh fruit from a local shop is grammatical. local is an attributive adjective modifying shop; the context must make the relevant locality clear.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the selected area adjective B1, while Oxford lists local adj. under A1. This is a large publisher difference requiring independent level review.",
+        "Do not transfer C2 noun senses such as a person who lives in an area to the adjective.",
+        "The current Myanmar alternatives need naturalness and register review."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 298,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Connected with a particular area or neighbourhood.",
+        "burmese_meaning": "ဒေသဆိုင်ရာ၊ အနီးအနားဒေသ၏",
+        "example_sentence": "We bought fresh fruit from a local shop."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "video",
+      "task_id": "CEFR1000-A2-0245",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "Cambridge labels the selected recording noun A2; Oxford lists video n. under A1.",
+      "candidate_level_assessment": "Cambridge labels the selected recording noun A2; Oxford lists video n. under A1.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/video",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "a recording of moving pictures and sound, especially as a digital file, DVD, etc.",
+          "search_extract": "a recording of moving pictures and sound, especially as a digital file, DVD, etc.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED",
+          "independent_review": false,
+          "capture_ref": "turn614593search12"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "video n. is listed under Oxford A1; this is headword/POS placement only, not exact-sense CEFR certification.",
+          "search_extract": "video n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED",
+          "pdf_page": 3,
+          "pdf_line": 858,
+          "independent_review": false,
+          "capture_ref": "turn940068view0"
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ရုပ်သံမှတ်တမ်း၊ ဗီဒီယို",
+        "observation": "ဗီဒီယို သည် နေ့စဉ်သုံးစကားအဖြစ် သဘာဝကျသည်။ ရုပ်သံမှတ်တမ်း သည် ပိုမိုရှင်းလင်းသော်လည်း တချို့အခြေအနေတွင် စာရေးဆန်နိုင်သည်။ countable recording နှင့် uncountable medium/system sense ကို ခွဲရန်",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register and fit with the English definition/example. This author-side observation is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "We watched a video about recycling.",
+        "grammar": "We watched a video about recycling is grammatical. A video is a countable recording in this sentence; the article a is required.",
+        "review_prompt": "An independent English reviewer must check original grammar, idiomaticity, CEFR appropriateness and exact-sense alignment. This author-side note is not a review or approval."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the selected recording noun A2; Oxford lists video n. under A1.",
+        "Distinguish a video (one recording) from video as an uncountable medium/system and video used attributively."
+      ],
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 345,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A recording of moving pictures, usually with sound.",
+        "burmese_meaning": "ရုပ်သံမှတ်တမ်း၊ ဗီဒီယို",
+        "example_sentence": "We watched a video about recycling."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
