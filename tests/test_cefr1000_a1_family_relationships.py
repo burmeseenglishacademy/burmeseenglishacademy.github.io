@@ -108,7 +108,7 @@ class A1FamilyRelationshipTests(unittest.TestCase):
 
     def test_mutating_preexisting_task_source_provenance_is_rejected(self):
         s, t, p = self.fresh()
-        t["tasks"][0]["source_observed_on"] = "2099-01-01"
+        next(task for task in t["tasks"] if task["task_id"] == "CEFR1000-A1-0024")["source_observed_on"] = "2099-01-01"
         self.assertTrue(validate_data(s, t, p))
 
     def test_wordnet_and_named_entity_clearance_are_not_claimed(self):
