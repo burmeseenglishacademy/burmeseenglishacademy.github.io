@@ -1,0 +1,608 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "C1 next-tranche source-backed exact-sense/CEFR, Myanmar gloss and example triage for task IDs 0801–0810.",
+  "frozen_inputs": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "source_capture": "Official Cambridge/Oxford search extracts; direct dictionary-page access not confirmed."
+  },
+  "counts": {
+    "records": 10,
+    "cambridge_labels": 8,
+    "cambridge_unlabelled": 2,
+    "oxford_headword_pos_labels": 10,
+    "publisher_level_conflicts": 4,
+    "below_c1_evidence": 3,
+    "ai_register_updated": false,
+    "independent_approvals": 0
+  },
+  "limitations": [
+    "Cambridge direct page access was not confirmed; official search extracts are retained with retrieval refs.",
+    "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR proof.",
+    "Historical WordNet/source lineage is not recovered.",
+    "Named-entity/homonym scan is surface-level only.",
+    "These ten records have not yet been added to the separate AI review register."
+  ],
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0801",
+      "headword": "tribute",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 31,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Something said or done to show respect or admiration.",
+        "burmese_meaning": "ဂုဏ်ပြုမှု၊ လေးစားအသိအမှတ်ပြုမှု",
+        "example_sentence": "The concert was a tribute to the late musician."
+      },
+      "candidate_level_assessment": "Cambridge C2 versus Oxford C1; provisional C1 is disputed.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/tribute",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "Respectful act, statement or gift; Cambridge C2.",
+          "retrieval_ref": "turn409772search0",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/tribute",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Act, statement or gift showing respect, especially for a dead person; Oxford wordlist C1.",
+          "retrieval_ref": "turn534451search2",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဂုဏ်ပြုမှု၊ လေးစားအသိအမှတ်ပြုမှု",
+        "observation": "ဂုဏ်ပြုမှု၊ လေးစားအသိအမှတ်ပြုမှု conveys respect; formal context may need ဂုဏ်ပြုစကား nuance."
+      },
+      "example_grammar_qa": {
+        "current_example": "The concert was a tribute to the late musician.",
+        "observation": "The concert was a tribute to the late musician.",
+        "grammar": "Grammatical and natural; 'a tribute to' is appropriate."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0802",
+      "headword": "trigger",
+      "level": "C1",
+      "part_of_speech": "verb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 32,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "To cause a particular event or reaction to happen.",
+        "burmese_meaning": "ဖြစ်ပေါ်စေသည်၊ အစပျိုးစေသည်",
+        "example_sentence": "A sudden price rise could trigger more complaints."
+      },
+      "candidate_level_assessment": "Oxford B2 conflicts with provisional C1; Cambridge label not captured.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/trigger",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_SEARCH_EXTRACT",
+          "summary": "Cause something to happen/start; Cambridge extract has no CEFR label.",
+          "retrieval_ref": "turn409772search2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/trigger_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Cause something to happen suddenly; Oxford wordlist B2.",
+          "retrieval_ref": "turn534451search2",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဖြစ်ပေါ်စေသည်၊ အစပျိုးစေသည်",
+        "observation": "ဖြစ်ပေါ်စေသည်၊ အစပျိုးစေသည် overlap; a shorter gloss may be clearer."
+      },
+      "example_grammar_qa": {
+        "current_example": "A sudden price rise could trigger more complaints.",
+        "observation": "A sudden price rise could trigger more complaints.",
+        "grammar": "Grammatical transitive use."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0803",
+      "headword": "racism",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 71,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Unfair treatment of people because of their race.",
+        "burmese_meaning": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု",
+        "example_sentence": "The organisation runs programmes to challenge racism."
+      },
+      "candidate_level_assessment": "Both publishers show B2, contradicting provisional C1.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/racism",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "Belief that other races are not as good and/or unfair treatment; B2.",
+          "retrieval_ref": "turn226034search4",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/racism",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Unfair treatment and belief that some races are better; Oxford B2.",
+          "retrieval_ref": "turn633981search0",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု",
+        "observation": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု captures treatment but may omit belief/ideology."
+      },
+      "example_grammar_qa": {
+        "current_example": "The organisation runs programmes to challenge racism.",
+        "observation": "The organisation runs programmes to challenge racism.",
+        "grammar": "Grammatical; 'challenge racism' is idiomatic."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0804",
+      "headword": "signature",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 75,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A person's name written in their own handwriting.",
+        "burmese_meaning": "လက်မှတ်ရေးထိုးချက်",
+        "example_sentence": "Please add your signature at the bottom of the form."
+      },
+      "candidate_level_assessment": "Cambridge B1 and Oxford B2 both conflict with provisional C1.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/signature",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "A person's own written name; Cambridge B1.",
+          "retrieval_ref": "turn655629search1",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/signature",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "A person's name as they usually write it; Oxford B2.",
+          "retrieval_ref": "turn372319search1",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "လက်မှတ်ရေးထိုးချက်",
+        "observation": "လက်မှတ်ရေးထိုးချက် is less concise than လက်မှတ် for the handwritten name."
+      },
+      "example_grammar_qa": {
+        "current_example": "Please add your signature at the bottom of the form.",
+        "observation": "Please add your signature at the bottom of the form.",
+        "grammar": "Grammatical and natural."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0805",
+      "headword": "abortion",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 78,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The intentional ending of a pregnancy.",
+        "burmese_meaning": "ကိုယ်ဝန်ကို ရည်ရွယ်ချက်ရှိရှိ ဖျက်ချခြင်း",
+        "example_sentence": "The article discussed access to abortion services."
+      },
+      "candidate_level_assessment": "C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/abortion",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "Intentional ending of a pregnancy; Cambridge C1.",
+          "retrieval_ref": "turn655629search8",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/abortion",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Deliberate ending of a pregnancy at an early stage; Oxford C1.",
+          "retrieval_ref": "turn331835search7",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကိုယ်ဝန်ကို ရည်ရွယ်ချက်ရှိရှိ ဖျက်ချခြင်း",
+        "observation": "ကိုယ်ဝန်ကို ရည်ရွယ်ချက်ရှိရှိ ဖျက်ချခြင်း is accurate; ကိုယ်ဝန်ဖျက်ချခြင်း is a shorter neutral form."
+      },
+      "example_grammar_qa": {
+        "current_example": "The article discussed access to abortion services.",
+        "observation": "The article discussed access to abortion services.",
+        "grammar": "Grammatical, neutral and natural."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0806",
+      "headword": "consistently",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 110,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "In the same way or to the same standard over time.",
+        "burmese_meaning": "အမြဲတစေ တစ်သမတ်တည်း",
+        "example_sentence": "The factory consistently meets its quality targets."
+      },
+      "candidate_level_assessment": "Cambridge C2 and Oxford B2 disagree; neither corroborates C1.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/consistently",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "In a way that does not change; Cambridge C2.",
+          "retrieval_ref": "turn409772search1",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/consistently",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Always the same / does not change over time; Oxford B2.",
+          "retrieval_ref": "turn331835search1",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အမြဲတစေ တစ်သမတ်တည်း",
+        "observation": "အမြဲတစေ တစ်သမတ်တည်း conveys repeated consistency."
+      },
+      "example_grammar_qa": {
+        "current_example": "The factory consistently meets its quality targets.",
+        "observation": "The factory consistently meets its quality targets.",
+        "grammar": "Grammatical and natural."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0807",
+      "headword": "conversion",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 111,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The process of changing something into a different form or use.",
+        "burmese_meaning": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း",
+        "example_sentence": "The conversion of the old office into flats took a year."
+      },
+      "candidate_level_assessment": "Cambridge C2 and Oxford C1 conflict for the selected noun sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/conversion",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "Process of changing something from one thing to another; Cambridge C2.",
+          "retrieval_ref": "turn409772search7",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/conversion",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Process of changing form, use or system; Oxford C1.",
+          "retrieval_ref": "turn372319search8",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း",
+        "observation": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း fits; separate religion/data/sports senses."
+      },
+      "example_grammar_qa": {
+        "current_example": "The conversion of the old office into flats took a year.",
+        "observation": "The conversion of the old office into flats took a year.",
+        "grammar": "Grammatical and natural."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0808",
+      "headword": "copyright",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 112,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The legal right to control how an original creative work is copied or used.",
+        "burmese_meaning": "မူပိုင်ခွင့်",
+        "example_sentence": "The publisher owns the copyright to the illustrations."
+      },
+      "candidate_level_assessment": "Cambridge CEFR label missing; Oxford C1 is headword/POS evidence only.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/copyright",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_SEARCH_EXTRACT",
+          "summary": "Legal right to control use/production of an original work; no Cambridge CEFR label captured.",
+          "retrieval_ref": "turn409772search3",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/copyright_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Legal right to publish, broadcast, perform or control use of original work; Oxford C1.",
+          "retrieval_ref": "turn372319search8",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "မူပိုင်ခွင့်",
+        "observation": "မူပိုင်ခွင့် is concise and accurate."
+      },
+      "example_grammar_qa": {
+        "current_example": "The publisher owns the copyright to the illustrations.",
+        "observation": "The publisher owns the copyright to the illustrations.",
+        "grammar": "Grammatical; ownership depends on rights transfer/contract."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0809",
+      "headword": "diverse",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 115,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Including people or things of many different types.",
+        "burmese_meaning": "အမျိုးမျိုးကွဲပြားသော",
+        "example_sentence": "The conference brought together a diverse group of researchers."
+      },
+      "candidate_level_assessment": "Both publishers show B2, contradicting provisional C1.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/diverse",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "Including many different types of people or things; Cambridge B2.",
+          "retrieval_ref": "turn655629search7",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/diverse",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "Very different from each other and of various kinds; Oxford B2.",
+          "retrieval_ref": "turn633981search0",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အမျိုးမျိုးကွဲပြားသော",
+        "observation": "အမျိုးမျိုးကွဲပြားသော is natural."
+      },
+      "example_grammar_qa": {
+        "current_example": "The conference brought together a diverse group of researchers.",
+        "observation": "The conference brought together a diverse group of researchers.",
+        "grammar": "Grammatical and natural."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0810",
+      "headword": "exclusively",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 116,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Only for a particular person, group or purpose.",
+        "burmese_meaning": "သီးသန့်သာ၊ တစ်ခုတည်းအတွက်သာ",
+        "example_sentence": "This entrance is used exclusively by staff."
+      },
+      "candidate_level_assessment": "C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/exclusively",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "summary": "Only; Cambridge C1.",
+          "retrieval_ref": "turn226034search2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/exclusively",
+          "observed_on": "2026-12-02",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "summary": "For only one particular person/group/use; Oxford C1.",
+          "retrieval_ref": "turn372319search0",
+          "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သီးသန့်သာ၊ တစ်ခုတည်းအတွက်သာ",
+        "observation": "သီးသန့်သာ is natural; တစ်ခုတည်းအတွက်သာ is context-dependent."
+      },
+      "example_grammar_qa": {
+        "current_example": "This entrance is used exclusively by staff.",
+        "observation": "This entrance is used exclusively by staff.",
+        "grammar": "Grammatical and natural."
+      },
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+      "independent_review": false,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
