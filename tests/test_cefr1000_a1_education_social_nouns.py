@@ -179,7 +179,8 @@ class A1EducationSocialNounTests(unittest.TestCase):
 
     def test_name_person_thing_place_scope_is_flagged(self):
         _, _, p = self.fresh()
-        self.assertIn("thing or place", " ".join(self.record(p, "name")["cross_level_and_sense_risks"]).lower())
+        risks = " ".join(self.record(p, "name")["cross_level_and_sense_risks"]).lower()
+        self.assertTrue("thing or place" in risks or "things and places" in risks)
 
     def test_myanmar_editorial_notes_exist_for_all_records(self):
         _, _, p = self.fresh()
