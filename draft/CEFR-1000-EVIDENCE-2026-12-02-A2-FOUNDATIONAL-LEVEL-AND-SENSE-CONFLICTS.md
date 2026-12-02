@@ -11,8 +11,8 @@ Fourteen A2 shortlist entries were checked against official Cambridge search-res
 ## Main findings
 
 - **Cambridge A2 exact-sense leads (4):** must, enough, however, later. Oxford places the corresponding headword/POS entries under A1. Keep this as a publisher difference, not an automatic re-level.
-- **Cambridge B1 selected-sense challenges (4):** case (situation), season (period of year/rainy season), service (customer help or service system), system (connected equipment). Oxford lists the nouns under A2; its placement is headword/POS only.
-- **Cambridge A1 selected-sense challenges (5):** part (separate piece), better (quality adjective), show (let someone see), group (set of people/things), and the A1 lifetime sense of life. The current life definition/example is ambiguous across A1/B1/B2 senses.
+- **Cambridge B1 selected-sense challenges (4):** case (situation), season (period of year/rainy season), service (customer help or service system), system (connected equipment). Oxford lists the nouns under A2; its placement is headword/POS only. Life also has a B1 way-of-living sense, but the current entry is ambiguous.
+- **Cambridge A1 selected-sense challenges (4):** part (separate piece), better (quality adjective), show (let someone see), group (set of people/things). Life also has an A1 lifetime sense, but the current definition/example is ambiguous across A1/B1/B2 senses.
 - **through:** Oxford lists the preposition under A1. Cambridge's retrieved grammar extract explains the spatial sense but gives no CEFR label for that selected sense; Cambridge B1 labels for time/result/using senses must not be transferred.
 
 ## Entry-level editorial observations
