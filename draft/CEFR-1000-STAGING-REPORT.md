@@ -1724,7 +1724,7 @@ Latest packet: draft/CEFR-1000-EVIDENCE-2026-12-03-C1-PUBLISHER-LEVEL-AND-SENSE-
 | C1 | 200 | 0 | 0 |
 | **Total** | **1,000** | **0** | **0** |
 
-AI Review Register remains **105 AI-reviewed, 105 HOLD; 895 pending; AI PASS 0** (A1 20, A2 15, B1 20, B2 10, C1 40). Current author-side source leads are **150 tasks / 300 URL references / 207 unique URLs**: A1 32/52, A2 21/44, B1 15/17, B2 23/54, C1 59/133.
+AI Review Register remains **105 AI-reviewed, 105 HOLD; 895 pending; AI PASS 0** (A1 20, A2 15, B1 20, B2 10, C1 40). Current author-side source leads are **144 task-manifest records / 288 URL references / 201 unique URLs**: A1 32/52, A2 15/32, B1 15/17, B2 23/54, C1 59/133.
 
 Remaining gates are unchanged: genuine independent review and signoffs; full George/Emma British headword/example audio plus real listening receipts; final-manifest browser/mobile evidence; physical iPhone Safari review; dated GitHub Pages size/build/bandwidth measurements; confirmed production deployment; and hash-matched preservation receipts for 54 lessons, the separate IELTS 1,000-word bank, established production audio and privacy.
 
@@ -1814,7 +1814,7 @@ Added scripts/qa/audit_cefr1000_a2_temporal_quantifier_publisher_triage.py and t
 
 CI diagnosis: run 46934659643 executed on commit 825bc8f128d964e80b27190c734a568971ef8707 before the branch's later auditor-pin repairs. Its A2 foundational test and A2 contextual-noun audit logs show stale frozen review-task blob SHA 2a4a098a23910ebdf56d1507fe69e5d822848477 while the frozen task file at that commit is b69eb17ce4bef363c774024439c2e2f928e68500. The branch subsequently advanced 37 commits beyond 825bc8, including updates to affected auditor SHA pins. A new head run is required; the old run is not evidence that the repaired branch passes.
 
-Current author-side source leads are 150 task IDs, 300 URL references and 207 unique URLs: A1 32/52, A2 21/44, B1 15/17, B2 23/54, C1 59/133. AI Review Register remains 105 AI-reviewed / 105 HOLD / 895 pending / AI PASS 0.
+The frozen review-task manifest still contains 144 source-bearing task rows, 288 URL references and 201 unique URLs: A1 32/52, A2 15/32, B1 15/17, B2 23/54, C1 59/133. The new A2 tranche is six additional packet-only records with 12 source-observation URL references across 7 distinct URLs; the six task rows themselves retain empty source_evidence_urls and null source_observed_on to avoid mutating the frozen task manifest. AI Review Register remains 105 AI-reviewed / 105 HOLD / 895 pending / AI PASS 0.
 
 Inventory remains A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. All 1,000 remain on editorial hold. Independent review, full George/Emma British headword/example audio and real listening receipts, final browser/mobile evidence, physical iPhone Safari review, dated GitHub Pages measurements, confirmed production deployment and formal hash-matched preservation receipts for 54 lessons, the separate IELTS bank, established production audio and privacy remain outstanding. Staging only.
 
@@ -1827,3 +1827,8 @@ Implementation commits for the 2026-12-03 A2 temporal/quantifier tranche:
 - Workflow integration: 393a1560941633000487afb231d502d5a711f07b
 - Auditor escape correction: 5f499119eb9bd5b9d3f3fd13281a7eb2c9c55b91
 - This report update is the current staging record; no new Actions run record was returned for the research, workflow or auditor-fix commits. The new 30-test suite and auditor are authored but NOT CI-verified. Do not claim PASS until an actual run and logs are available.
+
+
+### Source-provenance accounting clarification
+
+A fresh read-back of the frozen task manifest confirms 144 source-bearing task rows, 288 URL references and 201 unique URLs; per-level task-manifest counts remain A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 59/133. The new A2 temporal/quantifier packet contributes six additional author-side records, 12 publisher-source observations and 7 distinct URLs, but these are recorded in the packet only. The six task rows still have empty source_evidence_urls and null source_observed_on. This is intentional: the independent-review task manifest was left unchanged so its pinned blob SHA and all review statuses remain stable. Do not add the packet-only URLs to task-manifest totals without a separately audited task-manifest update.
