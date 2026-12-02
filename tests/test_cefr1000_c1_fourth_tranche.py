@@ -22,7 +22,7 @@ class C1FourthTrancheTests(unittest.TestCase):
         return tuple(copy.deepcopy(x) for x in (self.shortlist, self.tasks, self.packet, self.register))
 
     def errors(self, values):
-        return validate(*values[:3], values[3])
+        return validate(values[0], values[1], values[2], values[3])
 
     def test_current_packet_is_valid_and_all_ten_remain_hold(self):
         v = self.fresh()
