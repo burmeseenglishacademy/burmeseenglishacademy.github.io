@@ -11,7 +11,8 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-01-A1-FOOD-AND-ANIMAL-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"
+TASKS_SHA = "c58d1509e507ba5ccc4bf45968811512f164f59a"  # packet-era task snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 DATE = "2026-12-01"
 OXFORD_PDF = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 ALLOWED_HOSTS = {"dictionary.cambridge.org", "www.oxfordlearnersdictionaries.com"}
@@ -164,6 +165,9 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
 
 def main() -> int:
     actual_short = blob_sha(SHORTLIST_PATH)
+    actual_tasks = blob_sha(TASKS_PATH)
+    if actual_tasks != CURRENT_TASKS_SHA:
+        raise SystemExit(f"current review-task inventory SHA mismatch: {actual_tasks}")
     if actual_short != SHORTLIST_SHA:
         raise SystemExit(f"shortlist blob SHA mismatch: {actual_short}")
     # Shared review-task inventory is append-only; exact A1 task rows are validated below.
