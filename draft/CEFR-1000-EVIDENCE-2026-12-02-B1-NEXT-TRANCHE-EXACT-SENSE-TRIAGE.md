@@ -1,5 +1,6 @@
 # B1 next-tranche exact-sense and bilingual triage — 2 December 2026
 
+**Observed:** 2026-12-02  
 **Scope:** CEFR-1000 only. Ten provisional B1 rows, task IDs CEFR1000-B1-0411–0420.  
 **Status:** author-side source research and AI assessment only; not independent verification, not a CEFR approval.  
 **Frozen shortlist:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
