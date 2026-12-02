@@ -75,21 +75,21 @@
     "unique_source_urls": 183,
     "latest_author_side_research": {
       "observed_on": "2026-12-02",
-      "tranche": "A2 verb/noun POS and exact-sense conflict research",
-      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.json",
-      "packet_blob_sha": "8e351742859cd710c415856d5c1956f3eaa469768",
+      "tranche": "A2 noun/function-word exact-sense and cross-publisher triage",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-NOUN-FUNCTION-WORD-EXACT-SENSE-TRIAGE.json",
+      "packet_blob_sha": "8d496a852762d5c927cede3f49dafc1a5154d7b0",
       "records": 10,
       "linked_task_ids": [
-        "CEFR1000-A2-0221",
-        "CEFR1000-A2-0226",
-        "CEFR1000-A2-0244",
-        "CEFR1000-A2-0247",
-        "CEFR1000-A2-0250",
-        "CEFR1000-A2-0251",
-        "CEFR1000-A2-0258",
-        "CEFR1000-A2-0278",
-        "CEFR1000-A2-0281",
-        "CEFR1000-A2-0291"
+        "CEFR1000-A2-0228",
+        "CEFR1000-A2-0241",
+        "CEFR1000-A2-0302",
+        "CEFR1000-A2-0303",
+        "CEFR1000-A2-0306",
+        "CEFR1000-A2-0309",
+        "CEFR1000-A2-0297",
+        "CEFR1000-A2-0307",
+        "CEFR1000-A2-0308",
+        "CEFR1000-A2-0310"
       ],
       "independent_review": false,
       "approval_count": 0,
@@ -172,11 +172,22 @@
     },
     "latest_release_readiness_run": {
       "run_id": 46775276422,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775276422",
       "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
-      "status": "in_progress",
-      "research_and_structural_jobs_passed_so_far": true,
-      "human_evidence_gate": "not_yet_completed",
-      "release_allowed": false
+      "status": "completed",
+      "conclusion": "failure_expected_fail_closed",
+      "research_and_structural_jobs_passed": true,
+      "human_evidence_gate": "failure",
+      "release_allowed": false,
+      "human_gate_job_id": 143099570399,
+      "blockers": [
+        "independent reviewer identities and signed approvals missing",
+        "George/Emma British audio manifests and real listening receipts for 2,000 clips per voice missing",
+        "physical iPhone Safari evidence missing",
+        "GitHub Pages hosting measurements missing",
+        "confirmed production deployment missing",
+        "formal preservation hashes/receipt missing for 54 lessons, IELTS 1,000-word bank and established George/Emma production audio"
+      ]
     },
     "latest_documentary_go_live_qc": {
       "run_id": 46773777599,
@@ -240,6 +251,18 @@
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0
+    },
+    "latest_fail_closed_qa": {
+      "run_id": 46775276422,
+      "head_sha": "d8c5f362edcd38b251ac110b8fc1e7e1592c0da9",
+      "status": "completed",
+      "conclusion": "failure_expected_fail_closed",
+      "jobs_total": 22,
+      "research_and_structural_jobs_passed": 21,
+      "human_evidence_gate_status": "failure",
+      "a2_pos_sense_job": "success_49_tests_and_audit",
+      "a2_contextual_job": "success_61_tests_and_audit",
+      "release_allowed": false
     }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
@@ -552,6 +575,16 @@
       },
       "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
       "physical_iphone_safari_review": false
+    },
+    "latest_a2_noun_function_word_research": {
+      "workflow_commit": "bef8e045a2d2040b8c3a7fe7934184e71559eba6",
+      "audit_commit": "98e439f30132ee230800d67815a622eac69c9cd7",
+      "tests_commit": "9a45a7dc65d1ee2625cea7e4102f279ab793b20e",
+      "packet_blob_sha": "8d496a852762d5c927cede3f49dafc1a5154d7b0",
+      "adversarial_test_methods": 49,
+      "status": "AWAITING_GITHUB_ACTIONS_VERIFICATION",
+      "independent_review": false,
+      "approvals": 0
     }
   },
   "additional_author_side_research": [
@@ -622,6 +655,35 @@
         "records_with_level_or_sense_conflict": 10,
         "cross_publisher_differences": 8,
         "definition_example_sense_mismatches": 4
+      }
+    },
+    {
+      "observed_on": "2026-12-02",
+      "tranche": "A2 noun/function-word exact-sense and cross-publisher triage",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-NOUN-FUNCTION-WORD-EXACT-SENSE-TRIAGE.json",
+      "packet_blob_sha": "8d496a852762d5c927cede3f49dafc1a5154d7b0",
+      "records": 10,
+      "task_ids": [
+        "CEFR1000-A2-0228",
+        "CEFR1000-A2-0241",
+        "CEFR1000-A2-0302",
+        "CEFR1000-A2-0303",
+        "CEFR1000-A2-0306",
+        "CEFR1000-A2-0309",
+        "CEFR1000-A2-0297",
+        "CEFR1000-A2-0307",
+        "CEFR1000-A2-0308",
+        "CEFR1000-A2-0310"
+      ],
+      "independent_review": false,
+      "approval_count": 0,
+      "canonical_shortlist_modified": false,
+      "canonical_review_tasks_modified": false,
+      "candidate_findings": {
+        "cross_publisher_level_disagreements": 7,
+        "definition_example_alignment_risks": 4,
+        "cambridge_direct_opens_http_403": 10,
+        "oxford_pdf_directly_opened": true
       }
     }
   ],
