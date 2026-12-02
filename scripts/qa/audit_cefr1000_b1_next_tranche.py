@@ -151,8 +151,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict
         errors.append("packet must not claim exhaustive named-entity screening")
     if packet.get("cross_level_conflict_screening", {}).get("status") != "PARTIAL_SENSE_NOTES_ONLY":
         errors.append("packet must not claim project-wide cross-level screening")
-    if register.get("summary", {}).get("ai_reviewed") != 45 or register.get("summary", {}).get("ai_reviewed_hold") != 45 or register.get("summary", {}).get("pending_ai_review") != 955 or register.get("summary", {}).get("ai_reviewed_pass") != 0:
-        errors.append("AI register summary must show 45 held, 955 pending, zero pass")
+    if register.get("summary", {}).get("ai_reviewed") != 55 or register.get("summary", {}).get("ai_reviewed_hold") != 55 or register.get("summary", {}).get("pending_ai_review") != 945 or register.get("summary", {}).get("ai_reviewed_pass") != 0:
+        errors.append("AI register summary must show 55 held, 945 pending, zero pass")
     if register.get("counts_by_level", {}).get("B1") != {"total": 200, "ai_reviewed": 10, "pending": 190, "hold": 10, "pass": 0}:
         errors.append("B1 AI register counts mismatch")
     return errors
