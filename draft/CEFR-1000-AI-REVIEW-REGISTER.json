@@ -42,7 +42,7 @@
     "c1_third_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
     "c1_third_tranche_packet_blob_sha": "b764aeb913d64daeebf3abc7dd53e4c227d27181",
     "c1_fourth_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-    "c1_fourth_tranche_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850"
+    "c1_fourth_tranche_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842"
   },
   "summary": {
     "total": 1000,
@@ -23764,7 +23764,9 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -23775,18 +23777,22 @@
           "label_scope": "TOPIC_TAGS_NOT_CEFR",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/terrorism",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view3",
+          "retrieval_ref": "turn483084view0",
           "cefr_label": "B2",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 1851,
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -23836,7 +23842,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -23881,10 +23887,11 @@
             "search_extract": "1851: B2 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view3",
+            "retrieval_ref": "turn483084view0",
             "independent_review": false,
             "pdf_line": 1851,
-            "cefr_section": "B2"
+            "cefr_section": "B2",
+            "direct_open_ref": "turn769929view0"
           }
         ],
         "limitations": [
@@ -23934,7 +23941,9 @@
           "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -23945,18 +23954,22 @@
           "label_scope": "TOPIC_TAG_NOT_CEFR",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/treasury",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view4",
+          "retrieval_ref": null,
           "cefr_label": null,
           "label_scope": "NO_HEADWORD_MARKER_CAPTURED_IN_STATIC_LIST_SCAN",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Cambridge University Press",
@@ -23967,7 +23980,9 @@
           "label_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
           "definition_source_url": null,
           "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json",
-          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777"
+          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777",
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Cambridge University Press",
@@ -23978,7 +23993,9 @@
           "label_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
           "definition_source_url": null,
           "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json",
-          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777"
+          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777",
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -23989,7 +24006,9 @@
           "label_scope": "TOPIC_TAG_NOT_CEFR",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/treasury",
           "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json",
-          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777"
+          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777",
+          "pdf_line": null,
+          "direct_open_ref": null
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -24039,7 +24058,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -24083,8 +24102,8 @@
             "search_extract": "No matching text found for 'treasury n.'",
             "capture_method": "OFFICIAL_STATIC_PDF_FIND",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view4",
-            "independent_review": false
+            "independent_review": false,
+            "direct_open_ref": "turn769929view0"
           },
           {
             "publisher": "Cambridge University Press",
@@ -24187,18 +24206,22 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view5",
+          "retrieval_ref": "turn483084view1",
           "cefr_label": "C1",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 1951,
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Cambridge University Press",
@@ -24209,7 +24232,9 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": "draft/CEFR-1000-C1-SIX-UPGRADE-LEGALLY-SLAVERY-PERMIT-WARRANT-CENSUS-2026-11-02.json",
-          "historical_packet_blob_sha": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070"
+          "historical_packet_blob_sha": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070",
+          "pdf_line": null,
+          "direct_open_ref": null
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -24259,7 +24284,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -24286,10 +24311,11 @@
             "search_extract": "1951: C1 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view5",
+            "retrieval_ref": "turn483084view1",
             "independent_review": false,
             "pdf_line": 1951,
-            "cefr_section": "C1"
+            "cefr_section": "C1",
+            "direct_open_ref": "turn769929view0"
           },
           {
             "publisher": "Cambridge University Press",
@@ -24353,7 +24379,9 @@
           "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -24364,18 +24392,22 @@
           "label_scope": "TOPIC_TAG_NOT_CEFR",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/warrant_1",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view6",
+          "retrieval_ref": "turn483084view2",
           "cefr_label": "C1",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 2003,
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Oxford University Press",
@@ -24386,7 +24418,9 @@
           "label_scope": "DIRECT_PAGE_EXACT_SENSE_NO_CEFR",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/warrant_1",
           "historical_packet_path": "draft/CEFR-1000-C1-SIX-UPGRADE-LEGALLY-SLAVERY-PERMIT-WARRANT-CENSUS-2026-11-02.json",
-          "historical_packet_blob_sha": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070"
+          "historical_packet_blob_sha": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070",
+          "pdf_line": null,
+          "direct_open_ref": null
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -24436,7 +24470,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -24480,10 +24514,11 @@
             "search_extract": "2003: C1 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view6",
+            "retrieval_ref": "turn483084view2",
             "independent_review": false,
             "pdf_line": 2003,
-            "cefr_section": "C1"
+            "cefr_section": "C1",
+            "direct_open_ref": "turn769929view0"
           },
           {
             "publisher": "Oxford University Press",
@@ -24551,7 +24586,9 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -24562,7 +24599,9 @@
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/actively",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -24612,7 +24651,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -25975,7 +26014,9 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -25986,18 +26027,22 @@
           "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_ENTRY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/legendary",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view0",
+          "retrieval_ref": "turn483084view3",
           "cefr_label": "C1",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 1072,
+          "direct_open_ref": "turn769929view0"
         },
         {
           "publisher": "Cambridge University Press",
@@ -26008,7 +26053,9 @@
           "label_scope": "EXACT_ADJECTIVE_FAMOUS_AND_ADMIRED_SENSE",
           "definition_source_url": null,
           "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SPY-SACRED-LEGENDARY-POS-SENSE-TRIAGE.json",
-          "historical_packet_blob_sha": "7f6920006eff3712ce364f880bfe0f40f48f79d7"
+          "historical_packet_blob_sha": "7f6920006eff3712ce364f880bfe0f40f48f79d7",
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -26019,7 +26066,9 @@
           "label_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/legendary",
           "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SPY-SACRED-LEGENDARY-POS-SENSE-TRIAGE.json",
-          "historical_packet_blob_sha": "7f6920006eff3712ce364f880bfe0f40f48f79d7"
+          "historical_packet_blob_sha": "7f6920006eff3712ce364f880bfe0f40f48f79d7",
+          "pdf_line": null,
+          "direct_open_ref": null
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -26069,7 +26118,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -26111,10 +26160,11 @@
             "search_extract": "1072: C1 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view0",
+            "retrieval_ref": "turn483084view3",
             "independent_review": false,
             "pdf_line": 1072,
-            "cefr_section": "C1"
+            "cefr_section": "C1",
+            "direct_open_ref": "turn769929view0"
           },
           {
             "publisher": "Cambridge University Press",
@@ -26195,7 +26245,9 @@
           "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_EXTRACT",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -26206,18 +26258,22 @@
           "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_ENTRY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/regulatory",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view8",
+          "retrieval_ref": "turn483084view4",
           "cefr_label": "C1",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 1530,
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -26267,7 +26323,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -26309,10 +26365,11 @@
             "search_extract": "1530: C1 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view8",
+            "retrieval_ref": "turn483084view4",
             "independent_review": false,
             "pdf_line": 1530,
-            "cefr_section": "C1"
+            "cefr_section": "C1",
+            "direct_open_ref": "turn769929view0"
           }
         ],
         "limitations": [
@@ -26359,7 +26416,9 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -26370,18 +26429,22 @@
           "label_scope": "TOPIC_TAG_NOT_CEFR",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/subsequently",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view9",
+          "retrieval_ref": "turn483084view5",
           "cefr_label": "B2",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 1773,
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -26431,7 +26494,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -26475,10 +26538,11 @@
             "search_extract": "1773: B2 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view9",
+            "retrieval_ref": "turn483084view5",
             "independent_review": false,
             "pdf_line": 1773,
-            "cefr_section": "B2"
+            "cefr_section": "B2",
+            "direct_open_ref": "turn769929view0"
           }
         ],
         "limitations": [
@@ -26525,7 +26589,9 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -26536,18 +26602,22 @@
           "label_scope": "TOPIC_TAG_APPLIES_TO_SEPARATE_SENSE",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/integration",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view1",
+          "retrieval_ref": "turn483084view6",
           "cefr_label": "C1",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 1003,
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -26597,7 +26667,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -26641,10 +26711,11 @@
             "search_extract": "1003: C1 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view1",
+            "retrieval_ref": "turn483084view6",
             "independent_review": false,
             "pdf_line": 1003,
-            "cefr_section": "C1"
+            "cefr_section": "C1",
+            "direct_open_ref": "turn769929view0"
           }
         ],
         "limitations": [
@@ -26691,7 +26762,9 @@
           "label_scope": "EXACT_SENSE_CEFR",
           "definition_source_url": null,
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
@@ -26702,18 +26775,22 @@
           "label_scope": "TOPIC_TAG_NOT_CEFR",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/integrity",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": null,
+          "direct_open_ref": null
         },
         {
           "publisher": "Oxford University Press",
           "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "observed_on": "2026-12-02",
-          "retrieval_ref": "turn981162view2",
+          "retrieval_ref": "turn483084view7",
           "cefr_label": "C1",
           "label_scope": "HEADWORD_POS_ONLY",
           "definition_source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
           "historical_packet_path": null,
-          "historical_packet_blob_sha": null
+          "historical_packet_blob_sha": null,
+          "pdf_line": 1004,
+          "direct_open_ref": "turn769929view0"
         }
       ],
       "ai_review_status": "AI_REVIEWED_HOLD",
@@ -26763,7 +26840,7 @@
           }
         },
         "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "source_packet_blob_sha": "33845f74fe02be54ada7c68671a638df51a30850",
+        "source_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
         "source_observations": [
           {
             "publisher": "Cambridge University Press",
@@ -26807,10 +26884,11 @@
             "search_extract": "1004: C1 headword/POS marker",
             "capture_method": "OFFICIAL_STATIC_PDF",
             "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
-            "retrieval_ref": "turn981162view2",
+            "retrieval_ref": "turn483084view7",
             "independent_review": false,
             "pdf_line": 1004,
-            "cefr_section": "C1"
+            "cefr_section": "C1",
+            "direct_open_ref": "turn769929view0"
           }
         ],
         "limitations": [
