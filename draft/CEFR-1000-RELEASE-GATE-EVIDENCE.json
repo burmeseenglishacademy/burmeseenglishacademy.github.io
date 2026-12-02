@@ -120,7 +120,7 @@
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
     "browser_mobile_regression_run_id": 46774951040,
-    "browser_mobile_regression_status": "IN_PROGRESS_ON_CURRENT_STAGING_HEAD; NOT_FINAL_APPROVED_MANIFEST_REGRESSION",
+    "browser_mobile_regression_status": "IN_PROGRESS; CHROMIUM_DESKTOP_AND_MOBILE_5_TESTS_EACH_PASSED; ALL_FIVE_ADVERSARIAL_JOBS_PASSED; WEBKIT_JOBS_PENDING",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -171,20 +171,11 @@
       }
     },
     "latest_release_readiness_run": {
-      "run_id": 46774367272,
-      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "run_id": 46774951016,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
       "conclusion": "failure_fail_closed_as_expected",
-      "successful_jobs": [
-        "A1 source/research integrity",
-        "A2 contextual noun/quantifier integrity",
-        "A2 verb/noun POS and exact-sense integrity",
-        "B1 source/research integrity",
-        "B2 source/research integrity",
-        "C1 source/research integrity",
-        "whole-manifest structural checks"
-      ],
-      "blocked_job": "human evidence and production release gate",
-      "blocked_reason": "No independent signoffs, complete British George/Emma audio/listening, physical iPhone evidence, hosting signoff, preservation receipt or production deployment.",
+      "research_and_structural_jobs_passed": 21,
+      "human_evidence_gate": "failure_missing_human_and_production_evidence",
       "release_allowed": false
     },
     "latest_documentary_go_live_qc": {
@@ -241,15 +232,14 @@
       "canonical_review_tasks_modified": false,
       "canonical_review_task_changes": "No canonical task fields changed; dated source URLs and observation dates remain in the separate research packet."
     },
-    "current_staging_head": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
-    "latest_verified_ci_commit": "87a4eef52881318d61ab3afcc16a66d317b77327",
+    "current_staging_head": "13f21767df7e7b1096e024bd1fc757382f1be472",
+    "latest_verified_ci_commit": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
     "latest_staging_structural_qa": {
-      "run_id": 46774827541,
-      "head_sha": "87a4eef52881318d61ab3afcc16a66d317b77327",
+      "run_id": 46774951039,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
       "conclusion": "success",
       "jobs_passed": 15,
-      "jobs_failed": 0,
-      "note": "All five-level structural, cross-level, corrupted-provisional-data and controlled release-denial jobs passed."
+      "jobs_failed": 0
     }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
@@ -476,29 +466,26 @@
       "repair": "Change test root to Path(__file__).resolve().parents[1] in this commit; fresh verification pending."
     },
     "latest_a2_pos_sense_conflict": {
-      "run_id": 46774367272,
-      "job_id": 143095864823,
-      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "run_id": 46774951016,
+      "job_id": 143097904325,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
       "conclusion": "success",
       "tests": 49,
-      "baseline_tests": 1,
-      "adversarial_mutations": 48,
       "audit": "PASS: ten A2 author-side records, Cambridge/Oxford provenance, bilingual/example notes and no-approval boundary.",
       "independent_approval": 0
     },
     "latest_a2_contextual_nouns": {
-      "run_id": 46774367272,
-      "job_id": 143095865199,
-      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "run_id": 46774951016,
+      "job_id": 143097904659,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
       "conclusion": "success",
       "tests": 61,
-      "audit": "PASS: eight A2 publisher-source records, exact task linkage, frozen bilingual snapshots and pending approval boundary.",
-      "repository_root_fix": "tests/test_cefr1000_a2_contextual_nouns_quantifiers.py now uses Path(__file__).resolve().parents[1]."
+      "audit": "PASS: eight A2 publisher-source records, exact task linkage, frozen bilingual snapshots and pending approval boundary."
     },
     "latest_whole_manifest_structural": {
-      "run_id": 46774367272,
-      "job_id": 143096222816,
-      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "run_id": 46774951016,
+      "job_id": 143098351023,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
       "conclusion": "success",
       "per_level": {
         "A1": "200 provisional; errors=[]",
@@ -511,23 +498,23 @@
       "release_status": "BLOCKED"
     },
     "latest_human_evidence_gate": {
-      "run_id": 46774367272,
-      "job_id": 143096309463,
-      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "run_id": 46774951016,
+      "job_id": 143098431638,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
       "conclusion": "failure_expected_fail_closed",
       "blockers": [
-        "Independent signoff packets 0/1000",
-        "George/Emma audio and real listening signoff absent",
-        "physical iPhone Safari evidence absent",
-        "GitHub Pages hosting gate not verified",
-        "formal preservation receipt absent",
-        "production deployment absent"
+        "Independent review dimensions and reviewer identity/signatures missing",
+        "George/Emma British audio manifests and real listening receipts for 2,000 clips per voice missing",
+        "Physical iPhone Safari attestation missing",
+        "GitHub Pages source/published bytes, duration, bandwidth, build frequency and custom workflow metrics missing",
+        "Confirmed production deployment missing",
+        "Formal preservation hashes/receipt missing for exactly 54 lessons, IELTS 1,000-word bank and established George/Emma production audio"
       ],
-      "note": "This is a release-denial result, not an approval or deployment."
+      "note": "Release denial only; no deployment or approval."
     },
     "latest_staging_structural_qa": {
-      "run_id": 46774827541,
-      "head_sha": "87a4eef52881318d61ab3afcc16a66d317b77327",
+      "run_id": 46774951039,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0
@@ -535,16 +522,13 @@
     "latest_fail_closed_qa": {
       "run_id": 46774951016,
       "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
-      "status": "in_progress",
-      "jobs_total": 20,
-      "research_jobs_passed": [
-        "B1 foundational exact-sense",
-        "B2 second-tranche exact-sense",
-        "A2 cross-publisher exact-sense",
-        "A1 food/animal exact-sense"
-      ],
-      "a2_pos_sense_job": "in_progress",
-      "release_gate_status": "not_yet_completed"
+      "conclusion": "failure_fail_closed_as_expected",
+      "jobs_total": 22,
+      "jobs_success": 21,
+      "jobs_failed": 1,
+      "research_and_structural_jobs_all_passed": true,
+      "human_evidence_gate_job_id": 143098431638,
+      "release_allowed": false
     },
     "latest_staging_structural_checks_attempt": {
       "run_id": 46774951039,
@@ -650,6 +634,19 @@
     "tested_commit": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
     "status": "IN_PROGRESS",
     "conclusion": null,
+    "browser_jobs": {
+      "desktop_chromium": "success_5_tests",
+      "mobile_chromium": "success_5_tests",
+      "desktop_webkit": "in_progress",
+      "mobile_webkit": "in_progress"
+    },
+    "adversarial_jobs": {
+      "A1": "success",
+      "A2": "success",
+      "B1": "success",
+      "B2": "success",
+      "C1": "success"
+    },
     "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
     "physical_iphone_safari_review": false
   }
