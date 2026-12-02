@@ -14,6 +14,7 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 SOURCE_REGISTER_PATH = ROOT / "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
+A1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json"
 REGISTER_PATH = ROOT / "draft/CEFR-1000-AI-REVIEW-REGISTER.json"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 DIMENSIONS = ("english_definition", "myanmar_meaning", "example_sentence", "exact_sense_cefr",
@@ -35,6 +36,10 @@ REVIEWED_IDS = set().union(*REVIEWED_BY_PACKET.values())
 PACKET_SHA_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "b2_third_tranche_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": "a1_common_verb_packet_blob_sha"
+}
+PACKET_PATH_KEYS = {
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "b2_third_tranche_packet_path",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json": "a1_common_verb_packet_path"
 }
 
 def read(path: Path) -> dict[str, Any]:
@@ -180,7 +185,7 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
                 continue
             expected_sha_key = PACKET_SHA_KEYS[expected_packet_path]
             frozen_inputs = register.get("frozen_inputs", {})
-            if frozen_inputs.get(expected_packet_path.split("/")[-1].replace(".json", "_path")) not in (None, expected_packet_path):
+            if frozen_inputs.get(PACKET_PATH_KEYS[expected_packet_path]) != expected_packet_path:
                 errors.append(f"{task_id}: frozen source packet path mismatch")
             if ai_review.get("source_packet_path") != expected_packet_path:
                 errors.append(f"{task_id}: source packet path mismatch")
