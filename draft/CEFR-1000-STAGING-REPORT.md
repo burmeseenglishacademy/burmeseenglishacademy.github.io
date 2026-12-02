@@ -1576,3 +1576,42 @@ Current staging code commit for this tranche: `7f478b39b79169d29437c9a4a9a1e70a9
 AI Review Register remains **105 AI-reviewed, all 105 HOLD; 895 pending; AI PASS 0; release-eligible 0** (A1 20, A2 15, B1 20, B2 10, C1 40). The central source register remains 34 records (A1 2, A2 15, B1 5, B2 2, C1 10; 23 explicit-label matches, 7 mismatches, 4 without explicit labels); the new nine-word body-part packet is separate and is not added to that register's count.
 
 All 1,000 entries remain on editorial hold. Independent approvals remain zero. No CEFR-1000 George/Emma listening signoff, physical iPhone Safari review, actual Pages measurement, formal release approval or confirmed production deployment is present. Existing protected production assets were not changed. **Staging only; no merge, publication or deployment.**
+
+
+## 2026-12-02 update — A1 family and relationship exact-sense tranche
+
+Final research/code commit at this report snapshot: `0d6f0f36b46cc505c2551c38970f3bf32309849f` (staging branch only).
+
+- Added `draft/CEFR-1000-EVIDENCE-2026-12-02-A1-FAMILY-RELATIONSHIPS-EXACT-SENSE-TRIAGE.json` and its Markdown companion, covering the twelve frozen A1 noun tasks: family, mother, father, child, brother, sister, son, daughter, grandmother, grandfather, uncle and aunt. The JSON packet blob SHA is `ade0849c20a9d86811f0d989ba2c28a014140e31`.
+- Cambridge selected-sense evidence is A1 for eight words (family, mother, father, child, brother, sister, son, daughter) and A2 for four (grandmother, grandfather, uncle, aunt). The four A2/A1 placement disagreements remain unresolved: Oxford 3000 A1 is headword/POS evidence, Oxford A1 family-topic tags are topic context, and LanguageCert's uncle A1 entry is from its Young Learners ESOL syllabus. None is silently promoted to exact-sense approval.
+- Additional sense risks are recorded: family has a distinct B1 children-only sense; child has another A1 adult-offspring sense; brother/sister require a same-parents versus half-/step-sibling boundary decision. Myanmar notes flag register, sibling age, maternal/paternal side and kinship-by-marriage distinctions. Existing examples have grammar observations only; originality is not checked.
+- Parent, mum and dad are recorded as possible replacement candidates because they are absent from the frozen shortlist. They were not inserted.
+- All source URLs, 2026-12-02 observation dates, retrieval references and capture limitations are retained. Direct Cambridge/Oxford page/PDF access was not confirmed; these are official search-result extracts, not direct page inspection. One pre-existing Cambridge URL/date/source-blob record in the independent-review task file was snapshotted and preserved; the shortlist and task file were not edited.
+- Added a pinned Python auditor and 25 adversarial tests, with jobs in both the release-readiness and five-level structural workflows. The family audit passed on the final research commit: release-readiness job **143576913546** passed 25/25 tests and the pinned evidence audit; five-level job **143576767824** also passed. Shared source-note validation passed in job **143576914412**.
+
+### Workflow evidence on the final research commit
+
+- [Five-level structural QA run 46913986579](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986579): **success, 16/16 jobs**.
+- [Structural QA run 46913986332](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986332): **success, 15/15 jobs**.
+- [Staging structural checks run 46913986471](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986471): **success, 8/8 jobs**.
+- [Release-readiness run 46913986791](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986791): **completed failure, 33/34 jobs succeeded**. Only human-evidence/production gate job **143578128904** failed closed. Its log confirms no independent reviewer roster or dated signoffs, no verified British George/Emma audio manifests or real listening for 2,000 clips per voice, incomplete release-evidence browser/mobile test_runs, no physical iPhone Safari attestation, missing dated Pages measurements, incomplete confirmed deployment, and missing matching preservation receipts for exactly 54 lessons, the separate IELTS bank and established George/Emma production audio.
+- [Go-live documentary QC run 46913986444](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986444): **success as a report-only blocker audit, not release approval or deployment**. The protected production-path diff check passed.
+- [Automated browser/staging run 46913987028](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913987028): **15/16 jobs succeeded at report capture; mobile WebKit remained in progress**. The earlier completed run [46913644263](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913644263) passed 16/16 jobs including desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit. Neither run is physical iPhone Safari evidence.
+- [Independent evidence gate run 46913986269](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46913986269) succeeded only in asserting that authenticated independent evidence is missing; it is not an approval.
+
+### Current manifest and release blockers
+
+| Level | Written shortlist | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+All 1,000 remain on editorial hold. AI Review Register: **105 AI-reviewed, 105 HOLD; 895 pending; AI PASS 0** (A1 20, A2 15, B1 20, B2 10, C1 40). The new twelve-word packet is separate from the central source register.
+
+The final release gate still reports these unverified items: independent English/Myanmar/example/source-backed CEFR signoffs and reviewer roster; George and Emma British English audio manifests with 1,000 headword plus 1,000 example clips each and real listening receipts for all 2,000 clips per voice; a complete release-evidence browser/mobile test_runs array; real physical iPhone Safari review; dated source/published Pages byte counts, deployment duration, forecast monthly bandwidth, builds/hour and Actions-workflow scope; confirmed production deployment; and hash-matched preservation receipts for exactly 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy. Automated browser tests and a protected-path diff check do not substitute for these release receipts.
+
+No shortlist or review-task entry was approved or re-levelled. No merge, publication, production deployment or main-branch modification was made. **Staging only.**
