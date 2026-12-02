@@ -33,6 +33,14 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
     prov = packet.get("provenance",{})
     if prov.get("author_side_only") is not True or prov.get("independent_reviewer") is not None or prov.get("independent_signoff") is not False:
         errors.append("packet cannot claim independent review/signoff")
+    required_limitations = (
+        "Historical WordNet release/synset mapping and original shortlist lineage are not recovered.",
+        "Named-entity and homonym screening is surface-level only, not exhaustive.",
+        "No independent human review, Burmese signoff, audio listening, physical iPhone Safari testing or release approval is claimed.",
+    )
+    limitations = packet.get("limitations")
+    if not isinstance(limitations, list) or any(item not in limitations for item in required_limitations):
+        errors.append("packet must explicitly retain WordNet, named-entity and non-independent review limitations")
     frozen = packet.get("frozen_inputs",{})
     if frozen.get("shortlist_blob_sha") != git_blob_sha(SHORTLIST_PATH) or frozen.get("review_tasks_blob_sha") != git_blob_sha(TASKS_PATH):
         errors.append("frozen shortlist/review-task blob SHA mismatch")
