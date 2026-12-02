@@ -116,6 +116,10 @@ on:
       - "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
       - "draft/CEFR-1000-STAGING-REPORT.md"
       - "draft/CEFR-1000-RELEASE-GATE-EVIDENCE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-NOUN-POLYSEMY-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-NOUN-POLYSEMY-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_a2_foundational_noun_polysemy.py"
+      - "tests/test_cefr1000_a2_foundational_noun_polysemy.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
   workflow_dispatch:
 
