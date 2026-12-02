@@ -23,7 +23,7 @@ A release candidate requires 1,000/1,000 AI assessments and zero unresolved HOLD
 
 The AI register is separate from the canonical shortlist and human-review task file. AI review must never populate human reviewer identities, signatures, independent-approval fields or canonical `release_approved` flags. AI assessment is not independent verification.
 
-## 2. Audio: machine-checked, not human-listened
+## 2. Audio: machine QA plus real listening signoff
 
 The frozen list currently maps to 1,996 distinct UTF-8 text passages. For two voices this produces 3,992 unique MP3 assets, mapped to 2,000 headword/example uses per voice. Exact duplicate text may reuse the same audio file only when the mapping and checksum are explicit.
 
@@ -36,13 +36,13 @@ Before an AI-reviewed release, automated audio QA must:
 - Run pronunciation-risk checks for heteronyms, stress and known British-English exceptions; record unresolved cases as holds.
 - Preserve source commit, model/version, generation parameters, ASR model/version, timestamps and machine reports.
 
-This is machine-audio QA, not human listening. The public release description must not claim that a person listened to or approved the clips, and must not overstate ASR as proof of perfect pronunciation or accent.
+Machine QA and ASR do not replace listening. Before release, a real listener must review all 3,992 unique George/Emma MP3 files, covering all 4,000 headword/example voice-use slots, and provide a dated signoff with reviewer identity, coverage, results, evidence URL and SHA-256. The release must not claim listening is complete until that evidence is verified. ASR is not proof of perfect pronunciation or accent.
 
 ## 3. Browser and mobile QA
 
 Run the current release candidate through the automated desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit suites. All required suites must pass against the exact candidate commit and final AI-reviewed manifest. Preserve run IDs, job conclusions, logs and artifact references.
 
-A physical iPhone Safari test is not a prerequisite for this AI-reviewed profile. The release must disclose that no physical iPhone review was performed. Automated mobile WebKit is not a physical iPhone.
+A real physical iPhone (not a simulator) Safari review is mandatory. Record the device model, iOS and Safari versions, tester identity, timezone-aware date, tested routes, pass/fail results, evidence URL and SHA-256. Automated mobile WebKit is not a physical iPhone and cannot substitute for this gate.
 
 ## 4. Hosting, preservation and deployment
 
@@ -58,13 +58,13 @@ This policy does not authorise a merge, main-branch change, public deployment or
 
 ## 5. Release labelling
 
-A successful release under this profile must be labelled **AI-reviewed**. It must not be described as independently reviewed, human-approved, human-listened or physically iPhone-tested. AI coverage and machine-audio QA counts must be published with the limitations above.
+A successful release under this profile must be labelled **AI-reviewed**. It must not be described as independently human-reviewed or human-approved for vocabulary content. Real audio listening and physical iPhone Safari testing may be claimed only after their separate evidence gates pass. Publish AI coverage and disclose that ASR is machine QA, not a substitute for the required listening signoff.
 
 ## 6. Current baseline
 
 As of 2 December 2026:
 
-- AI review: 35/1,000 completed; all 35 are HOLD; 965 pending; 0 release-eligible.
+- AI review: 75/1,000 completed; all 75 are HOLD; 925 pending; 0 release-eligible.
 - A2 cross-publisher tranche: 15 entries source-bound to the dated Cambridge/Oxford packet; all fifteen remain HOLD.
 - Independent human approvals: 0/1,000.
 - Final George/Emma candidate audio: not yet generated.
@@ -77,8 +77,9 @@ The current release state is **STAGING ONLY — NOT RELEASE READY**.
 
 ## 7. Automated AI-profile gate
 
-A separate staging-only validator evaluates the AI-reviewed profile without weakening the legacy human-gated release workflow. It requires 1,000 AI pass entries with zero pending/HOLD before release, machine-checked George/Emma British-English audio and ASR, exact-candidate desktop/mobile regression, measured Pages headroom, before/after protected-asset hashes and a confirmed deployment. It explicitly does **not** require human listening or physical iPhone Safari for this profile, and requires public disclosure of those limitations. The gate performs no merge, deployment or production writes.
+A separate staging-only validator evaluates the AI-reviewed vocabulary profile without weakening the legacy human-gated vocabulary workflow. It requires 1,000 AI pass entries with zero pending/HOLD, machine-checked George/Emma British-English audio and ASR, real listening signoff for all unique files and voice-use slots, exact-candidate desktop/mobile regression, a separate physical iPhone Safari review, measured Pages headroom, before/after protected-asset hashes and a confirmed deployment. Independent human vocabulary review is not required for this first AI-reviewed profile, but the absence of that review must be disclosed. The gate performs no merge, deployment or production writes.
 
 
-- Latest AI-profile staging preflight: run [46812104112](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46812104112) passed the source-bound AI register checks, five CEFR structural jobs and fail-closed staging assertion with 35 AI assessments (35 HOLD, 965 pending). The final release-verification job was skipped because no manual release-verification dispatch was requested.
+- Latest verified AI-register integrity: run [46836657694](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836657694) passed with 75 source-bound AI assessments (75 HOLD, 925 pending), including the C1 third-tranche tests/audit; no human or release approvals were written.
+- Latest AI-profile staging preflight: run [46837064953](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46837064953) passed AI source-binding integrity, all five CEFR structural jobs and the fail-closed staging assertion with 75 AI assessments (75 HOLD, 925 pending). The final release-verification job was skipped. Real listening signoff, physical iPhone Safari evidence, final-candidate browser regression, hosting measurements, preservation hashes and deployment remain unverified.
 - The AI gate verifies the exact Git blob SHAs for the frozen shortlist, independent-review task file and AI register before evaluating release evidence. The corrected preflight passed on commit `e1d613a7a21d8f6190af341dcab00ef6c7d885c8`.
