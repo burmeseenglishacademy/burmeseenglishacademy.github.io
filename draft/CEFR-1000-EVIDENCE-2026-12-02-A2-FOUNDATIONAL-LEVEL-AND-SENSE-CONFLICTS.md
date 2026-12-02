@@ -44,3 +44,10 @@ Fourteen A2 shortlist entries were checked against official Cambridge search-res
 - All fourteen records remain AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED. Independent reviewer, signoff and release approval remain null/false.
 - Canonical shortlist and independent-review task file are unchanged; all fourteen tasks remain pending and all editorial holds remain.
 - Historical WordNet lineage is not mapped. Named-entity/homograph screening is not exhaustive. No independent English/Myanmar signoff, audio listening, iPhone testing or release approval is claimed.
+
+## Source/provenance pointers
+
+- A2 foundational packet JSON Git blob SHA: 8fbfed82896cd27fc411fa86f82f24869d1a5167.
+- Cambridge Dictionary: https://dictionary.cambridge.org/.
+- Oxford 3000 by CEFR level PDF: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf.
+- This is author-side research only, not independent review or signoff.

@@ -61,3 +61,10 @@ Earlier packet provenance is retained by path and blob SHA in the JSON. These hi
 ## Decision
 
 All ten entries remain **AI_REVIEWED_HOLD**. The canonical shortlist and human review tasks remain unchanged, all human review dimensions remain pending, and no entry is independently approved or release-eligible.
+
+## Source/provenance pointers
+
+- C1 fourth-tranche packet JSON Git blob SHA: 4567b973b23b18995a93b0d7c0734a62daee6842.
+- Cambridge Dictionary: https://dictionary.cambridge.org/.
+- Oxford 3000 by CEFR level PDF: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf.
+- This is author-side research only, not independent review or signoff.

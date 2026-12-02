@@ -15,6 +15,10 @@ on:
       - 'scripts/qa/audit_cefr1000_a2_foundational_level_sense_conflicts.py'
       - 'tests/test_cefr1000_a2_foundational_level_sense_conflicts.py'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.md'
+      - 'scripts/qa/audit_cefr1000_b1_foundational_level_sense_conflicts.py'
+      - 'tests/test_cefr1000_b1_foundational_level_sense_conflicts.py'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.md'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md'
@@ -69,6 +73,10 @@ jobs:
         run: python tests/test_cefr1000_b1_next_tranche.py
       - name: Audit B1 next-tranche exact-sense evidence and AI HOLD bindings
         run: python scripts/qa/audit_cefr1000_b1_next_tranche.py
+      - name: Run B1 foundational level/sense source and no-approval tests
+        run: python tests/test_cefr1000_b1_foundational_level_sense_conflicts.py
+      - name: Audit B1 foundational Cambridge/Oxford evidence and pending review state
+        run: python scripts/qa/audit_cefr1000_b1_foundational_level_sense_conflicts.py
       - name: Run C1 cross-publisher source and approval-boundary tests
         run: python tests/test_cefr1000_c1_cross_publisher_tranche.py
       - name: Audit C1 cross-publisher exact-sense evidence and AI HOLD bindings

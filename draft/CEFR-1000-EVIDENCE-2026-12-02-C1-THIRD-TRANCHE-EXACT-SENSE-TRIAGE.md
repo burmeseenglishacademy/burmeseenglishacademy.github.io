@@ -38,3 +38,10 @@
 All source URLs, retrieval references and observation dates are stored per record in the JSON packet. Cambridge labels are treated as exact-sense evidence leads only where explicitly shown. Oxford OALD topic codes are explicitly not treated as CEFR levels. The Oxford 5000 CEFR wordlist marker was not captured for this tranche.
 
 No historical WordNet synset mapping, exhaustive named-entity scan, independent review, human Burmese signoff, audio listening, physical iPhone Safari testing or release approval is claimed. All ten records remain AI-reviewed HOLD in the separate AI register; canonical shortlist and review tasks remain unchanged.
+
+## Source/provenance pointers
+
+- C1 third-tranche packet JSON Git blob SHA: b764aeb913d64daeebf3abc7dd53e4c227d27181.
+- Cambridge Dictionary: https://dictionary.cambridge.org/.
+- Oxford 3000 by CEFR level PDF: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf.
+- This is author-side research only, not independent review or signoff.

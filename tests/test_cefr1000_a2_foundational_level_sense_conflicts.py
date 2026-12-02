@@ -57,6 +57,21 @@ class A2FoundationalLevelSenseTests(unittest.TestCase):
             for o in r["source_observations"])}
         self.assertEqual(words, {"part", "better", "show", "group"})
 
+    def test_later_phrase_and_part_of_speech_senses_remain_separate(self):
+        _, _, p = self.fresh()
+        r = next(x for x in p["records"] if x["headword"] == "later")
+        cam = [o for o in r["source_observations"] if o["publisher"] == "Cambridge University Press"]
+        self.assertTrue(any(o["label_scope"] == "EXACT_SENSE_CEFR" and o["cefr_label"] == "A2" for o in cam))
+        self.assertTrue(any(o["label_scope"] == "OTHER_PHRASE_SENSE" and o["cefr_label"] == "B1" for o in cam))
+        self.assertTrue(any(o["label_scope"] == "OTHER_PART_OF_SPEECH" and o["cefr_label"] == "B2" for o in cam))
+
+    def test_however_concessive_adverb_sense_remains_separate(self):
+        _, _, p = self.fresh()
+        r = next(x for x in p["records"] if x["headword"] == "however")
+        cam = [o for o in r["source_observations"] if o["publisher"] == "Cambridge University Press"]
+        self.assertTrue(any(o["label_scope"] == "EXACT_SENSE_CEFR" and o["cefr_label"] == "A2" for o in cam))
+        self.assertTrue(any(o["label_scope"] == "OTHER_ADVERB_SENSE" and o["cefr_label"] == "B2" for o in cam))
+
     def test_life_remains_ambiguous_across_three_alternate_senses(self):
         _, _, p = self.fresh()
         r = next(x for x in p["records"] if x["headword"] == "life")

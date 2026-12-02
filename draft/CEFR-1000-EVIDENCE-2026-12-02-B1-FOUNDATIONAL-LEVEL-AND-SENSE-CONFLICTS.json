@@ -1,0 +1,856 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Ten provisional B1 entries checked against Cambridge selected-sense CEFR evidence and the directly opened Oxford 3000 by CEFR level PDF; source disagreements and bilingual/example risks are recorded without changing the canonical shortlist.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
+    "ai_review_register_blob_sha": "8d70879acddd477ce2d03bd7f5a752faa98ba5f1",
+    "source_evidence_register_path": "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json",
+    "source_evidence_register_blob_sha": "0d2f469fa6a79e91725c73a1d7cda3a7518dddac",
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "direct_page_access": "PARTIAL_DIRECT_INSPECTION",
+    "cambridge_direct_page_opened": [
+      "cancer"
+    ],
+    "cambridge_direct_page_not_confirmed": [
+      "direction",
+      "independent",
+      "weekend",
+      "wonder",
+      "cash",
+      "clearly",
+      "effort",
+      "imagine",
+      "impact"
+    ],
+    "oxford_pdf_direct_opened": true,
+    "oxford_pdf_observation_scope": "HEADWORD_POS_ONLY_NOT_EXACT_SENSE_CEFR",
+    "historical_wordnet_mapping": "NOT_PERFORMED"
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/",
+    "oxford_wordlists": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_static_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "wordnet": "https://wordnet.princeton.edu/"
+  },
+  "counts": {
+    "records": 10,
+    "cambridge_exact_sense_cefr_labels": 10,
+    "cambridge_b1_selected_sense_labels": 5,
+    "cambridge_selected_sense_level_counts": {
+      "A1": 1,
+      "A2": 2,
+      "B1": 5,
+      "B2": 2
+    },
+    "oxford_headword_pos_markers": 10,
+    "oxford_headword_pos_level_counts": {
+      "A1": 2,
+      "A2": 4,
+      "B1": 2,
+      "B2": 2
+    },
+    "publisher_level_disagreements": 6,
+    "provisional_b1_placements_challenged": 9,
+    "provisional_b1_placements_aligned_across_publishers": 1,
+    "independent_approvals": 0
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "No historical WordNet version/synset mapping is established; do not infer CEFR from synset order or version-specific ordering."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "exhaustive_scan": false,
+    "surface_risks": [
+      "Cancer is also a capitalized zodiac-sign name; distinct from lower-case cancer meaning the disease.",
+      "Wonder, Impact and Direction can occur as titles, brands or proper names; no exhaustive name/homonym scan was performed."
+    ],
+    "rule": "Surface notes are not a completed named-entity, title, brand, acronym or homonym audit."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "provisional_b1_challenges": [
+      "direction",
+      "independent",
+      "weekend",
+      "wonder",
+      "cash",
+      "clearly",
+      "imagine",
+      "impact",
+      "cancer"
+    ],
+    "aligned_b1_candidate": [
+      "effort"
+    ],
+    "publisher_disagreements": [
+      "direction",
+      "independent",
+      "wonder",
+      "imagine",
+      "impact",
+      "cancer"
+    ],
+    "rule": "Ten-row tranche only, not a project-wide duplicate/sense audit."
+  },
+  "limitations": [
+    "Cambridge search-result extracts were used for nine words; direct page access was not confirmed for those nine.",
+    "Cambridge cancer page was directly opened; disease sense B1 and separate capitalized Cancer zodiac sense were visible.",
+    "Oxford PDF lines are headword/POS placements only, not exact-sense CEFR certification.",
+    "Oxford PDF publication/version date is not asserted; observation date is 2026-12-02.",
+    "No historical WordNet mapping, exhaustive named-entity scan, independent English review, fluent Myanmar signoff, audio listening, physical iPhone Safari review or release approval is claimed."
+  ],
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_or_task_fields_changed": false,
+    "audio_generated_or_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-B1-0401",
+      "headword": "direction",
+      "level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 10,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "The way in which someone or something moves or points.",
+      "shortlist_myanmar_meaning": "ဦးတည်ရာ၊ ဦးတည်ချက်",
+      "shortlist_example": "The driver asked which direction to take.",
+      "shortlist_snapshot": {
+        "english_definition": "The way in which someone or something moves or points.",
+        "burmese_meaning": "ဦးတည်ရာ၊ ဦးတည်ချက်",
+        "example_sentence": "The driver asked which direction to take."
+      },
+      "candidate_level_assessment": "Cambridge selected sense B1; Oxford noun headword/POS A2. Provisional B1 remains challenged.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/direction",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Singular noun: the way or position in which a person or thing moves or faces.",
+          "search_extract": "Singular noun: the way or position in which a person or thing moves or faces.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn474420search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under A2; this does not certify the specific shortlist sense.",
+          "search_extract": "direction n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 1141,
+          "section_cefr_level": "A2",
+          "section_heading_line": 919,
+          "retrieval_ref": "turn446601view0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဦးတည်ရာ၊ ဦးတည်ချက်",
+        "observation": "ဦးတည်ရာ၊ ဦးတည်ချက် fits route/way; keep distinct from plural directions meaning instructions.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "The driver asked which direction to take.",
+        "observation": "The example is grammatical; which direction to take is a natural embedded infinitive phrase.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B1 exact-sense lead conflicts with Oxford A2 headword/POS placement.",
+        "Do not transfer the A2 plural-instructions sense to this singular route/way entry."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0402",
+      "headword": "independent",
+      "level": "B1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 11,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Not controlled by another person or organisation.",
+      "shortlist_myanmar_meaning": "အမှီအခိုကင်းသော၊ လွတ်လပ်သော",
+      "shortlist_example": "The team made an independent decision.",
+      "shortlist_snapshot": {
+        "english_definition": "Not controlled by another person or organisation.",
+        "burmese_meaning": "အမှီအခိုကင်းသော၊ လွတ်လပ်သော",
+        "example_sentence": "The team made an independent decision."
+      },
+      "candidate_level_assessment": "Current definition/example select Cambridge B2 not-controlled/not-influenced, not the separate B1 self-reliant sense. Oxford A2 is a further headword/POS discrepancy.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Selected adjective sense: not controlled or influenced by another person or organisation.",
+          "search_extract": "Selected adjective sense: not controlled or influenced by another person or organisation.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn398273search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under A2; this does not certify the specific shortlist sense.",
+          "search_extract": "independent adj.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 1313,
+          "section_cefr_level": "A2",
+          "section_heading_line": 919,
+          "retrieval_ref": "turn446601view1",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အမှီအခိုကင်းသော၊ လွတ်လပ်သော",
+        "observation": "Current gloss blends self-reliance and freedom from control. For this sense, consider a phrase meaning not controlled by another person or organisation.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "The team made an independent decision.",
+        "observation": "The example is grammatical but selects B2 influence/control. A B1 self-reliance example would need a different sentence.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Selected sense is Cambridge B2; Cambridge B1 is a different self-reliant sense.",
+        "Oxford A2 is headword/POS only and does not identify the selected sense."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0403",
+      "headword": "weekend",
+      "level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 12,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Saturday and Sunday, when many people do not work.",
+      "shortlist_myanmar_meaning": "သီတင်းပတ်ကုန်",
+      "shortlist_example": "We visited our grandparents at the weekend.",
+      "shortlist_snapshot": {
+        "english_definition": "Saturday and Sunday, when many people do not work.",
+        "burmese_meaning": "သီတင်းပတ်ကုန်",
+        "example_sentence": "We visited our grandparents at the weekend."
+      },
+      "candidate_level_assessment": "Cambridge and Oxford both place this basic weekend noun at A1. Provisional B1 is strongly challenged.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/weekend",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Noun: Saturday and Sunday, commonly days when people do not work.",
+          "search_extract": "Noun: Saturday and Sunday, commonly days when people do not work.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn398273search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under A1; this does not certify the specific shortlist sense.",
+          "search_extract": "weekend n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 879,
+          "section_cefr_level": "A1",
+          "section_heading_line": 4,
+          "retrieval_ref": "turn446601view2",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သီတင်းပတ်ကုန်",
+        "observation": "သီတင်းပတ်ကုန် is understandable but may sound formal; a fluent reviewer should compare everyday alternatives.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "We visited our grandparents at the weekend.",
+        "observation": "At the weekend is natural British English; the example is grammatical.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Both publishers' word-level evidence points to A1, not B1.",
+        "The Myanmar gloss may be less conversational than the English example."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0404",
+      "headword": "wonder",
+      "level": "B1",
+      "part_of_speech": "verb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 13,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "To think about something because you want to know more.",
+      "shortlist_myanmar_meaning": "သိချင်မိသည်၊ စဉ်းစားမိသည်",
+      "shortlist_example": "I wonder why the shop is closed today.",
+      "shortlist_snapshot": {
+        "english_definition": "To think about something because you want to know more.",
+        "burmese_meaning": "သိချင်မိသည်၊ စဉ်းစားမိသည်",
+        "example_sentence": "I wonder why the shop is closed today."
+      },
+      "candidate_level_assessment": "Cambridge B1 selected verb sense; Oxford combined verb/noun headword under B2. Publisher disagreement remains unresolved.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/wonder",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Verb: think about something because one wants to know or understand more.",
+          "search_extract": "Verb: think about something because one wants to know or understand more.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn474420search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under B2; this does not certify the specific shortlist sense.",
+          "search_extract": "wonder v., n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 2611,
+          "section_cefr_level": "B2",
+          "section_heading_line": 2514,
+          "retrieval_ref": "turn446601view3",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သိချင်မိသည်၊ စဉ်းစားမိသည်",
+        "observation": "သိချင်မိသည် fits this use; စဉ်းစားမိသည် is broader and needs fluent review.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "I wonder why the shop is closed today.",
+        "observation": "Wonder plus a wh-clause is grammatical and natural.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B1 exact-sense lead vs Oxford B2 headword/POS marker.",
+        "Keep wonder plus wh-clause separate from noun and polite-request senses."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0405",
+      "headword": "cash",
+      "level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 14,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Money in the form of notes and coins.",
+      "shortlist_myanmar_meaning": "ငွေသား",
+      "shortlist_example": "The small shop accepts cash only.",
+      "shortlist_snapshot": {
+        "english_definition": "Money in the form of notes and coins.",
+        "burmese_meaning": "ငွေသား",
+        "example_sentence": "The small shop accepts cash only."
+      },
+      "candidate_level_assessment": "Current definition selects Cambridge A2 coins/notes and Oxford lists cash at A2; Cambridge B1 money-in-any-form is a separate broader sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/cash",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Noun: money in the form of coins or notes.",
+          "search_extract": "Noun: money in the form of coins or notes.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn474420search13",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under A2; this does not certify the specific shortlist sense.",
+          "search_extract": "cash n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 1041,
+          "section_cefr_level": "A2",
+          "section_heading_line": 919,
+          "retrieval_ref": "turn446601view4",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ငွေသား",
+        "observation": "ငွေသား is concise and accurate for physical cash; do not broaden to electronic payment without changing the English sense.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "The small shop accepts cash only.",
+        "observation": "The example is grammatical; cash is uncountable here and only is correctly placed.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Current definition selects A2 physical notes/coins; B1 broader money-in-any-form is separate.",
+        "Oxford A2 is headword/POS only."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0406",
+      "headword": "clearly",
+      "level": "B1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 15,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "In a way that is easy to see, hear or understand.",
+      "shortlist_myanmar_meaning": "ရှင်းလင်းစွာ",
+      "shortlist_example": "Please speak clearly during the presentation.",
+      "shortlist_snapshot": {
+        "english_definition": "In a way that is easy to see, hear or understand.",
+        "burmese_meaning": "ရှင်းလင်းစွာ",
+        "example_sentence": "Please speak clearly during the presentation."
+      },
+      "candidate_level_assessment": "Current definition/example select Cambridge A2 clarity; Oxford also lists A2. Cambridge B1 certainty/discourse use is a different sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/clearly",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Adverb: in a way that is easy to see, hear or understand.",
+          "search_extract": "Adverb: in a way that is easy to see, hear or understand.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn474420search14",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under A2; this does not certify the specific shortlist sense.",
+          "search_extract": "clearly adv.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 1063,
+          "section_cefr_level": "A2",
+          "section_heading_line": 919,
+          "retrieval_ref": "turn446601view5",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ရှင်းလင်းစွာ",
+        "observation": "ရှင်းလင်းစွာ is accurate and compact; keep manner-of-speaking separate from certainty use.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "Please speak clearly during the presentation.",
+        "observation": "Clearly modifies speak as a manner adverb; the example is grammatical.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Current selected sense is A2, not B1.",
+        "Cambridge B1 certainty/discourse use is a separate adverb sense."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0407",
+      "headword": "effort",
+      "level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 17,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Physical or mental energy used to achieve something.",
+      "shortlist_myanmar_meaning": "ကြိုးစားအားထုတ်မှု",
+      "shortlist_example": "Learning a language requires regular effort.",
+      "shortlist_snapshot": {
+        "english_definition": "Physical or mental energy used to achieve something.",
+        "burmese_meaning": "ကြိုးစားအားထုတ်မှု",
+        "example_sentence": "Learning a language requires regular effort."
+      },
+      "candidate_level_assessment": "Cambridge selected B1 energy sense and Oxford B1 noun headword/POS placement align; only aligned B1 candidate in this tranche.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/effort",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Noun: physical or mental energy needed to do something.",
+          "search_extract": "Noun: physical or mental energy needed to do something.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn474420search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under B1; this does not certify the specific shortlist sense.",
+          "search_extract": "effort n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 2028,
+          "section_cefr_level": "B1",
+          "section_heading_line": 1939,
+          "retrieval_ref": "turn446601view6",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကြိုးစားအားထုတ်မှု",
+        "observation": "ကြိုးစားအားထုတ်မှု is understandable; အားထုတ်မှု is a shorter candidate closer to the energy sense.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "Learning a language requires regular effort.",
+        "observation": "Effort is correctly used as an uncountable noun; the example is grammatical.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Publisher levels align at B1, but Oxford is headword/POS only.",
+        "Keep the noun separate from make an effort and other constructions."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0408",
+      "headword": "imagine",
+      "level": "B1",
+      "part_of_speech": "verb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 18,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "To create a picture or idea in your mind.",
+      "shortlist_myanmar_meaning": "စိတ်ကူးကြည့်သည်",
+      "shortlist_example": "Can you imagine living beside the sea?",
+      "shortlist_snapshot": {
+        "english_definition": "To create a picture or idea in your mind.",
+        "burmese_meaning": "စိတ်ကူးကြည့်သည်",
+        "example_sentence": "Can you imagine living beside the sea?"
+      },
+      "candidate_level_assessment": "Cambridge B1 selected create-a-picture verb sense; Oxford lists imagine at A1. Oxford is broad headword/POS evidence only.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/imagine",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Verb: form a picture or idea in one's mind.",
+          "search_extract": "Verb: form a picture or idea in one's mind.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn474420search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under A1; this does not certify the specific shortlist sense.",
+          "search_extract": "imagine v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 396,
+          "section_cefr_level": "A1",
+          "section_heading_line": 4,
+          "retrieval_ref": "turn446601view7",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "စိတ်ကူးကြည့်သည်",
+        "observation": "စိတ်ကူးကြည့်သည် is a natural compact gloss; do not imply only fantasy or unrealistic thinking.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "Can you imagine living beside the sea?",
+        "observation": "Imagine plus a gerund is correct; the example is grammatical.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B1 exact-sense lead vs Oxford A1 headword/POS marker.",
+        "The gerund complement living is correct."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0409",
+      "headword": "impact",
+      "level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 19,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A strong effect that something has on a situation.",
+      "shortlist_myanmar_meaning": "သက်ရောက်မှု",
+      "shortlist_example": "The new policy had an impact on small businesses.",
+      "shortlist_snapshot": {
+        "english_definition": "A strong effect that something has on a situation.",
+        "burmese_meaning": "သက်ရောက်မှု",
+        "example_sentence": "The new policy had an impact on small businesses."
+      },
+      "candidate_level_assessment": "Current definition/example select Cambridge B2 noun-effect; Oxford places noun/verb headword under B1. Do not silently relevel.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/impact",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Noun: the effect that a person, event or situation has on something.",
+          "search_extract": "Noun: the effect that a person, event or situation has on something.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn474420search15",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under B1; this does not certify the specific shortlist sense.",
+          "search_extract": "impact n., v.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 2157,
+          "section_cefr_level": "B1",
+          "section_heading_line": 1939,
+          "retrieval_ref": "turn446601view8",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သက်ရောက်မှု",
+        "observation": "သက်ရောက်မှု is suitable for the effect sense; keep separate from collision/force and verb senses.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "The new policy had an impact on small businesses.",
+        "observation": "Have an impact on is grammatical and idiomatic.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B2 exact noun-effect sense vs Oxford B1 combined noun/verb headword/POS marker.",
+        "Keep effect noun separate from collision and verb senses."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0410",
+      "headword": "cancer",
+      "level": "B1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 50,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A serious illness in which some cells in the body grow without control.",
+      "shortlist_myanmar_meaning": "ကင်ဆာရောဂါ",
+      "shortlist_example": "The doctor explained how cancer treatment works.",
+      "shortlist_snapshot": {
+        "english_definition": "A serious illness in which some cells in the body grow without control.",
+        "burmese_meaning": "ကင်ဆာရောဂါ",
+        "example_sentence": "The doctor explained how cancer treatment works."
+      },
+      "candidate_level_assessment": "Cambridge directly opened page shows B1 for disease noun; Oxford lists the noun under B2. The page also shows a separate capitalized Cancer zodiac sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/cancer",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Lower-case disease noun: serious disease associated with uncontrolled abnormal cell growth.",
+          "search_extract": "Lower-case disease noun: serious disease associated with uncontrolled abnormal cell growth.",
+          "capture_method": "DIRECT_PAGE_OPEN_LINES",
+          "direct_page_access": "CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn398273search8",
+          "independent_review": false,
+          "direct_page_ref": "turn116946view9",
+          "direct_page_lines": [
+            36,
+            52,
+            54,
+            58,
+            77
+          ]
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford places this headword/POS under B2; this does not certify the specific shortlist sense.",
+          "search_extract": "cancer n.",
+          "capture_method": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line": 2680,
+          "section_cefr_level": "B2",
+          "section_heading_line": 2514,
+          "retrieval_ref": "turn446601view9",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကင်ဆာရောဂါ",
+        "observation": "ကင်ဆာရောဂါ is accurate for disease; keep capitalized zodiac sign separate.",
+        "review_prompt": "Author-side prompt only; no fluent Myanmar reviewer signoff is claimed."
+      },
+      "example_grammar_qa": {
+        "current_example": "The doctor explained how cancer treatment works.",
+        "observation": "Cancer treatment is a standard noun-noun compound; the example is grammatical.",
+        "review_prompt": "Author-side grammar note only; no independent English signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge B1 disease sense vs Oxford B2 headword/POS marker.",
+        "Capitalized Cancer zodiac-sign sense is distinct; exhaustive name screening remains incomplete."
+      ],
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
