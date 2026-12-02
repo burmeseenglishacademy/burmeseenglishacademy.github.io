@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Fail-closed AI-reviewed release gate. Does not require human listening or physical iPhone review."""
+"""Fail-closed AI-reviewed release gate; vocabulary review is AI-led, but real audio listening and physical iPhone evidence remain mandatory."""
 from __future__ import annotations
 import argparse
 import hashlib
 import json
+from datetime import datetime
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -29,6 +30,15 @@ def sha_text(value: Any) -> bool:
 def nonempty(value: Any) -> bool:
     return isinstance(value, str) and bool(value.strip())
 
+def timezone_aware_timestamp(value: Any) -> bool:
+    if not isinstance(value, str) or not value.strip():
+        return False
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return parsed.tzinfo is not None and parsed.utcoffset() is not None
+    except ValueError:
+        return False
+
 def git_blob_sha(path: Path) -> str:
     payload = path.read_bytes()
     return hashlib.sha1(b"blob " + str(len(payload)).encode("ascii") + b"\0" + payload).hexdigest()
@@ -51,11 +61,11 @@ def validate_ai_release(shortlist: dict[str, Any], register: dict[str, Any],
     expected_disclosures = {
         "public_label": "AI-reviewed",
         "independent_human_review_required": False,
-        "human_listening_required": False,
-        "physical_iphone_safari_required": False,
+        "human_listening_required": True,
+        "physical_iphone_safari_required": True,
         "must_disclose_no_independent_human_review": True,
         "must_disclose_machine_audio_is_not_human_listening": True,
-        "must_disclose_no_physical_iphone_safari_review": True
+        "must_disclose_physical_iphone_safari_status": True
     }
     for key, expected in expected_disclosures.items():
         if disclosures.get(key) != expected:
@@ -210,11 +220,35 @@ def validate_ai_release(shortlist: dict[str, Any], register: dict[str, Any],
         if item.get("unresolved_pronunciation_risks") != 0:
             errors.append(f"{voice}: unresolved pronunciation risks remain")
 
+    listening = gates.get("human_audio_listening", {})
+    if listening.get("status") != "VERIFIED":
+        errors.append("real human audio listening gate is not VERIFIED")
+    if listening.get("expected_unique_mp3_files_total") != 3992 or listening.get("verified_unique_mp3_files") != 3992:
+        errors.append("human listening must cover all 3,992 unique MP3 files")
+    if listening.get("expected_voice_use_slots_total") != 4000 or listening.get("verified_voice_use_slots_total") != 4000:
+        errors.append("human listening must cover all 4,000 George/Emma headword/example uses")
+    signoffs = listening.get("signoffs", [])
+    if not isinstance(signoffs, list) or not signoffs:
+        errors.append("real human listening signoff evidence is missing")
+    else:
+        for index, signoff in enumerate(signoffs):
+            if not isinstance(signoff, dict) or signoff.get("result") != "PASS":
+                errors.append(f"human listening signoff {index + 1} is not a passing record")
+                continue
+            if not nonempty(signoff.get("reviewer_identity")):
+                errors.append(f"human listening signoff {index + 1} lacks reviewer identity")
+            if not timezone_aware_timestamp(signoff.get("signed_at")):
+                errors.append(f"human listening signoff {index + 1} lacks a timezone-aware timestamp")
+            if not nonempty(signoff.get("evidence_url")) or not signoff["evidence_url"].startswith("https://"):
+                errors.append(f"human listening signoff {index + 1} lacks an HTTPS evidence URL")
+            if not sha_text(signoff.get("evidence_sha256")):
+                errors.append(f"human listening signoff {index + 1} lacks a valid evidence SHA-256")
+
     browser = gates.get("browser_mobile_regression", {})
     if browser.get("status") != "VERIFIED":
         errors.append("browser/mobile regression gate is not VERIFIED")
-    if browser.get("physical_iphone_safari_required") is not False:
-        errors.append("AI profile must not require physical iPhone Safari")
+    if browser.get("physical_iphone_safari_required") is not True:
+        errors.append("AI profile must require physical iPhone Safari evidence")
     runs = browser.get("test_runs", [])
     run_by_suite = {r.get("suite"): r for r in runs if isinstance(r, dict)}
     if len(run_by_suite) != len(runs):
@@ -229,6 +263,27 @@ def validate_ai_release(shortlist: dict[str, Any], register: dict[str, Any],
             errors.append(f"{suite}: test run is not for the final AI manifest")
         if not run.get("run_id") or not run.get("job_id"):
             errors.append(f"{suite}: run/job IDs missing")
+
+    iphone = gates.get("physical_iphone_safari", {})
+    if iphone.get("status") != "VERIFIED":
+        errors.append("physical iPhone Safari gate is not VERIFIED")
+    if iphone.get("device_type") != "PHYSICAL_IPHONE" or iphone.get("physical_device_confirmed") is not True:
+        errors.append("physical iPhone evidence must explicitly identify a real device, not a simulator")
+    for field in ("device_model", "ios_version", "safari_version", "tester_identity"):
+        if not nonempty(iphone.get(field)):
+            errors.append(f"physical iPhone evidence is missing {field}")
+    if not timezone_aware_timestamp(iphone.get("tested_at")):
+        errors.append("physical iPhone evidence needs a timezone-aware test timestamp")
+    routes = iphone.get("tested_routes", [])
+    results = iphone.get("results", [])
+    if not isinstance(routes, list) or not routes or not isinstance(results, list) or not results:
+        errors.append("physical iPhone evidence needs tested routes and route results")
+    elif any(not isinstance(item, dict) or item.get("result") != "PASS" for item in results):
+        errors.append("physical iPhone Safari route results must all pass")
+    if not nonempty(iphone.get("evidence_url")) or not iphone["evidence_url"].startswith("https://"):
+        errors.append("physical iPhone evidence URL is missing or not HTTPS")
+    if not sha_text(iphone.get("evidence_sha256")):
+        errors.append("physical iPhone evidence SHA-256 is missing or invalid")
 
     hosting = gates.get("github_pages_hosting", {})
     if hosting.get("status") != "VERIFIED":
