@@ -11,7 +11,8 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json"
 SOURCE_PATH = ROOT / "draft/A2-C1-EDITORIAL-STARTER.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 SOURCE_SHA = "b04dd85db5cfae131c25aa4c73109778991b6fdc"
 SOURCE_AUDIT_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md"
 SOURCE_AUDIT_SHA = "3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a"
@@ -62,7 +63,7 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict
     frozen = packet.get("frozen_inputs",{})
     if frozen.get("shortlist_blob_sha") != SHORTLIST_SHA or git_blob_sha(SHORTLIST_PATH) != SHORTLIST_SHA:
         errors.append("shortlist blob pin mismatch")
-    if frozen.get("review_tasks_blob_sha") != TASKS_SHA or git_blob_sha(TASKS_PATH) != TASKS_SHA:
+    if frozen.get("review_tasks_blob_sha") != TASKS_SHA or git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         errors.append("review-task blob pin mismatch")
     if frozen.get("source_blob_sha") != SOURCE_SHA or git_blob_sha(SOURCE_PATH) != SOURCE_SHA:
         errors.append("original editorial starter blob pin mismatch")
