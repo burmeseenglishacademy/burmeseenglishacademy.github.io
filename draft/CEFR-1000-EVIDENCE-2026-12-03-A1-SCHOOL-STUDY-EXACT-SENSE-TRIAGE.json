@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "tranche": "A1 school and study vocabulary exact-sense triage",
+  "observed_on": "2026-12-03",
+  "status": "AUTHOR_SIDE_SOURCE_EVIDENCE_ONLY_NOT_INDEPENDENTLY_REVIEWED",
+  "source_scope_note": "Cambridge publisher dictionary extracts and the official Oxford 3000 PDF were consulted. Cambridge A1 labels are sense-specific where shown. Oxford 3000 levels are headword/POS list evidence, not proof that every sense is A1. Search extracts and PDF lines are recorded separately; no independent review is claimed.",
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0027",
+      "headword": "school",
+      "pos": "noun",
+      "shortlist_sense": "a place where children learn",
+      "cambridge": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/school?q=school_4",
+          "observation": "Search extract shows A1 [U] for the period/activities of schooling; A2 for time during the school day; selected countable institution/place sense not clearly labelled.",
+          "observed_on": "2026-12-03",
+          "access": "search extract; exact selected sense unresolved"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/school",
+          "observation": "American entry defines school as a place where people, especially young people, are educated, but retrieved extract has no CEFR label for this countable sense.",
+          "observed_on": "2026-12-03",
+          "access": "search extract; CEFR label not captured"
+        }
+      ],
+      "oxford": {
+        "url": "https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf",
+        "observation": "Oxford 3000 lists school n. A1.",
+        "observed_on": "2026-12-03",
+        "locator": "PDF extracted line 2356",
+        "scope": "headword/POS level only"
+      },
+      "editorial_risks": [
+        "Current English definition selects a countable educational institution, while Cambridge A1 extract labels an uncountable schooling/activity sense; do not conflate them.",
+        "Myanmar ကျောင်း is natural for institution and schooling contexts; example should make countable-place sense clear."
+      ],
+      "example_observation": "Our school is near my home. is grammatical and selects institution/place; exact Cambridge CEFR support for this sense remains unresolved."
+    },
+    {
+      "task_id": "CEFR1000-A1-0028",
+      "headword": "teacher",
+      "pos": "noun",
+      "shortlist_sense": "a person whose job is to help students learn",
+      "cambridge": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/teacher",
+          "observation": "A1 count noun: someone whose job is to teach in a school or college.",
+          "observed_on": "2026-12-03",
+          "access": "publisher search extract; sense and label visible"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/teacher",
+          "observation": "A1 count noun: someone whose job is to teach in a school, college, etc.",
+          "observed_on": "2026-12-03",
+          "access": "publisher search extract; sense and label visible"
+        }
+      ],
+      "oxford": {
+        "url": "https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf",
+        "observation": "Oxford 3000 lists teacher n. A1.",
+        "observed_on": "2026-12-03",
+        "locator": "PDF extracted line 2698",
+        "scope": "headword/POS level only"
+      },
+      "editorial_risks": [
+        "Current definition 'helps students learn' is broader than the job-of-teaching sense; consider wording around teaching rather than general assistance.",
+        "Myanmar ဆရာ၊ ဆရာမ is natural but needs review for gender-neutral use and context."
+      ],
+      "example_observation": "The teacher is friendly. is grammatical and selects the school-teaching occupation."
+    },
+    {
+      "task_id": "CEFR1000-A1-0029",
+      "headword": "student",
+      "pos": "noun",
+      "shortlist_sense": "a person who studies at a school or college",
+      "cambridge": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/student",
+          "observation": "A1 count noun: someone studying at a school or university.",
+          "observed_on": "2026-12-03",
+          "access": "publisher search extract; sense and label visible"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/student?topic=students-and-pupils",
+          "observation": "A1 count noun: a person learning at a college or university; retrieved extract notes mainly US and UK usually pupil for a school learner.",
+          "observed_on": "2026-12-03",
+          "access": "publisher search extract; narrower standard-entry sense"
+        }
+      ],
+      "oxford": {
+        "url": "https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf",
+        "observation": "Oxford 3000 lists student n. A1.",
+        "observed_on": "2026-12-03",
+        "locator": "PDF extracted line 2624",
+        "scope": "headword/POS level only"
+      },
+      "editorial_risks": [
+        "Cambridge Learner's Dictionary supports school/university learner, while standard entry foregrounds college/university and notes UK pupil for school learners.",
+        "Myanmar ကျောင်းသား၊ ကျောင်းသူ is natural for school learners; university contexts may need တက္ကသိုလ်ကျောင်းသား/ကျောင်းသူ."
+      ],
+      "example_observation": "She is a good student. is grammatical; it does not resolve schoolchild-versus-university nuance."
+    },
+    {
+      "task_id": "CEFR1000-A1-0030",
+      "headword": "book",
+      "pos": "noun",
+      "shortlist_sense": "pages with words or pictures bound together",
+      "cambridge": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/book",
+          "observation": "A1 noun sense: pages fastened together in a cover for people to read; a separate A1 writing-book sense is also shown.",
+          "observed_on": "2026-12-03",
+          "access": "publisher search extract; sense and label visible"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/book",
+          "observation": "A1 noun: pages with writing fastened together in a cover; separate A2 booking verb.",
+          "observed_on": "2026-12-03",
+          "access": "publisher search extract; sense and label visible"
+        }
+      ],
+      "oxford": {
+        "url": "https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf",
+        "observation": "Oxford 3000 lists book n. A1 and v. A2.",
+        "observed_on": "2026-12-03",
+        "locator": "PDF extracted line 323",
+        "scope": "headword/POS level only"
+      },
+      "editorial_risks": [
+        "Current definition omits writing-book sense; this is a sense-scope decision, not a reason to merge the A2 booking verb.",
+        "Myanmar စာအုပ် fits reading book; ဗလာစာအုပ် or မှတ်စုစာအုပ် may be needed for writing-book sense."
+      ],
+      "example_observation": "This book is interesting. is grammatical and selects the reading-book sense."
+    }
+  ],
+  "limitations": [
+    "No independent human review, signoff or approval.",
+    "No exhaustive named-entity or historical WordNet lineage screening.",
+    "Oxford evidence is headword/POS corroboration, not per-sense CEFR certification.",
+    "Cambridge school exact selected-sense level remains unresolved; no level change proposed.",
+    "No shortlist text or editorial status changed."
+  ]
+}
