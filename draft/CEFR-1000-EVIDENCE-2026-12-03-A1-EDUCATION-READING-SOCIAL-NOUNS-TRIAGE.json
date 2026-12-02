@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "created_on": "2026-12-03",
+  "tranche": "A1 education, reading and social-noun exact-sense triage",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500"
+  },
+  "provenance": {
+    "observed_on": "2026-12-03",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "cambridge_capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+    "cambridge_direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY; eight dictionary page opens were inaccessible through the web reader",
+    "oxford_capture_method": "OFFICIAL_OXFORD_UNIVERSITY_PRESS_STATIC_PDF_DIRECTLY_OPENED",
+    "oxford_direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+    "retrieval_refs": [
+      "turn972194search5",
+      "turn243834search1",
+      "turn243834search0",
+      "turn243834search5",
+      "turn243834search3",
+      "turn243834search12",
+      "turn243834search2",
+      "turn243834search8",
+      "turn774983view0",
+      "turn919399view0",
+      "turn919399view1",
+      "turn919399view2",
+      "turn919399view3",
+      "turn919399view4",
+      "turn919399view5",
+      "turn919399view6",
+      "turn919399view7",
+      "turn919399view8"
+    ],
+    "limitation": "Cambridge CEFR labels and sense extracts were observed in official publisher search-result extracts; direct Cambridge pages could not be opened. Oxford PDF was directly opened, but its level evidence is only headword/POS list membership, not a sense-specific CEFR tag."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "project_wide_screen": false,
+    "notes": "This tranche distinguishes known alternate senses only; it is not an exhaustive cross-level review of all 1,000 entries."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "exhaustive": false
+  },
+  "legacy_wordnet_context": {
+    "historical_version_verified": false,
+    "headword_synset_mapping_performed": false,
+    "source_lineage_verified": false
+  },
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_or_task_fields_changed": false,
+    "review_task_fields_changed": false,
+    "audio_generated_or_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0023",
+      "headword": "home",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 22,
+      "shortlist_snapshot": {
+        "english_definition": "The place where someone lives.",
+        "burmese_meaning": "အိမ်၊ နေအိမ်",
+        "example_sentence": "I go home after school."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/home",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is the place where a person lives or feels they belong.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn972194search5",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "pdf_page": 2,
+          "pdf_line_start": 375,
+          "pdf_line_end": 375,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အိမ်၊ နေအိမ်",
+        "observation": "အိမ်၊ နေအိမ် သည် အခြေခံအားဖြင့် သဘာဝကျသည်။ Home တွင် နေထိုင်ရာနေရာ/မိမိပိုင်ဆိုင်သလို ခံစားရသောနေရာ nuance ပါနိုင်ပြီး house ၏ physical building sense နှင့် အပြည့်အဝမတူပါ။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "I go home after school.",
+        "grammar": "The current sentence is grammatical, but “go home” uses home as a directional adverb, not the A1 noun selected by the shortlist POS. Cambridge separately labels the adverb use A2. Candidate noun example: “Their home is near the river.”",
+        "candidate_original_example": "Their home is near the river.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the live/place noun A1 and the directional adverb A2; current example selects the adverb while the shortlist POS is noun.",
+        "Oxford lists home as n., adv. at A1 but does not grade the individual senses.",
+        "Keep home (belonging/place) distinct from house (physical building)."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0062",
+      "headword": "house",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 62,
+      "shortlist_snapshot": {
+        "english_definition": "A building in which people live.",
+        "burmese_meaning": "အိမ်",
+        "example_sentence": "Our house has two rooms."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/house",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is a building where people live, usually one family or group.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn243834search1",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "pdf_page": 2,
+          "pdf_line_start": 383,
+          "pdf_line_end": 383,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အိမ်",
+        "observation": "အိမ် သည် သဘာဝကျသော်လည်း home နှင့် မြန်မာလို တူညီသွားနိုင်သည်။ ရွေးထားသော sense ကို ခွဲပြရန် “လူနေအိမ်” သို့မဟုတ် “အိမ်အဆောက်အအုံ” ကို စဉ်းစားနိုင်သည်။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "Our house has two rooms.",
+        "grammar": "“Our house has two rooms.” is grammatical and selects the physical-building noun. House is a singular count noun; the possessive determiner our is natural.",
+        "candidate_original_example": "We live in a small house near the river.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "Keep the physical building sense distinct from home as a place of belonging.",
+        "Cambridge also records separate senses such as the people living in a house and special-purpose/public buildings; no CEFR level is inferred for those senses here.",
+        "The short Myanmar gloss “အိမ်” is understandable but may not distinguish house from home."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0027",
+      "headword": "school",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 26,
+      "shortlist_snapshot": {
+        "english_definition": "A place where children learn.",
+        "burmese_meaning": "ကျောင်း",
+        "example_sentence": "Our school is near my home."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/school",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is a place where children go to learn.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn243834search0",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "pdf_page": 3,
+          "pdf_line_start": 676,
+          "pdf_line_end": 676,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကျောင်း",
+        "observation": "ကျောင်း သည် ရိုးရှင်းပြီး သဘာဝကျသည်။ ဒီ record မှာ အဆောက်အအုံ/ပညာသင်ရာအဖွဲ့အစည်းကို ဆိုလိုပြီး ကျောင်းတက်ချိန် သို့မဟုတ် ပညာရေးလုပ်ငန်းစဉ်ကို မဆိုလိုကြောင်း ထိန်းထားရန်လိုသည်။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "Our school is near my home.",
+        "grammar": "“Our school is near my home.” is grammatical; the locative phrase selects the physical school/place sense. Cambridge lists other A1/A2 school senses separately.",
+        "candidate_original_example": "The children walk to school every day.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge distinguishes the A1 place sense from school as a period/learning activity and from the A2 time during the school day.",
+        "The current example selects a place/building reading through “near my home”; do not merge the time/activity senses into this definition.",
+        "Oxford's A1 school n. is headword/POS evidence only."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0028",
+      "headword": "teacher",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 27,
+      "shortlist_snapshot": {
+        "english_definition": "A person who helps students learn.",
+        "burmese_meaning": "ဆရာ၊ ဆရာမ",
+        "example_sentence": "The teacher is friendly."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/teacher",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is someone whose job is to teach in a school, college or similar educational setting.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn243834search5",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "pdf_page": 3,
+          "pdf_line_start": 772,
+          "pdf_line_end": 772,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ဆရာ၊ ဆရာမ",
+        "observation": "ဆရာ၊ ဆရာမ သည် သဘာဝကျပြီး အသုံးများသည်။ “သင်ကြားပေးသူ” သည် အလုပ်အကိုင်အဖြစ် ဆရာ/ဆရာမ ဖြစ်ခြင်းထက် ပိုကျယ်နိုင်သဖြင့် အဓိပ္ပါယ်သတ်မှတ်ရာတွင် scope ကို ထိန်းရန်လိုသည်။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "The teacher is friendly.",
+        "grammar": "“The teacher is friendly.” is grammatical. The definite article implies the teacher is identifiable in context; friendly is a predicative adjective after be.",
+        "candidate_original_example": "Our teacher gives us a new book.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "The current English definition “helps students learn” may include mentors or helpers whose job is not teaching; compare the narrower publisher definition.",
+        "Keep the noun teacher separate from teach (verb) and from named academic titles or proper-name uses.",
+        "Myanmar ဆရာ/ဆရာမ may need a register note for respectful address versus job-title use."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0029",
+      "headword": "student",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 28,
+      "shortlist_snapshot": {
+        "english_definition": "A person who studies at a school or college.",
+        "burmese_meaning": "ကျောင်းသား၊ ကျောင်းသူ",
+        "example_sentence": "She is a good student."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/student",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is a person studying at a school or university.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn243834search3",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "pdf_page": 3,
+          "pdf_line_start": 751,
+          "pdf_line_end": 751,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ကျောင်းသား၊ ကျောင်းသူ",
+        "observation": "ကျောင်းသား၊ ကျောင်းသူ သည် ပုံမှန်အသုံးအနှုန်းဖြစ်သည်။ တက္ကသိုလ်အပါအဝင် ပညာသင်နေသူအားလုံးကို လွှမ်းခြုံစေရန် လိုအပ်သည့် context တွင် တက္ကသိုလ်ကျောင်းသား/ကျောင်းသူ ဟု သီးခြားဖော်ပြနိုင်သည်။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "She is a good student.",
+        "grammar": "“She is a good student.” is grammatical. Student is a singular count noun after the predicative adjective good; the indefinite article is required.",
+        "candidate_original_example": "Each student has a blue pen.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge A1 sense includes school and university study; do not narrow it to primary/secondary pupils only.",
+        "Student is narrower than the broad word learner in some contexts; do not substitute one for the other without checking sense.",
+        "Myanmar gendered forms may need a neutral explanation for mixed or unspecified groups."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0030",
+      "headword": "book",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 29,
+      "shortlist_snapshot": {
+        "english_definition": "Pages with words or pictures bound together.",
+        "burmese_meaning": "စာအုပ်",
+        "example_sentence": "This book is interesting."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/book",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is a set of pages fastened together in a cover for people to read.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn243834search12",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "pdf_page": 1,
+          "pdf_line_start": 94,
+          "pdf_line_end": 94,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "စာအုပ်",
+        "observation": "စာအုပ် သည် ရွေးထားသော ဖတ်ရှုရန်စာအုပ် sense အတွက် တိကျပြီး သဘာဝကျသည်။ မှတ်စုရေးရန်စာအုပ်၊ လက်မှတ်စုအုပ်နှင့် book (verb: reserve) တို့ကို သီးခြားထားရန်လိုသည်။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "This book is interesting.",
+        "grammar": "“This book is interesting.” is grammatical. This is a demonstrative determiner; book is a singular count noun; interesting is a predicative adjective.",
+        "candidate_original_example": "I have a book about animals.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "The selected A1 reading-text noun sense is distinct from a book used for writing and from book as a verb meaning reserve.",
+        "Oxford lists book n. at A1; its separate A2 book v. is outside this noun record.",
+        "The shortlist definition is understandable but “bound together” may be less transparent to A1 learners than “joined inside a cover”."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0077",
+      "headword": "friend",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 77,
+      "shortlist_snapshot": {
+        "english_definition": "Someone you know and like.",
+        "burmese_meaning": "သူငယ်ချင်း၊ မိတ်ဆွေ",
+        "example_sentence": "My friend lives nearby."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/friend",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is someone you know well and like.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn243834search2",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "pdf_page": 2,
+          "pdf_line_start": 317,
+          "pdf_line_end": 317,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သူငယ်ချင်း၊ မိတ်ဆွေ",
+        "observation": "သူငယ်ချင်း သည် ရင်းနှီးသော/ရွယ်တူဆက်ဆံရေးတွင် သဘာဝကျပြီး မိတ်ဆွေ သည် ပိုကျယ်၍ အနည်းငယ်တရားဝင်နိုင်သည်။ အပေါ်ယံသိကျွမ်းသူသာမဟုတ်ဘဲ သိကျွမ်းနှစ်သက်သူဟူသော nuance ကို ထိန်းရန်လိုသည်။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "My friend lives nearby.",
+        "grammar": "“My friend lives nearby.” is grammatical. The singular subject friend takes lives; nearby functions adverbially.",
+        "candidate_original_example": "My friend is in my class.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge separates the A1 person-you-know-and-like sense from A2 old friend and B1 be/make friends constructions.",
+        "The digital-network verb friend is a separate use; do not merge it with the A1 person noun.",
+        "Myanmar သူငယ်ချင်း and မိတ်ဆွေ differ in familiarity/register and are not always interchangeable."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A1-0078",
+      "headword": "name",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "source_index": 78,
+      "shortlist_snapshot": {
+        "english_definition": "A word or words used to identify someone.",
+        "burmese_meaning": "အမည်၊ နာမည်",
+        "example_sentence": "What is your name?"
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "dictionary": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/essential-british-english/name",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "selected_sense": "The A1 noun sense is the word or group of words used to refer to a person, thing or place.",
+          "part_of_speech": "noun",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "retrieval_ref": "turn243834search8",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "dictionary": "The Oxford 3000 by CEFR level",
+          "source_url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun, verb",
+          "pdf_page": 2,
+          "pdf_line_start": 511,
+          "pdf_line_end": 511,
+          "retrieval_ref": "turn774983view0",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အမည်၊ နာမည်",
+        "observation": "အမည် သည် ပိုတရားဝင်ပြီး နာမည် သည် နေ့စဉ်စကားပြောတွင် ပိုသဘာဝကျသည်။ Current English definition က လူတစ်ဦးကိုသာ ညွှန်းသလို ကျဉ်းနေပြီး ပစ္စည်း/နေရာအမည်များကိုလည်း ထည့်သွင်းနိုင်သည်။",
+        "reviewer_required": true,
+        "independent_fluent_myanmar_signoff": false
+      },
+      "example_grammar_qa": {
+        "current_example": "What is your name?",
+        "grammar": "“What is your name?” is grammatical and natural in a direct question. Your is a possessive determiner modifying the singular count noun name.",
+        "candidate_original_example": "Please write your name here.",
+        "candidate_status": "AUTHOR_SIDE_DRAFT_NOT_INDEPENDENTLY_CHECKED",
+        "originality_check": "NOT_PERFORMED"
+      },
+      "cross_level_and_sense_risks": [
+        "The current shortlist definition is narrower than Cambridge's A1 selected noun sense because it mentions only a person, not things and places.",
+        "Cambridge distinguishes the A1 noun from B1 name verbs and a B2 reputation/opinion sense.",
+        "Oxford lists name n., v. at A1 headword/POS level; this does not establish that every verb or noun sense is A1."
+      ],
+      "named_entity_risk": "No proper-name example is used; this is not a complete named-entity screen.",
+      "legacy_wordnet_risk": "No historical WordNet version, synset or source-lineage mapping has been verified for this headword.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
