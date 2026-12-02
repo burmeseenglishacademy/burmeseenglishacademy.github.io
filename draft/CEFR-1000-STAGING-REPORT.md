@@ -1042,3 +1042,71 @@ Earlier run [46813474872](https://github.com/burmeseenglishacademy/burmeseenglis
 6. No production deployment evidence exists.
 
 No production assets were changed, no merge or deployment was made, and `main` was not modified. The current browser automation is not physical iPhone Safari. The release remains staging-only and fail-closed.
+
+
+---
+
+## Latest AI-reviewed staging update — C1 cross-publisher tranche (2 December 2026)
+
+**Observed:** 2026-12-02 05:36 UTC  
+**Staging branch head at report preparation:** `a8649a0f0de373495b2f2c28eef42681311ab26a`  
+**Main branch:** `dca0db7aa30118ecc18350db8dc406e6cac91554` (unchanged)  
+**Release state:** `STAGING_HOLD_NOT_RELEASE_READY`.
+
+### C1 research packet
+
+Added a ten-row source packet for provisional C1 tasks `CEFR1000-C1-0826`–`CEFR1000-C1-0835`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md`
+- `scripts/qa/audit_cefr1000_c1_cross_publisher_tranche.py`
+- `tests/test_cefr1000_c1_cross_publisher_tranche.py`
+
+The packet records 12 unique source URLs and 2 December observation dates. Cambridge evidence is from official dictionary search-result extracts; direct Cambridge page access was not confirmed. The Oxford 5000 static PDF was directly inspected, and the discipline noun was checked against Oxford's online wordlist. Oxford level markers are headword/POS evidence only, not exact-sense certification.
+
+The ten rows are **asset, burden, charter, civilian, coalition, controversial, discipline, dominant, furthermore** and **invasion**. Findings:
+- **burden** has Cambridge C1 selected-sense and Oxford C1 noun headword/POS alignment.
+- **asset** has Cambridge C1 selected noun senses but Oxford B2 noun headword/POS evidence; its current definition says owns/has while the example uses reliable staff as a valuable asset.
+- **civilian** has Cambridge C2 exact noun evidence and Oxford C1 noun/adjective headword/POS; its example uses civilian adjectivally although the shortlist POS is noun.
+- **controversial, discipline, furthermore** and **invasion** have Cambridge B2 exact-sense labels; Oxford B2 headword/POS evidence aligns for controversial, discipline and invasion. Furthermore was not located in the inspected Oxford 5000 static PDF; absence is not treated as a CEFR signal.
+- **charter** and **coalition** have Oxford C1 headword/POS markers but no Cambridge CEFR label captured for the selected sense.
+- **dominant** has Oxford B2 headword/POS evidence and no Cambridge CEFR label captured.
+
+Myanmar/example notes flag asset's gloss-definition mismatch, charter's possible confusion between charter and constitution, civilian's noun/adjective mismatch, discipline's blended noun senses, and furthermore's missing “more importantly” nuance. All ten remain HOLD; no canonical shortlist or independent-review task was changed.
+
+### Current AI-review counts
+
+| Level | Written | AI reviewed | AI HOLD | AI PASS | Pending AI review | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| A2 | 200 | 15 | 15 | 0 | 185 | 0 |
+| B1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| B2 | 200 | 10 | 10 | 0 | 190 | 0 |
+| C1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| **Total** | **1,000** | **55** | **55** | **0** | **945** | **0** |
+
+The AI register validator reports 55 source-packet-bound assessments, all HOLD, 945 pending, and no human or release approvals. The canonical shortlist remains 1,000 editorial holds and independently approved remains 0.
+
+### Automation and CI integration
+
+The source-bound AI validator now binds the C1 packet path/blob SHA, ten task IDs, dated Cambridge/Oxford observations, publisher label scopes, source snapshots, and AI HOLD assessments. Adversarial tests cover C1 packet tampering, publisher-label changes, Oxford scope inflation, human approval writes, and AI independence/release-eligibility claims. C1 checks were added to the AI review-register workflow, AI-reviewed release-readiness workflow, and legacy fail-closed QA workflow.
+
+An intermediate run `46818287204` failed because the C1 packet had been updated before the AI register's frozen packet SHA was rebound. The register and AI release evidence were then rebound in commits `2cdb3a637e4cec8b631414af5617dd2e945ecd5b` and `a8649a0f0de373495b2f2c28eef42681311ab26a`. That intermediate failure is not treated as current verification.
+
+At report preparation, corrected current-head runs were still queued/pending; no success is claimed:
+- [AI review-register integrity run 46818313784](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818313784) — queued; includes the C1 source and AI HOLD checks.
+- [AI-reviewed release-readiness run 46818319229](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818319229) — queued; five CEFR level-structure jobs plus AI source-binding checks.
+- [Staging structural/browser regression run 46818313776](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818313776) — queued; includes desktop Chromium/WebKit and mobile Chromium/WebKit jobs.
+- [Fail-closed structural/release QA run 46818313633](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818313633) — queued.
+- [Additional current-head staging structural run 46818319283](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46818319283) — queued.
+
+### Remaining blockers
+
+1. 945 entries remain pending AI assessment; all 55 assessed entries remain HOLD and 0 are AI PASS.
+2. George/Emma final British-English audio candidates, unique-file/use manifests, media-integrity checks and ASR reports are not generated or verified.
+3. Final-manifest desktop/mobile regression has not yet passed on a completed AI-reviewed candidate commit; physical iPhone Safari is not claimed.
+4. GitHub Pages source/site size, deployment duration, bandwidth and build-rate measurements remain missing.
+5. Before/after preservation hashes remain missing for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets.
+6. No production deployment evidence exists.
+
+No merge, production deployment, main-branch change or production asset modification was made. This remains staging-only and fail-closed.
