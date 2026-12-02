@@ -33,7 +33,7 @@ class C1CrossPublisherTrancheTests(unittest.TestCase):
     def test_exact_ten_task_ids_and_headwords(self):
         _,_,p,_=self.fresh()
         self.assertEqual(len(p["records"]),10)
-        self.assertEqual({x["task_id"] for x in p["records"]},{f"CEFR1000-C1-{n}" for n in range(826,836)})
+        self.assertEqual({x["task_id"] for x in p["records"]},{f"CEFR1000-C1-{n:04d}" for n in range(826,836)})
 
     def test_cambridge_label_tampering_fails(self):
         values=self.fresh()
