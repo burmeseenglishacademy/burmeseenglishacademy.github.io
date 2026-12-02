@@ -65,3 +65,29 @@ These checks validate frozen bilingual/example snapshots, source URL/date proven
 - Original editorial starter blob SHA: `b04dd85db5cfae131c25aa4c73109778991b6fdc`
 
 The ten task IDs are linked from the packet records, and all dated source URLs are preserved in those records. The canonical review-task JSON is intentionally left byte-identical to its frozen blob because existing cross-level and source-provenance audits pin that file. No task review, reviewer, approval or editorial-hold field is changed.
+
+
+## Task-linked source URLs and exact observation locators
+
+All Cambridge items below are official dictionary entry URLs captured as search-index extracts on **2026-12-02**; direct page opens returned HTTP 403. The Oxford static PDF was opened directly on **2026-12-02**; line/page locators refer to the PDF's CEFR sections. Current Oxford online-wordlist search extracts were captured for the seven rows that include that link; direct page access was unavailable.
+
+| Review task | Headword | Cambridge source (search-index extract) | Oxford static PDF locator | Current Oxford online wordlist (search-index extract) |
+|---|---|---|---|---|
+| CEFR1000-B1-0401 | direction | https://dictionary.cambridge.org/dictionary/english/direction | https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf (p.4, line 1141) | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 |
+| CEFR1000-B1-0402 | independent | https://dictionary.cambridge.org/dictionary/learner-english/independent | same PDF (p.5, line 1313) | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 |
+| CEFR1000-B1-0403 | weekend | https://dictionary.cambridge.org/dictionary/english/weekend | same PDF (p.3, line 879) | — |
+| CEFR1000-B1-0404 | wonder | https://dictionary.cambridge.org/dictionary/english/wonder | same PDF (p.9, line 2611) | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 |
+| CEFR1000-B1-0405 | cash | https://dictionary.cambridge.org/dictionary/english/cash | same PDF (p.4, line 1041) | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 |
+| CEFR1000-B1-0406 | clearly | https://dictionary.cambridge.org/us/dictionary/learner-english/clearly | same PDF (p.4, line 1063) | — |
+| CEFR1000-B1-0407 | effort | https://dictionary.cambridge.org/dictionary/english/effort | same PDF (p.7, line 2028) | — |
+| CEFR1000-B1-0408 | imagine | https://dictionary.cambridge.org/dictionary/english/imagine | same PDF (p.2, line 396) | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 |
+| CEFR1000-B1-0409 | impact | https://dictionary.cambridge.org/dictionary/english/impact | same PDF (p.8, line 2157) | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 |
+| CEFR1000-B1-0410 | cancer | https://dictionary.cambridge.org/dictionary/english/cancer | same PDF (p.10, line 2680) | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 |
+
+## Global original-source provenance context (historical snapshot)
+
+The prior author-side audit `draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md` (blob SHA `3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a`, observed 2026-11-28) inspected the shortlist, its review tasks and seven original source JSON files. It found **0/1,000 exact-sense CEFR labels in the original source metadata**. The 200 A1 entries had only a generic Oxford wordlist information URL; the 800 A2–C1 entries had empty original `source_level`, `source_english` and `source_burmese` fields. At that historical date, all 1,000 review tasks had empty `source_evidence_urls`; later author-side research leads were added separately, but independent approval remains zero.
+
+The same prior audit found no literal WordNet marker in the shortlist or seven inspected source files, and no selected source path pointed to a WordNet file. This is a **surface-marker audit only**, not proof that no historical source was derived from WordNet or that no upstream synset mapping was used. It also found all 1,000 headwords unique after NFC/case-fold normalisation, no spaces/digits/uppercase/non-ASCII/punctuation in the selected surfaces, and no proper-noun POS labels. Those heuristics do not rule out common-word/proper-name homographs, brands, titles, zodiac names or other named-entity senses; a complete screen remains pending.
+
+Historical original source-status distribution: 200 `DRAFT_PENDING_INDEPENDENT_REVIEW`, 704 `AI_ASSISTED_DRAFT_PENDING_INDEPENDENT_REVIEW`, 74 `SOURCE_RECOVERY_FIRST_PASS_PENDING_DEDUP_AND_INDEPENDENT_REVIEW`, 7 `FIRST_PASS_UNVERIFIED_REQUIRES_INDEPENDENT_EVIDENCE`, 14 `FIRST_PASS_UNVERIFIED_PENDING_CROSS_CORPUS_TRIAGE`, and 1 `REVERSIBLE_QUARANTINE_LEVEL_UNSUPPORTED`. The single quarantined C1 entry is `alacrity`; its original reason is `C1_VS_C2_UNSUPPORTED_REQUIRES_GRADED_SENSE_SOURCE` and the prior audit records an Oxford A2 signal. That hold must remain visible to its independent reviewer.

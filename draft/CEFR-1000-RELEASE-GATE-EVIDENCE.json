@@ -427,13 +427,12 @@
       }
     },
     "latest_independent_evidence_gate": {
-      "run_id": 46773777712,
-      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "run_id": 46791280454,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280454",
+      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
       "conclusion": "success",
-      "jobs_passed": 1,
-      "jobs_failed": 0,
-      "disposition": "CONTROLLED_RELEASE_DENIAL_EXPECTED",
-      "log": "Controlled Node.js release denial verified; 1000 provisional, zero independently approved."
+      "job_id": 143154079184,
+      "meaning": "The guard successfully asserted that authenticated independent/production evidence is still missing; it did not approve any entry."
     },
     "latest_documentary_go_live_qc": {
       "run_id": 46773777599,
@@ -534,19 +533,22 @@
       "note": "Release denial only; no deployment or approval."
     },
     "latest_staging_structural_qa": {
-      "run_id": 46778248409,
-      "head_sha": "67d27e86677e7c38cb498959f512270d57900194",
+      "run_id": 46791280239,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280239",
+      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0,
-      "per_level_structural_jobs": {
-        "A1": "success; errors=[]",
-        "A2": "success; errors=[]",
-        "B1": "success; errors=[]",
-        "B2": "success; errors=[]",
-        "C1": "success; errors=[]"
+      "per_level": {
+        "A1": "success",
+        "A2": "success",
+        "B1": "success",
+        "B2": "success",
+        "C1": "success"
       },
-      "scope": "staging structural/cross-level checks only; no independent review"
+      "cross_level_dedup_and_task_ids": "success",
+      "release_denial_and_audio_corruption_checks": "success",
+      "scope": "automated staging structural checks; not independent approval or physical iPhone QA"
     },
     "latest_fail_closed_qa": {
       "run_id": 46790599509,
@@ -596,24 +598,24 @@
       "tests_blob_sha": "671c3729bacb2f2290ee58866355ddfc066e1713"
     },
     "latest_b1_cross_publisher_research": {
-      "workflow_path": ".github/workflows/cefr-1000-release-readiness.yml",
-      "status": "PENDING_FRESH_ACTIONS_VERIFICATION_AFTER_RESTORING_FROZEN_TASK_FILE",
-      "previous_attempt_run_id": 46790599509,
-      "previous_attempt_job_id": 143151764208,
-      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-CROSS-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS.json",
-      "audit_path": "scripts/qa/audit_cefr1000_b1_cross_publisher_conflicts.py",
-      "test_path": "tests/test_cefr1000_b1_cross_publisher_conflicts.py",
-      "adversarial_test_methods": 27,
+      "run_id": 46791280192,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280192",
+      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
+      "job_id": 143154079457,
+      "job_conclusion": "success",
+      "adversarial_tests_at_that_commit": 28,
+      "note": "B1 packet integrity tests and audit passed on the restored frozen task blob. The shared source-register/evidence-note job failed only because this Markdown note had no retained URL; URL/task-linked source table is being added in the next commit.",
       "independent_review": false,
       "approvals": 0
     },
     "latest_provisional_release_regression": {
-      "run_id": 46790598615,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598615",
-      "head_sha": "514896fb4c1b14061f1ec80a5bc01710dcabee12",
-      "status": "completed_success_with_c1_report_only_audit_failure",
-      "c1_audit_failure": "Stale current task blob pin on the temporary task-file edit; the task file has since been restored.",
-      "release_allowed": false
+      "run_id": 46791280023,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280023",
+      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
+      "conclusion": "success",
+      "jobs_passed": 5,
+      "jobs_failed": 0,
+      "meaning": "All five level-specific provisional/release negative regression jobs passed; no release approval was granted."
     },
     "latest_browser_mobile_matrix": {
       "run_id": 46790598731,
@@ -628,6 +630,22 @@
       },
       "adversarial_suites": "A1/A2/B1/B2/C1 full-suite jobs failed while the canonical task file was temporarily changed; fresh rerun after restoration pending.",
       "physical_iphone_safari_review": false
+    },
+    "latest_evidence_note_validator": {
+      "run_id": 46791280026,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280026",
+      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
+      "conclusion": "failure",
+      "job_id": 143154078529,
+      "reason": "The new B1 evidence note had no retained source URL. The note is being repaired with the ten Cambridge URLs, Oxford PDF URL and dated task-linked source table."
+    },
+    "latest_go_live_documentary_qc": {
+      "run_id": 46791280205,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280205",
+      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
+      "conclusion": "failure",
+      "job_id": 143154078693,
+      "reason": "Evidence-note provenance validator stopped at the missing retained source URL. This was a documentary completeness failure; the human/production release gates remain unverified independently."
     }
   },
   "additional_author_side_research": [
@@ -840,6 +858,26 @@
     "real_both_voice_listening_signoffs": 0,
     "physical_iphone_safari_evidence": false,
     "production_deployment_confirmed": false,
-    "formal_production_preservation_receipt": false
+    "formal_production_preservation_receipt": false,
+    "prior_provenance_audit": {
+      "path": "draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md",
+      "blob_sha": "3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a",
+      "observed_on": "2026-11-28",
+      "original_entries": 1000,
+      "exact_sense_cefr_labels_in_original_source_metadata": 0,
+      "a1_generic_oxford_info_url_only": 200,
+      "a2_c1_source_level_english_burmese_fields_empty": 800,
+      "original_source_status_distribution": {
+        "DRAFT_PENDING_INDEPENDENT_REVIEW": 200,
+        "AI_ASSISTED_DRAFT_PENDING_INDEPENDENT_REVIEW": 704,
+        "SOURCE_RECOVERY_FIRST_PASS_PENDING_DEDUP_AND_INDEPENDENT_REVIEW": 74,
+        "FIRST_PASS_UNVERIFIED_REQUIRES_INDEPENDENT_EVIDENCE": 7,
+        "FIRST_PASS_UNVERIFIED_PENDING_CROSS_CORPUS_TRIAGE": 14,
+        "REVERSIBLE_QUARANTINE_LEVEL_UNSUPPORTED": 1
+      },
+      "wordnet_surface_marker_found": false,
+      "full_historical_wordnet_lineage_verified": false,
+      "named_entity_full_screen_completed": false
+    }
   }
 }

@@ -729,13 +729,35 @@
     "observed_on": "2026-12-02",
     "headword_synset_mapping_performed": false,
     "independent_review_status": "NOT_REVIEWED",
-    "note": "This tranche did not inspect historical WordNet versions, synset offsets or original data lineage. The absence of a mapping here is not evidence that the original shortlist has no historical WordNet influence. A separate source-level provenance audit is still required."
+    "note": "This tranche did not inspect historical WordNet versions, synset offsets or original data lineage. The absence of a mapping here is not evidence that the original shortlist has no historical WordNet influence. A separate source-level provenance audit is still required.",
+    "prior_surface_audit": {
+      "path": "draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md",
+      "blob_sha": "3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a",
+      "observed_on": "2026-11-28",
+      "original_source_json_files_checked": 7,
+      "shortlist_wordnet_marker_found": false,
+      "original_source_wordnet_marker_found": false,
+      "source_paths_pointing_to_wordnet_file": 0,
+      "full_historical_lineage_verified": false,
+      "limitation": "Surface-marker search only. It does not prove that no historical source was derived from WordNet or that no synset mapping was used upstream."
+    }
   },
   "named_entity_screen": {
     "completed": false,
     "observed_on": "2026-12-02",
     "status": "TARGETED_COLLISION_NOTES_ONLY_FULL_SCREEN_PENDING",
-    "note": "The packet records limited lexical collision prompts for wonder and Cancer/cancer. No comprehensive manual or automated named-entity adjudication was performed."
+    "note": "The packet records limited lexical collision prompts for wonder and Cancer/cancer. No comprehensive manual or automated named-entity adjudication was performed.",
+    "prior_surface_audit": {
+      "path": "draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md",
+      "blob_sha": "3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a",
+      "observed_on": "2026-11-28",
+      "selected_headwords_unique_after_nfc_casefold": true,
+      "headwords_with_spaces_digits_uppercase_non_ascii_or_punctuation": 0,
+      "proper_noun_pos_count": 0,
+      "common_proper_homograph_review_complete": false,
+      "full_named_entity_screen_completed": false,
+      "limitation": "Lowercase common-word surfaces do not rule out proper-name, brand, title, zodiac or other homograph senses."
+    }
   },
   "decision_boundary": {
     "canonical_shortlist_modified": false,
@@ -746,5 +768,50 @@
     "approvals_added": 0,
     "editorial_holds_removed": 0,
     "canonical_review_tasks_modified": false
+  },
+  "prior_global_source_audit": {
+    "path": "draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md",
+    "blob_sha": "3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a",
+    "observed_on": "2026-11-28",
+    "scope": "1,000-entry shortlist, 1,000 review tasks and seven original source JSON files",
+    "findings": {
+      "exact_sense_cefr_labels_in_original_source_metadata": 0,
+      "entries": 1000,
+      "a1_entries_with_only_generic_oxford_wordlist_information_url": 200,
+      "a2_c1_entries_with_source_level_english_and_burmese_fields_empty": 800,
+      "review_tasks_with_empty_source_evidence_urls_as_of_2026_11_28": 1000,
+      "original_source_status_distribution": {
+        "DRAFT_PENDING_INDEPENDENT_REVIEW": 200,
+        "AI_ASSISTED_DRAFT_PENDING_INDEPENDENT_REVIEW": 704,
+        "SOURCE_RECOVERY_FIRST_PASS_PENDING_DEDUP_AND_INDEPENDENT_REVIEW": 74,
+        "FIRST_PASS_UNVERIFIED_REQUIRES_INDEPENDENT_EVIDENCE": 7,
+        "FIRST_PASS_UNVERIFIED_PENDING_CROSS_CORPUS_TRIAGE": 14,
+        "REVERSIBLE_QUARANTINE_LEVEL_UNSUPPORTED": 1
+      },
+      "alacrity_quarantine": {
+        "task_id": "CEFR1000-C1-1000",
+        "original_source_status": "REVERSIBLE_QUARANTINE_LEVEL_UNSUPPORTED",
+        "hold_reason": "C1_VS_C2_UNSUPPORTED_REQUIRES_GRADED_SENSE_SOURCE",
+        "oxford_level_signal": "A2",
+        "release_hold_must_remain": true
+      }
+    },
+    "interpretation": "Historical snapshot only. The review-task source URL count is not current: the canonical task file later gained author-side source leads, while independent approvals remain zero."
+  },
+  "source_metadata_risk": {
+    "prior_audit_observed_on": "2026-11-28",
+    "original_entries": 1000,
+    "exact_sense_cefr_labels_in_original_source_metadata": 0,
+    "a1_generic_oxford_info_url_only": 200,
+    "a2_c1_source_level_english_burmese_fields_empty": 800,
+    "review_tasks_empty_source_evidence_urls_as_of_2026_11_28": 1000,
+    "original_source_status_distribution": {
+      "DRAFT_PENDING_INDEPENDENT_REVIEW": 200,
+      "AI_ASSISTED_DRAFT_PENDING_INDEPENDENT_REVIEW": 704,
+      "SOURCE_RECOVERY_FIRST_PASS_PENDING_DEDUP_AND_INDEPENDENT_REVIEW": 74,
+      "FIRST_PASS_UNVERIFIED_REQUIRES_INDEPENDENT_EVIDENCE": 7,
+      "FIRST_PASS_UNVERIFIED_PENDING_CROSS_CORPUS_TRIAGE": 14,
+      "REVERSIBLE_QUARANTINE_LEVEL_UNSUPPORTED": 1
+    }
   }
 }

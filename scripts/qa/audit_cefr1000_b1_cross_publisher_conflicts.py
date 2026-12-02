@@ -13,6 +13,8 @@ SOURCE_PATH = ROOT / "draft/A2-C1-EDITORIAL-STARTER.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
 SOURCE_SHA = "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+SOURCE_AUDIT_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md"
+SOURCE_AUDIT_SHA = "3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a"
 OBSERVED = "2026-12-02"
 PDF_URL = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 OXFORD_LIST_URL = "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
@@ -187,12 +189,50 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict
         errors.append("research count metadata mismatch")
     if counts.get("unique_packet_source_urls") != len(all_packet_urls):
         errors.append("unique packet URL count mismatch")
+    prior = packet.get("prior_global_source_audit",{})
+    if (prior.get("path") != "draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md" or
+        prior.get("blob_sha") != SOURCE_AUDIT_SHA or git_blob_sha(SOURCE_AUDIT_PATH) != SOURCE_AUDIT_SHA or
+        prior.get("observed_on") != "2026-11-28"):
+        errors.append("prior global source-provenance audit path/SHA/date mismatch")
+    source_risk = packet.get("source_metadata_risk",{})
+    expected_distribution = {
+        "DRAFT_PENDING_INDEPENDENT_REVIEW":200,
+        "AI_ASSISTED_DRAFT_PENDING_INDEPENDENT_REVIEW":704,
+        "SOURCE_RECOVERY_FIRST_PASS_PENDING_DEDUP_AND_INDEPENDENT_REVIEW":74,
+        "FIRST_PASS_UNVERIFIED_REQUIRES_INDEPENDENT_EVIDENCE":7,
+        "FIRST_PASS_UNVERIFIED_PENDING_CROSS_CORPUS_TRIAGE":14,
+        "REVERSIBLE_QUARANTINE_LEVEL_UNSUPPORTED":1,
+    }
+    if (source_risk.get("prior_audit_observed_on") != "2026-11-28" or
+        source_risk.get("original_entries") != 1000 or
+        source_risk.get("exact_sense_cefr_labels_in_original_source_metadata") != 0 or
+        source_risk.get("a1_generic_oxford_info_url_only") != 200 or
+        source_risk.get("a2_c1_source_level_english_burmese_fields_empty") != 800 or
+        source_risk.get("review_tasks_empty_source_evidence_urls_as_of_2026_11_28") != 1000 or
+        source_risk.get("original_source_status_distribution") != expected_distribution or
+        sum(source_risk.get("original_source_status_distribution",{}).values()) != 1000):
+        errors.append("historical original-source CEFR gap/status distribution mismatch")
     wordnet = packet.get("legacy_wordnet_context",{})
-    if wordnet.get("status") != "UNRESOLVED_NO_HEADWORD_SYNSET_MAPPING_PERFORMED" or wordnet.get("headword_synset_mapping_performed") is not False or wordnet.get("independent_review_status") != "NOT_REVIEWED":
-        errors.append("historical WordNet status must remain unresolved and unmapped")
+    prior_wordnet = wordnet.get("prior_surface_audit",{})
+    if (wordnet.get("status") != "UNRESOLVED_NO_HEADWORD_SYNSET_MAPPING_PERFORMED" or
+        wordnet.get("headword_synset_mapping_performed") is not False or
+        wordnet.get("independent_review_status") != "NOT_REVIEWED" or
+        prior_wordnet.get("blob_sha") != SOURCE_AUDIT_SHA or
+        prior_wordnet.get("shortlist_wordnet_marker_found") is not False or
+        prior_wordnet.get("original_source_wordnet_marker_found") is not False or
+        prior_wordnet.get("source_paths_pointing_to_wordnet_file") != 0 or
+        prior_wordnet.get("full_historical_lineage_verified") is not False):
+        errors.append("historical WordNet surface finding must remain scoped and unresolved")
     entity = packet.get("named_entity_screen",{})
-    if entity.get("completed") is not False or entity.get("status") != "TARGETED_COLLISION_NOTES_ONLY_FULL_SCREEN_PENDING":
-        errors.append("named-entity screen must remain explicitly incomplete")
+    prior_entity = entity.get("prior_surface_audit",{})
+    if (entity.get("completed") is not False or
+        entity.get("status") != "TARGETED_COLLISION_NOTES_ONLY_FULL_SCREEN_PENDING" or
+        prior_entity.get("blob_sha") != SOURCE_AUDIT_SHA or
+        prior_entity.get("selected_headwords_unique_after_nfc_casefold") is not True or
+        prior_entity.get("proper_noun_pos_count") != 0 or
+        prior_entity.get("full_named_entity_screen_completed") is not False or
+        prior_entity.get("common_proper_homograph_review_complete") is not False):
+        errors.append("named-entity surface heuristic must not be presented as a completed screen")
     boundary = packet.get("decision_boundary",{})
     if boundary.get("canonical_shortlist_modified") is not False or boundary.get("provisional_levels_changed") is not False or boundary.get("review_status_changed") is not False or boundary.get("reviewer_identity_added") is not False or boundary.get("reviewer_signature_added") is not False or boundary.get("approvals_added") != 0 or boundary.get("editorial_holds_removed") != 0:
         errors.append("decision boundary must preserve all holds and zero approvals")

@@ -174,5 +174,31 @@ class B1CrossPublisherConflictTests(unittest.TestCase):
         dynamic["direct_page_access"]="CONFIRMED"
         self.assertTrue(any("Oxford online-list access limitation" in e for e in validate_data(s,t,p)))
 
+
+    def test_prior_global_audit_blob_is_pinned(self):
+        s,t,p=self.fresh()
+        p["prior_global_source_audit"]["blob_sha"]="0"*40
+        self.assertTrue(any("prior global source-provenance audit" in e for e in validate_data(s,t,p)))
+
+    def test_original_source_metadata_has_zero_exact_sense_cefr_labels(self):
+        s,t,p=self.fresh()
+        p["source_metadata_risk"]["exact_sense_cefr_labels_in_original_source_metadata"]=1
+        self.assertTrue(any("historical original-source CEFR gap" in e for e in validate_data(s,t,p)))
+
+    def test_original_source_status_distribution_must_sum_to_one_thousand(self):
+        s,t,p=self.fresh()
+        p["source_metadata_risk"]["original_source_status_distribution"]["AI_ASSISTED_DRAFT_PENDING_INDEPENDENT_REVIEW"]=703
+        self.assertTrue(any("historical original-source CEFR gap" in e for e in validate_data(s,t,p)))
+
+    def test_wordnet_surface_search_does_not_claim_historical_lineage_is_clear(self):
+        s,t,p=self.fresh()
+        p["legacy_wordnet_context"]["prior_surface_audit"]["full_historical_lineage_verified"]=True
+        self.assertTrue(any("historical WordNet surface finding" in e for e in validate_data(s,t,p)))
+
+    def test_named_entity_surface_heuristic_does_not_claim_full_screen(self):
+        s,t,p=self.fresh()
+        p["named_entity_screen"]["prior_surface_audit"]["full_named_entity_screen_completed"]=True
+        self.assertTrue(any("named-entity surface heuristic" in e for e in validate_data(s,t,p)))
+
 if __name__=="__main__":
     unittest.main(verbosity=2)

@@ -748,7 +748,7 @@ The ten task IDs are linked in the packet, which retains the dated source URLs a
 
 Safeguards added:
 - `scripts/qa/audit_cefr1000_b1_cross_publisher_conflicts.py`
-- `tests/test_cefr1000_b1_cross_publisher_conflicts.py` (**27 adversarial tests**)
+- `tests/test_cefr1000_b1_cross_publisher_conflicts.py` (**33 adversarial tests**)
 - Parallel `b1-cross-publisher-level-sense-research-integrity` job, included in the fail-closed release-readiness dependency list.
 
 ### CI findings and repair
@@ -769,3 +769,8 @@ The failed temporary-version run [46790599509](https://github.com/burmeseenglish
 | **Total** | **127** | **254** |
 
 There are **183 unique URLs** across these 127 canonical task source leads. The ten new research records are a separate dated evidence packet and are not counted as changes to the canonical review-task source inventory.
+
+
+### Historical original-source provenance risk (prior dated audit)
+
+The [2026-11-28 source-provenance gap audit](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/blob/cefr-5000-bilingual-qa-staging/draft/CEFR-1000-EVIDENCE-2026-11-28-SOURCE-PROVENANCE-GAP-AUDIT.md) (blob `3ea7daa91d56378c9dfb57be4e7a8a26a6a3161a`) found **0/1,000 exact-sense CEFR labels in the original source metadata**: A1 had only a generic Oxford wordlist information URL, while the 800 A2–C1 source records had empty original level/English/Burmese fields. The source-status distribution included 704 AI-assisted drafts and one preserved C1 `alacrity` quarantine (original reason `C1_VS_C2_UNSUPPORTED_REQUIRES_GRADED_SENSE_SOURCE`; Oxford A2 signal). The prior surface audit found no literal WordNet marker in the shortlist or seven original source files, but explicitly did not prove the absence of historical WordNet derivation. It also did not complete named-entity homograph screening. These findings are retained as a dated historical snapshot, not presented as current review-task source counts or independent approval.
