@@ -119,8 +119,8 @@
     "final_shortlist_audio_verified_clips": 0,
     "final_shortlist_audio_expected_clips": 4000,
     "real_both_voice_listening_signoffs": 0,
-    "browser_mobile_regression_run_id": 46774367280,
-    "browser_mobile_regression_status": "IN_PROGRESS; THREE_BROWSER_JOBS_PASSED_5_TESTS_EACH; DESKTOP_WEBKIT_DEPENDENCY_INSTALL_PENDING; ALL_FIVE_ADVERSARIAL_STRUCTURAL_JOBS_PASSED",
+    "browser_mobile_regression_run_id": 46774951040,
+    "browser_mobile_regression_status": "IN_PROGRESS_ON_CURRENT_STAGING_HEAD; NOT_FINAL_APPROVED_MANIFEST_REGRESSION",
     "formal_production_preservation_receipt": false,
     "latest_browser_mobile_regression_recheck": {
       "run_id": 46714598355,
@@ -241,15 +241,15 @@
       "canonical_review_tasks_modified": false,
       "canonical_review_task_changes": "No canonical task fields changed; dated source URLs and observation dates remain in the separate research packet."
     },
-    "current_staging_head": "87a4eef52881318d61ab3afcc16a66d317b77327",
-    "latest_verified_ci_commit": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+    "current_staging_head": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+    "latest_verified_ci_commit": "87a4eef52881318d61ab3afcc16a66d317b77327",
     "latest_staging_structural_qa": {
-      "run_id": 46774367311,
-      "head_sha": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+      "run_id": 46774827541,
+      "head_sha": "87a4eef52881318d61ab3afcc16a66d317b77327",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0,
-      "note": "All level-specific structural, cross-level and controlled-release-denial jobs passed."
+      "note": "All five-level structural, cross-level, corrupted-provisional-data and controlled release-denial jobs passed."
     }
   },
   "rule": "No gate may be marked VERIFIED by automated self-evaluation. A gate requires attributable evidence and the relevant human signoff. If any required field or evidence is absent, release remains blocked.",
@@ -524,6 +524,53 @@
         "production deployment absent"
       ],
       "note": "This is a release-denial result, not an approval or deployment."
+    },
+    "latest_staging_structural_qa": {
+      "run_id": 46774827541,
+      "head_sha": "87a4eef52881318d61ab3afcc16a66d317b77327",
+      "conclusion": "success",
+      "jobs_passed": 15,
+      "jobs_failed": 0
+    },
+    "latest_fail_closed_qa": {
+      "run_id": 46774951016,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "status": "in_progress",
+      "jobs_total": 20,
+      "research_jobs_passed": [
+        "B1 foundational exact-sense",
+        "B2 second-tranche exact-sense",
+        "A2 cross-publisher exact-sense",
+        "A1 food/animal exact-sense"
+      ],
+      "a2_pos_sense_job": "in_progress",
+      "release_gate_status": "not_yet_completed"
+    },
+    "latest_staging_structural_checks_attempt": {
+      "run_id": 46774951039,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "status": "in_progress",
+      "note": "Several level-specific structural jobs passed; cross-level/release-refusal jobs still running."
+    },
+    "latest_browser_matrix_attempt": {
+      "run_id": 46774951040,
+      "head_sha": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
+      "status": "in_progress",
+      "browser_jobs": {
+        "desktop_chromium": "in_progress",
+        "mobile_chromium": "in_progress",
+        "desktop_webkit": "in_progress",
+        "mobile_webkit": "in_progress"
+      },
+      "adversarial_jobs": {
+        "A1": "in_progress",
+        "A2": "in_progress",
+        "B1": "in_progress",
+        "B2": "queued",
+        "C1": "in_progress"
+      },
+      "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
+      "physical_iphone_safari_review": false
     }
   },
   "additional_author_side_research": [
@@ -598,26 +645,12 @@
     }
   ],
   "latest_browser_mobile_regression_attempt": {
-    "run_id": 46774367280,
-    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774367280",
-    "tested_commit": "75d052a867d0d52099b2ef6850d856cf3b2a44ae",
+    "run_id": 46774951040,
+    "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774951040",
+    "tested_commit": "e26d7714bdc3b0c9e1b001f2b728b5990cec10ef",
     "status": "IN_PROGRESS",
     "conclusion": null,
-    "browser_jobs": {
-      "desktop_chromium": "success_5_tests",
-      "mobile_chromium": "success_5_tests",
-      "mobile_webkit": "success_5_tests",
-      "desktop_webkit": "in_progress_installing_browser_and_system_dependencies"
-    },
-    "adversarial_jobs": {
-      "A1": "success",
-      "A2": "success",
-      "B1": "success",
-      "B2": "success",
-      "C1": "success"
-    },
     "scope": "STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION",
-    "physical_iphone_safari_review": false,
-    "note": "Do not claim the browser matrix passed until desktop WebKit finishes."
+    "physical_iphone_safari_review": false
   }
 }
