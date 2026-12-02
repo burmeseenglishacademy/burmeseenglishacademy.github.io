@@ -893,12 +893,12 @@ The existing full-audio candidate workflow is staging-only and technically valid
 
 The separate policy is recorded in `draft/CEFR-1000-AI-RELEASE-POLICY.md`. Manual independent review, human listening and physical iPhone review are not prerequisites for the selected AI-reviewed profile, but their absence must be disclosed. Automated editorial coverage, machine audio QA, desktop/mobile browser regression, actual GitHub Pages measurements, production-asset preservation hashes and deployment verification remain required. No merge, public deployment, main-branch change or production-asset modification was performed.
 
-**Current decision:** STAGING ONLY. AI review is 30/1,000; 30 holds remain unresolved; 970 entries are still pending AI review; 0 entries are release-eligible.
+**Current decision:** STAGING ONLY. AI review is 35/1,000; 35 holds remain unresolved; 965 entries are still pending AI review; 0 entries are release-eligible.
 
 
 ### A2 cross-publisher AI review tranche (2 December 2026)
 
-Ten A2 entries have now been assessed against the existing dated Cambridge/Oxford packet: **actually, company, someone, health, information, story, area, team, change** and **job**. All ten remain `AI_REVIEWED_HOLD`.
+Fifteen A2 entries have now been assessed against the existing dated Cambridge/Oxford packet: **actually, company, someone, health, information, story, area, team, change, job, almost, able, available, while** and **future**. All fifteen remain `AI_REVIEWED_HOLD`.
 
 Key findings:
 - Publisher-level differences: Cambridge A2 exact-sense labels versus Oxford A1 headword/POS placements for company, someone, health, information, story, area and team. These are not automatic releveling instructions.
@@ -917,11 +917,11 @@ The source-bound AI review register currently records the following counts. The 
 | Level | Written | AI reviewed | AI pass | AI hold | Pending AI review | Independently approved |
 |---|---:|---:|---:|---:|---:|---:|
 | A1 | 200 | 10 | 0 | 10 | 190 | 0 |
-| A2 | 200 | 10 | 0 | 10 | 190 | 0 |
+| A2 | 200 | 15 | 0 | 15 | 185 | 0 |
 | B1 | 200 | 0 | 0 | 0 | 200 | 0 |
 | B2 | 200 | 10 | 0 | 10 | 190 | 0 |
 | C1 | 200 | 0 | 0 | 0 | 200 | 0 |
-| **Total** | **1,000** | **30** | **0** | **30** | **970** | **0** |
+| **Total** | **1,000** | **35** | **0** | **35** | **965** | **0** |
 
 All 30 AI-reviewed entries remain HOLD. No AI pass, release eligibility, human reviewer identity, human signature or canonical approval has been written. The AI register now supports a future `AI_REVIEWED_PASS` state only when all eight review dimensions have resolved findings; statuses such as HOLD, REVISE, UNVERIFIED, SURFACE_SCAN_ONLY and unresolved limitations block an AI pass. An AI pass still cannot set independent approval or release eligibility.
 
@@ -955,3 +955,16 @@ The AI release evidence file remains `STAGING_HOLD_NOT_RELEASE_READY` with six b
 6. No authorised production deployment evidence exists.
 
 No audio or ASR run, formal preservation receipt, hosting clearance or production deployment is claimed. No physical iPhone Safari review is required for this AI profile, and none is claimed. Main remains at `dca0db7aa30118ecc18350db8dc406e6cac91554`; staging work remains on `cefr-5000-bilingual-qa-staging`. Protected production assets were not included in the commits made during this run, but a formal before/after preservation hash receipt is still required.
+
+
+### A2 cross-publisher tranche — additional five AI assessments
+
+The remaining five records in the same frozen packet were assessed: **almost, able, available, while** and **future**. All five remain `AI_REVIEWED_HOLD`.
+
+- `almost`: Cambridge A2 exact-sense and Oxford A2 headword/POS evidence align; the example `The classroom was almost empty` correctly uses almost as a degree adverb. Keep `နီးပါး` as the broad gloss.
+- `able`: Cambridge A2 and Oxford A2 align for the `be able to` ability/possibility construction. The example uses `be able to + bare infinitive`; Myanmar gloss needs a more natural register choice.
+- `available`: Cambridge A2 and Oxford A2 align for ready-to-use/obtain. `အသုံးပြုနိုင်သော` is closer for a meeting room than the broader `ရရှိနိုင်သော`.
+- `while`: Cambridge A2 and Oxford A2 align for the temporal conjunction. `နေစဉ်` is the concise Myanmar gloss; B1 comparing and B2 although uses remain separate.
+- `future`: the current definition/example select the time-to-come noun (Cambridge B1; Oxford A1 headword/POS), not the A2 grammatical future form. The row remains held until the intended sense is changed and re-sourced.
+
+All five retain the same Cambridge direct-access limitation (official search extracts, HTTP 403) and Oxford headword/POS-only scope. WordNet lineage and exhaustive named-entity screening remain unresolved; no independent approval was written.

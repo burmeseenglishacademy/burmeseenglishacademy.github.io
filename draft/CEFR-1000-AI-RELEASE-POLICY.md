@@ -64,8 +64,8 @@ A successful release under this profile must be labelled **AI-reviewed**. It mus
 
 As of 2 December 2026:
 
-- AI review: 30/1,000 completed; all 30 are HOLD; 970 pending; 0 release-eligible.
-- A2 cross-publisher tranche: 10 additional entries source-bound to the dated Cambridge/Oxford packet; all ten remain HOLD.
+- AI review: 35/1,000 completed; all 35 are HOLD; 965 pending; 0 release-eligible.
+- A2 cross-publisher tranche: 15 entries source-bound to the dated Cambridge/Oxford packet; all fifteen remain HOLD.
 - Independent human approvals: 0/1,000.
 - Final George/Emma candidate audio: not yet generated.
 - Machine ASR audio QA: not yet implemented or run.

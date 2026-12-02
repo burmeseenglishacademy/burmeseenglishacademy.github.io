@@ -22,7 +22,7 @@
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
     "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
     "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
-    "ai_review_register_blob_sha": "5ff17f57b2cbb045a46ece419f252b9533a5985d"
+    "ai_review_register_blob_sha": "b8ed6d24e0a9750975698331e6e48db590cb241d"
   },
   "gates": {
     "ai_editorial_review": {
@@ -30,9 +30,9 @@
       "required_assessments": 1000,
       "current_counts": {
         "total": 1000,
-        "ai_reviewed": 30,
-        "pending": 970,
-        "hold": 30,
+        "ai_reviewed": 35,
+        "pending": 965,
+        "hold": 35,
         "pass": 0
       },
       "source_packet_paths": [
@@ -178,7 +178,7 @@
     }
   },
   "current_blockers": [
-    "Only 30 of 1,000 entries have AI assessments; all 30 remain HOLD and 970 are pending.",
+    "Only 35 of 1,000 entries have AI assessments; all 35 remain HOLD and 965 are pending.",
     "George and Emma final British-English audio has not been generated; complete manifests, media-integrity reports and ASR reports are missing.",
     "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",

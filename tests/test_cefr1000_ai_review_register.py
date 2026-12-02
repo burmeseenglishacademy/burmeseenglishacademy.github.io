@@ -43,12 +43,12 @@ class AIReviewRegisterTests(unittest.TestCase):
             self.assertEqual(sum(x["level"] == level for x in s["entries"]), 200)
             self.assertEqual(sum(x["level"] == level for x in r["entries"]), 200)
 
-    def test_thirty_records_are_ai_reviewed_across_a1_a2_and_b2(self):
+    def test_thirty_five_records_are_ai_reviewed_across_a1_a2_and_b2(self):
         _, _, _, _, r, _, _ = self.fresh()
         reviewed = [x for x in r["entries"] if x["ai_review_status"] != "PENDING_AI_REVIEW"]
-        self.assertEqual(len(reviewed), 30)
+        self.assertEqual(len(reviewed), 35)
         self.assertEqual(sum(x["level"] == "A1" for x in reviewed), 10)
-        self.assertEqual(sum(x["level"] == "A2" for x in reviewed), 10)
+        self.assertEqual(sum(x["level"] == "A2" for x in reviewed), 15)
         self.assertEqual(sum(x["level"] == "B2" for x in reviewed), 10)
         self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in reviewed))
 
@@ -62,9 +62,10 @@ class AIReviewRegisterTests(unittest.TestCase):
     def test_a2_review_rows_are_bound_to_the_a2_cross_publisher_packet(self):
         _, _, _, _, r, _, a2 = self.fresh()
         packet_ids = {x["task_id"] for x in a2["records"] if x["task_id"] in {
-            "CEFR1000-A2-0207", "CEFR1000-A2-0208", "CEFR1000-A2-0211", "CEFR1000-A2-0217",
-            "CEFR1000-A2-0222", "CEFR1000-A2-0229", "CEFR1000-A2-0233", "CEFR1000-A2-0238",
-            "CEFR1000-A2-0239", "CEFR1000-A2-0242"
+            "CEFR1000-A2-0204", "CEFR1000-A2-0207", "CEFR1000-A2-0208", "CEFR1000-A2-0211",
+            "CEFR1000-A2-0217", "CEFR1000-A2-0222", "CEFR1000-A2-0229", "CEFR1000-A2-0233",
+            "CEFR1000-A2-0238", "CEFR1000-A2-0239", "CEFR1000-A2-0242", "CEFR1000-A2-0254",
+            "CEFR1000-A2-0265", "CEFR1000-A2-0269", "CEFR1000-A2-0298"
         }}
         rows = [x for x in r["entries"] if x["level"] == "A2" and x["ai_review"] is not None]
         self.assertEqual({x["task_id"] for x in rows}, packet_ids)
