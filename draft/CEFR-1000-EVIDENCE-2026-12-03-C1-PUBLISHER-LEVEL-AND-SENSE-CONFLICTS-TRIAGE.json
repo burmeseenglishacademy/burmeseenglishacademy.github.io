@@ -1,0 +1,1390 @@
+{
+  "schema": "bea.cefr1000.publisher-level-sense-conflict-triage.v1",
+  "created_on": "2026-12-03",
+  "scope": "CEFR-1000 ONLY",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "C1 publisher-level, exact-sense, Myanmar-gloss and example-grammar triage for 17 previously unreferenced C1 shortlist tasks. This packet does not change shortlist levels or approve entries.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha_before_research": "dbf5ba31fdec1d07e19dff23ca7625faec41d915",
+    "review_tasks_blob_sha_after_research": "b69eb17ce4bef363c774024439c2e2f928e68500",
+    "shortlist_entries_total": 1000,
+    "counts_by_level": {
+      "A1": 200,
+      "A2": 200,
+      "B1": 200,
+      "B2": 200,
+      "C1": 200
+    },
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-03",
+    "author_side_only": true,
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "cambridge_capture": "Official Cambridge Dictionary search-result extracts. The snippets show selected senses and CEFR labels where present; direct Cambridge page opens were not performed/confirmed in this tranche.",
+    "cambridge_direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+    "oxford_5000_capture": "Official Oxford 5000 PDF opened directly and searched for each exact headword. Returned line ranges are headword/POS evidence only; PDF text non-matches are recorded as limited non-matches.",
+    "oxford_5000_pdf_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+    "oxford_5000_pdf_direct_access": "CONFIRMED_DIRECT_PDF_OPEN",
+    "oxford_5000_pdf_open_ref": "turn147964view0",
+    "all_source_urls_observation_dates_and_retrieval_refs_retained": true
+  },
+  "source_methodology": {
+    "cefr_warning": "CEFR is not a universal fixed word-by-word scale. Publisher labels are source-specific; exact-sense labels, headword/POS wordlist markers, missing labels and topic tags are different evidence types.",
+    "source_scope": "Cambridge exact-sense labels are compared with the current shortlist sense. Oxford 5000 rows are only headword/POS corroboration and must not be promoted to exact-sense CEFR certification.",
+    "negative_evidence_warning": "No-match results in the searchable Oxford 5000 PDF text do not prove absence from all Oxford resources and do not establish any CEFR level.",
+    "access_warning": "Cambridge observations are official search-result extracts with direct page access not confirmed. The Oxford 5000 PDF was directly opened; no Oxford dictionary-page inspection is claimed."
+  },
+  "counts": {
+    "records": 17,
+    "cambridge_selected_exact_sense_cefr_labels": 12,
+    "cambridge_unlabelled_selected_senses": 5,
+    "cambridge_below_c1_selected_sense_evidence": 0,
+    "cambridge_above_c1_selected_sense_evidence": 4,
+    "oxford_c1_headword_pos_markers": 9,
+    "oxford_b2_headword_pos_markers": 5,
+    "oxford_pdf_text_nonmatches": 3,
+    "publisher_conflict_or_unsubstantiated_c1_risks": 15,
+    "broad_publisher_alignments_not_approvals": 2,
+    "independent_approvals": 0
+  },
+  "source_conflicts": [
+    {
+      "headwords": [
+        "consistently"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge C2 selected adverb sense vs Oxford 5000 B2 adverb headword/POS."
+    },
+    {
+      "headwords": [
+        "conversion"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge C2 noun sense vs Oxford 5000 C1 noun headword/POS."
+    },
+    {
+      "headwords": [
+        "naval"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge C2 selected adjective sense vs Oxford 5000 C1 adjective headword/POS."
+    },
+    {
+      "headwords": [
+        "neutral"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge C1 selected no-opinion adjective sense vs Oxford 5000 B2 adjective headword/POS."
+    },
+    {
+      "headwords": [
+        "popularity"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge B2 selected noun sense challenges C1 placement; no Oxford 5000 PDF text match."
+    },
+    {
+      "headwords": [
+        "invasion"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge B2 selected military sense and Oxford 5000 B2 noun marker; Cambridge C2 figurative senses are separate."
+    },
+    {
+      "headwords": [
+        "continuous"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge B2 uninterrupted adjective sense challenges C1; no Oxford 5000 PDF text match."
+    },
+    {
+      "headwords": [
+        "evaluation"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge C1 selected noun sense vs Oxford 5000 B2 noun headword/POS."
+    },
+    {
+      "headwords": [
+        "vulnerable"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Cambridge C2 selected adjective sense vs Oxford 5000 C1 adjective headword/POS."
+    },
+    {
+      "headwords": [
+        "precisely"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Shortlist selects Cambridge B2 exactness adverb; separate Cambridge C1 response/interjection sense is not the selected sense; Oxford 5000 marker is B2."
+    },
+    {
+      "headwords": [
+        "actively"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "conflict": "Prior C1 fourth-tranche source packet already records Cambridge B2; retained as a prior finding, not repeated in this packet."
+    }
+  ],
+  "limitations": [
+    "Cambridge observations are official search-result extracts; direct Cambridge dictionary-page access was not confirmed.",
+    "Oxford 5000 markers are headword/POS evidence only, not exact-sense CEFR certification.",
+    "Oxford PDF text non-matches do not establish absence from all Oxford resources or any CEFR level.",
+    "Historical WordNet release/synset mapping and original shortlist lineage are not recovered.",
+    "Named-entity and homonym screening is surface-level only, not exhaustive.",
+    "No independent human review, fluent Myanmar signoff, original-example originality review, audio listening, physical iPhone Safari testing or release approval is claimed.",
+    "All 17 task records remain pending; source URLs and observation dates are author-side research leads only.",
+    "The current shortlist was not edited, re-levelled or promoted."
+  ],
+  "historical_wordnet_context": {
+    "status": "NOT_RECOVERED",
+    "release_version": null,
+    "synset_ids": [],
+    "mapping_claimed": false,
+    "note": "No WordNet lineage or synset mapping is inferred from current dictionary evidence."
+  },
+  "named_entity_screening": {
+    "status": "SURFACE_ONLY_NOT_EXHAUSTIVE",
+    "exhaustive_clearance": false,
+    "note": "The records use lower-case common headwords and generic examples; proper-name, event-name, institution-name and homonym screening remains an independent review dimension."
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0806",
+      "headword": "consistently",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 110,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "In the same way or to the same standard over time.",
+        "burmese_meaning": "အမြဲတစေ တစ်သမတ်တည်း",
+        "example_sentence": "The factory consistently meets its quality targets."
+      },
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: Cambridge C2 selected adverb sense versus Oxford 5000 B2 adverb headword/POS marker. The current definition and factory-target example fit the repeated same-standard sense; retain C1 hold.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/consistently",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the adverb C2 for 'in a way that does not change'; its examples describe repeated denial and consistent performance. This closely challenges the provisional C1 adverb entry.",
+          "search_extract": "Cambridge labels the adverb C2 for 'in a way that does not change'; its examples describe repeated denial and consistent performance. This closely challenges the provisional C1 adverb entry.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733844search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists consistently with the shortlist part of speech and B2 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            388,
+            388
+          ],
+          "retrieval_ref": "turn771594view0",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "အမြဲတစေ တစ်သမတ်တည်း is understandable; check whether the intended emphasis is repeated reliability or unchanged manner over time.",
+        "example_grammar": "The factory consistently meets its quality targets. — grammatical and idiomatic; the issue is CEFR level/sense, not syntax.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0807",
+      "headword": "conversion",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 111,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The process of changing something into a different form or use.",
+        "burmese_meaning": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း",
+        "example_sentence": "The conversion of the old office into flats took a year."
+      },
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: Cambridge C2 noun sense versus Oxford 5000 C1 noun headword/POS marker. The current old-office-to-flats example selects the changed-use sense; Oxford's list does not disambiguate it.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/conversion",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the noun sense C2: the process of converting something from one thing to another. It separately lists religious conversion and a changed-use building sense.",
+          "search_extract": "Cambridge labels the noun sense C2: the process of converting something from one thing to another. It separately lists religious conversion and a changed-use building sense.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733844search17",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists conversion with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            416,
+            416
+          ],
+          "retrieval_ref": "turn771594view1",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း is understandable; a fluent editor should consider a clearer 'တစ်မျိုးမှ အခြားတစ်မျိုးသို့ ပြောင်းလဲခြင်း' construction in context.",
+        "example_grammar": "The conversion of the old office into flats took a year. — grammatical, idiomatic British English; 'flats' is a natural UK choice.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0810",
+      "headword": "exclusively",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 116,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Only for a particular person, group or purpose.",
+        "burmese_meaning": "သီးသန့်သာ၊ တစ်ခုတည်းအတွက်သာ",
+        "example_sentence": "This entrance is used exclusively by staff."
+      },
+      "candidate_level_assessment": "BROAD_PUBLISHER_ALIGNMENT_ONLY: Cambridge C1 selected adverb sense and Oxford 5000 C1 adverb marker align. Oxford remains headword/POS evidence, not exact-sense certification; no approval.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/exclusively",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the adverb C1 with the selected meaning 'only'; the examples include availability limited to established customers and an exclusively female audience.",
+          "search_extract": "Cambridge labels the adverb C1 with the selected meaning 'only'; the examples include availability limited to established customers and an exclusively female audience.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733844search14",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists exclusively with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            715,
+            716
+          ],
+          "retrieval_ref": "turn771594view2",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "သီးသန့်သာ၊ တစ်ခုတည်းအတွက်သာ is broadly natural; check register and placement in the sentence.",
+        "example_grammar": "This entrance is used exclusively by staff. — grammatical; staff is a collective noun here.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0814",
+      "headword": "naval",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 154,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Connected with a country's navy.",
+        "burmese_meaning": "ရေတပ်ဆိုင်ရာ",
+        "example_sentence": "The port hosts an annual naval exercise."
+      },
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: Cambridge C2 selected military adjective versus Oxford 5000 C1 adjective marker. The current definition/example select the navy-related sense.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/naval",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the adjective C2: belonging to a country's navy or relating to military ships.",
+          "search_extract": "Cambridge labels the adjective C2: belonging to a country's navy or relating to military ships.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn603834search10",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists naval with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1229,
+            1229
+          ],
+          "retrieval_ref": "turn771594view3",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ရေတပ်ဆိုင်ရာ is a concise, natural adjective gloss.",
+        "example_grammar": "The port hosts an annual naval exercise. — grammatical and natural collocation.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0815",
+      "headword": "neutral",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 155,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Not supporting either side in a disagreement.",
+        "burmese_meaning": "ဘက်မလိုက်သော",
+        "example_sentence": "The mediator remained neutral during the talks."
+      },
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: Cambridge C1 no-opinion adjective sense versus Oxford 5000 B2 adjective headword/POS marker. The current mediator example clearly selects the no-opinion sense.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/neutral",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the selected 'no opinion / not helping either side in an argument or war' adjective sense C1. It also has a separate C1 not-noticeable colour/features sense.",
+          "search_extract": "Cambridge labels the selected 'no opinion / not helping either side in an argument or war' adjective sense C1. It also has a separate C1 not-noticeable colour/features sense.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733844search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists neutral with the shortlist part of speech and B2 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1239,
+            1239
+          ],
+          "retrieval_ref": "turn771594view4",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ဘက်မလိုက်သော matches the selected no-opinion sense; do not merge the separate colour/chemistry senses.",
+        "example_grammar": "The mediator remained neutral during the talks. — grammatical and selects the no-opinion sense.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0816",
+      "headword": "popularity",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 156,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The condition of being liked by many people.",
+        "burmese_meaning": "လူကြိုက်များမှု",
+        "example_sentence": "The programme grew in popularity."
+      },
+      "candidate_level_assessment": "BELOW_TARGET_EVIDENCE: Cambridge B2 noun sense conflicts with the provisional C1 placement. No exact 'popularity' text match was found in the searched Oxford 5000 PDF; that non-match is not a CEFR label.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/popularity",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the noun sense B2: the fact that a person or thing is liked, enjoyed or supported by many people.",
+          "search_extract": "Cambridge labels the noun sense B2: the fact that a person or thing is liked, enjoyed or supported by many people.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733844search13",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_MATCH_IN_SEARCHED_PDF_TEXT",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "No exact searchable headword match for popularity was returned by the PDF text search in the opened Oxford 5000 document. This is a limited non-match, not evidence of absence from every Oxford resource and not a CEFR label.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND_NO_MATCH",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": null,
+          "retrieval_ref": "turn254596view3",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "လူကြိုက်များမှု is a natural noun gloss; keep it distinct from popular and popularize.",
+        "example_grammar": "The programme grew in popularity. — grammatical and idiomatic; selected noun sense is lower-level evidence.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0820",
+      "headword": "suspension",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 259,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A temporary stopping of an activity or permission.",
+        "burmese_meaning": "ယာယီရပ်ဆိုင်းခြင်း",
+        "example_sentence": "The school announced a suspension of classes."
+      },
+      "candidate_level_assessment": "UNRESOLVED_UNSUBSTANTIATED_EXACT_LEVEL: Cambridge provides relevant noun senses but no visible CEFR label in the captured extract; Oxford 5000 marks the noun C1 at headword/POS level only.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/suspension",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_IN_CAPTURE",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "The Cambridge capture defines the noun as temporarily stopping an activity/operation and separately as a punishment, but the displayed extract supplies no CEFR label.",
+          "search_extract": "The Cambridge capture defines the noun as temporarily stopping an activity/operation and separately as a punishment, but the displayed extract supplies no CEFR label.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn603834search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists suspension with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1812,
+            1814
+          ],
+          "retrieval_ref": "turn771594view7",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ယာယီရပ်ဆိုင်းခြင်း fits the temporary-stop sense; the disciplinary sense may need a separate contextual gloss.",
+        "example_grammar": "The school announced a suspension of classes. — grammatical; definite article may be more context-specific but is not required in every use.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0828",
+      "headword": "charter",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 270,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A formal written document that sets out an organisation's rights or aims.",
+        "burmese_meaning": "ပဋိညာဉ်စာတမ်း၊ ဖွဲ့စည်းပုံစာတမ်း",
+        "example_sentence": "The members approved a new charter for the association."
+      },
+      "candidate_level_assessment": "UNRESOLVED_UNSUBSTANTIATED_EXACT_LEVEL: Oxford 5000 lists charter as C1 noun, while the Cambridge Business English capture supplies the selected formal-document sense but no visible CEFR label.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/charter",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_IN_CAPTURE",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge Business English gives formal-document senses: a statement of people's/group rights or an organisation's aims and values; the captured extract does not show a CEFR label.",
+          "search_extract": "Cambridge Business English gives formal-document senses: a statement of people's/group rights or an organisation's aims and values; the captured extract does not show a CEFR label.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn695397search8",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists charter with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            278,
+            278
+          ],
+          "retrieval_ref": "turn254596view2",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ပဋိညာဉ်စာတမ်း၊ ဖွဲ့စည်းပုံစာတမ်း may be too narrow or legalistic for an organisation's statement of aims and values; fluent Myanmar review needed.",
+        "example_grammar": "The members approved a new charter for the association. — grammatical; the example selects an organisation document, not a vehicle-rental sense.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0835",
+      "headword": "invasion",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 279,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "An act of entering a country or area by force, especially with an army.",
+        "burmese_meaning": "ကျူးကျော်ဝင်ရောက်မှု",
+        "example_sentence": "The invasion forced many residents to leave their homes."
+      },
+      "candidate_level_assessment": "BELOW_TARGET_EVIDENCE: The shortlist definition/example select the military noun sense, which Cambridge and Oxford 5000 both mark B2. Cambridge's C2 figurative senses are different and cannot justify this selected C1 sense.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/invasion",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the selected army/country force-entry-and-control noun sense B2. It separately labels unwanted mass-arrival and intrusion-into-private-life senses C2.",
+          "search_extract": "Cambridge labels the selected army/country force-entry-and-control noun sense B2. It separately labels unwanted mass-arrival and intrusion-into-private-life senses C2.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn695397search3",
+          "independent_review": false,
+          "additional_sense_observations": [
+            {
+              "cefr_label": "C2",
+              "label_scope": "EXACT_SENSE_CEFR",
+              "sense_role": "ALTERNATE_SENSE_NOT_SELECTED",
+              "summary": "Cambridge separately labels the unwanted large-number arrival and intrusion into private life senses C2; these are not the shortlist's military sense."
+            }
+          ]
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists invasion with the shortlist part of speech and B2 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1025,
+            1026
+          ],
+          "retrieval_ref": "turn771594view9",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ကျူးကျော်ဝင်ရောက်မှု fits the selected military sense; keep the C2 figurative senses separate.",
+        "example_grammar": "The invasion forced many residents to leave their homes. — grammatical and selects the military sense.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0848",
+      "headword": "syndrome",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 339,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A group of symptoms or conditions that commonly occur together.",
+        "burmese_meaning": "ရောဂါလက္ခဏာစု",
+        "example_sentence": "The specialist explained how the syndrome affects sleep."
+      },
+      "candidate_level_assessment": "UNRESOLVED_UNSUBSTANTIATED_EXACT_LEVEL: Oxford 5000 marks the noun C1 at headword/POS level; Cambridge confirms the medical selected sense but the captured extract gives no CEFR label.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/syndrome",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_IN_CAPTURE",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge defines the medical noun as a combination of problems showing a particular disease or mental condition and also gives a behavioural/metaphorical sense; no CEFR label is visible in the captured extract.",
+          "search_extract": "Cambridge defines the medical noun as a combination of problems showing a particular disease or mental condition and also gives a behavioural/metaphorical sense; no CEFR label is visible in the captured extract.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn603834search13",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists syndrome with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1823,
+            1824
+          ],
+          "retrieval_ref": "turn771594view7",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ရောဂါလက္ခဏာစု is a conventional medical gloss; no diagnosis or disease name should be inferred.",
+        "example_grammar": "The specialist explained how the syndrome affects sleep. — grammatical; 'the syndrome' assumes the condition is already identifiable in context.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0849",
+      "headword": "continuous",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 340,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Happening or existing without interruption.",
+        "burmese_meaning": "မပြတ်မတောက်ဖြစ်သော၊ အဆက်မပြတ်သော",
+        "example_sentence": "The machine requires continuous monitoring during the test."
+      },
+      "candidate_level_assessment": "BELOW_TARGET_EVIDENCE: Cambridge B2 uninterrupted adjective sense conflicts with provisional C1. No exact 'continuous' text match was found in the searched Oxford 5000 PDF; the non-match is not a level label.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/continuous",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the selected adjective sense B2: happening without a pause or interruption. A separate specialist grammar sense concerns the continuous verb form.",
+          "search_extract": "Cambridge labels the selected adjective sense B2: happening without a pause or interruption. A separate specialist grammar sense concerns the continuous verb form.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733844search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_MATCH_IN_SEARCHED_PDF_TEXT",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "No exact searchable headword match for continuous was returned by the PDF text search in the opened Oxford 5000 document. This is a limited non-match, not evidence of absence from every Oxford resource and not a CEFR label.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND_NO_MATCH",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": null,
+          "retrieval_ref": "turn765479view0",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "မပြတ်မတောက်ဖြစ်သော၊ အဆက်မပြတ်သော is broadly natural for the selected uninterrupted sense.",
+        "example_grammar": "The machine requires continuous monitoring during the test. — grammatical and natural; selected uninterrupted sense is B2.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0850",
+      "headword": "evaluation",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 341,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A careful judgement of quality, value, or performance.",
+        "burmese_meaning": "အကဲဖြတ်ခြင်း၊ သုံးသပ်အကဲဖြတ်ချက်",
+        "example_sentence": "The evaluation identified weaknesses in the training programme."
+      },
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: Cambridge C1 selected noun sense versus Oxford 5000 B2 noun headword/POS marker. The current definition and example select the evaluation/assessment process.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/evaluation",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the noun C1: the process of judging or calculating quality, importance, amount or value.",
+          "search_extract": "Cambridge labels the noun C1: the process of judging or calculating quality, importance, amount or value.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn733844search11",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists evaluation with the shortlist part of speech and B2 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            700,
+            700
+          ],
+          "retrieval_ref": "turn771594view14",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "အကဲဖြတ်ခြင်း၊ သုံးသပ်အကဲဖြတ်ချက် is broadly natural; distinguish the process from the written evaluation/report.",
+        "example_grammar": "The evaluation identified weaknesses in the training programme. — grammatical; metonymic use of evaluation for the assessment process/result is common.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0851",
+      "headword": "imperial",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 342,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Related to an empire or an emperor.",
+        "burmese_meaning": "အင်ပါယာနှင့်ဆိုင်သော၊ ဧကရာဇ်နှင့်ဆိုင်သော",
+        "example_sentence": "The museum displayed documents from the imperial period."
+      },
+      "candidate_level_assessment": "UNRESOLVED_UNSUBSTANTIATED_LEVEL: Cambridge provides the empire-related adjective sense but no visible CEFR label; no exact 'imperial' text match was found in the searched Oxford 5000 PDF. The C1 placement lacks direct level support in this tranche.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/imperial",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_IN_CAPTURE",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge defines the adjective as belonging or relating to an empire or its ruler and separately gives the UK imperial measurement system; no CEFR label is visible in the captured extract.",
+          "search_extract": "Cambridge defines the adjective as belonging or relating to an empire or its ruler and separately gives the UK imperial measurement system; no CEFR label is visible in the captured extract.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn603834search5",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_MATCH_IN_SEARCHED_PDF_TEXT",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "No exact searchable headword match for imperial was returned by the PDF text search in the opened Oxford 5000 document. This is a limited non-match, not evidence of absence from every Oxford resource and not a CEFR label.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND_NO_MATCH",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": null,
+          "retrieval_ref": "turn254596view0",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "အင်ပါယာနှင့်ဆိုင်သော၊ ဧကရာဇ်နှင့်ဆိုင်သော are possible alternatives; select according to the exact context and avoid treating Imperial as a proper name.",
+        "example_grammar": "The museum displayed documents from the imperial period. — grammatical; ensure the example is historical adjective use, not a named institution.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0854",
+      "headword": "vulnerable",
+      "level": "C1",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 414,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Likely to be harmed or affected because of limited protection.",
+        "burmese_meaning": "ထိခိုက်လွယ်သော၊ အကာအကွယ်အားနည်းသော",
+        "example_sentence": "Older residents may be vulnerable during extreme heat."
+      },
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: Cambridge C2 selected adjective sense versus Oxford 5000 C1 adjective headword/POS marker. The shortlist definition/example select susceptibility to harm during extreme heat.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/vulnerable",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the adjective C2: able to be easily physically or mentally hurt, influenced or attacked.",
+          "search_extract": "Cambridge labels the adjective C2: able to be easily physically or mentally hurt, influenced or attacked.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn695397search17",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists vulnerable with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1996,
+            1998
+          ],
+          "retrieval_ref": "turn771594view13",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ထိခိုက်လွယ်သော၊ အကာအကွယ်အားနည်းသော covers physical risk but may not fully express susceptibility to influence or attack.",
+        "example_grammar": "Older residents may be vulnerable during extreme heat. — grammatical and natural; illustrates susceptibility to harm.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0857",
+      "headword": "precisely",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 417,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "Exactly and accurately, without uncertainty.",
+        "burmese_meaning": "တိတိကျကျ၊ မှန်ကန်တိကျစွာ",
+        "example_sentence": "Please measure the length precisely before cutting."
+      },
+      "candidate_level_assessment": "BELOW_TARGET_EVIDENCE: The current definition and measuring-length example select Cambridge B2 exactness, and Oxford 5000 marks the adverb B2. Cambridge C1 is a distinct discourse/interjection use, not the selected sense.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/precisely",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels 'exactly' and emphasis uses B2; a separate conversational response meaning complete agreement ('Precisely!') is C1.",
+          "search_extract": "Cambridge labels 'exactly' and emphasis uses B2; a separate conversational response meaning complete agreement ('Precisely!') is C1.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn695397search0",
+          "independent_review": false,
+          "additional_sense_observations": [
+            {
+              "cefr_label": "C1",
+              "label_scope": "EXACT_SENSE_CEFR",
+              "sense_role": "ALTERNATE_SENSE_NOT_SELECTED",
+              "summary": "Cambridge labels the conversational response expressing complete agreement C1; the shortlist's exactness adverb and measurement example select B2."
+            }
+          ]
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists precisely with the shortlist part of speech and B2 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1385,
+            1387
+          ],
+          "retrieval_ref": "turn771594view11",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "တိတိကျကျ၊ အတိအကျ may be less repetitive than the current paired gloss; the selected exactness sense is B2 evidence.",
+        "example_grammar": "Please measure the length precisely before cutting. — grammatical and natural, but selects B2 exactness, not C1 agreement response.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0858",
+      "headword": "diagnosis",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 418,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "The identification of an illness or problem through examination.",
+        "burmese_meaning": "ရောဂါ သို့မဟုတ် ပြဿနာကို စစ်ဆေးဖော်ထုတ်သတ်မှတ်ခြင်း",
+        "example_sentence": "An early diagnosis can help doctors plan treatment."
+      },
+      "candidate_level_assessment": "UNRESOLVED_UNSUBSTANTIATED_EXACT_LEVEL: Oxford 5000 lists diagnosis as a C1 noun; Cambridge supports the noun sense but the captured extract provides no CEFR label, so exact-sense C1 remains unverified.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/diagnosis",
+          "observed_on": "2026-12-03",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_IN_CAPTURE",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge's captured noun entry/corpus material supports the diagnosis noun and medical/problem-identification use, but no CEFR label is visible in this extract.",
+          "search_extract": "Cambridge's captured noun entry/corpus material supports the diagnosis noun and medical/problem-identification use, but no CEFR label is visible in this extract.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn603834search6",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists diagnosis with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            547,
+            549
+          ],
+          "retrieval_ref": "turn254596view1",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ရောဂါ သို့မဟုတ် ပြဿနာကို စစ်ဆေးဖော်ထုတ်သတ်မှတ်ခြင်း is explanatory; a fluent editor should decide whether a shorter noun gloss is preferable.",
+        "example_grammar": "An early diagnosis can help doctors plan treatment. — grammatical and natural; the indefinite article is appropriate for first mention.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    },
+    {
+      "task_id": "CEFR1000-C1-0859",
+      "headword": "transformation",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 419,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_snapshot": {
+        "english_definition": "A major change in form, appearance, or character.",
+        "burmese_meaning": "ကြီးမားသော အသွင်ပြောင်းလဲမှု",
+        "example_sentence": "The town underwent a transformation after the railway opened."
+      },
+      "candidate_level_assessment": "BROAD_PUBLISHER_ALIGNMENT_ONLY: Cambridge C1 selected noun sense and Oxford 5000 C1 noun marker align. Oxford remains headword/POS evidence, not exact-sense certification.",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_signoff": false,
+      "task_snapshot_before_research": {
+        "source_evidence_urls": [],
+        "source_observed_on": null,
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "reviewer_assigned": null,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null,
+        "approval": false
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/transformation",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Cambridge labels the noun C1: a complete change in appearance or character, especially one that improves something.",
+          "search_extract": "Cambridge labels the noun C1: a complete change in appearance or character, especially one that improves something.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn695397search6",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 5000",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+          "observed_on": "2026-12-03",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "sense_role": "HEADWORD_POS_EVIDENCE_NOT_SELECTED_SENSE",
+          "exact_sense_summary": "The directly opened Oxford 5000 PDF lists transformation with the shortlist part of speech and C1 marker. This is headword/POS-level list evidence only, not exact-sense certification.",
+          "capture_method": "OFFICIAL_PDF_DIRECT_OPEN_FIND",
+          "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
+          "pdf_line_range": [
+            1904,
+            1904
+          ],
+          "retrieval_ref": "turn771594view12",
+          "pdf_open_ref": "turn147964view0",
+          "independent_review": false
+        }
+      ],
+      "editorial_triage": {
+        "english_definition": "Author-side scope check only; preserve the current shortlist wording in this packet and ask an independent editor to compare it with the selected dictionary sense.",
+        "myanmar_meaning": "ကြီးမားသော အသွင်ပြောင်းလဲမှု is natural for a major change; confirm whether improvement is required by the chosen sense.",
+        "example_grammar": "The town underwent a transformation after the railway opened. — grammatical and natural; selects broad change.",
+        "named_entity_homonym_risk": "Surface-only note: check capitalisation and named-entity collisions in context. The common lower-case headword is not itself proof of exhaustive named-entity clearance; no NER clearance is claimed.",
+        "historical_wordnet_risk": "No WordNet release, synset ID, historical mapping or original shortlist lineage was recovered or asserted.",
+        "independent_review_required": true
+      }
+    }
+  ]
+}
