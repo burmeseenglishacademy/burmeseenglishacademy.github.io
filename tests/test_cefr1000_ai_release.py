@@ -70,6 +70,7 @@ class AIReleaseGateTests(unittest.TestCase):
             })
         browser=e["gates"]["browser_mobile_regression"]
         browser["status"]="VERIFIED"
+        browser["physical_iphone_safari_required"]=True
         browser["test_runs"]=[
             {"suite":suite,"run_id":100+i,"job_id":200+i,"conclusion":"success","test_count":5,"passed":5,
              "tested_commit_sha":"a"*40,"manifest_sha256":"b"*64}
