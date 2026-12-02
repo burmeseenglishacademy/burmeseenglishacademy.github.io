@@ -20,3 +20,31 @@ Cambridge dictionary extracts were observed on 2026-12-02. The **clearly** entry
 Myanmar QA flags **independent**, **clearly** and **anyway** as meaning/level mismatches. The remaining glosses are broadly natural at first pass but still need fluent Myanmar signoff. Suggested replacement examples are editorial candidates only. Historical WordNet lineage is not mapped and named-entity screening is not exhaustive.
 
 All ten are AI-reviewed HOLD; canonical editorial holds and independent approvals remain unchanged.
+
+## Retained source URLs and frozen provenance
+
+**Cambridge Dictionary/Learner's Dictionary** (observed 2026-12-02):
+- https://dictionary.cambridge.org/us/dictionary/learner-english/independent
+- https://dictionary.cambridge.org/us/dictionary/learner-english/wonder
+- https://dictionary.cambridge.org/pl/dictionary/english/clearly
+- https://dictionary.cambridge.org/dictionary/english/imagine
+- https://dictionary.cambridge.org/dictionary/english/cancer
+- https://dictionary.cambridge.org/dictionary/english/protect
+- https://dictionary.cambridge.org/dictionary/english/secret
+- https://dictionary.cambridge.org/us/dictionary/learner-english/address
+- https://dictionary.cambridge.org/us/dictionary/learner-english/learning
+- https://dictionary.cambridge.org/us/dictionary/learner-english/anyway
+
+**Oxford Advanced Learner's Dictionary** (official search-result extracts observed 2026-12-02; direct page access not confirmed):
+- https://www.oxfordlearnersdictionaries.com/definition/english/independent_1
+- https://www.oxfordlearnersdictionaries.com/definition/english/wonder_1
+- https://www.oxfordlearnersdictionaries.com/definition/english/clearly
+- https://www.oxfordlearnersdictionaries.com/definition/english/imagine
+- https://www.oxfordlearnersdictionaries.com/definition/english/cancer_1
+- https://www.oxfordlearnersdictionaries.com/definition/english/protect
+- https://www.oxfordlearnersdictionaries.com/definition/english/secret_2
+- https://www.oxfordlearnersdictionaries.com/definition/english/address_1
+- https://www.oxfordlearnersdictionaries.com/definition/english/learning
+- https://www.oxfordlearnersdictionaries.com/definition/english/anyway
+
+**Frozen provenance SHA-1:** shortlist `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; canonical review tasks `2a4a098a23910ebdf56d1507fe69e5d822848477`; original source `b04dd85db5cfae131c25aa4c73109778991b6fdc`; this JSON packet `67238386e41edb40e25fc47ceac74da8770e9023`. Canonical review tasks are byte-for-byte unchanged; source URLs and observations are retained in this packet and the separate AI register.

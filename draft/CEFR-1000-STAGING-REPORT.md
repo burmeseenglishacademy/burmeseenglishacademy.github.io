@@ -13,10 +13,10 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | A1 | 200 | 10 | 10 | 0 | 0 | 0 | 32 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 15 |
-| B1 | 200 | 20 | 20 | 0 | 0 | 0 | 25 |
+| B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 42 |
-| **Total** | **1,000** | **95** | **95** | **0** | **0** | **0** | **137** |
+| **Total** | **1,000** | **95** | **95** | **0** | **0** | **0** | **127** |
 
 The separate AI Review Register now contains **95 source-packet-bound AI assessments**: A1 10, A2 15, B1 20, B2 10 and C1 40. All 95 remain **HOLD**; 905 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -1372,6 +1372,11 @@ The Oxford explanatory-source wording was subsequently tightened in packet commi
 
 Ten entries were triaged: **independent, wonder, clearly, imagine, cancer, protect, secret, address, learning and anyway**. Cambridge evidence supports five selected B1 senses (**wonder, imagine, cancer, protect, secret**) and challenges five current B1 selections (**independent** selects B2 control/rule rather than B1 self-reliance; **clearly** selects A2 understandable rather than B1 certainty; **address** selects A1 location-details noun; **learning** selects B2 process noun; **anyway** selects A2 despite rather than B1 reason-giving). Oxford dictionary extracts corroborate meaning but provide no selected-sense CEFR labels. Oxford topic tags are not CEFR grades.
 
-Files: `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json`, `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.md`, `scripts/qa/audit_cefr1000_b1_early_tranche.py`, `tests/test_cefr1000_b1_early_tranche.py`. Source URLs and observation dates were added to ten review tasks; all human review fields remain PENDING, reviewer identities null, approvals false and editorial holds unchanged. The separate AI register now contains **95 assessments** (A1 10, A2 15, B1 20, B2 10, C1 40); all 95 HOLD, 905 pending, 0 PASS and 0 release-eligible. This is AI-assisted author-side assessment, not independent approval.
+Files: `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json`, `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.md`, `scripts/qa/audit_cefr1000_b1_early_tranche.py`, `tests/test_cefr1000_b1_early_tranche.py`. Source URLs and observation dates are retained in the new research packet and separate AI register; the canonical review-task file remains byte-for-byte unchanged. All human review fields remain PENDING, reviewer identities null, approvals false and editorial holds unchanged. The separate AI register now contains **95 assessments** (A1 10, A2 15, B1 20, B2 10, C1 40); all 95 HOLD, 905 pending, 0 PASS and 0 release-eligible. This is AI-assisted author-side assessment, not independent approval.
 
 **CI for this tranche is pending verification after the staging commit.** Do not treat its audit/tests as passed until actual GitHub Actions job conclusions and logs are inspected.
+
+
+## CI repair note — 2 December 2026
+
+The first push attempt exposed three integration issues. AI review-register run [46875054941](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46875054941) failed one synthetic adversarial test because its simulated one-row PASS case still set the old 85-row HOLD total; the expected synthetic HOLD total is now 94. Source-scope guard run [46875054956](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46875054956) rejected the new Markdown packet because it lacked explicit source URLs and a 40-character provenance SHA; those are now added. A C1 audit in five-level structural run [46875054950](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46875054950) detected that editing the canonical review-task file invalidated earlier frozen task hashes; the canonical task file has been restored to its original blob SHA `2a4a098a23910ebdf56d1507fe69e5d822848477`, and the new packet/AI register now bind to that unchanged file. Re-run conclusions remain pending; do not treat these repairs as passed until new job logs confirm them.
