@@ -34,13 +34,14 @@ class AIReviewRegisterTests(unittest.TestCase):
     def fresh(self):
         return tuple(copy.deepcopy(value) for value in (
             self.shortlist, self.tasks, self.source_register, self.packet,
-            self.register, self.a1_packet, self.a2_packet, self.b1_packet, self.c1_packet, self.c1_next_packet, self.c1_third_packet, self.a1_home_nouns_packet
+            self.register, self.a1_packet, self.a2_packet, self.b1_packet, self.c1_packet, self.c1_next_packet, self.c1_third_packet
         ))
 
-    def errors(self, values, c1_fourth_packet=None):
-        s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, a1_home = values
+    def errors(self, values, c1_fourth_packet=None, a1_home_nouns_packet=None):
+        s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third = values
         fourth = copy.deepcopy(c1_fourth_packet if c1_fourth_packet is not None else self.c1_fourth_packet)
-        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, fourth, copy.deepcopy(self.b1_early_packet), a1_home)
+        home = copy.deepcopy(a1_home_nouns_packet if a1_home_nouns_packet is not None else self.a1_home_nouns_packet)
+        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, fourth, copy.deepcopy(self.b1_early_packet), home)
 
     def test_register_is_valid_and_not_release_ready(self):
         self.assertEqual(self.errors(self.fresh()), [])
@@ -260,7 +261,9 @@ class AIReviewRegisterTests(unittest.TestCase):
 
 
     def test_a1_home_noun_rows_are_bound_to_the_home_nouns_packet(self):
-        _, _, _, _, r, _, _, _, _, _, _, home = self.fresh()
+        values = self.fresh()
+        r = values[4]
+        home = self.a1_home_nouns_packet
         ids = {x["task_id"] for x in home["records"]}
         rows = [x for x in r["entries"] if x["task_id"] in ids and x["ai_review"] is not None]
         self.assertEqual({x["task_id"] for x in rows}, ids)
@@ -269,8 +272,9 @@ class AIReviewRegisterTests(unittest.TestCase):
 
     def test_a1_home_noun_oxford_scope_tampering_fails(self):
         values = self.fresh()
-        values[11]["records"][0]["source_observations"][1]["label_scope"] = "EXACT_SENSE_CEFR"
-        self.assertTrue(self.errors(values))
+        home = copy.deepcopy(self.a1_home_nouns_packet)
+        home["records"][0]["source_observations"][1]["label_scope"] = "EXACT_SENSE_CEFR"
+        self.assertTrue(self.errors(values, a1_home_nouns_packet=home))
 
     def test_a1_home_noun_packet_path_and_sha_are_frozen(self):
         values = self.fresh()
