@@ -3,7 +3,7 @@
   "scope": "CEFR-1000 ONLY",
   "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
   "created_on": "2026-12-03",
-  "tranche": "A1 education, reading and social-noun exact-sense triage",
+  "tranche": "A1 education, reading and social-noun cross-publisher supplement",
   "frozen_inputs": {
     "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
     "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
@@ -131,7 +131,13 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json",
+        "prior_packet_blob_sha": "3cbd317b291d22d2976efcf60a283b828750e262",
+        "prior_task_record": true,
+        "supplement_scope": "Additional publisher-edition/Oxford headword-POS cross-check and editorial refinement; existing Cambridge A1 lead is not new."
+      }
     },
     {
       "task_id": "CEFR1000-A1-0062",
@@ -199,7 +205,13 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": null,
+        "prior_packet_blob_sha": null,
+        "prior_task_record": false,
+        "supplement_scope": "New author-side publisher evidence lead for this task ID."
+      }
     },
     {
       "task_id": "CEFR1000-A1-0027",
@@ -267,7 +279,13 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json",
+        "prior_packet_blob_sha": "3cbd317b291d22d2976efcf60a283b828750e262",
+        "prior_task_record": true,
+        "supplement_scope": "Additional publisher-edition/Oxford headword-POS cross-check and editorial refinement; existing Cambridge A1 lead is not new."
+      }
     },
     {
       "task_id": "CEFR1000-A1-0028",
@@ -335,7 +353,13 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json",
+        "prior_packet_blob_sha": "3cbd317b291d22d2976efcf60a283b828750e262",
+        "prior_task_record": true,
+        "supplement_scope": "Additional publisher-edition/Oxford headword-POS cross-check and editorial refinement; existing Cambridge A1 lead is not new."
+      }
     },
     {
       "task_id": "CEFR1000-A1-0029",
@@ -403,7 +427,13 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json",
+        "prior_packet_blob_sha": "3cbd317b291d22d2976efcf60a283b828750e262",
+        "prior_task_record": true,
+        "supplement_scope": "Additional publisher-edition/Oxford headword-POS cross-check and editorial refinement; existing Cambridge A1 lead is not new."
+      }
     },
     {
       "task_id": "CEFR1000-A1-0030",
@@ -471,7 +501,13 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json",
+        "prior_packet_blob_sha": "3cbd317b291d22d2976efcf60a283b828750e262",
+        "prior_task_record": true,
+        "supplement_scope": "Additional publisher-edition/Oxford headword-POS cross-check and editorial refinement; existing Cambridge A1 lead is not new."
+      }
     },
     {
       "task_id": "CEFR1000-A1-0077",
@@ -539,7 +575,13 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": null,
+        "prior_packet_blob_sha": null,
+        "prior_task_record": false,
+        "supplement_scope": "New author-side publisher evidence lead for this task ID."
+      }
     },
     {
       "task_id": "CEFR1000-A1-0078",
@@ -607,7 +649,31 @@
       "independent_review_status": "NOT_REVIEWED",
       "independent_reviewer": null,
       "independent_signoff": false,
-      "release_approval": false
+      "release_approval": false,
+      "prior_research_overlap": {
+        "prior_packet_path": null,
+        "prior_packet_blob_sha": null,
+        "prior_task_record": false,
+        "supplement_scope": "New author-side publisher evidence lead for this task ID."
+      }
     }
-  ]
+  ],
+  "prior_research_overlap": {
+    "prior_packet_path": "draft/CEFR-1000-EVIDENCE-2026-11-30-A1-YES-TO-NOT-EXACT-SENSE-TRIAGE.json",
+    "prior_packet_blob_sha": "3cbd317b291d22d2976efcf60a283b828750e262",
+    "prior_packet_observed_on": "2026-11-30",
+    "overlap_task_ids": [
+      "CEFR1000-A1-0023",
+      "CEFR1000-A1-0027",
+      "CEFR1000-A1-0028",
+      "CEFR1000-A1-0029",
+      "CEFR1000-A1-0030"
+    ],
+    "new_task_ids": [
+      "CEFR1000-A1-0062",
+      "CEFR1000-A1-0077",
+      "CEFR1000-A1-0078"
+    ],
+    "accounting_note": "Five records supplement previously researched Cambridge A1 leads with Oxford 3000 headword/POS corroboration, additional Cambridge dictionary-edition extracts and refined editorial triage. Only house, friend and name are new task IDs in this tranche; do not count the five overlaps as new unique tasks."
+  }
 }
