@@ -75,6 +75,21 @@ class AIReleaseGateTests(unittest.TestCase):
              "tested_commit_sha":"a"*40,"manifest_sha256":"b"*64}
             for i,suite in enumerate(("desktop_chromium","desktop_webkit","mobile_chromium","mobile_webkit"))
         ]
+        e["gates"]["human_audio_listening"]={
+            "status":"VERIFIED","expected_unique_mp3_files_total":3992,"verified_unique_mp3_files":3992,
+            "expected_voice_use_slots_total":4000,"verified_voice_use_slots_total":4000,
+            "signoffs":[{"result":"PASS","reviewer_identity":"Synthetic test fixture only",
+                "signed_at":"2026-12-02T00:00:00Z","evidence_url":"https://example.test/listening.json",
+                "evidence_sha256":"7"*64}]
+        }
+        e["gates"]["physical_iphone_safari"]={
+            "status":"VERIFIED","device_type":"PHYSICAL_IPHONE","physical_device_confirmed":True,
+            "device_model":"Synthetic iPhone test fixture","ios_version":"Synthetic iOS",
+            "safari_version":"Synthetic Safari","tester_identity":"Synthetic test fixture only",
+            "tested_at":"2026-12-02T00:00:00Z","tested_routes":["vocabulary","audio"],
+            "results":[{"route":"vocabulary","result":"PASS"},{"route":"audio","result":"PASS"}],
+            "evidence_url":"https://example.test/iphone.json","evidence_sha256":"8"*64
+        }
         hosting=e["gates"]["github_pages_hosting"]
         hosting["status"]="VERIFIED"
         hosting["measurements"]={
@@ -96,12 +111,22 @@ class AIReleaseGateTests(unittest.TestCase):
         })
         return s,r,e
 
-    def test_complete_ai_profile_does_not_require_manual_review_listening_or_iphone(self):
+    def test_complete_ai_profile_uses_ai_vocab_review_but_requires_listening_and_iphone(self):
         s,r,e=self.ready()
         self.assertEqual(validate_ai_release(s,r,e,release=True), [])
         self.assertIs(e["profile_disclosures"]["independent_human_review_required"], False)
-        self.assertIs(e["profile_disclosures"]["human_listening_required"], False)
-        self.assertIs(e["profile_disclosures"]["physical_iphone_safari_required"], False)
+        self.assertIs(e["profile_disclosures"]["human_listening_required"], True)
+        self.assertIs(e["profile_disclosures"]["physical_iphone_safari_required"], True)
+
+    def test_missing_real_listening_signoff_blocks_release(self):
+        s,r,e=self.ready()
+        e["gates"]["human_audio_listening"]["signoffs"]=[]
+        self.assertTrue(validate_ai_release(s,r,e,release=True))
+
+    def test_missing_physical_iphone_safari_evidence_blocks_release(self):
+        s,r,e=self.ready()
+        e["gates"]["physical_iphone_safari"]["physical_device_confirmed"]=False
+        self.assertTrue(validate_ai_release(s,r,e,release=True))
 
     def test_one_pending_ai_row_blocks_release(self):
         s,r,e=self.ready()
