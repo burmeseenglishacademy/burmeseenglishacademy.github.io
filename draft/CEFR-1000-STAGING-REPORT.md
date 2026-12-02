@@ -1208,3 +1208,14 @@ The ten C1 research records CEFR1000-C1-0801–0810 are now source-bound AI asse
 | **Total** | **1,000** | **65** | **65** | **0** | **935** | **0** |
 
 Release eligibility remains zero. The canonical editorial holds and independent-review tasks were not changed.
+
+
+## AI-register integration test repair — 2 December 2026
+
+The first integrated AI-register run on commit `71b79e9c17bada85726b6d3917f21644ab2960b7` exposed two stale test assumptions: the test suite still expected 55 reviewed rows, and its fixture did not load the newly registered C1 next-tranche packet. The source-bound validator itself loaded the packet, but the test fixture reported ten unbound observations. No approval flags were written. The tests are being updated to expect 65 AI-reviewed HOLD rows, 20 C1 rows, and to include the C1 next-tranche packet in the validator fixture. The next run must confirm these repairs.
+
+- [AI register integrity run 46827748338](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827748338) — failed in the adversarial test suite due to the stale 55-row expectation and missing C1-next fixture binding.
+- [AI-reviewed release readiness run 46827748490](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827748490) — same test failure; final release verification was not run.
+- [Staging structural QA run 46827748333](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827748333) — source-bound AI-register job also encountered the same stale tests; browser jobs were still running at report time.
+
+Current register: 65 AI reviewed, 65 HOLD, 935 pending, 0 PASS, 0 independently approved; release-eligible remains zero.
