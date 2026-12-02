@@ -1724,7 +1724,7 @@ Latest packet: draft/CEFR-1000-EVIDENCE-2026-12-03-C1-PUBLISHER-LEVEL-AND-SENSE-
 | C1 | 200 | 0 | 0 |
 | **Total** | **1,000** | **0** | **0** |
 
-AI Review Register remains **105 AI-reviewed, 105 HOLD; 895 pending; AI PASS 0** (A1 20, A2 15, B1 20, B2 10, C1 40). Current author-side source leads are **144 tasks / 288 URL references / 201 unique URLs**: A1 32/52, A2 15/32, B1 15/17, B2 23/54, C1 59/133.
+AI Review Register remains **105 AI-reviewed, 105 HOLD; 895 pending; AI PASS 0** (A1 20, A2 15, B1 20, B2 10, C1 40). Current author-side source leads are **150 tasks / 300 URL references / 207 unique URLs**: A1 32/52, A2 21/44, B1 15/17, B2 23/54, C1 59/133.
 
 Remaining gates are unchanged: genuine independent review and signoffs; full George/Emma British headword/example audio plus real listening receipts; final-manifest browser/mobile evidence; physical iPhone Safari review; dated GitHub Pages size/build/bandwidth measurements; confirmed production deployment; and hash-matched preservation receipts for 54 lessons, the separate IELTS 1,000-word bank, established production audio and privacy.
 
@@ -1800,3 +1800,20 @@ All 1,000 entries remain on editorial hold. The separate AI Review Register rema
 Outstanding gates remain unchanged: independent English/Myanmar/example/CEFR and risk signoffs; complete George/Emma British headword/example audio plus real listening receipts; final approved-manifest browser/mobile regression; physical iPhone Safari review; dated GitHub Pages measurements; confirmed production deployment; and formal hash-matched preservation receipts for 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy.
 
 No shortlist level was changed, no review task was approved, no main-branch change or merge occurred, and no audio listening, physical iPhone review, public publication or production deployment is claimed. **Staging only.**
+
+
+## 2026-12-03 update — A2 temporal/quantifier publisher and exact-sense tranche
+
+Added six author-side source records for ago, maybe, less, hope, local and video in draft/CEFR-1000-EVIDENCE-2026-12-03-A2-TEMPORAL-QUANTIFIER-PUBLISHER-TRIAGE.json, with a companion Markdown note. The packet preserves task IDs, shortlist snapshots, Cambridge/Oxford source URLs, 2026-12-03 observation dates, exact PDF line locators and author-side provenance. The frozen shortlist and review-task manifest were not edited.
+
+Cambridge official search extracts give exact-sense labels: A2 for ago, maybe, less, hope and video; B1 for the selected local adjective sense. Direct Cambridge page opens were inaccessible, so these remain official search-result extracts. The official Oxford 3000 PDF was directly opened: ago A1 adv. (p.1 line 22), hope A1 v. (p.2 line 379), local A1 adj. (p.2 line 453), maybe A1 adv. (p.2 line 473), video A1 n. (p.3 line 858), and less A2 det./pron., adv. (p.5 line 1367). Oxford rows are headword/POS placements only, not exact-sense CEFR certificates.
+
+Five publisher-level differences are retained for independent resolution (ago, maybe, hope, local, video); less is a broad A2 alignment. Myanmar/example first-pass notes flag ago word order and past-simple grammar, maybe versus may be, less/fewer countability, hope plus finite-clause grammar, local adjective naturalness, and video countability. These are author-side observations, not independent English/Myanmar reviews or example-originality checks.
+
+Added scripts/qa/audit_cefr1000_a2_temporal_quantifier_publisher_triage.py and tests/test_cefr1000_a2_temporal_quantifier_publisher_triage.py with 30 adversarial checks. Added parallel job a2-temporal-quantifier-publisher-triage-integrity to the release-readiness workflow and made the final human-evidence gate depend on it. Tests and workflow wiring are authored; CI execution must be checked separately before claiming PASS.
+
+CI diagnosis: run 46934659643 executed on commit 825bc8f128d964e80b27190c734a568971ef8707 before the branch's later auditor-pin repairs. Its A2 foundational test and A2 contextual-noun audit logs show stale frozen review-task blob SHA 2a4a098a23910ebdf56d1507fe69e5d822848477 while the frozen task file at that commit is b69eb17ce4bef363c774024439c2e2f928e68500. The branch subsequently advanced 37 commits beyond 825bc8, including updates to affected auditor SHA pins. A new head run is required; the old run is not evidence that the repaired branch passes.
+
+Current author-side source leads are 150 task IDs, 300 URL references and 207 unique URLs: A1 32/52, A2 21/44, B1 15/17, B2 23/54, C1 59/133. AI Review Register remains 105 AI-reviewed / 105 HOLD / 895 pending / AI PASS 0.
+
+Inventory remains A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. All 1,000 remain on editorial hold. Independent review, full George/Emma British headword/example audio and real listening receipts, final browser/mobile evidence, physical iPhone Safari review, dated GitHub Pages measurements, confirmed production deployment and formal hash-matched preservation receipts for 54 lessons, the separate IELTS bank, established production audio and privacy remain outstanding. Staging only.
