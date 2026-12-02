@@ -100,7 +100,7 @@ class B2ThirdTrancheTests(unittest.TestCase):
   s,t,p=self.fresh(); p["records"][0]["independent_signoff"]=True
   self.assertTrue(validate_data(s,t,p))
  def test_review_task_reviewer_fields_must_remain_empty(self):
-  s,t,p=self.fresh(); t["tasks"][0]["reviewer_identity"]="invented"
+  s,t,p=self.fresh(); row=next(x for x in t["tasks"] if x["task_id"]=="CEFR1000-B2-0625"); row["reviewer_identity"]="invented"
   self.assertTrue(validate_data(s,t,p))
  def test_review_task_dimension_cannot_be_self_approved(self):
   s,t,p=self.fresh(); row=next(x for x in t["tasks"] if x["task_id"]=="CEFR1000-B2-0625"); row["exact_sense_cefr_review"]="APPROVED"

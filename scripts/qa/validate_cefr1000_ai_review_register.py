@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+"""Validate the separate AI-review register without changing human review or release flags."""
+from __future__ import annotations
+import hashlib
+import json
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[2]
+SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
+TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
+SOURCE_REGISTER_PATH = ROOT / "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json"
+PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
+REGISTER_PATH = ROOT / "draft/CEFR-1000-AI-REVIEW-REGISTER.json"
+LEVELS = ("A1", "A2", "B1", "B2", "C1")
+DIMENSIONS = ("english_definition", "myanmar_meaning", "example_sentence", "exact_sense_cefr",
+              "cross_level_conflict", "legacy_wordnet_provenance", "named_entity_risk",
+              "unsubstantiated_cefr_risk")
+REVIEWED_IDS = {
+    "CEFR1000-B2-0625", "CEFR1000-B2-0626", "CEFR1000-B2-0627", "CEFR1000-B2-0628",
+    "CEFR1000-B2-0629", "CEFR1000-B2-0630", "CEFR1000-B2-0631", "CEFR1000-B2-0632",
+    "CEFR1000-B2-0633", "CEFR1000-B2-0635"
+}
+
+def read(path: Path) -> dict[str, Any]:
+    value = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(value, dict):
+        raise ValueError(f"{path.name} must be a JSON object")
+    return value
+
+def git_blob_sha(path: Path) -> str:
+    raw = path.read_bytes()
+    return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+
+def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_register: dict[str, Any],
+                  packet: dict[str, Any], register: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    if register.get("scope") != "CEFR-1000 ONLY":
+        errors.append("AI register scope must be CEFR-1000 ONLY")
+    if register.get("status") != "AI_REVIEW_IN_PROGRESS_NOT_RELEASE_READY":
+        errors.append("AI register must remain in progress and not release-ready")
+    if register.get("review_mode") != "AI_REVIEWED_NOT_INDEPENDENT":
+        errors.append("AI review mode must not claim independence")
+    model = register.get("model", {})
+    if model.get("name") != "GPT-6" or model.get("independent") is not False:
+        errors.append("AI model provenance/independence boundary is invalid")
+    policy = register.get("policy", {})
+    for field in ("canonical_shortlist_is_read_only", "canonical_review_tasks_are_read_only",
+                  "human_review_fields_must_remain_pending", "ai_review_never_sets_release_approval",
+                  "ai_review_never_claims_independent_verification"):
+        if policy.get(field) is not True:
+            errors.append(f"AI policy boundary missing/false: {field}")
+    if register.get("created_on") != "2026-12-02":
+        errors.append("AI register creation date mismatch")
+
+    entries = shortlist.get("entries", [])
+    task_rows = tasks.get("tasks", [])
+    records = register.get("entries", [])
+    if len(entries) != 1000 or len(task_rows) != 1000 or len(records) != 1000:
+        errors.append("shortlist, review tasks and AI register must each contain exactly 1,000 rows")
+    if shortlist.get("scope_target") != {level: 200 for level in LEVELS}:
+        errors.append("shortlist target must remain exactly 200 per CEFR level")
+    if tasks.get("scope") != "CEFR-1000 ONLY":
+        errors.append("review-task scope mismatch")
+    task_by_id = {row.get("task_id"): row for row in task_rows if isinstance(row, dict)}
+    shortlist_by_key = {
+        (row.get("level"), row.get("word"), row.get("part_of_speech"), row.get("source_path"),
+         row.get("source_index"), row.get("source_blob_sha")): row
+        for row in entries if isinstance(row, dict)
+    }
+    record_by_id = {row.get("task_id"): row for row in records if isinstance(row, dict)}
+    if len(record_by_id) != len(records):
+        errors.append("duplicate or malformed AI register task IDs")
+    if set(record_by_id) != set(task_by_id):
+        errors.append("AI register task IDs do not match the 1,000 review tasks")
+
+    actual_counts = Counter(row.get("level") for row in entries if isinstance(row, dict))
+    task_counts = Counter(row.get("level") for row in task_rows if isinstance(row, dict))
+    reviewed_counts = Counter()
+    pending_counts = Counter()
+    hold_counts = Counter()
+    seen_senses = set()
+
+    for task_id, task in task_by_id.items():
+        key = (task.get("level"), task.get("headword"), task.get("part_of_speech"), task.get("source_path"),
+               task.get("source_index"), task.get("source_blob_sha"))
+        source = shortlist_by_key.get(key)
+        record = record_by_id.get(task_id)
+        if source is None or record is None:
+            errors.append(f"{task_id}: missing matching shortlist or AI register row")
+            continue
+        sense_key = (str(source.get("level")), str(source.get("word")).casefold(),
+                     str(source.get("part_of_speech")).casefold(), " ".join(str(source.get("english_definition","")).casefold().split()))
+        if sense_key in seen_senses:
+            errors.append(f"{task_id}: duplicate headword/POS/sense")
+        seen_senses.add(sense_key)
+        expected_snapshot = {
+            "english_definition": source.get("english_definition"),
+            "burmese_meaning": source.get("burmese_meaning"),
+            "example_sentence": source.get("example_sentence")
+        }
+        if record.get("input_snapshot") != expected_snapshot:
+            errors.append(f"{task_id}: AI review input snapshot differs from the frozen shortlist")
+        for field in ("headword", "level", "part_of_speech", "source_path", "source_index",
+                      "source_blob_sha", "shortlist_blob_sha"):
+            expected = task.get("headword" if field == "headword" else field)
+            if record.get(field) != expected:
+                errors.append(f"{task_id}: AI register {field} does not match review task")
+        if record.get("source_evidence_urls") is None or not isinstance(record.get("source_evidence_urls"), list):
+            errors.append(f"{task_id}: source_evidence_urls must be an array")
+        else:
+            for url in record["source_evidence_urls"]:
+                if not isinstance(url, str) or not url.startswith("https://"):
+                    errors.append(f"{task_id}: non-HTTPS source URL")
+        if not isinstance(record.get("evidence_refs"), list):
+            errors.append(f"{task_id}: evidence_refs must be an array")
+        if task.get("review_status") != "PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False:
+            errors.append(f"{task_id}: canonical human review task was changed")
+        if task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None:
+            errors.append(f"{task_id}: human reviewer identity/signature must remain empty")
+        for field in DIMENSIONS:
+            task_field = {
+                "english_definition":"english_definition_review",
+                "myanmar_meaning":"myanmar_meaning_review",
+                "example_sentence":"original_example_review",
+                "exact_sense_cefr":"exact_sense_cefr_review",
+                "cross_level_conflict":"cross_level_conflict_review",
+                "legacy_wordnet_provenance":"legacy_wordnet_provenance_review",
+                "named_entity_risk":"named_entity_review",
+                "unsubstantiated_cefr_risk":"unsubstantiated_cefr_risk_review"
+            }[field]
+            if task.get(task_field) != "PENDING":
+                errors.append(f"{task_id}: canonical {task_field} must remain PENDING")
+        if source.get("editorial_hold") is not True:
+            errors.append(f"{task_id}: canonical editorial hold was removed")
+        for field in ("reviewed_english", "reviewed_burmese", "reviewed_example",
+                      "reviewed_level", "reviewed_pronunciation", "release_approved"):
+            if source.get(field) is not False:
+                errors.append(f"{task_id}: canonical {field} must remain false")
+
+        status = record.get("ai_review_status")
+        ai_review = record.get("ai_review")
+        if task_id in REVIEWED_IDS:
+            reviewed_counts[task.get("level")] += 1
+            hold_counts[task.get("level")] += 1
+            if status != "AI_REVIEWED_HOLD" or not isinstance(ai_review, dict):
+                errors.append(f"{task_id}: expected an AI_REVIEWED_HOLD record")
+                continue
+            if ai_review.get("reviewer_kind") != "AI_MODEL" or ai_review.get("model_name") != "GPT-6":
+                errors.append(f"{task_id}: AI reviewer/model provenance missing")
+            if ai_review.get("reviewed_on") != "2026-12-02":
+                errors.append(f"{task_id}: AI review date mismatch")
+            for field in ("independent_review", "human_signoff", "approval", "release_eligible"):
+                if ai_review.get(field) is not False:
+                    errors.append(f"{task_id}: AI review must not claim {field}")
+            if ai_review.get("overall_verdict") != "HOLD":
+                errors.append(f"{task_id}: first-tranche AI verdict must remain HOLD")
+            if ai_review.get("source_packet_path") != register.get("frozen_inputs", {}).get("b2_third_tranche_packet_path"):
+                errors.append(f"{task_id}: source packet path mismatch")
+            if ai_review.get("source_packet_blob_sha") != register.get("frozen_inputs", {}).get("b2_third_tranche_packet_blob_sha"):
+                errors.append(f"{task_id}: source packet blob SHA mismatch")
+            packet_record = next((r for r in packet.get("records", []) if r.get("task_id") == task_id), None)
+            if packet_record is None or ai_review.get("source_observations") != packet_record.get("source_observations"):
+                errors.append(f"{task_id}: AI review source observations are not bound to the frozen packet")
+            dimensions = ai_review.get("dimensions", {})
+            if set(dimensions) != set(DIMENSIONS):
+                errors.append(f"{task_id}: AI review dimensions incomplete")
+            for dimension in DIMENSIONS:
+                detail = dimensions.get(dimension, {})
+                if not isinstance(detail, dict) or not isinstance(detail.get("finding"), str) or not detail["finding"].strip():
+                    errors.append(f"{task_id}: missing AI finding for {dimension}")
+                elif detail.get("status") in ("APPROVED", "INDEPENDENTLY_APPROVED", "HUMAN_APPROVED"):
+                    errors.append(f"{task_id}: AI must not write an approval status")
+            if not isinstance(ai_review.get("limitations"), list) or not ai_review["limitations"]:
+                errors.append(f"{task_id}: AI limitations must be explicit")
+            if not isinstance(ai_review.get("editorial_recommendation"), str) or not ai_review["editorial_recommendation"].strip():
+                errors.append(f"{task_id}: editorial recommendation missing")
+            observations = ai_review.get("source_observations", [])
+            if not observations or any(not str(o.get("source_url","")).startswith("https://") for o in observations):
+                errors.append(f"{task_id}: AI review source observations missing/invalid")
+        else:
+            pending_counts[task.get("level")] += 1
+            if status != "PENDING_AI_REVIEW" or ai_review is not None:
+                errors.append(f"{task_id}: unreviewed row must remain PENDING_AI_REVIEW with null review")
+        if not isinstance(record.get("source_observed_on"), list):
+            errors.append(f"{task_id}: source_observed_on must be an array")
+
+    for level in LEVELS:
+        if actual_counts[level] != 200 or task_counts[level] != 200:
+            errors.append(f"{level}: expected 200 shortlist entries and tasks")
+    expected_counts = register.get("counts_by_level", {})
+    for level in LEVELS:
+        expected = {"total":200,"ai_reviewed":reviewed_counts[level],"pending":pending_counts[level],"hold":hold_counts[level]}
+        if expected_counts.get(level) != expected:
+            errors.append(f"{level}: AI review counts do not match register rows")
+    summary = register.get("summary", {})
+    total_reviewed = sum(reviewed_counts.values())
+    total_pending = sum(pending_counts.values())
+    total_holds = sum(hold_counts.values())
+    expected_summary = {"total":1000,"ai_reviewed":total_reviewed,"pending_ai_review":total_pending,
+                        "ai_reviewed_hold":total_holds,"ai_reviewed_pass":0,"release_eligible":0}
+    if summary != expected_summary:
+        errors.append("AI register summary counts mismatch")
+    if set(reviewed_counts) - {"B2"}:
+        errors.append("the initial AI review tranche must remain scoped to B2 only")
+    if register.get("policy", {}).get("release_requires_all_1000_ai_reviewed_and_all_holds_resolved") is not True:
+        errors.append("AI release policy must require complete coverage and resolved holds")
+    return errors
+
+def main() -> int:
+    shortlist = read(SHORTLIST_PATH)
+    tasks = read(TASKS_PATH)
+    source_register = read(SOURCE_REGISTER_PATH)
+    packet = read(PACKET_PATH)
+    register = read(REGISTER_PATH)
+    errors = validate_data(shortlist, tasks, source_register, packet, register)
+    expected_hashes = {
+        "shortlist_blob_sha": (SHORTLIST_PATH, register.get("frozen_inputs", {}).get("shortlist_blob_sha")),
+        "review_tasks_blob_sha": (TASKS_PATH, register.get("frozen_inputs", {}).get("review_tasks_blob_sha")),
+        "source_register_blob_sha": (SOURCE_REGISTER_PATH, register.get("frozen_inputs", {}).get("source_register_blob_sha")),
+        "b2_third_tranche_packet_blob_sha": (PACKET_PATH, register.get("frozen_inputs", {}).get("b2_third_tranche_packet_blob_sha"))
+    }
+    for label, (path, expected) in expected_hashes.items():
+        if git_blob_sha(path) != expected:
+            errors.append(f"{label}: frozen input Git blob SHA mismatch")
+    if errors:
+        for error in errors:
+            print("FAIL:", error)
+        return 1
+    print("PASS: 1,000 rows are bound to the frozen CEFR-1000 shortlist/tasks; 10 B2 entries have AI-only HOLD assessments; 990 remain pending; no human or release approvals were written.")
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())

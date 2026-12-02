@@ -1,0 +1,32 @@
+name: CEFR-1000 AI review register integrity (staging only)
+on:
+  push:
+    branches: [cefr-5000-bilingual-qa-staging]
+    paths:
+      - 'draft/CEFR-1000-AI-REVIEW-REGISTER.json'
+      - 'draft/CEFR-1000-PROVISIONAL-SHORTLIST.json'
+      - 'draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json'
+      - 'draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json'
+      - 'scripts/qa/validate_cefr1000_ai_review_register.py'
+      - 'tests/test_cefr1000_ai_review_register.py'
+      - 'tests/test_cefr1000_b2_third_tranche.py'
+      - '.github/workflows/cefr-1000-ai-review-register.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ai-review-register-integrity:
+    name: AI review register integrity (no approval writes)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate 1,000 source-bound AI review rows and frozen inputs
+        run: python scripts/qa/validate_cefr1000_ai_review_register.py
+      - name: Run adversarial AI-review boundary tests
+        run: python tests/test_cefr1000_ai_review_register.py
+      - name: Run repaired B2 third-tranche source integrity suite
+        run: python tests/test_cefr1000_b2_third_tranche.py
