@@ -640,14 +640,80 @@ Current staging head before this report refresh: d8c5f362edcd38b251ac110b8fc1e7e
 The 20-test browser matrix pass does not satisfy the final release gate because it is not the final approved manifest, is not a physical iPhone Safari review, and has no independent human signoff. All 1,000 remain on editorial hold.
 
 
-## Latest structural and browser recheck — 2 December 2026
+## Latest structural, release-gate and A2 research recheck — 2 December 2026
 
-Current staging head before this report refresh: 02fd09e1fef6cf912acd0d25cb9bdfcc3ebcb21f.
+Branch head immediately before this report refresh: `05ac69521d915898a6022e3c777d590bf7cd2c5f`.  
+Main remains `dca0db7aa30118ecc18350db8dc406e6cac91554`.  
+Branch remains `cefr-5000-bilingual-qa-staging`.
 
-- [Run 46775275968](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775275968) on commit d8c5f362edcd38b251ac110b8fc1e7e1592c0da9 completed **15/15 jobs passed**: five-level structural checks, cross-level Node checks, corruption rejection, release-denial and audio-evidence adversarial checks, and C1 B2-source audit.
-- [Run 46775275956](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775275956) on the same commit remains in progress. Desktop and mobile Chromium passed five tests each; WebKit and some adversarial jobs remain in progress.
-- [Run 46775276422](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775276422) on the same commit remains in progress. The A2 POS/sense job passed all 49 tests and its audit; the A2 contextual-nouns job passed all 61 tests and its audit. Other research/structural jobs are completing; the human evidence gate has not yet completed.
-- [Run 46775123956](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775123956) on commit 13f21767df7e7b1096e024bd1fc757382f1be472 completed with the expected fail-closed result. All source/research and whole-manifest structural jobs passed; only the human evidence/production release gate failed because the required independent reviews, voice/listening, physical iPhone, hosting, preservation and deployment evidence is absent.
-- [Run 46774951040](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774951040) completed 15/15 jobs successfully, with 20 staging browser tests passing across desktop/mobile Chromium and WebKit and all five adversarial structural jobs passing. This is not physical iPhone QA or approved-manifest final signoff.
+### New A2 exact-sense research
 
-No release gate has been bypassed. The current branch remains staging-only.
+A ten-record packet was added for **season, important, price, account, clear, contact, plan, cost, project, offer**:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-NOUN-FUNCTION-WORD-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-02-A2-NOUN-FUNCTION-WORD-EXACT-SENSE-TRIAGE.md`
+
+Seven records show Cambridge/Oxford CEFR-label differences. Cambridge's selected exact-sense labels are A1 for **important**, A2 for **price, clear, contact, plan, cost, project, offer**, and B1 for **season, account**. The directly opened Oxford 3000 PDF lists **important, price, plan, cost, project** at A1; **season, account, clear, offer** at A2; and **contact** at B1. Oxford evidence is headword/POS-only, not exact-sense proof.
+
+Important bilingual/example risks:
+- **important:** the definition blends Cambridge A1 valuable/necessary and B1 influential senses; the example selects A1.
+- **season:** “rainy season” selects Cambridge B1 special-time sense, while Oxford lists the noun at A2.
+- **account:** the example and definition select the B1 bank sense; keep it distinct from the B2 report sense.
+- **clear:** the definition combines understand and see senses; the example selects understand.
+- **contact:** Cambridge A2 verb versus Oxford B1 headword/POS; the transitive example is grammatical.
+- **plan:** Cambridge A2 decision noun versus Oxford A1 combined noun/verb line.
+- **cost:** Cambridge A2 noun versus Oxford A1; “The cost of the ticket includes lunch” is structurally grammatical but semantically awkward.
+- **project:** the example selects school/class work; the definition is broader. Cambridge advanced search evidence separately labels a broad planned-work sense B2.
+- **offer:** the definition selects Cambridge A2 agree-to-give, but “They offer free lessons” selects the separate B1 provide/supply sense.
+
+Myanmar prompts include `မိုးရာသီ` for the rainy-season context, `အရေးကြီးသော` for the A1 important sense, `ဘဏ်စာရင်း` for bank account, `ရှင်းလင်းသော` for instructions, `ကုန်ကျစရိတ်` for cost, and a more school-contextual rendering for project. These are editorial prompts, not independent Myanmar signoff.
+
+All ten Cambridge target pages returned HTTP 403 on direct open; Cambridge evidence is explicitly recorded as publisher-owned search-result extracts. The Oxford PDF was directly opened and its line references recorded. Historical WordNet mapping and comprehensive named-entity adjudication remain unresolved.
+
+The canonical shortlist and review-task JSON were not changed. The ten new records are a separate research packet, so the canonical task-file source-lead counts remain 127 tasks, 254 URL references and 183 unique URLs; this packet contributes ten additional author-side research records but not ten newly source-populated canonical tasks.
+
+### Commits for this tranche
+
+- Research JSON: `f6effdbc67d5401a73638077805ec48c367be647`
+- Research note: `39789d49179577d543a6b6c6e24c56db82e6e2ad`
+- Audit: `d895cf99f386025708feabf12291e1852107061c`
+- Adversarial tests: `2f7edd81afa37375df83efd374f50f6cb28229bc`
+- Audit provenance repair: `98e439f30132ee230800d67815a622eac69c9cd7`
+- Test repair: `9a45a7dc65d1ee2625cea7e4102f279ab793b20e`
+- Parallel workflow integration: `bef8e045a2d2040b8c3a7fe7934184e71559eba6`
+- Release-gate evidence update: `05ac69521d915898a6022e3c777d590bf7cd2c5f`
+
+The new A2 integrity job is wired into the parallel workflow and is a dependency of the final release-readiness gate. Its fresh Actions run and logs are not yet verified; no pass is claimed.
+
+### Actual GitHub Actions evidence
+
+- [Run 46775275968](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775275968) on `d8c5f362edcd38b251ac110b8fc1e7e1592c0da9`: **15/15 jobs passed**. Five-level structural checks, cross-level checks, corruption rejection, release refusal and configured research integrity passed.
+- [Run 46775276422](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775276422) on the same commit: **21/22 jobs passed; overall failure was the expected fail-closed human-evidence gate**. The five level-specific structural jobs and whole-manifest structural job passed. A2 POS/sense passed 49 tests and its audit; A2 contextual nouns passed 61 tests and its audit. Human gate job `143099570399` failed because reviewer identities/signatures, George/Emma British audio manifests and real listening receipts, physical iPhone Safari evidence, GitHub Pages measurements, confirmed production deployment and formal preservation hashes/receipt are absent.
+- [Run 46775275956](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46775275956): current browser/mobile matrix remains **in progress**. Desktop Chromium, mobile Chromium, desktop WebKit and all five adversarial level jobs have passed; mobile WebKit remains in progress. No final run conclusion is claimed.
+- [Run 46774951040](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46774951040): **15/15 jobs passed**, including 20 staging browser tests across desktop/mobile Chromium and WebKit. This is staging simulation on an older commit, not final approved-manifest regression or physical iPhone Safari QA.
+- The new A2 noun/function-word job has no verified run ID or conclusion yet. The commit-status query for the evidence update returned no status records; this is **NOT_VERIFIED**, not a pass.
+
+### Current inventory
+
+| Level | Written | Independently checked | Approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+All 1,000 entries remain on editorial hold. The 10 new research records do not count as independent checks or approvals.
+
+### Mandatory release blockers
+
+1. Independent English, fluent Myanmar, original-example, exact-sense and source-backed CEFR review: **0/1,000**.
+2. George and Emma British headword/example audio: **0/4,000 verified clips**; real listening signoff: **0/4,000**.
+3. Final approved-manifest desktop/mobile browser regression: not verified.
+4. Physical iPhone Safari review: no evidence.
+5. GitHub Pages hosting-limit measurements: not verified.
+6. Formal preservation receipt/checksums for 54 lessons, the separate IELTS 1,000-word bank and established George/Emma production audio: not verified.
+7. Confirmed production deployment and live HTTP verification: not present.
+
+No merge, main update, public publish or production deployment was performed. Production lessons, IELTS bank and established production audio were not among the files changed in this tranche; a formal preservation receipt is still missing. **STAGING ONLY.**
