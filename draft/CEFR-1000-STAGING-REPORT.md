@@ -1889,3 +1889,23 @@ Added both auditor paths and the noun/function-word test path to the release-rea
 A new Actions run for the workflow/path-filter repair commit was not returned by the GitHub run lookup at report time. Therefore the repaired A2 jobs and the current combined workflow remain **NOT YET VERIFIED**; do not infer a pass from the code change. The earlier run 46966155894 remains failed and must not be relabelled.
 
 The canonical shortlist remains blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the independent-review task manifest remains blob `b69eb17ce4bef363c774024439c2e2f928e68500`. Both were read back unchanged. All 1,000 entries remain on editorial hold; independent checks and approvals remain zero. No production files, main branch, merge, publication or deployment were changed.
+
+
+## CI failure triage and narrow repairs — 3 December 2026
+
+The push-triggered run [46982543290](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46982543290) completed with 30 jobs; 28 succeeded and two failed. This is not an all-green release-readiness result.
+
+1. **Shared source register / C1 provenance job** (job 143827510569) failed at source-note validation. Its log identified one issue: the C1 publisher-level Markdown note contained no retained raw source URL, although the JSON packet had the URLs. Added the 17 Cambridge dictionary entry URLs and official Oxford 5000 PDF URL to the note, with the 2026-12-03 observation date and explicit limits on direct Cambridge access and Oxford headword/POS scope. Repair commit: 17b53e0eba280d18b13c2501e00c3d50d9847a25.
+2. **A1 education/social noun adversarial tests** (job 143827510759) ran 43 tests and failed two assertions for the name noun. The packet accurately said “not things and places”; the auditor and test required the semantically equivalent but narrower literal “thing or place”. Updated the auditor and test to accept either wording without changing the research packet, shortlist, or review tasks. Auditor commit: b537e16ab46991fb10e1bd2585820f6cb32b8b84; test commit: 7baa611f300f7196e4f87db1ca2cffe0005368bd.
+
+These are targeted documentation/test-alignment repairs only. They do not change review or approval status. The repair commits require a new push-triggered Actions run; until that run and its job logs are inspected, both repairs remain NOT CI-VERIFIED.
+
+## Current frozen-manifest read-back
+
+Read directly from the staging branch on 2026-12-03:
+- Shortlist blob: 475e68ae17ab97bd937e73e5ce4794e0dcd76551; 1,000 rows; A1/A2/B1/B2/C1 exactly 200 each; no duplicate (headword, part_of_speech) keys; no missing headword, POS, English definition, Myanmar meaning or example fields.
+- Review-task blob: b69eb17ce4bef363c774024439c2e2f928e68500; 1,000 tasks; exactly 200 per level; sampled review dimensions pending and reviewer/signature fields empty.
+- Shortlist flags: 1,000 editorial holds; reviewed English 0, Myanmar 0, examples 0, level 0, pronunciation 0; release approvals 0.
+- The two frozen files remain unchanged. New C1 note and A1 audit/test repairs are separate author-side documentation/QA changes.
+
+The prior known CI failures remain historical failures; no repaired result is inferred from code changes. All 1,000 entries remain editorial hold. Audio generation/listening, final approved-manifest browser/mobile regression, physical iPhone Safari evidence, hosting measurements, production deployment and production-asset preservation receipts remain outstanding. Staging only.
