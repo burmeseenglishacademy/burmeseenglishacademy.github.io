@@ -1,0 +1,1096 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Ten A2 provisional noun entries reviewed against official Cambridge selected-sense CEFR labels and Oxford dictionary/wordlist extracts. This packet records level conflicts, exact-sense ambiguity, English example alignment and Myanmar gloss risks without changing the canonical shortlist or review tasks.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge Learner's Dictionary and Oxford Learner's Dictionaries search-result extracts captured on 2026-12-02. Direct opens of the Cambridge dictionary pages and Oxford wordlist/dictionary pages were not accessible through the browser source; no direct page inspection is claimed.",
+    "direct_page_access": "NOT_CONFIRMED_ACCESS_ERRORS",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true,
+    "search_result_refs": [
+      "turn207064search0",
+      "turn207064search1",
+      "turn207064search2",
+      "turn207064search3",
+      "turn298982search14",
+      "turn298982search1",
+      "turn298982search0",
+      "turn298982search4",
+      "turn298982search11",
+      "turn207064search7",
+      "turn292884search2",
+      "turn557034search1",
+      "turn672393search2",
+      "turn672393search19",
+      "turn672393search6",
+      "turn672393search10",
+      "turn672393search5",
+      "turn672393search14",
+      "turn672393search9"
+    ]
+  },
+  "interpretation": {
+    "cefr": "Cambridge labels are publisher-specific exact-sense evidence leads for the sense described in each observation. Oxford 3000 wordlist labels are headword/POS corroboration only; Oxford dictionary search extracts provide sense descriptions but no CEFR label unless explicitly recorded as a wordlist marker. Oxford topic tags such as Time A2 are not CEFR grades. None of these sources independently approves a shortlist entry or establishes a universal CEFR level.",
+    "scope": "Evidence is limited to the noun/pronoun senses and POS stated in each record. Alternate senses, idioms, compounds, regional meanings and collocations may have different levels.",
+    "limitations": [
+      "All direct Cambridge and Oxford page opens attempted in this run returned access errors; evidence is retained as official search-result extracts, not direct page inspection.",
+      "Oxford wordlist labels for world and case are headword/POS evidence only and do not certify a particular sense.",
+      "No Princeton WordNet synset mapping or historical WordNet source lineage was performed.",
+      "No comprehensive named-entity/canonical-form screening was performed.",
+      "Cross-level notes cover only the ten records and their explicitly captured senses; no project-wide cross-level deduplication is claimed.",
+      "No independent human English or Myanmar review, audio listening, physical-device QA or release signoff was performed."
+    ]
+  },
+  "reference_sources": {
+    "cambridge_learner_dictionary": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "oxford_3000_5000_wordlist": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_wordlist_methodology": "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000",
+    "cefr_context": "https://www.coe.int/en/web/common-european-framework-reference-languages"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from WordNet synset order, sense frequency or historical WordNet data. Record the exact WordNet version and synset provenance before any later mapping."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "These are lowercase common-noun shortlist entries, but no exhaustive person/place/brand/title/organization or canonical-form screening is claimed."
+  },
+  "cross_level_conflict_screening": {
+    "status": "TEN_RECORD_SENSE_TRIAGE_ONLY",
+    "rule": "Only the alternate senses explicitly recorded in these ten records have been compared. This is not a project-wide cross-level duplicate or conflict audit."
+  },
+  "counts": {
+    "records": 10,
+    "exact_cambridge_sense_observations": 25,
+    "oxford_headword_pos_observations": 2,
+    "oxford_dictionary_sense_observations": 7,
+    "oxford_topic_tag_observations": 1,
+    "independent_approvals": 0
+  },
+  "records": [
+    {
+      "headword": "world",
+      "task_id": "CEFR1000-A2-0201",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "The Earth and all the people and places on it.",
+      "shortlist_snapshot": {
+        "english_definition": "The Earth and all the people and places on it.",
+        "burmese_meaning": "ကမ္ဘာကြီး",
+        "example_sentence": "People around the world speak different languages."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/world",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "the Earth and all the people, places and things on it",
+          "search_extract": "the Earth and all the people, places and things on it",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SELECTED_CURRENT_SHORTLIST_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/world",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "the people and things involved in a particular activity or subject",
+          "search_extract": "the people and things involved in a particular activity or subject",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/world",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "your life and experiences",
+          "search_extract": "your life and experiences",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search0"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000 wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "world noun A1",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "HEADWORD_POS_CORROBORATION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn292884search2"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/world",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "SENSE_DESCRIPTION_NO_CEFR_LABEL",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "the earth, with all its countries, peoples and natural features",
+          "search_extract": "the earth, with all its countries, peoples and natural features",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_DESCRIPTION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn672393search2"
+        }
+      ],
+      "candidate_level_assessment": "The A2 placement is challenged: the current definition and example select the Cambridge A1 earth/world sense. Cambridge's A2 sense is life and experiences; that is not the current shortlist wording or example.",
+      "risk_codes": [
+        "A2_ENTRY_SELECTS_CAMBRIDGE_A1_EARTH_SENSE"
+      ],
+      "english_qa": {
+        "observation": "The definition and example are aligned with the Cambridge A1 sense ‘the Earth and all the people, places and things on it’. The separate Cambridge A2 sense is life and experiences; do not treat the headword's A2 label as applying to the A1 earth sense.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "ကမ္ဘာကြီး",
+        "observation": "ကမ္ဘာကြီး is natural for the Earth/world sense and does not express the separate A2 life-and-experiences sense. ဘဝ may fit the latter, but a fluent reviewer must choose a context-specific gloss.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "People around the world speak different languages.",
+        "observation": "People around the world speak different languages. is grammatical and natural; around the world selects the A1 earth/world sense, not the A2 life-and-experiences sense.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "The current definition matches Cambridge A1, not the captured Cambridge A2 sense ‘your life and experiences’.",
+        "The example selects the Cambridge A1 earth/world sense.",
+        "Oxford 3000 search-result evidence places the noun headword at A1; this is headword/POS evidence only, not exact-sense certification."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REFER_A2_LEVEL_AND_SENSE_FOR_INDEPENDENT_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "team",
+      "task_id": "CEFR1000-A2-0207",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "A group of people who work or play together.",
+      "shortlist_snapshot": {
+        "english_definition": "A group of people who work or play together.",
+        "burmese_meaning": "အသင်း၊ အဖွဲ့",
+        "example_sentence": "Our team meets every Monday morning."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/team",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a group of people who play a sport or game together against another group",
+          "search_extract": "a group of people who play a sport or game together against another group",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search1"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/team",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a group of people who work together to do something",
+          "search_extract": "a group of people who work together to do something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_SELECTED_BY_CURRENT_EXAMPLE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search1"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/team_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "SENSE_DESCRIPTION_NO_CEFR_LABEL",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a group of people who play a particular game or sport; a group of people who work together at a particular job",
+          "search_extract": "a group of people who play a particular game or sport; a group of people who work together at a particular job",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_DESCRIPTION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn672393search19"
+        }
+      ],
+      "candidate_level_assessment": "The definition mixes Cambridge A2 sports-team and B1 work-team senses. The current weekly-meeting example selects the B1 work-group sense.",
+      "risk_codes": [
+        "DEFINITION_MIXES_A2_SPORT_AND_B1_WORK",
+        "EXAMPLE_SELECTS_B1_WORKGROUP"
+      ],
+      "english_qa": {
+        "observation": "The definition combines two separately labelled Cambridge senses: A2 people who play a sport/game together, and B1 people who work together. The example is about a recurring work meeting, so it selects B1.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "အသင်း၊ အဖွဲ့",
+        "observation": "အသင်း is natural for a sports team; အဖွဲ့ is broader and natural for a work group. The current paired gloss leaves the selected sense unresolved.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Our team meets every Monday morning.",
+        "observation": "Our team meets every Monday morning. is grammatical and idiomatic, but it selects a workplace team (Cambridge B1). A sports-team example would select the Cambridge A2 sense.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the sports-team noun sense A2 and the work-group noun sense B1.",
+        "The shortlist definition merges the A2 sports and B1 work-group senses.",
+        "The example selects a work group, not a sports team.",
+        "Oxford dictionary extracts describe both senses but supply no CEFR label in the captured result."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REFER_A2_LEVEL_AND_SENSE_FOR_INDEPENDENT_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "someone",
+      "task_id": "CEFR1000-A2-0208",
+      "level": "A2",
+      "part_of_speech": "pronoun",
+      "current_shortlist_sense": "A person whose name or identity is not known or stated.",
+      "shortlist_snapshot": {
+        "english_definition": "A person whose name or identity is not known or stated.",
+        "burmese_meaning": "တစ်စုံတစ်ယောက်",
+        "example_sentence": "Someone left an umbrella on the bus."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/someone",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "pronoun",
+          "exact_sense_summary": "used to refer to a person when you do not know who they are or when it is not important who they are",
+          "search_extract": "used to refer to a person when you do not know who they are or when it is not important who they are",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SELECTED_CURRENT_SHORTLIST_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search2"
+        }
+      ],
+      "candidate_level_assessment": "The selected Cambridge A2 pronoun sense aligns with the current definition and example; this remains an author-side source lead only.",
+      "risk_codes": [
+        "CAMBRIDGE_A2_SELECTED_PRONOUN_SENSE_ALIGN_LEAD"
+      ],
+      "english_qa": {
+        "observation": "The definition ‘a person whose name or identity is not known or stated’ is close to Cambridge's A2 pronoun sense. The example identifies an unknown person and is a clear use of someone.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "တစ်စုံတစ်ယောက်",
+        "observation": "တစ်စုံတစ်ယောက် is a natural broad gloss. A fluent reviewer should check whether the intended nuance is ‘မည်သူမည်ဝါ မသိရသောသူ’ or simply ‘လူတစ်ယောက်’.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Someone left an umbrella on the bus.",
+        "observation": "Someone left an umbrella on the bus. is grammatical and natural. Someone is singular for agreement, so left is correct in the past simple.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge marks the selected unidentified-person pronoun sense A2.",
+        "The example is a generic unknown-person use; do not conflate it with somebody/someone else constructions or named-entity uses.",
+        "No exhaustive named-entity screening has been performed."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_PENDING_INDEPENDENT_ENGLISH_AND_MYANMAR_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "company",
+      "task_id": "CEFR1000-A2-0211",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "A business that sells goods or services.",
+      "shortlist_snapshot": {
+        "english_definition": "A business that sells goods or services.",
+        "burmese_meaning": "ကုမ္ပဏီ၊ လုပ်ငန်း",
+        "example_sentence": "She works for a small company."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/company",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "an organization that sells goods or services",
+          "search_extract": "an organization that sells goods or services",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SELECTED_CURRENT_SHORTLIST_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search3"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/company",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a situation in which you have a person or people with you",
+          "search_extract": "a situation in which you have a person or people with you",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search3"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/company",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "SENSE_DESCRIPTION_NO_CEFR_LABEL",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a business organization that makes money by producing or selling goods or services",
+          "search_extract": "a business organization that makes money by producing or selling goods or services",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_DESCRIPTION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn672393search6"
+        }
+      ],
+      "candidate_level_assessment": "The selected business-organisation noun sense aligns with Cambridge A2; the B2 companionship sense is distinct.",
+      "risk_codes": [
+        "CAMBRIDGE_A2_BUSINESS_ORGANISATION_SENSE",
+        "B2_COMPANIONSHIP_SENSE_SEPARATE"
+      ],
+      "english_qa": {
+        "observation": "The definition and example select the Cambridge A2 business-organisation sense. Cambridge separately labels the companionship sense B2.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "ကုမ္ပဏီ၊ လုပ်ငန်း",
+        "observation": "ကုမ္ပဏီ is precise for the business-organisation sense. လုပ်ငန်း is broader and can refer to a business/activity rather than the organisation.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "She works for a small company.",
+        "observation": "She works for a small company. is grammatical and natural; for a company selects the business-organisation sense, not ‘enjoy someone's company’.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the business-organisation noun sense A2 and the companionship sense B2.",
+        "The B2 companionship meaning must not be merged with the A2 organisation sense.",
+        "Oxford's dictionary search extract describes the business-organisation sense but provides no CEFR label in the captured result."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_PENDING_INDEPENDENT_ENGLISH_AND_MYANMAR_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "business",
+      "task_id": "CEFR1000-A2-0230",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "Work involving buying, selling, or providing goods and services.",
+      "shortlist_snapshot": {
+        "english_definition": "Work involving buying, selling, or providing goods and services.",
+        "burmese_meaning": "စီးပွားရေးလုပ်ငန်း၊ ကုန်သွယ်မှု",
+        "example_sentence": "Her family runs a small business near the market."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/business",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "the activity of making, buying, selling or supplying goods or services for money",
+          "search_extract": "the activity of making, buying, selling or supplying goods or services for money",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_SELECTED_BY_CURRENT_DEFINITION",
+          "independent_review": false,
+          "search_result_ref": "turn298982search14"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/business",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "an organization that sells goods or services",
+          "search_extract": "an organization that sells goods or services",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_SELECTED_BY_CURRENT_EXAMPLE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search14"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/business",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "work that you do to earn money",
+          "search_extract": "work that you do to earn money",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search14"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/business",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "SENSE_DESCRIPTION_NO_CEFR_LABEL",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "the activity of making, buying, selling or supplying goods or services for money",
+          "search_extract": "the activity of making, buying, selling or supplying goods or services for money",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_DESCRIPTION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn672393search10"
+        }
+      ],
+      "candidate_level_assessment": "The definition selects Cambridge A1 trade/activity, while the countable example selects Cambridge A2 business organisation. The bilingual gloss combines both.",
+      "risk_codes": [
+        "DEFINITION_A1_TRADE_EXAMPLE_A2_ORGANISATION"
+      ],
+      "english_qa": {
+        "observation": "Cambridge separates A1 trade/activity from A2 an organisation that sells goods or services. The definition selects A1; ‘a small business’ in the example selects A2.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "စီးပွားရေးလုပ်ငန်း၊ ကုန်သွယ်မှု",
+        "observation": "စီးပွားရေး/ကုန်သွယ်မှု can express trade/activity; စီးပွားရေးလုပ်ငန်း or လုပ်ငန်းတစ်ခု can express a countable organisation. The current pair of glosses combines both senses.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "Her family runs a small business near the market.",
+        "observation": "Her family runs a small business near the market. is grammatical and idiomatic; the countable phrase a small business selects the A2 organisation sense.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "The English definition selects Cambridge A1 trade/activity.",
+        "The example selects Cambridge A2 countable organisation.",
+        "The Myanmar gloss spans the two senses and should not conceal the POS/countability distinction.",
+        "Oxford's dictionary extract describes the trade sense but supplies no CEFR label."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REFER_DEFINITION_EXAMPLE_AND_LEVEL_FOR_INDEPENDENT_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "case",
+      "task_id": "CEFR1000-A2-0215",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "A particular situation or example of something.",
+      "shortlist_snapshot": {
+        "english_definition": "A particular situation or example of something.",
+        "burmese_meaning": "အခြေအနေ၊ ဖြစ်ရပ်",
+        "example_sentence": "In this case, we should wait."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/case",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a container for storing or protecting something",
+          "search_extract": "a container for storing or protecting something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search1"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/case",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "another word for suitcase",
+          "search_extract": "another word for suitcase",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search1"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/case",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a particular situation or example of something",
+          "search_extract": "a particular situation or example of something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SELECTED_CURRENT_SHORTLIST_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search1"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/case",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "something that is decided in a court of law",
+          "search_extract": "something that is decided in a court of law",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search6"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 and 5000 wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "exact_sense_summary": null,
+          "search_extract": "case noun A2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "HEADWORD_POS_CORROBORATION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn557034search1"
+        }
+      ],
+      "candidate_level_assessment": "The current definition and example select Cambridge B1 situation, while Cambridge also labels container and suitcase senses A2. Oxford's list marks the headword/POS A2 only; that does not certify the selected situation sense.",
+      "risk_codes": [
+        "A2_CONTAINER_VS_B1_SITUATION_SENSE"
+      ],
+      "english_qa": {
+        "observation": "Cambridge labels ‘a particular situation or example of something’ B1. Its A2 noun senses are a protective container and a suitcase. The current definition and ‘In this case’ example select B1.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "အခြေအနေ၊ ဖြစ်ရပ်",
+        "observation": "အခြေအနေ/ဖြစ်ရပ် fits the B1 situation sense. The A2 container sense needs an object-specific gloss such as ဘူး/အိတ် depending on the item; one Burmese gloss should not combine them.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "In this case, we should wait.",
+        "observation": "In this case, we should wait. is grammatical and idiomatic, but it selects the B1 situation sense.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the situation noun sense B1 and the container/bag noun senses A2.",
+        "The current definition and example select B1, despite the A2 placement.",
+        "Oxford 3000's A2 case noun marker is headword/POS evidence only and cannot certify the B1 situation sense."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REFER_A2_LEVEL_AND_EXACT_SENSE_FOR_INDEPENDENT_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "season",
+      "task_id": "CEFR1000-A2-0228",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "A period of the year with a particular type of weather.",
+      "shortlist_snapshot": {
+        "english_definition": "A period of the year with a particular type of weather.",
+        "burmese_meaning": "ရာသီ",
+        "example_sentence": "The rainy season starts in June."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/season",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "one of the four periods of the year: winter, spring, summer or autumn",
+          "search_extract": "one of the four periods of the year: winter, spring, summer or autumn",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/season",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a period of the year when a particular thing happens, such as the rainy season",
+          "search_extract": "a period of the year when a particular thing happens, such as the rainy season",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SELECTED_CURRENT_SHORTLIST_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search0"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/season",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "fruit or vegetables being available and ready to eat at the right time of year",
+          "search_extract": "fruit or vegetables being available and ready to eat at the right time of year",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search0"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/season_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "SENSE_DESCRIPTION_NO_CEFR_LABEL",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "any of the four main periods of the year; the dry/rainy/wet season in tropical countries",
+          "search_extract": "any of the four main periods of the year; the dry/rainy/wet season in tropical countries",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_DESCRIPTION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn672393search5"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/season_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAG_NOT_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "Topic tag only; not a CEFR level.",
+          "search_extract": "Topics Time A2; topic tag only, not a CEFR level",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "TOPIC_TAG_NOT_CEFR",
+          "independent_review": false,
+          "search_result_ref": "turn672393search5"
+        }
+      ],
+      "candidate_level_assessment": "The current definition and rainy-season example select Cambridge B1 special-time sense. Oxford's Time A2 topic marker is not a CEFR label.",
+      "risk_codes": [
+        "CAMBRIDGE_B1_SPECIAL_TIME_SENSE"
+      ],
+      "english_qa": {
+        "observation": "Cambridge labels both the four-period noun sense and the special-time noun sense B1. ‘The rainy season starts in June’ selects the special-time sense. The A2 placement is challenged.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "ရာသီ",
+        "observation": "ရာသီ is a natural general gloss. In Myanmar/South-East Asian contexts, rainy and dry seasons may be more useful than an assumed four-season temperate pattern.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The rainy season starts in June.",
+        "observation": "The rainy season starts in June. is grammatical and natural. It selects the Cambridge B1 special-time sense.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge marks the rainy/dry/holiday/football special-time noun sense B1.",
+        "The current definition and example select that B1 sense, not a demonstrated A2 sense.",
+        "Oxford's Time A2 is a topic tag only and must not be promoted to a CEFR grade."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REFER_A2_LEVEL_AND_REGIONAL_EXAMPLE_FOR_INDEPENDENT_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "service",
+      "task_id": "CEFR1000-A2-0227",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "Work done to help customers or other people.",
+      "shortlist_snapshot": {
+        "english_definition": "Work done to help customers or other people.",
+        "burmese_meaning": "ဝန်ဆောင်မှု",
+        "example_sentence": "The hotel provides a free shuttle service."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/service",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "help that you get in a shop, restaurant or hotel",
+          "search_extract": "help that you get in a shop, restaurant or hotel",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SELECTED_CURRENT_SHORTLIST_DEFINITION",
+          "independent_review": false,
+          "search_result_ref": "turn298982search4"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/service",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a system that supplies something that people need",
+          "search_extract": "a system that supplies something that people need",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SELECTED_CURRENT_SHORTLIST_EXAMPLE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search4"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/service_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "SENSE_DESCRIPTION_NO_CEFR_LABEL",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a system that provides something that the public needs, such as an ambulance, bus or telephone service",
+          "search_extract": "a system that provides something that the public needs, such as an ambulance, bus or telephone service",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_DESCRIPTION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn672393search14"
+        }
+      ],
+      "candidate_level_assessment": "The current definition and shuttle-service example select Cambridge B1 customer-service/system senses, not a demonstrated A2 sense.",
+      "risk_codes": [
+        "CAMBRIDGE_B1_CUSTOMER_SERVICE_AND_SYSTEM_SENSES"
+      ],
+      "english_qa": {
+        "observation": "Cambridge labels customer service in a shop/restaurant/hotel B1 and a system supplying something people need B1. The current definition selects customer service; the shuttle-service example selects a transport system.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "ဝန်ဆောင်မှု",
+        "observation": "ဝန်ဆောင်မှု is natural for customer service. For a shuttle service, the transport service itself may need to be explicit so readers do not interpret it only as staff assistance.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The hotel provides a free shuttle service.",
+        "observation": "The hotel provides a free shuttle service. is grammatical and natural; it selects the B1 system-that-supplies-a-need sense.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels both captured customer-service and service-system noun senses B1.",
+        "The definition and example point to two related but distinct B1 senses.",
+        "The provisional A2 placement is not supported by the captured exact-sense evidence."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REFER_A2_LEVEL_AND_EXACT_SENSE_FOR_INDEPENDENT_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "system",
+      "task_id": "CEFR1000-A2-0214",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "A set of connected parts that work together.",
+      "shortlist_snapshot": {
+        "english_definition": "A set of connected parts that work together.",
+        "burmese_meaning": "စနစ်",
+        "example_sentence": "The new system keeps track of our orders."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/system",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a set of connected pieces of equipment that operate together",
+          "search_extract": "a set of connected pieces of equipment that operate together",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_SELECTED_BY_CURRENT_DEFINITION",
+          "independent_review": false,
+          "search_result_ref": "turn298982search11"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/system",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "a way or method of doing things",
+          "search_extract": "a way or method of doing things",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_SELECTED_BY_CURRENT_EXAMPLE",
+          "independent_review": false,
+          "search_result_ref": "turn298982search11"
+        }
+      ],
+      "candidate_level_assessment": "The definition selects Cambridge B1 connected equipment; the order-tracking example selects a method/process system (Cambridge B2). The A2 placement is unsupported by the captured senses.",
+      "risk_codes": [
+        "B1_EQUIPMENT_VS_B2_METHOD_SENSE",
+        "DEFINITION_EXAMPLE_SENSE_MISMATCH"
+      ],
+      "english_qa": {
+        "observation": "Cambridge labels a set of connected pieces of equipment B1 and a way or method of doing things B2. The definition describes B1 equipment, while the example about tracking orders reads as a B2 process/software method.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "စနစ်",
+        "observation": "စနစ် is a natural umbrella gloss, but the entry should distinguish a physical/equipment system from a procedure or method. The current single gloss does not resolve the example's sense.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The new system keeps track of our orders.",
+        "observation": "The new system keeps track of our orders. is grammatical, but its context selects a process/software method more readily than a connected equipment set.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels connected equipment B1 and a method of doing things B2.",
+        "The current definition and example select different senses.",
+        "No Cambridge A2 label was captured for the selected noun senses."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REFER_LEVEL_AND_EXAMPLE_SENSE_FOR_INDEPENDENT_REVIEW",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "headword": "power",
+      "task_id": "CEFR1000-A2-0220",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "current_shortlist_sense": "The ability to control or influence what happens.",
+      "shortlist_snapshot": {
+        "english_definition": "The ability to control or influence what happens.",
+        "burmese_meaning": "အာဏာ၊ စွမ်းအား",
+        "example_sentence": "The manager has the power to approve requests."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/power",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "control or influence over people and events",
+          "search_extract": "control or influence over people and events",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_SELECTED_BY_CURRENT_DEFINITION",
+          "independent_review": false,
+          "search_result_ref": "turn207064search7"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/power",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "political control in a country",
+          "search_extract": "political control in a country",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search7"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/power",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "energy, usually electricity, used to provide light, heat and so on",
+          "search_extract": "energy, usually electricity, used to provide light, heat and so on",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "ALTERNATE_SENSE",
+          "independent_review": false,
+          "search_result_ref": "turn207064search7"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/power",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_IN_CAPTURED_EXTRACT",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "an official or legal right to do something",
+          "search_extract": "an official or legal right to do something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_LISTED_NO_CEFR_LABEL_CAPTURED",
+          "independent_review": false,
+          "search_result_ref": "turn207064search7"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/power_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "SENSE_DESCRIPTION_NO_CEFR_LABEL",
+          "part_of_speech": "noun",
+          "exact_sense_summary": "the ability to control people or things",
+          "search_extract": "the ability to control people or things",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_ACCESS_ERROR",
+          "observation_role": "SENSE_DESCRIPTION_ONLY",
+          "independent_review": false,
+          "search_result_ref": "turn672393search9"
+        }
+      ],
+      "candidate_level_assessment": "The definition selects Cambridge B2 control/influence, while the example selects an official-right/authority use for which the captured extract supplied no CEFR label. Cambridge also labels energy/electricity B1; no A2 exact-sense evidence was captured.",
+      "risk_codes": [
+        "B1_ENERGY_VS_B2_CONTROL",
+        "OFFICIAL_RIGHT_SENSE_HAS_NO_CAPTURED_CEFR_LABEL"
+      ],
+      "english_qa": {
+        "observation": "Cambridge labels control/influence and political control B2, and energy/electricity B1. It also lists an official/legal right sense but the captured extract supplies no CEFR label for that sense. The example selects the official-right/authority meaning.",
+        "review_prompt": "An independent English reviewer must assess exact-sense precision, CEFR fit, idiomaticity, grammar, countability and whether the example selects the intended sense. This author-side observation is not approval."
+      },
+      "myanmar_qa": {
+        "current_gloss": "အာဏာ၊ စွမ်းအား",
+        "observation": "အာဏာ suits authority/control; စွမ်းအား may suit strength/energy/ability. The current paired gloss combines distinct meanings and needs a sense-specific decision.",
+        "review_prompt": "A fluent Myanmar reviewer must independently assess semantic precision, naturalness, register, regional usage and whether the Burmese meaning matches the exact English sense. This is not approval."
+      },
+      "example_grammar_qa": {
+        "current_example": "The manager has the power to approve requests.",
+        "observation": "The manager has the power to approve requests. is grammatical and idiomatic, but it selects an authority/right sense whose CEFR label was not captured; do not infer A2 from the headword.",
+        "review_prompt": "An independent English reviewer must check original example grammar, idiomaticity, level-appropriateness and exact-sense selection. Do not treat grammaticality alone as level evidence."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels control/influence B2 and energy/electricity B1.",
+        "The current example selects an official-right/authority sense with no CEFR label in the captured extract.",
+        "The current A2 placement is unsubstantiated by the captured exact-sense sources.",
+        "The Myanmar gloss combines အာဏာ and စွမ်းအား without separating authority from energy/ability."
+      ],
+      "candidate_editorial_action": "KEEP_EDITORIAL_HOLD_AND_REQUIRE_SOURCE_BACKED_EXACT_SENSE_ADJUDICATION",
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
