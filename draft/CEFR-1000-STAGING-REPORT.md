@@ -1933,3 +1933,34 @@ The C1 misconstrue and invasion auditor repairs, plus the AI register provenance
 - The report update itself is documentation only. No new all-green run or production evidence is claimed.
 
 The latest C1 invasion audit repair is commit 7667f00971e49e6e8adbddfede9aa05783f0da6d. The frozen shortlist and task blobs remain 475e68ae17ab97bd937e73e5ce4794e0dcd76551 and b69eb17ce4bef363c774024439c2e2f928e68500 respectively. All 1,000 entries remain on editorial hold; 0 independently checked and 0 approved. No production deployment, merge, publication or main-branch change occurred.
+
+
+## Additional substantive A1 research added — 3 December 2026
+
+A dated four-record publisher-evidence packet covers **school, teacher, student, book**:
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-SCHOOL-STUDY-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-SCHOOL-STUDY-EXACT-SENSE-TRIAGE.md`
+
+Cambridge publisher extracts show A1 for the selected count-noun senses of **teacher**, **student** (with a school/university distinction between Learner's Dictionary and standard-entry wording), and **book** (reading-book sense; a separate writing-book sense also exists). Cambridge's captured **school** A1 label is for the uncountable schooling/activity sense; the shortlist's countable institution/place sense is not clearly assigned a CEFR level in the captured extract and remains unresolved. The official Oxford 3000 PDF lists school, teacher, student and book as A1 nouns (extracted lines 2356, 2698, 2624 and 323 respectively); this is headword/POS corroboration only, not exact-sense certification.
+
+Bilingual and example observations:
+- teacher: current “helps students learn” definition is broader than the occupational teaching sense; Myanmar ဆရာ၊ ဆရာမ needs a fluent reviewer for contextual/gender-neutral use.
+- student: Cambridge notes UK school learners are usually called pupils in the standard entry; Myanmar ကျောင်းသား၊ ကျောင်းသူ works for school contexts, while university contexts may need တက္ကသိုလ်ကျောင်းသား/ကျောင်းသူ.
+- book: reading-book and writing-book senses should not be collapsed; စာအုပ် is natural for the reading sense, with ဗလာစာအုပ်/မှတ်စုစာအုပ် potentially needed for writing books.
+- school: keep the selected countable institution sense distinct from the A1 schooling/activity sense; no CEFR level change proposed.
+
+All source URLs and observations are dated 2026-12-03. Cambridge evidence is recorded as publisher search extracts, not direct page verification. Oxford evidence is recorded with PDF line locators. The new author-side auditor and 10 adversarial tests are:
+- `scripts/qa/audit_cefr1000_a1_school_study_exact_sense.py`
+- `tests/test_cefr1000_a1_school_study_exact_sense.py`
+
+The evidence packet and auditor preserve the original shortlist and review tasks. The independent-review task file was restored byte-for-byte to its frozen blob SHA `b69eb17ce4bef363c774024439c2e2f928e68500`; source leads remain in the separate research packet. All four review tasks remain pending; no reviewer, signoff or approval fields were changed.
+
+## CI investigation and repairs — 3 December 2026
+
+- Run [46992676757](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46992676757): all 15 listed jobs succeeded, including five provisional structural QA levels, five Node cross-level structural levels, release-refusal checks and audio-evidence adversarial checks.
+- Run [46992676883](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46992676883): C1 racism/spy/treasury and C1 obfuscate research auditors failed because their `CURRENT_TASKS_SHA` pins referenced an obsolete blob. Updated to the frozen task blob in commits `1fff6b8a71c8c7bbd63e17e06d6ec6e09376c305` and `0d5641abc57d4efe8d66faddd20d62b488fadc04`.
+- Run [46992676960](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46992676960): desktop Chromium/WebKit and mobile Chromium/WebKit passed; provisional structural A1/A2/B1/B2 jobs passed. Six adversarial/structural jobs failed because two additional C1 evidence auditors pinned the obsolete task SHA `2a4a098a23910ebdf56d1507fe69e5d822848477`. Logs identified the shared root cause in C1 tenth-four Oxford-topic-conflicts and C1 dignity/harassment auditors; updated their current-task pins to frozen SHA `b69eb17ce4bef363c774024439c2e2f928e68500` in commits `f811000614119f45e7ab74a8b791c1bc15198fc3` and `709d7afca306340d1fe01a4d0a48f616bff3d588`. These repairs await a fresh Actions run; they are not yet claimed as passing.
+- Run [46992677034](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46992677034): documentary launch gate failed, as release evidence is still incomplete.
+- New A1 school/study research workflow integration: `3afa6ea6950027c2bf02778030fe2bb527849b23`. The new workflow and auditor/tests have not yet returned an Actions run result; no PASS is claimed.
+
+The task-manifest restoration and C1 pin repairs are author-side integrity maintenance only. They do not create independent review evidence or release approvals.
