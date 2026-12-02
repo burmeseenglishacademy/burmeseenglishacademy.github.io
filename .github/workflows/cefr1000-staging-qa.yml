@@ -4,6 +4,8 @@ on:
     branches: [cefr-5000-bilingual-qa-staging]
     paths:
       - 'draft/CEFR-1000-*.json'
+      - 'draft/CEFR-1000-AI-REVIEW-REGISTER.json'
+      - 'scripts/qa/validate_cefr1000_ai_review_register.py'
       - 'draft/CEFR-1000-EVIDENCE-*.md'
       - 'tools/audit_cefr1000*.py'
       - 'scripts/audit_cefr1000*.py'
@@ -87,6 +89,22 @@ jobs:
           python-version: '3.11'
       - run: python3 -m unittest discover -s tests -p 'test_cefr1000_*.py' -v
 # IMPORTANT: green jobs certify provisional structure ONLY, never independent review or release.
+  ai-review-register-integrity:
+    name: Source-bound AI review register integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate the 1,000-row AI register and frozen source packets
+        run: python scripts/qa/validate_cefr1000_ai_review_register.py
+      - name: Run AI-review boundary and tamper tests
+        run: python tests/test_cefr1000_ai_review_register.py
+      - name: Run A1 common-verb exact-sense tests
+        run: python tests/test_cefr1000_a1_common_verb_exact_sense.py
+      - name: Run B2 third-tranche exact-sense tests
+        run: python tests/test_cefr1000_b2_third_tranche.py
   browser-regression:
     name: ${{ matrix.project }}
     runs-on: ubuntu-24.04
