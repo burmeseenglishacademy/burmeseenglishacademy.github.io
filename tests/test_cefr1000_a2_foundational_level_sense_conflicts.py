@@ -55,7 +55,14 @@ class A2FoundationalLevelSenseTests(unittest.TestCase):
             o["publisher"] == "Cambridge University Press" and
             o["cefr_label"] == "A1" and o["label_scope"] == "EXACT_SENSE_CEFR"
             for o in r["source_observations"])}
-        self.assertEqual(words, {"life", "part", "better", "show", "group"})
+        self.assertEqual(words, {"part", "better", "show", "group"})
+
+    def test_life_remains_ambiguous_across_three_alternate_senses(self):
+        _, _, p = self.fresh()
+        r = next(x for x in p["records"] if x["headword"] == "life")
+        cam = [o for o in r["source_observations"] if o["publisher"] == "Cambridge University Press"]
+        self.assertEqual({o["cefr_label"] for o in cam}, {"A1", "B1", "B2"})
+        self.assertTrue(all(o["label_scope"] == "ALTERNATE_SENSE_CEFR" for o in cam))
 
     def test_through_spatial_sense_is_not_given_a_cefr_label(self):
         _, _, p = self.fresh()
