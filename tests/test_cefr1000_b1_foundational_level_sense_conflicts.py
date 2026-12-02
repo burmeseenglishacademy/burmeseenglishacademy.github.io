@@ -27,6 +27,13 @@ class Tests(unittest.TestCase):
  def test_cancer_zodiac_is_separate(self):
   _,_,p,_,_=self.fresh(); r=next(x for x in p["records"] if x["headword"]=="cancer")
   self.assertTrue(any("zodiac" in x.lower() for x in r["cross_level_and_sense_risks"]))
+
+ def test_early_tranche_overlap_is_ai_hold_not_independent(self):
+  _,_,p,a,_=self.fresh(); by={x["task_id"]:x for x in a["entries"]}
+  for tid in ("CEFR1000-B1-0402","CEFR1000-B1-0404","CEFR1000-B1-0406","CEFR1000-B1-0408","CEFR1000-B1-0410"):
+   row=by[tid]; self.assertEqual(row["ai_review_status"],"AI_REVIEWED_HOLD"); self.assertFalse(row["ai_review"]["independent_review"]); self.assertFalse(row["ai_review"]["approval"])
+  for tid in ("CEFR1000-B1-0401","CEFR1000-B1-0403","CEFR1000-B1-0405","CEFR1000-B1-0407","CEFR1000-B1-0409"):
+   self.assertEqual(by[tid]["ai_review_status"],"PENDING_AI_REVIEW")
  def test_reviewer_fabrication_rejected(self):
   s,t,p,a,sr=self.fresh(); p["provenance"]["independent_reviewer"]="fake"; self.assertTrue(validate_data(s,t,p,a,sr))
  def test_signoff_fabrication_rejected(self):

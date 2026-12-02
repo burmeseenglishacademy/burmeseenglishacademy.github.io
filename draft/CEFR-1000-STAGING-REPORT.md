@@ -1390,3 +1390,8 @@ The corrected AI-register workflow run [46875449960](https://github.com/burmesee
 ## Additional CI integration repair — 2 December 2026
 
 The first full fail-closed run [46875450182](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46875450182) completed the five level-structural checks and whole-manifest structural check successfully, but exposed stale packet-bound test assumptions and an import-path issue. The B1 early-tranche test now adds `scripts/qa` to Python's import path. The B1 foundational packet's frozen AI-register SHA is updated to the current 95-row register blob `1a1ffba6446621822b5d45621da1968efe6c2aff`. The C1 third-tranche adversarial test now expects the current 95 reviewed / 905 pending / 95 HOLD summary. The B1 next-tranche and C1 third/fourth audit scripts were aligned in the preceding commit. The production release gate still correctly fails closed because all independent review fields remain pending and no final audio/device/hosting/deployment evidence exists.
+
+
+## B1 foundational overlap reconciliation — 2 December 2026
+
+The B1 foundational packet overlaps five words now included in the new early-tranche AI assessment: **independent, wonder, clearly, imagine and cancer**. Its audit previously expected every corresponding AI row to remain pending, which became stale when those five entries were correctly added as AI_REVIEWED_HOLD. The audit and adversarial tests now distinguish those five packet-bound HOLD rows from the other five foundational words that remain PENDING_AI_REVIEW. All canonical human review fields, editorial holds and approval flags remain unchanged; AI HOLD is not independent signoff.

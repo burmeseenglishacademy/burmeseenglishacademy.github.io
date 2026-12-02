@@ -45,7 +45,14 @@ def validate_data(s,t,p,a,sr):
   task=tb.get(tid,{})
   if task.get("review_status")!="PENDING_INDEPENDENT_REVIEW" or task.get("approval") is not False or task.get("reviewer_identity") is not None or task.get("reviewer_signed_at") is not None or any(task.get(x)!="PENDING" for x in FIELDS): e.append(w+": human task not pending")
   ai=ab.get(tid,{})
-  if ai.get("ai_review_status")!="PENDING_AI_REVIEW" or ai.get("ai_review") is not None: e.append(w+": AI row not pending")
+  early_ids={"CEFR1000-B1-0402","CEFR1000-B1-0404","CEFR1000-B1-0406","CEFR1000-B1-0408","CEFR1000-B1-0410"}
+  if tid in early_ids:
+   review=ai.get("ai_review") or {}
+   if ai.get("ai_review_status")!="AI_REVIEWED_HOLD" or review.get("overall_verdict")!="HOLD" or review.get("release_eligible") is not False: e.append(w+": early-tranche AI row must remain HOLD")
+   if review.get("source_packet_path")!="draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json" or review.get("source_packet_blob_sha")!=a.get("frozen_inputs",{}).get("b1_early_tranche_packet_blob_sha"): e.append(w+": early-tranche AI packet binding mismatch")
+   if any(review.get(k) is not False for k in ("independent_review","human_signoff","approval")): e.append(w+": AI row cannot claim independent signoff")
+  elif ai.get("ai_review_status")!="PENDING_AI_REVIEW" or ai.get("ai_review") is not None:
+   e.append(w+": AI row not pending")
   obs=r.get("source_observations",[])
   if len(obs)!=2: e.append(w+": expected two publisher observations"); continue
   c=next((x for x in obs if x.get("publisher")=="Cambridge University Press"),None); o=next((x for x in obs if x.get("publisher")=="Oxford University Press"),None)
