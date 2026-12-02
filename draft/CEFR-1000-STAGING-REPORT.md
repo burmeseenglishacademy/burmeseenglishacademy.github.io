@@ -1432,3 +1432,58 @@ New safeguards:
 The new workflow jobs have not yet been executed on the resulting commit at the time this report revision was prepared. Their actual conclusions and logs must be checked before claiming CI success. Historical successful runs listed above predate this tranche.
 
 The review-task source-lead totals now calculate to 137 tasks, 274 URL references and 193 unique URLs: A1 42/72, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side leads only.
+
+## Latest verified staging snapshot — 2026-12-02
+
+### Canonical inventory and review counts
+
+Staging branch: cefr-5000-bilingual-qa-staging. CI-tested source snapshot before this report append: 7a61d12dda513a5fcd75d1ca297c99116aeb4d5f.
+
+Canonical shortlist: 1,000 entries, 200 at each level, all 1,000 still on editorial hold, 0 release-approved. Canonical independent-review task file: 1,000 tasks, all 1,000 still PENDING_INDEPENDENT_REVIEW. The canonical shortlist and task files were not modified in this run; their Git blob SHAs remain 475e68ae17ab97bd937e73e5ce4794e0dcd76551 and 2a4a098a23910ebdf56d1507fe69e5d822848477.
+
+| Level | Written | AI assessed | AI HOLD | AI pending | Independently checked | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 20 | 20 | 180 | 0 | 0 |
+| A2 | 200 | 15 | 15 | 185 | 0 | 0 |
+| B1 | 200 | 20 | 20 | 180 | 0 | 0 |
+| B2 | 200 | 10 | 10 | 190 | 0 | 0 |
+| C1 | 200 | 40 | 40 | 160 | 0 | 0 |
+| **Total** | **1,000** | **105** | **105** | **895** | **0** | **0** |
+
+AI assessment is author-side triage only. The 105 AI-assessed entries remain HOLD; 895 have no AI assessment in the register. AI PASS = 0, release eligible = 0. Independent English, Myanmar, original-example, exact-sense CEFR, pronunciation, WordNet, named-entity and cross-level human signoffs remain 0 at every level.
+
+### New A2 source research tranche
+
+Added ten author-side A2 noun/pronoun research records for world, team, someone, company, business, case, season, service, system and power. The packet includes Cambridge exact-sense CEFR extracts, Oxford dictionary/wordlist sense context where available, observation dates, source URLs, search-result provenance, English definition/example analysis, Myanmar gloss notes, cross-level conflicts and explicit limits. Direct dictionary-page access was not confirmed; all captured source observations are identified as official search-result extracts.
+
+Key issues recorded: world's current example selects Cambridge A1 earth/world rather than A2 life/experience; team merges A2 sports and B1 work-group senses and its example selects B1; business definition selects A1 trade while the countable example selects A2 organisation; case and season examples select B1 senses; service selects B1 senses; system's definition/example split between B1 equipment and B2 method; power's example selects an official-right sense without a captured CEFR label. Someone and company have source-aligned selected senses, but remain on hold. Oxford's world A1 and case A2 wordlist markers are headword/POS evidence only; Oxford's Time A2 tag for season is not a CEFR label.
+
+Files:
+- draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-NOUN-POLYSEMY-TRIAGE.json (Git blob SHA f0f65ae633c91e5af3d48b8c00535cf3efbfe334)
+- draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-NOUN-POLYSEMY-TRIAGE.md
+- scripts/qa/audit_cefr1000_a2_foundational_noun_polysemy.py
+- tests/test_cefr1000_a2_foundational_noun_polysemy.py
+
+The ten canonical review tasks remain pending and the shortlist wording/level flags were not changed. No historical WordNet mapping or exhaustive named-entity screening is claimed.
+
+### Verified GitHub Actions evidence
+
+- [Run 46889678277 — CEFR-1000 staging structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46889678277): SUCCESS on 7a61d12dda513a5fcd75d1ca297c99116aeb4d5f. All five level structural jobs passed; each reported 200 provisional entries, 200 pending review tasks, 0 independently verified and RELEASE BLOCKED. Each A1/A2/B1/B2/C1 adversarial suite ran 1,324 tests and passed. Desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit each passed 5/5 Playwright checks (20/20 total).
+- [Run 46889455877 — CEFR-1000 fail-closed QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46889455877): overall FAILURE is the intended final-gate denial, not a source/structural regression. All 29 source-integrity and structural jobs succeeded, including the new A2 noun/polysemy job (23 tests plus frozen-input audit) and shared source register (42 tests; 105 AI HOLD, 895 pending, 0 PASS). The Human evidence and production release gates job failed because independent review, audio/listening, final browser/device evidence, hosting measurements, production deployment and preservation receipts are absent.
+- [Run 46888886294 — CEFR 1000 go-live evidence QC](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46888886294): SUCCESS as a report-only documentary audit, explicitly NO deployment. It rejected synthetic source/reviewer/audio/device forgeries, reported 200 written per level and 0 independent English/Myanmar/example/CEFR checks, 0 two-voice listening signoffs and actual production confirmation false. It also passed the staging diff check that protected production asset paths were untouched.
+- [Run 46888886217 — independent evidence gate](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46888886217): SUCCESS means the controlled release denial was verified; all five levels remain 0 independently approved.
+- [Run 46888886548 — five-level structural QA](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46888886548): SUCCESS; the level jobs confirmed 200 written and 0 independently verified for A1 through C1.
+
+Earlier failed runs 46888553241, 46888553256, 46888553180 and 46888553257 are historical regressions from stale 95/905 counters, the A1 room assertion and missing source-note provenance. The counter/URL/provenance assertions were repaired; the current 46889678277 structural run and 46889455877 source-integrity jobs pass. The final release gate remains red by design.
+
+### Remaining hard blockers
+
+- Independent human English, fluent Myanmar, example, exact-sense CEFR, pronunciation, WordNet lineage, named-entity and cross-level signoffs: 0/1,000.
+- George and Emma British audio asset manifests and SHA receipts are absent; 2,000 word/example clips per voice are not confirmed generated, and real listening signoff is absent for all clips.
+- Desktop/mobile Playwright staging regression passed, but it is not evidence for the final independently approved manifest. Physical iPhone Safari review evidence remains absent.
+- GitHub Pages policy thresholds are checked (1 GB site size, 100 GB/month bandwidth, 600-second deployment, 10 native builds/hour), but actual dated measurements are missing: source repository bytes, published site bytes, deployment duration, forecast bandwidth, build count and custom Actions workflow evidence.
+- Confirmed production deployment is false. Final preservation receipts/hashes for 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets remain incomplete. The staging diff guard reports protected production paths untouched, but this is not a full preservation-hash receipt.
+
+### Safety
+
+Main remains dca0db7aa30118ecc18350db8dc406e6cac91554. No merge, main modification, production deployment or public publication occurred. The new research packet does not alter the approved 1,000-entry scope, the canonical shortlist, the independent-review tasks, the 54 lessons, the IELTS bank or established production audio. Status remains STAGING ONLY — NOT RELEASE READY.
