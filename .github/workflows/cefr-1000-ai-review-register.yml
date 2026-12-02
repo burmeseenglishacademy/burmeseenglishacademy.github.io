@@ -10,6 +10,10 @@ on:
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.md'
+      - 'scripts/qa/audit_cefr1000_b1_next_tranche.py'
+      - 'tests/test_cefr1000_b1_next_tranche.py'
       - 'tests/test_cefr1000_a2_cross_publisher.py'
       - 'scripts/qa/audit_cefr1000_a2_cross_publisher.py'
       - 'tests/test_cefr1000_a1_common_verb_exact_sense.py'
@@ -41,3 +45,7 @@ jobs:
         run: python tests/test_cefr1000_a2_cross_publisher.py
       - name: Audit A2 cross-publisher packet provenance and pending-state boundary
         run: python scripts/qa/audit_cefr1000_a2_cross_publisher.py
+      - name: Run B1 next-tranche source integrity suite
+        run: python tests/test_cefr1000_b1_next_tranche.py
+      - name: Audit B1 next-tranche exact-sense evidence and AI HOLD bindings
+        run: python scripts/qa/audit_cefr1000_b1_next_tranche.py
