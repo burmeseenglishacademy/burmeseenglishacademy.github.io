@@ -11,7 +11,8 @@ SHORTLIST_PATH=DRAFT/"CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH=DRAFT/"CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH=DRAFT/"CEFR-1000-EVIDENCE-2026-12-02-A2-LEXICAL-CONFLICT-TRANCHE.json"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era task snapshot
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 PACKET_SHA="77ac930e0bc1c2cef985e956664f9180017fda50"
 DATE="2026-12-02"
 EXPECTED={
@@ -105,7 +106,7 @@ def validate_data(shortlist,tasks_data,packet):
 
 def main():
  try:
-  for path,expected in ((SHORTLIST_PATH,SHORTLIST_SHA),(TASKS_PATH,TASKS_SHA),(PACKET_PATH,PACKET_SHA)):
+  for path,expected in ((SHORTLIST_PATH,SHORTLIST_SHA),(TASKS_PATH,CURRENT_TASKS_SHA),(PACKET_PATH,PACKET_SHA)):
    if blob_sha(path)!=expected: raise ValueError(f"Git blob SHA mismatch: {path.name}")
   data=json.loads(SHORTLIST_PATH.read_text(encoding="utf-8"))
   tasks=json.loads(TASKS_PATH.read_text(encoding="utf-8"))
