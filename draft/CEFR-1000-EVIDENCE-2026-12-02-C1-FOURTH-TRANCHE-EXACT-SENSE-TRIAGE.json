@@ -17,7 +17,8 @@
     "author_side_only": true,
     "independent_reviewer": null,
     "independent_signoff": false,
-    "source_capture": "Official Cambridge and Oxford dictionary search-result extracts plus a directly opened Oxford 5000 static PDF. Cambridge and OALD direct page access was not confirmed; Oxford PDF wordlist lines were directly inspected."
+    "source_capture": "Official Cambridge and Oxford dictionary search-result extracts plus a directly opened Oxford 5000 static PDF. Cambridge and OALD direct page access was not confirmed; Oxford PDF wordlist lines were directly inspected.",
+    "historical_source_reconciliation": "The 2026-12-02 tranche supplements earlier author-side packets observed 2026-11-02 and 2026-12-01 for upgrade, warrant, treasury and legendary; earlier direct Oxford warrant page inspection is retained with its original date and line range. These are provenance supplements, not independent review."
   },
   "counts": {
     "records": 10,
@@ -29,7 +30,8 @@
     "oxford_topic_tags_not_cefr": 4,
     "publisher_level_conflicts": 4,
     "ai_register_updated": true,
-    "independent_approvals": 0
+    "independent_approvals": 0,
+    "historical_observations": 7
   },
   "limitations": [
     "Cambridge observations are official dictionary search-result extracts; direct Cambridge dictionary-page access was not confirmed.",
@@ -38,7 +40,8 @@
     "Oxford topic tags such as Money c2, Law and justice c1, Time b2 and People in society c1 are topic classifications, not CEFR labels.",
     "Historical WordNet release/synset mapping and original shortlist lineage are not recovered.",
     "Named-entity and homonym screening is surface-level only, not exhaustive.",
-    "No independent human review, fluent Myanmar signoff, audio listening, physical iPhone Safari testing or release approval is claimed."
+    "No independent human review, fluent Myanmar signoff, audio listening, physical iPhone Safari testing or release approval is claimed.",
+    "Historical observations retain their original dates; the latest packet creation date does not overwrite the earlier observation dates."
   ],
   "records": [
     {
@@ -187,6 +190,61 @@
           "direct_page_access": "CONFIRMED_DIRECT_PDF_OPEN",
           "retrieval_ref": "turn981162view4",
           "independent_review": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/treasury",
+          "observed_on": "2026-12-01",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "exact_sense_summary": "Historical Cambridge search extract: treasury is the government department controlling a country's money supply and economy; no CEFR band visible.",
+          "search_extract": "Historical Cambridge search extract: treasury is the government department controlling a country's money supply and economy; no CEFR band visible.",
+          "capture_method": "HISTORICAL_RESEARCH_PACKET_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": null,
+          "independent_review": false,
+          "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json",
+          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777",
+          "surface_form": "treasury"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/treasury",
+          "observed_on": "2026-12-01",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "exact_sense_summary": "Historical Cambridge search extract uses the capitalized institutional form 'the Treasury' and defines the government department responsible for spending and tax; no CEFR band visible.",
+          "search_extract": "Historical Cambridge search extract uses the capitalized institutional form 'the Treasury' and defines the government department responsible for spending and tax; no CEFR band visible.",
+          "capture_method": "HISTORICAL_RESEARCH_PACKET_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": null,
+          "independent_review": false,
+          "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json",
+          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777",
+          "surface_form": "the Treasury",
+          "target_relation": "RELATED_ARTICLE_PLUS_CAPITALIZED_INSTITUTION_FORM"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/treasury",
+          "observed_on": "2026-12-01",
+          "cefr_label": null,
+          "label_scope": "TOPIC_TAG_NOT_CEFR",
+          "exact_sense_summary": "Historical OALD search extract: sense 1 is 'the Treasury', the government department controlling public money, with Money C2 topic metadata; sense 2 is a place where valuable things are stored. Money C2 is a topic tag, not exact word-level CEFR.",
+          "search_extract": "Historical OALD search extract: sense 1 is 'the Treasury', the government department controlling public money, with Money C2 topic metadata; sense 2 is a place where valuable things are stored. Money C2 is a topic tag, not exact word-level CEFR.",
+          "capture_method": "HISTORICAL_RESEARCH_PACKET_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": null,
+          "independent_review": false,
+          "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json",
+          "historical_packet_blob_sha": "dbe59c40f7a20b760828250896ec01c7c7995777",
+          "topic_tags": [
+            "Money C2"
+          ],
+          "surface_form": "the Treasury"
         }
       ],
       "myanmar_qa": {
@@ -254,6 +312,22 @@
           "independent_review": false,
           "pdf_line": 1951,
           "cefr_section": "C1"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Advanced Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/upgrade",
+          "observed_on": "2026-11-02",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Historical Cambridge search excerpt: B2 verb sense means improve quality/usefulness or replace with a newer/better version. The same research noted UK verb /ʌpˈɡreɪd/ versus noun /ˈʌp.ɡreɪd/; do not transfer noun stress to the verb.",
+          "search_extract": "Historical Cambridge search excerpt: B2 verb sense means improve quality/usefulness or replace with a newer/better version. The same research noted UK verb /ʌpˈɡreɪd/ versus noun /ˈʌp.ɡreɪd/; do not transfer noun stress to the verb.",
+          "capture_method": "HISTORICAL_RESEARCH_PACKET_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": null,
+          "independent_review": false,
+          "historical_packet_path": "draft/CEFR-1000-C1-SIX-UPGRADE-LEGALLY-SLAVERY-PERMIT-WARRANT-CENSUS-2026-11-02.json",
+          "historical_packet_blob_sha": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070"
         }
       ],
       "myanmar_qa": {
@@ -338,6 +412,28 @@
           "independent_review": false,
           "pdf_line": 2003,
           "cefr_section": "C1"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/warrant_1",
+          "observed_on": "2026-11-02",
+          "cefr_label": null,
+          "label_scope": "DIRECT_PAGE_EXACT_SENSE_NO_CEFR",
+          "exact_sense_summary": "Historical direct Oxford page inspection, lines 88–119: countable legal document signed by a judge giving police authority; Law and justice c1 is a topic label, not an exact-sense CEFR badge. Distinct financial/reason senses also appear elsewhere in the entry.",
+          "search_extract": "Historical direct Oxford page inspection, lines 88–119: countable legal document signed by a judge giving police authority; Law and justice c1 is a topic label, not an exact-sense CEFR badge. Distinct financial/reason senses also appear elsewhere in the entry.",
+          "capture_method": "HISTORICAL_RESEARCH_PACKET_EXTRACT",
+          "direct_page_access": "CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": null,
+          "independent_review": false,
+          "historical_packet_path": "draft/CEFR-1000-C1-SIX-UPGRADE-LEGALLY-SLAVERY-PERMIT-WARRANT-CENSUS-2026-11-02.json",
+          "historical_packet_blob_sha": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070",
+          "line_range_start": 88,
+          "line_range_end": 119,
+          "topic_tags": [
+            "Law and justice c1"
+          ],
+          "surface_form": "warrant"
         }
       ],
       "myanmar_qa": {
@@ -486,6 +582,40 @@
           "independent_review": false,
           "pdf_line": 1072,
           "cefr_section": "C1"
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Advanced Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/legendary",
+          "observed_on": "2026-12-01",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_ADJECTIVE_FAMOUS_AND_ADMIRED_SENSE",
+          "exact_sense_summary": "Historical Cambridge indexed excerpt explicitly labels the famous/admired adjective sense C1; a separate 'from a legend' adjective sense is also C1.",
+          "search_extract": "Historical Cambridge indexed excerpt explicitly labels the famous/admired adjective sense C1; a separate 'from a legend' adjective sense is also C1.",
+          "capture_method": "HISTORICAL_RESEARCH_PACKET_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": null,
+          "independent_review": false,
+          "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SPY-SACRED-LEGENDARY-POS-SENSE-TRIAGE.json",
+          "historical_packet_blob_sha": "7f6920006eff3712ce364f880bfe0f40f48f79d7",
+          "surface_form": "legendary"
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/legendary",
+          "observed_on": "2026-12-01",
+          "cefr_label": null,
+          "label_scope": "NO_EXPLICIT_CEFR_LABEL_OBSERVED",
+          "exact_sense_summary": "Historical OALD search extract confirms two separate adjective senses: very famous and talked about a lot; and mentioned in stories from ancient times. No CEFR label was visible.",
+          "search_extract": "Historical OALD search extract confirms two separate adjective senses: very famous and talked about a lot; and mentioned in stories from ancient times. No CEFR label was visible.",
+          "capture_method": "HISTORICAL_RESEARCH_PACKET_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": null,
+          "independent_review": false,
+          "historical_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SPY-SACRED-LEGENDARY-POS-SENSE-TRIAGE.json",
+          "historical_packet_blob_sha": "7f6920006eff3712ce364f880bfe0f40f48f79d7",
+          "surface_form": "legendary"
         }
       ],
       "myanmar_qa": {
