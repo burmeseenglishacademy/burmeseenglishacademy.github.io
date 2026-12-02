@@ -155,6 +155,18 @@ class A2FoundationalNounPolysemyTests(unittest.TestCase):
         next(x for x in t["tasks"] if x["task_id"] == "CEFR1000-A2-0201")["approval"] = True
         self.assertTrue(validate_data(s, t, p))
 
+    def test_every_cambridge_sense_uses_the_pinned_word_url(self):
+        s, t, p = self.fresh()
+        for row in p["records"]:
+            expected_url = EXPECTED[row["headword"]][2]
+            for observation in row["source_observations"]:
+                if observation["publisher"] == "Cambridge University Press":
+                    self.assertEqual(observation["source_url"], expected_url)
+        s, t, p = self.fresh()
+        row = next(x for x in p["records"] if x["headword"] == "world")
+        next(o for o in row["source_observations"] if o["publisher"] == "Cambridge University Press")["source_url"] = "https://example.com"
+        self.assertTrue(validate_data(s, t, p))
+
     def test_source_url_tampering_is_rejected(self):
         s, t, p = self.fresh()
         next(o for o in p["records"][0]["source_observations"] if o["publisher"] == "Cambridge University Press")["source_url"] = "https://example.com"
