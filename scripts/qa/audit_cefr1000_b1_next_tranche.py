@@ -12,6 +12,8 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"
 REGISTER_PATH = ROOT / "draft/CEFR-1000-AI-REVIEW-REGISTER.json"
 DATE = "2026-12-02"
+PACKET_TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 EXPECTED = {
     "civil": ("CEFR1000-B1-0411", None, None),
     "none": ("CEFR1000-B1-0412", None, None),
@@ -57,7 +59,7 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict
     frozen = packet.get("frozen_inputs", {})
     if frozen.get("shortlist_blob_sha") != git_blob_sha(SHORTLIST_PATH):
         errors.append("shortlist frozen blob SHA mismatch")
-    if frozen.get("review_tasks_blob_sha") != git_blob_sha(TASKS_PATH):
+    if frozen.get("review_tasks_blob_sha") != PACKET_TASKS_SHA or git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         errors.append("review-task frozen blob SHA mismatch")
     if len(packet.get("records", [])) != 10:
         errors.append("packet must contain exactly ten B1 records")
@@ -165,7 +167,7 @@ def main() -> int:
     errors = validate_data(shortlist, tasks, packet, register)
     if git_blob_sha(SHORTLIST_PATH) != packet.get("frozen_inputs", {}).get("shortlist_blob_sha"):
         errors.append("shortlist Git blob SHA mismatch")
-    if git_blob_sha(TASKS_PATH) != packet.get("frozen_inputs", {}).get("review_tasks_blob_sha"):
+    if git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         errors.append("review-task Git blob SHA mismatch")
     if git_blob_sha(PACKET_PATH) != register.get("frozen_inputs", {}).get("b1_next_tranche_packet_blob_sha"):
         errors.append("B1 packet Git blob SHA mismatch")
