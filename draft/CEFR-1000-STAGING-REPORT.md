@@ -9,14 +9,27 @@
 
 “Written” means the provisional first-pass shortlist entry is present. It does not mean the entry is correct or approved.
 
-| Level | Written shortlist entries | Independent checks completed | Independently approved | Tasks with author-side source leads |
-|---|---:|---:|---:|---:|
-| A1 | 200 | 0 | 0 | 32 |
-| A2 | 200 | 0 | 0 | 15 |
-| B1 | 200 | 0 | 0 | 15 |
-| B2 | 200 | 0 | 0 | 23 |
-| C1 | 200 | 0 | 0 | 42 |
-| **Total** | **1,000** | **0** | **0** | **127** |
+| Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 10 | 10 | 0 | 0 | 0 | 32 |
+| A2 | 200 | 15 | 15 | 0 | 0 | 0 | 15 |
+| B1 | 200 | 10 | 10 | 0 | 0 | 0 | 15 |
+| B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
+| C1 | 200 | 30 | 30 | 0 | 0 | 0 | 42 |
+| **Total** | **1,000** | **75** | **75** | **0** | **0** | **0** | **127** |
+
+The separate AI Review Register now contains **75 source-packet-bound AI assessments**: A1 10, A2 15, B1 10, B2 10 and C1 30. All 75 remain **HOLD**; 925 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
+
+## Latest verified AI-review and release-preflight CI — 2 December 2026
+
+- [AI review-register integrity run 46836657694](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836657694) — **success** on commit `35df31887b63a27c68596e77e39e326f1859cb8d`. The source-bound validator reported 75 AI assessments (75 HOLD, 0 PASS), 925 pending, and no human/release approvals. The AI-register adversarial suite passed 32 tests; B2 28; A1 common-verb 32; A2 cross-publisher 47; B1 next-tranche 24; C1 cross-publisher 10; C1 third-tranche 13. Both C1 third-tranche audit and B1 source audit passed.
+- [AI-reviewed release-readiness run 46837064953](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46837064953) — **success** on commit `ac45ae401b70193d0f2021888066ec15e97510ab`. AI source-binding integrity, all five parallel A1–C1 structural jobs and the AI-profile staging-only assertion passed. The final AI-reviewed release evidence gate was **skipped** because this was a push/preflight run, not an authorized final verification.
+- [Five-level staging structural QA run 46836316353](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836316353) — **success** on commit `f6fae93b78af71d0bab2fb032bcd903f957b4213`.
+- [Intermediate AI release workflow run 46836786132](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836786132) failed because the workflow referenced C1 next-tranche test/audit files that do not exist. Those nonexistent targets were removed; the corrected workflow run 46837064953 passed.
+
+The latest C1 third-tranche audit now explicitly requires the packet to retain limitations that historical WordNet lineage is unrecovered, named-entity/homonym screening is not exhaustive, and independent human/audio/device/release signoff is not claimed. The B1 next-tranche audit's stale global count assertion was corrected from 65/935 to 75/925. The C1 third-tranche tests and audit were added to the AI-register workflow; C1 next- and third-tranche evidence checks are included only where actual scripts/tests exist.
+
+**Current release blockers remain:** 925 AI assessments pending; all 75 completed AI assessments held; 0 independently checked/approved; no final shortlist George/Emma audio candidates or ASR verification; no physical iPhone Safari evidence; no final-manifest browser regression; no measured Pages artifact/build/bandwidth headroom; no formal production-preservation hash receipt; no production deployment. Automated browser simulations do not establish physical iPhone testing.
 
 The review-task file contains 1,000 tasks, 254 source-URL references (183 unique URLs) across 127 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 42/99. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
