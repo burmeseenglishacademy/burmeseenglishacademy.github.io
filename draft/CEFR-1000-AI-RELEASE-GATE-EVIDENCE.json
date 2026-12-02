@@ -43,7 +43,20 @@
         "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
       ],
       "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved",
-      "latest_integrity_run": null
+      "latest_integrity_run": {
+        "run_id": 46818903667,
+        "job_id": 143247376229,
+        "conclusion": "success",
+        "tested_commit_sha": "e9af05c29af2eb90e71f610ec7900f1f844b4e89",
+        "ai_register_adversarial_tests": 26,
+        "b2_source_integrity_tests": 28,
+        "a1_source_integrity_tests": 32,
+        "a2_source_integrity_tests": 47,
+        "b1_source_integrity_tests": 24,
+        "c1_source_integrity_tests": 10,
+        "c1_source_audit": "PASS",
+        "human_or_release_approvals_written": 0
+      }
     },
     "machine_audio_qa": {
       "status": "NOT_VERIFIED",
