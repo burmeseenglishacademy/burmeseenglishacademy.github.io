@@ -30,13 +30,15 @@
     "b2_third_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
     "b2_third_tranche_packet_blob_sha": "ef03f7c52b5b62e8102247502269b411758e05d5",
     "a1_common_verb_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
-    "a1_common_verb_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a"
+    "a1_common_verb_packet_blob_sha": "acf3b455549f75614c28514c1488735d52c4ec9a",
+    "a2_cross_publisher_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+    "a2_cross_publisher_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d"
   },
   "summary": {
     "total": 1000,
-    "ai_reviewed": 20,
-    "pending_ai_review": 980,
-    "ai_reviewed_hold": 20,
+    "ai_reviewed": 30,
+    "pending_ai_review": 970,
+    "ai_reviewed_hold": 30,
     "ai_reviewed_pass": 0,
     "release_eligible": 0
   },
@@ -49,9 +51,9 @@
     },
     "A2": {
       "total": 200,
-      "ai_reviewed": 0,
-      "pending": 200,
-      "hold": 0
+      "ai_reviewed": 10,
+      "pending": 190,
+      "hold": 10
     },
     "B1": {
       "total": 200,
@@ -5212,18 +5214,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/team",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "a group of people who play a sport or game together against another group",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "team n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "HOLD",
+            "finding": "The definition combines a sports team and a work group. Cambridge labels the sports sense A2 and the work-group sense B1; the Monday-meeting example selects the latter."
+          },
+          "myanmar_meaning": {
+            "status": "HOLD",
+            "finding": "အသင်း often fits sport, while အဖွဲ့ is broader and fits a work group. The current example needs the work-group sense."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "Our team meets every Monday morning is grammatical; singular collective agreement is natural in British English when the team is viewed as one unit, but the example selects the B1 work-group sense."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge's A2 label applies to the sports-team sense, not the B1 work-team sense used in the example. Oxford lists team noun at A1, which is headword/POS guidance only."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Keep the A2 sports team separate from the B1 group of people working together; the definition and example currently cross these senses."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The form is a common noun here; no exhaustive team-name/proper-name scan is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The selected sense/example mismatch and Oxford A1 headword/POS difference remain unresolved."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/team",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "a group of people who play a sport or game together against another group",
+            "search_extract": "a group of people who play a sport or game together against another group of players",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "team n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "team n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 3,
+            "pdf_line": 775,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Either use an A2 sports-team definition/example or reconsider the B1 work-group sense; keep အသင်း and အဖွဲ့ context-sensitive.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0208",
@@ -5248,18 +5345,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/someone",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "an unspecified person whose identity is unknown or unimportant",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "someone pron. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition accurately describes an unspecified person whose identity is unknown or not important."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "တစ်စုံတစ်ယောက် is a natural neutral gloss and should not imply a particular known person."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Someone left an umbrella on the bus is grammatical; the indefinite pronoun takes a singular verb."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the indefinite-pronoun sense A2; Oxford lists someone pronoun at A1. Oxford is headword/POS evidence, not exact-sense evidence."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Keep the core indefinite-person use distinct from someone else and the less common important-person sense; someone is not normally used in ordinary negatives and questions."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet mapping or derivation chain is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "This is an ordinary pronoun in context; a full lexical and named-entity surface audit is not claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The Cambridge A2 versus Oxford A1 headword/POS difference remains unresolved and Cambridge direct page access was not confirmed."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/someone",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "an unspecified person whose identity is unknown or unimportant",
+            "search_extract": "used to refer to a person when you do not know who they are or when it is not important who they are",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "someone pron. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "someone pron.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 3,
+            "pdf_line": 724,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Keep the neutral indefinite-pronoun meaning and singular agreement. Resolve Cambridge A2 versus Oxford A1 headword/POS difference before a level decision.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0209",
@@ -5324,18 +5516,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/company",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "an organisation that sells goods or services",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "company n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition selects the business organisation that sells goods or services and matches the example."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ကုမ္ပဏီ is precise for a business organisation. လုပ်ငန်း is broader and should not be treated as an exact synonym in every context."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "She works for a small company is grammatical and idiomatic; a is required for the singular count noun."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the business-organisation sense A2, while Oxford lists company noun at A1. Oxford is headword/POS guidance only; the discrepancy needs adjudication."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Cambridge companionship is a separate B2 sense and must not be merged with the A2 business sense."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The lowercase common-noun use is clear in the example, but exhaustive organisation/name screening is not complete."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The Cambridge exact-sense A2 extract conflicts with Oxford A1 headword/POS placement; neither is universal certification."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/company",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "an organisation that sells goods or services",
+            "search_extract": "an organization that sells goods or services",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "company n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "company n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 1,
+            "pdf_line": 164,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Do not change the provisional level automatically. Resolve Cambridge A2 exact business-sense versus Oxford A1 headword/POS guidance; keep B2 companionship separate.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0212",
@@ -5460,18 +5747,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/change",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "to become different or make someone or something become different",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "change v., n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "To make or become different is a valid A2 sense definition, but it does not describe the switch-from-one-thing-to-another use in the current meeting-time example."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ပြောင်းလဲသည် fits becoming different. In this example, အချိန်ကို ပြောင်းသည် is more natural and can select the separate switch sense."
+          },
+          "example_sentence": {
+            "status": "HOLD",
+            "finding": "We need to change the meeting time is grammatical, but Cambridge gives the meeting/interview-time pattern under its A1 switch-from-one-thing-to-another sense, not the selected A2 become-different sense."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the become/make-different verb sense A2; the current example selects an A1 switch sense. Oxford lists change verb at A1 as headword/POS evidence."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Keep A2 become/make-different distinct from A1 switch/exchange, A2 clothes/journey/money senses and the separate B1 exchange-in-shop sense."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The lowercase form is an ordinary verb in context; exhaustive name/homograph screening is not claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The example does not securely instantiate the selected A2 sense; publisher headword-level evidence is not exact-sense proof."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/change",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "to become different or make someone or something become different",
+            "search_extract": "to become different, or to make someone or something become different",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "change v., n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "change v., n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 1,
+            "pdf_line": 138,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Replace the example with one that clearly means make/become different, or re-evaluate the intended sense; do not transfer the A2 label to the A1 switch sense.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0218",
@@ -5576,18 +5958,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/job",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "regular work done to earn money",
           "source_cefr_label": "A1",
-          "evidence_status": "EXPLICIT_CEFR_MISMATCH_REQUIRES_INDEPENDENT_ADJUDICATION",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "job n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "HOLD",
+            "finding": "The definition and example select paid employment, which Cambridge labels A1. Cambridge's A2 job sense is a piece of work/task, not regular paid employment."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "အလုပ်အကိုင် is natural for paid employment. The distinct A2 task sense would need wording such as လုပ်စရာအလုပ် or တာဝန် depending on context."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "She found a new job in a factory is grammatical and natural, but it instantiates the A1 paid-employment sense."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels paid employment A1 and a separate piece-of-work sense A2. Oxford lists job noun at A1; the provisional A2 placement is unsupported for the selected sense."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Keep the A1 employment sense separate from the A2 piece-of-work/task sense and the B2 responsibility sense."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The form is a common noun here; no exhaustive named-entity scan is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Both the Cambridge exact-sense label and Oxford headword/POS listing challenge the provisional A2 placement."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/job",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "regular work done to earn money",
+            "search_extract": "the regular work that you do in order to earn money",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "job n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "job n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 2,
+            "pdf_line": 415,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Either select the A2 piece-of-work/task sense with a matching definition/example, or reconsider the provisional A2 level for the current paid-employment sense.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0223",
@@ -5732,18 +6209,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/area",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "a region of a country or city",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "area n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "HOLD",
+            "finding": "The definition blends a region with a designated part of a place. Cambridge's A2 region sense differs from the B1 designated-purpose sense selected by the current example."
+          },
+          "myanmar_meaning": {
+            "status": "HOLD",
+            "finding": "နေရာဒေသ fits a region; ဧရိယာ can sound measured or technical. The current reserved-visitors example needs wording for a designated space."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "This area is reserved for visitors is grammatical present-simple passive, but it selects a designated-purpose area rather than the Cambridge A2 region sense."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the region sense A2 and the designated-purpose part sense B1; Oxford lists area noun at A1. The current example does not instantiate the selected A2 sense."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Separate A2 region from B1 designated part of a building/land and B2 subject/activity area; the shortlist currently blends these senses."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The entry is an ordinary noun; exhaustive place-name and named-entity screening is not complete."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The current example selects a different Cambridge sense/level and Oxford headword/POS placement is A1."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/area",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "a region of a country or city",
+            "search_extract": "a region of a country or city",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "area n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "area n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 1,
+            "pdf_line": 41,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Either replace the example with a genuine regional A2 example or reconsider the intended B1 designated-purpose sense; do not blend both.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0230",
@@ -5820,7 +6392,6 @@
         "example_sentence": "I thought it was Tuesday, but it is actually Wednesday."
       },
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/dictionary/english/actually",
         "https://dictionary.cambridge.org/dictionary/learner-english/actually",
         "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
       ],
@@ -5829,18 +6400,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/actually",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "truth of a situation",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "actually adv. is listed under Oxford A2; headword/POS evidence only.",
+          "source_cefr_label": "A2",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The definition and example select the Cambridge A2 truth-of-a-situation use; the example corrects an earlier belief."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "တကယ်တော့ is natural for clarification/correction. အမှန်တကယ် can add stronger factual emphasis; the two should not be treated as interchangeable in every context."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "I thought it was Tuesday, but it is actually Wednesday is grammatical and natural; actually modifies the correction."
+          },
+          "exact_sense_cefr": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Cambridge labels this truth use A2; Oxford lists actually adverb at A2. Oxford is headword/POS evidence, not exact-sense certification; Cambridge direct page access was not confirmed."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Keep the B1 surprise and B2 polite disagreement/correction uses separate from the current A2 truth example."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or derivation chain is established for this row."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The form is used as an ordinary adverb here; this is not an exhaustive title, brand, name or homograph screen."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The publisher extracts support A2, but Cambridge direct-page access was not confirmed."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/actually",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "truth of a situation",
+            "search_extract": "used when you are saying what is the truth of a situation",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "actually adv. is listed under Oxford A2; headword/POS evidence only.",
+            "search_extract": "actually adv.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 4,
+            "pdf_line": 929,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Retain the A2 truth/correction use and current example; keep B1 surprise and B2 polite-disagreement uses separate. Reconfirm the Cambridge source observation when direct access is available.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0234",
@@ -5945,18 +6611,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/story",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "a description of a series of real or imaginary events intended to entertain",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "story n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "The definition and funny-story example fit the narrative sense; adding intended to entertain would more closely match Cambridge's A2 wording."
+          },
+          "myanmar_meaning": {
+            "status": "HOLD",
+            "finding": "ပုံပြင် can imply fiction, while ဇာတ်လမ်း can cover real or imaginary events. The paired gloss needs a fluent Myanmar choice for the broader sense."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "My grandmother told us a funny story is grammatical and natural; tell + indirect object + direct object is correct."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the narrative noun sense A2; Oxford lists story noun at A1. Oxford is headword/POS evidence only."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Keep narrative story separate from newspaper report, a potentially untrue explanation, and the US building-floor spelling storey."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet mapping or source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The common-noun use is clear in the example, but no exhaustive named-entity/homograph screen is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The Cambridge/Oxford publisher difference and Myanmar scope require resolution."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/story",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "a description of a series of real or imaginary events intended to entertain",
+            "search_extract": "a description of a series of real or imaginary events which is intended to entertain people",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "story n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "story n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 3,
+            "pdf_line": 750,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Preserve real-or-imaginary narrative scope; consider ဇာတ်လမ်း as the broader Myanmar gloss and resolve Cambridge A2 versus Oxford A1 headword/POS.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0239",
@@ -5981,18 +6742,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/health",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "the condition of a person's body",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "health n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "HOLD",
+            "finding": "The shortlist definition adds mind, while the Cambridge A2 sense captured in the packet is the condition of a person's body; the definition is broader than the cited exact sense."
+          },
+          "myanmar_meaning": {
+            "status": "HOLD",
+            "finding": "ကျန်းမာရေး is the concise natural gloss. The longer ကိုယ်စိတ်ကျန်းမာမှုအခြေအနေ adds a mind component not present in the selected Cambridge A2 wording."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Regular sleep is important for good health is grammatical and natural; health is uncountable in this phrase."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the body-condition sense A2; Oxford lists health noun at A1. Oxford is headword/POS evidence only."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Keep the metaphorical financial/organisational health use separate from the physical-health noun sense."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet mapping or original derivation chain is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The entry is a common noun here; no exhaustive proper-name or title scan is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The English definition/gloss scope and publisher-level difference remain unresolved."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/health",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "the condition of a person's body",
+            "search_extract": "the condition of your body",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "health n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "health n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 2,
+            "pdf_line": 362,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Narrow the English definition to the body-condition sense and simplify the Myanmar gloss; adjudicate Cambridge A2 versus Oxford A1 headword/POS.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0240",
@@ -6057,18 +6913,113 @@
       ],
       "evidence_refs": [
         {
-          "source_name": "Cambridge Learner's Dictionary",
+          "source_name": "Cambridge University Press",
           "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/information",
           "observed_on": "2026-12-02",
           "exact_sense_summary": "facts about a situation, person or event",
           "source_cefr_label": "A2",
-          "evidence_status": "EXPLICIT_CEFR_MATCH_WITH_SENSE_OR_CROSS_PUBLISHER_RISK",
-          "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
+          "evidence_status": "EXPLICIT_CEFR_MATCH",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
           "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "information n. is listed under Oxford A1; headword/POS evidence only.",
+          "source_cefr_label": "A1",
+          "evidence_status": "HEADWORD_POS_ONLY",
+          "source_observation_type": "DIRECT_OPENED_PDF_TEXT",
+          "direct_page_inspection": true
         }
       ],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the pinned A2 shortlist snapshot and dated Cambridge/Oxford source packet; not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "Facts or details that help someone understand something broadly fits the selected facts-about-a-situation sense; a more concise definition may be preferable."
+          },
+          "myanmar_meaning": {
+            "status": "HOLD",
+            "finding": "သတင်းအချက်အလက် is understandable, while အချက်အလက် may be more concise for facts/details. သိရှိရန်အချက်အလက် sounds heavier and needs fluent Myanmar review."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "The notice gives information about the new bus route is grammatical and natural. Information is uncountable; do not use an in this construction."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge labels the selected facts/details noun sense A2; Oxford lists information noun at A1. Oxford is headword/POS guidance only."
+          },
+          "cross_level_conflict": {
+            "status": "REVIEWED_WITH_LIMITATION",
+            "finding": "Information is uncountable in this sense; use a piece of information for one item rather than pluralising information."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or derivation chain is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "The form is an ordinary uncountable noun in this example; no exhaustive named-entity screen is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The Cambridge A2/Oxford A1 difference remains unresolved."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "271c1f45c8027731968b955abbea4284daefbc8d",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/information",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "facts about a situation, person or event",
+            "search_extract": "facts about a situation, person, event, etc",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_HTTP_403",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "The Oxford 3000 by CEFR level",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "exact_sense_summary": "information n. is listed under Oxford A1; headword/POS evidence only.",
+            "search_extract": "information n.",
+            "capture_method": "DIRECT_OPENED_PDF_TEXT",
+            "direct_page_access": "CONFIRMED",
+            "pdf_page": 2,
+            "pdf_line": 401,
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "Retain uncountable grammar and consider the concise Myanmar gloss အချက်အလက်; adjudicate Cambridge A2/Oxford A1 without treating Oxford headword/POS as exact-sense proof.",
+        "limitations": [
+          "Cambridge source observations are official publisher search-index extracts; direct page access was not confirmed for this tranche (HTTP 403).",
+          "Oxford word-list evidence is headword/POS-level placement, not exact-sense CEFR certification; publisher differences are not automatic releveling instructions.",
+          "No historical WordNet synset mapping or complete original-source lineage is established for these entries.",
+          "Named-entity screening is not exhaustive; no project-wide person/place/brand/title/organisation/homograph audit is claimed.",
+          "This AI assessment is not independent human review, fluent Myanmar signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-A2-0243",

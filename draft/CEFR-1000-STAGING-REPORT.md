@@ -838,11 +838,11 @@ A separate, read-only register is now present:
 | Level | Total | AI-reviewed | Pending AI review | AI-reviewed holds | AI-reviewed pass |
 |---|---:|---:|---:|---:|---:|
 | A1 | 200 | 10 | 190 | 10 | 0 |
-| A2 | 200 | 0 | 200 | 0 | 0 |
+| A2 | 200 | 10 | 190 | 10 | 0 |
 | B1 | 200 | 0 | 200 | 0 | 0 |
 | B2 | 200 | 10 | 190 | 10 | 0 |
 | C1 | 200 | 0 | 200 | 0 | 0 |
-| **Total** | **1,000** | **20** | **980** | **20** | **0** |
+| **Total** | **1,000** | **30** | **970** | **30** | **0** |
 
 The first B2 AI tranche covers **broad, heavily, hide, print, reporting, closely, constantly, contest, hardly** and **motor**. All ten remain on AI editorial hold because the tranche found exact-sense CEFR conflicts, a missing CEFR label, source-access limitations or bilingual refinements.
 
@@ -887,10 +887,22 @@ The ten assessments are stored in the separate AI register and bound to `draft/C
 
 The existing staging generator maps the 1,000-word list to **1,996 distinct text passages** because some headword/example strings are exact duplicates. With George and Emma, that is **3,992 unique physical recordings**, while the manifest must map all **2,000 headword/example uses per voice** (4,000 voice-use slots). The current human gate's flat 4,000-physical-clip expectation should be replaced in the AI profile by unique-file counts plus complete use-to-file mapping; it must not generate duplicate MP3s just to satisfy a misleading count.
 
-The existing full-audio candidate workflow is staging-only and technically validates MP3 format, decode and SHA-256. No audio candidate has been generated yet. Generation is deferred while the 20 AI editorial holds remain unresolved, because changes to the English/Myanmar translation/example text would make the candidate stale. Once the source text is stable, the existing 16-shard Kokoro workflow can produce the 3,992 unique George/Emma MP3 candidates without touching production assets. The AI profile still needs an automated speech-recognition/transcript and media-integrity gate; those checks are not human listening signoff and must be labelled accordingly.
+The existing full-audio candidate workflow is staging-only and technically validates MP3 format, decode and SHA-256. No audio candidate has been generated yet. Generation is deferred while the 30 AI editorial holds remain unresolved, because changes to the English/Myanmar translation/example text would make the candidate stale. Once the source text is stable, the existing 16-shard Kokoro workflow can produce the 3,992 unique George/Emma MP3 candidates without touching production assets. The AI profile still needs an automated speech-recognition/transcript and media-integrity gate; those checks are not human listening signoff and must be labelled accordingly.
 
 ### AI-reviewed release policy
 
 The separate policy is recorded in `draft/CEFR-1000-AI-RELEASE-POLICY.md`. Manual independent review, human listening and physical iPhone review are not prerequisites for the selected AI-reviewed profile, but their absence must be disclosed. Automated editorial coverage, machine audio QA, desktop/mobile browser regression, actual GitHub Pages measurements, production-asset preservation hashes and deployment verification remain required. No merge, public deployment, main-branch change or production-asset modification was performed.
 
-**Current decision:** STAGING ONLY. AI review is 20/1,000; 20 holds remain unresolved; 980 entries are still pending AI review; 0 entries are release-eligible.
+**Current decision:** STAGING ONLY. AI review is 30/1,000; 30 holds remain unresolved; 970 entries are still pending AI review; 0 entries are release-eligible.
+
+
+### A2 cross-publisher AI review tranche (2 December 2026)
+
+Ten A2 entries have now been assessed against the existing dated Cambridge/Oxford packet: **actually, company, someone, health, information, story, area, team, change** and **job**. All ten remain `AI_REVIEWED_HOLD`.
+
+Key findings:
+- Publisher-level differences: Cambridge A2 exact-sense labels versus Oxford A1 headword/POS placements for company, someone, health, information, story, area and team. These are not automatic releveling instructions.
+- Sense/example mismatches: area and team examples select B1 uses; change's meeting-time example selects the A1 switch sense; job's paid-employment sense is A1 while a separate task sense is A2.
+- Bilingual refinements: health's definition/gloss adds a mind component beyond the selected body-condition sense; story needs a Myanmar gloss broad enough for real and imagined narratives; information should preserve uncountable grammar and may use the concise gloss အချက်အလက်.
+
+The Cambridge observations remain official search-index extracts with direct page access unconfirmed (HTTP 403); Oxford word-list evidence is headword/POS only. No historical WordNet mapping, exhaustive named-entity screen or independent signoff is claimed. The shortlist and canonical human-review tasks remain unchanged.

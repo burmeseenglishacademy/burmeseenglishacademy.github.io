@@ -9,6 +9,9 @@ on:
       - 'draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json'
       - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json'
+      - 'tests/test_cefr1000_a2_cross_publisher.py'
+      - 'scripts/qa/audit_cefr1000_a2_cross_publisher.py'
       - 'tests/test_cefr1000_a1_common_verb_exact_sense.py'
       - 'scripts/qa/validate_cefr1000_ai_review_register.py'
       - 'tests/test_cefr1000_ai_review_register.py'
@@ -34,3 +37,7 @@ jobs:
         run: python tests/test_cefr1000_b2_third_tranche.py
       - name: Run A1 common-verb source integrity suite
         run: python tests/test_cefr1000_a1_common_verb_exact_sense.py
+      - name: Run A2 cross-publisher source integrity suite
+        run: python tests/test_cefr1000_a2_cross_publisher.py
+      - name: Audit A2 cross-publisher packet provenance and pending-state boundary
+        run: python scripts/qa/audit_cefr1000_a2_cross_publisher.py
