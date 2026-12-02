@@ -4,8 +4,8 @@ Observed: 2026-12-02
 Scope: CEFR-1000 only. Ten provisional C1 rows, task IDs CEFR1000-C1-0826–0835.
 Status: author-side source research and AI assessment only; not independent verification or CEFR approval.
 Frozen shortlist: 475e68ae17ab97bd937e73e5ce4794e0dcd76551
-Frozen review tasks: 2a4a098a23910ebdf56d1507fe4794e0dcd76551
-Source starter: b04dd85db5cfae131c25aa4a73109778991b6fdc
+Frozen review tasks: 2a4a098a23910ebdf56d1507fe69e5d822848477
+Source starter: b04dd85db5cfae131c25aa4c73109778991b6fdc
 
 ## Findings
 
