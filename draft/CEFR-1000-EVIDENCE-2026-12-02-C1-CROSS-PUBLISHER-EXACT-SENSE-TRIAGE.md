@@ -39,7 +39,7 @@ Source starter: b04dd85db5cfae131c25aa4a73109778991b6fdc
 
 All observations were collected on 2026-12-02 from official Cambridge and Oxford resources. Cambridge evidence is from official search-result extracts; direct Cambridge page access was not confirmed. Oxford's static Oxford 5000 PDF was directly inspected. Oxford wordlist markers are headword/POS evidence only, not exact-sense CEFR proof. The PDF is a static list snapshot, not universal CEFR certification.
 
-The packet contains 12 unique source URLs. One entry has aligned Cambridge C1 and Oxford C1 markers (burden); seven have lower-level or cross-publisher conflicts (asset, civilian, controversial, discipline, dominant, furthermore, invasion); two have no captured Cambridge exact-sense CEFR label (charter, coalition). These counts describe only this ten-row tranche. No CEFR inference is made from an absent label.
+The packet contains 12 unique source URLs. One entry has aligned Cambridge C1 and Oxford C1 markers (burden); seven have lower-level or cross-publisher conflicts (asset, civilian, controversial, discipline, dominant, furthermore, invasion); three have no captured Cambridge exact-sense CEFR label (charter, coalition, dominant). These counts describe only this ten-row tranche. No CEFR inference is made from an absent label.
 
 No historical WordNet synset mapping, exhaustive named-entity screening, independent reviewer identity, independent signoff, or release approval is claimed. All ten canonical rows remain on editorial hold. The separate AI register records AI assessments only; it does not alter the canonical shortlist or human review tasks.
 
