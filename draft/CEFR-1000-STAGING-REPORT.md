@@ -1817,3 +1817,13 @@ CI diagnosis: run 46934659643 executed on commit 825bc8f128d964e80b27190c734a568
 Current author-side source leads are 150 task IDs, 300 URL references and 207 unique URLs: A1 32/52, A2 21/44, B1 15/17, B2 23/54, C1 59/133. AI Review Register remains 105 AI-reviewed / 105 HOLD / 895 pending / AI PASS 0.
 
 Inventory remains A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. All 1,000 remain on editorial hold. Independent review, full George/Emma British headword/example audio and real listening receipts, final browser/mobile evidence, physical iPhone Safari review, dated GitHub Pages measurements, confirmed production deployment and formal hash-matched preservation receipts for 54 lessons, the separate IELTS bank, established production audio and privacy remain outstanding. Staging only.
+
+
+Implementation commits for the 2026-12-03 A2 temporal/quantifier tranche:
+- Research JSON: f05428e2905c2e40c6276187e787d6a89622b9c4
+- Companion notes: 2276c6b9861a41a88265f155b825ef738abc0f15
+- Auditor initial commit: 76a079b8d75a886d3eb164ca63f42be87d4b1145
+- Adversarial tests: 0d0891108fd9b8eb328b6dcd5ec70c0ce57242b0
+- Workflow integration: 393a1560941633000487afb231d502d5a711f07b
+- Auditor escape correction: 5f499119eb9bd5b9d3f3fd13281a7eb2c9c55b91
+- This report update is the current staging record; no new Actions run record was returned for the research, workflow or auditor-fix commits. The new 30-test suite and auditor are authored but NOT CI-verified. Do not claim PASS until an actual run and logs are available.
