@@ -12,7 +12,7 @@ TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-03-B2-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "dbf5ba31fdec1d07e19dff23ca7625faec41d915"
-PACKET_SHA = "be0dda7ad1b8525a01faefeb53d3d9922c6bdba6"
+PACKET_SHA = "12b4b611350a13b0c74d24e97f8cb8fd242af80f"
 DATE = "2026-12-03"
 PACKET_REL = "draft/CEFR-1000-EVIDENCE-2026-12-03-B2-PUBLISHER-LEVEL-AND-SENSE-CONFLICTS-TRIAGE.json"
 EXPECTED = {
@@ -117,7 +117,9 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
     boundary = packet.get("release_boundary", {})
     required_boundary = {
         "editorial_hold": True, "independent_approvals": 0,
-        "shortlist_or_task_level_changes": False, "review_flags_promoted": False,
+        "shortlist_rows_changed": False, "shortlist_level_assignments_changed": False,
+        "review_task_statuses_changed": False, "review_task_reviewer_fields_changed": False,
+        "review_task_metadata_updated": True, "review_flags_promoted": False,
         "audio_generated_or_listened": False, "physical_iphone_safari_review": False,
         "production_deployment": False,
     }
