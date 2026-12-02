@@ -112,6 +112,8 @@ def validate_data(shortlist: dict, tasks: dict, packet: dict) -> list[str]:
         cam = [o for o in obs if o.get("publisher") == "Cambridge University Press"]
         if not cam or not any(o.get("source_url") == cambridge_url and o.get("label_scope") == "EXACT_SENSE_CEFR" for o in cam):
             errors.append(f"{word}: Cambridge exact-sense source missing")
+        if any(o.get("source_url") != cambridge_url for o in cam):
+            errors.append(f"{word}: Cambridge source URL mismatch across exact/alternate senses")
         if {o.get("cefr_label") for o in cam if o.get("label_scope") == "EXACT_SENSE_CEFR"} != EXPECTED_CAMBRIDGE_LEVELS[word]:
             errors.append(f"{word}: Cambridge exact-sense level set mismatch")
         for o in obs:
