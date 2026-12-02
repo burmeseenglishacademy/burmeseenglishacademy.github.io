@@ -13,6 +13,12 @@ from validate_cefr1000_ai_review_register import (
 
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json"
 DATE = "2026-12-02"
+ALLOWED_OBSERVATION_DATES = {"2026-11-02", "2026-12-01", "2026-12-02"}
+HISTORICAL_PACKETS = {
+    "draft/CEFR-1000-C1-SIX-UPGRADE-LEGALLY-SLAVERY-PERMIT-WARRANT-CENSUS-2026-11-02.json": "485ba9bd42d5f2cee6e5e7353fee0f96ddb9f070",
+    "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-RACISM-SPY-TREASURY-TRIAGE.json": "dbe59c40f7a20b760828250896ec01c7c7995777",
+    "draft/CEFR-1000-EVIDENCE-2026-12-01-C1-SPY-SACRED-LEGENDARY-POS-SENSE-TRIAGE.json": "7f6920006eff3712ce364f880bfe0f40f48f79d7",
+}
 EXPECTED = {
     "terrorism": ("CEFR1000-C1-0821", "B2"),
     "treasury": ("CEFR1000-C1-0822", None),
@@ -105,7 +111,7 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
         if not observations:
             errors.append(f"{word}: source observations are missing")
         for obs in observations:
-            if not str(obs.get("source_url", "")).startswith("https://") or obs.get("observed_on") != DATE:
+            if not str(obs.get("source_url", "")).startswith("https://") or obs.get("observed_on") not in ALLOWED_OBSERVATION_DATES:
                 errors.append(f"{word}: invalid source URL or observation date")
             if obs.get("independent_review") is not False:
                 errors.append(f"{word}: source observation cannot claim independent review")
@@ -140,6 +146,23 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
         expected_dates = list(dict.fromkeys(o.get("observed_on") for o in observations if o.get("observed_on")))
         if ai.get("source_evidence_urls") != expected_urls or ai.get("source_observed_on") != expected_dates:
             errors.append(f"{word}: AI source URL/date register differs from packet")
+    if packet.get("counts", {}).get("historical_observations") != 7:
+        errors.append("packet historical-observation count mismatch")
+    for row in records:
+        for obs in row.get("source_observations", []):
+            historical_path = obs.get("historical_packet_path")
+            if historical_path:
+                if HISTORICAL_PACKETS.get(historical_path) != obs.get("historical_packet_blob_sha"):
+                    errors.append(f"{row.get('headword')}: historical packet provenance SHA mismatch")
+    treasury = next((r for r in records if r.get("headword") == "treasury"), {})
+    treasury_obs = treasury.get("source_observations", [])
+    if not any(o.get("surface_form") == "the Treasury" for o in treasury_obs):
+        errors.append("treasury capitalization/named-institution surface risk is missing")
+    if not any(o.get("topic_tags") and "Money C2" in o.get("topic_tags", []) and o.get("cefr_label") is None for o in treasury_obs):
+        errors.append("treasury Money C2 topic tag must remain explicitly non-CEFR")
+    warrant = next((r for r in records if r.get("headword") == "warrant"), {})
+    if not any(o.get("direct_page_access") == "CONFIRMED_DIRECT_PAGE_OPEN" and o.get("line_range_start") == 88 and o.get("cefr_label") is None for o in warrant.get("source_observations", [])):
+        errors.append("historical direct Oxford warrant page observation is missing")
     if register.get("summary", {}).get("ai_reviewed") != 85 or register.get("summary", {}).get("pending_ai_review") != 915:
         errors.append("AI register summary must be 85 reviewed and 915 pending")
     if register.get("counts_by_level", {}).get("C1") != {"total": 200, "ai_reviewed": 40, "pending": 160, "hold": 40, "pass": 0}:
