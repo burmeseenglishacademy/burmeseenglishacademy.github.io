@@ -1,0 +1,735 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Ten B1 provisional entries were assessed against official Cambridge exact-sense/search extracts and Oxford dictionary/wordlist extracts. The packet records exact-sense and POS scope, publisher disagreements, Myanmar and example risks, and unresolved source limitations. It does not approve or relevel entries.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe4794e0dcd76551",
+    "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge/Oxford search-result extracts and indexed dictionary/wordlist snippets. Direct opening of Oxford PDF and some dictionary pages was not verified in this run; no direct-page inspection is claimed.",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true,
+    "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN"
+  },
+  "reference_sources": {
+    "cambridge": "https://dictionary.cambridge.org/",
+    "oxford_wordlists": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_static_pdf": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+    "wordnet": "https://wordnet.princeton.edu/"
+  },
+  "counts": {
+    "records": 10,
+    "clear_b1_alignment": 1,
+    "challenged_b1_lane_entries": 6,
+    "entries_without_captured_exact_sense_cefr_label": 3,
+    "independent_approvals": 0,
+    "unique_packet_source_urls": 18
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "No historical WordNet synset mapping or source lineage is established for these rows. Do not infer CEFR from synset order, sense frequency or version-specific ordering."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "No project-wide named-entity, title, brand or homonym scan is claimed."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_SENSE_NOTES_ONLY",
+    "conflicts": [
+      "civil",
+      "ship",
+      "worst",
+      "band",
+      "fan",
+      "operation",
+      "organization"
+    ],
+    "rule": "Only this ten-entry tranche was assessed; this is not a project-wide duplicate or cross-level conflict audit."
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-B1-0411",
+      "headword": "civil",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 51,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Connected with ordinary citizens rather than the military.",
+      "shortlist_myanmar_meaning": "အရပ်ဘက်ဆိုင်ရာ",
+      "shortlist_example": "The group works to protect civil rights.",
+      "candidate_level_assessment": "HOLD: no exact-sense CEFR label captured. The example 'civil rights' is not a clean illustration of the ordinary-citizens-versus-military definition; it selects a distinct legal/political collocation.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/civil",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "Adjective relating to ordinary people or things in a country, rather than military or religious organizations.",
+          "search_extract": "relating to the ordinary people or things in a country and not to military or religious organizations",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn783410search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/civil",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "Oxford distinguishes people/country, state-versus-military/religion, civil-law and polite senses; its page includes a B2 topic marker for the state-versus-religion/armed-forces sense, not a CEFR label for this row's selected people/country sense.",
+          "search_extract": "connected with the people who live in a country; separate sense: connected with the state rather than religion or armed forces (B2 topic marker)",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn189772search1",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အရပ်ဘက်ဆိုင်ရာ",
+        "observation": "The definition is broadly understandable but the example 'civil rights' selects a distinct legal/political collocation; it does not cleanly illustrate the intended ordinary-citizens-versus-military contrast.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The group works to protect civil rights.",
+        "grammar": "The definition is broadly understandable but the example 'civil rights' selects a distinct legal/political collocation; it does not cleanly illustrate the intended ordinary-citizens-versus-military contrast.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: no exact-sense CEFR label captured. The example 'civil rights' is not a clean illustration of the ordinary-citizens-versus-military definition; it selects a distinct legal/political collocation.",
+        "Civil has distinct people/country, state-versus-military/religion, civil-law and polite senses."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Connected with ordinary citizens rather than the military.",
+        "burmese_meaning": "အရပ်ဘက်ဆိုင်ရာ",
+        "example_sentence": "The group works to protect civil rights."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0412",
+      "headword": "none",
+      "part_of_speech": "pronoun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 54,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Not one person or thing from a group.",
+      "shortlist_myanmar_meaning": "တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိ",
+      "shortlist_example": "None of the boxes were damaged.",
+      "candidate_level_assessment": "HOLD: no CEFR level evidence captured. The pronoun sense is clear, but the example uses none of + plural noun and plural agreement; that is acceptable in informal English, while formal style may prefer a singular verb.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "English Grammar Today",
+          "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/none/",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "GRAMMAR_GUIDANCE_NO_CEFR_LABEL",
+          "exact_sense_summary": "Pronoun meaning not one or not any; Cambridge grammar guidance also distinguishes none from no one/nobody and explains none of.",
+          "search_extract": "None is the pronoun form of no. None means not one or not any.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn783410search6",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/none_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "Pronoun meaning not one of a group; not any.",
+          "search_extract": "not one of a group of people or things; not any",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn257396search14",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိ",
+        "observation": "The selected pronoun meaning is correct. Cambridge grammar guidance supports none = not one/not any and distinguishes it from no one/nobody.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "None of the boxes were damaged.",
+        "grammar": "The selected pronoun meaning is correct. Cambridge grammar guidance supports none = not one/not any and distinguishes it from no one/nobody.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: no CEFR level evidence captured. The pronoun sense is clear, but the example uses none of + plural noun and plural agreement; that is acceptable in informal English, while formal style may prefer a singular verb."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Not one person or thing from a group.",
+        "burmese_meaning": "တစ်ယောက်မျှ၊ တစ်ခုမျှ မရှိ",
+        "example_sentence": "None of the boxes were damaged."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0413",
+      "headword": "ship",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 55,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A large boat used to carry people or goods across water.",
+      "shortlist_myanmar_meaning": "သင်္ဘော",
+      "shortlist_example": "The ship arrived at the port this morning.",
+      "candidate_level_assessment": "HOLD: the selected noun sense is labelled A2 by Cambridge and Oxford's headword/POS list; the B1 placement is unsupported by this evidence.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/ship",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A large boat that carries people or goods by sea.",
+          "search_extract": "A2: a large boat that carries people or goods by sea",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn737729search8",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 online wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=b1&list=ox3000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford online wordlist lists ship noun at A2; this is headword/POS evidence, not an exact-sense CEFR label.",
+          "search_extract": "ship noun — A2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn783410search4",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "သင်္ဘော",
+        "observation": "The selected sea-vessel noun definition and example align; no issue with the basic meaning.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The ship arrived at the port this morning.",
+        "grammar": "The selected sea-vessel noun definition and example align; no issue with the basic meaning.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: the selected noun sense is labelled A2 by Cambridge and Oxford's headword/POS list; the B1 placement is unsupported by this evidence."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A large boat used to carry people or goods across water.",
+        "burmese_meaning": "သင်္ဘော",
+        "example_sentence": "The ship arrived at the port this morning."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0414",
+      "headword": "worst",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 57,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "The least good or most unpleasant of a group.",
+      "shortlist_myanmar_meaning": "အဆိုးဆုံး",
+      "shortlist_example": "That was the worst storm of the year.",
+      "candidate_level_assessment": "HOLD: the selected adjective sense is labelled A2 by Cambridge and Oxford's headword/POS list; the B1 placement is unsupported by this evidence. Do not confuse adjective, adverb and noun levels.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/worst",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "Adjective, superlative of bad: lowest quality or most unpleasant, difficult or severe.",
+          "search_extract": "A2: superlative of bad; of the lowest quality, or the most unpleasant, difficult, or severe",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn396051search4",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 online wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford online wordlist lists worst adjective at A2; headword/POS evidence only.",
+          "search_extract": "worst adjective — A2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn106893search0",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အဆိုးဆုံး",
+        "observation": "The superlative adjective definition and storm example align; the level evidence, not the sentence, is the main issue.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "That was the worst storm of the year.",
+        "grammar": "The superlative adjective definition and storm example align; the level evidence, not the sentence, is the main issue.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: the selected adjective sense is labelled A2 by Cambridge and Oxford's headword/POS list; the B1 placement is unsupported by this evidence. Do not confuse adjective, adverb and noun levels.",
+        "Cambridge separately labels worst adverb B2 and noun B1; preserve the adjective POS boundary."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The least good or most unpleasant of a group.",
+        "burmese_meaning": "အဆိုးဆုံး",
+        "example_sentence": "That was the worst storm of the year."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0415",
+      "headword": "band",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 58,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A group of musicians who perform together.",
+      "shortlist_myanmar_meaning": "တေးဂီတအဖွဲ့",
+      "shortlist_example": "The band played at the school festival.",
+      "candidate_level_assessment": "HOLD: the music-group noun sense is A1 in Cambridge and Oxford headword/POS evidence; the B1 placement is too high on current evidence.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/band",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A group of musicians who play modern music together.",
+          "search_extract": "A1: a group of musicians who play modern music together",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn737729search12",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford 3000 by CEFR level lists band noun at A1; headword/POS evidence only.",
+          "search_extract": "band n. — A1",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn106893search62",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တေးဂီတအဖွဲ့",
+        "observation": "The music-group noun definition and school-festival example align naturally.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The band played at the school festival.",
+        "grammar": "The music-group noun definition and school-festival example align naturally.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: the music-group noun sense is A1 in Cambridge and Oxford headword/POS evidence; the B1 placement is too high on current evidence."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A group of musicians who perform together.",
+        "burmese_meaning": "တေးဂီတအဖွဲ့",
+        "example_sentence": "The band played at the school festival."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0416",
+      "headword": "fan",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 59,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A device that moves air to help cool a room or person.",
+      "shortlist_myanmar_meaning": "ပန်ကာ",
+      "shortlist_example": "She turned on the fan because the room was warm.",
+      "candidate_level_assessment": "HOLD: Cambridge labels the device sense B1, while Oxford lists the noun headword/POS at A2; the Oxford marker does not disambiguate device versus admirer. Retain a publisher conflict hold.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/fan?topic=enthusiasts",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A device with blades that turn quickly to move air around.",
+          "search_extract": "B1: an electric device with blades that turn quickly, used to move the air around",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn737729search4",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 online wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000?dataset=english&level=a2&list=ox3000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford online wordlist lists fan noun at A2; it does not disambiguate the device and admirer senses in this extract.",
+          "search_extract": "fan noun — A2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn189772search9",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "ပန်ကာ",
+        "observation": "The device sense, Myanmar gloss ပန်ကာ and example are aligned and natural.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "She turned on the fan because the room was warm.",
+        "grammar": "The device sense, Myanmar gloss ပန်ကာ and example are aligned and natural.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: Cambridge labels the device sense B1, while Oxford lists the noun headword/POS at A2; the Oxford marker does not disambiguate device versus admirer. Retain a publisher conflict hold.",
+        "Fan has a separate admirer sense; the Oxford headword/POS marker does not distinguish it from the device sense."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A device that moves air to help cool a room or person.",
+        "burmese_meaning": "ပန်ကာ",
+        "example_sentence": "She turned on the fan because the room was warm."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0417",
+      "headword": "lack",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 90,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "The state of not having enough of something needed.",
+      "shortlist_myanmar_meaning": "မလုံလောက်မှု၊ ချို့တဲ့မှု",
+      "shortlist_example": "A lack of sleep can make it difficult to concentrate.",
+      "candidate_level_assessment": "HOLD: Cambridge's B1 noun sense and Oxford's B1 noun headword/POS marker align with the selected noun. Still hold because the project's legacy WordNet lineage and exhaustive named-entity screening are unresolved; AI assessment is not approval.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/lack",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "The state of not having something or not having enough of it.",
+          "search_extract": "B1: not having something, or not having enough of something",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn396051search12",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 online wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/wordlists/oxford3000-5000?cc=us&selLanguage=en",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford online wordlist lists lack noun at B1; headword/POS evidence only.",
+          "search_extract": "lack noun — B1",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn189772search10",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "မလုံလောက်မှု၊ ချို့တဲ့မှု",
+        "observation": "The noun sense and Myanmar gloss are appropriate; 'A lack of sleep can make it difficult to concentrate' is grammatical and idiomatic.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "A lack of sleep can make it difficult to concentrate.",
+        "grammar": "The noun sense and Myanmar gloss are appropriate; 'A lack of sleep can make it difficult to concentrate' is grammatical and idiomatic.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: Cambridge's B1 noun sense and Oxford's B1 noun headword/POS marker align with the selected noun. Still hold because the project's legacy WordNet lineage and exhaustive named-entity screening are unresolved; AI assessment is not approval."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "The state of not having enough of something needed.",
+        "burmese_meaning": "မလုံလောက်မှု၊ ချို့တဲ့မှု",
+        "example_sentence": "A lack of sleep can make it difficult to concentrate."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0418",
+      "headword": "multiple",
+      "part_of_speech": "adjective",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 92,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "Involving more than one person or thing.",
+      "shortlist_myanmar_meaning": "တစ်ခုထက်ပိုသော၊ အများအပြားဖြစ်သော",
+      "shortlist_example": "The website supports multiple languages.",
+      "candidate_level_assessment": "HOLD: the captured Cambridge and Oxford dictionary entries support the broad adjective sense but supply no CEFR label. Do not infer B1 from a missing label.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/multiple",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "Adjective meaning involving many different people or things; no CEFR label was present in the captured extract.",
+          "search_extract": "involving many different people or things, or many different types of people or things",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn737729search11",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/multiple_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+          "exact_sense_summary": "Adjective meaning many in number or involving many different people or things; no CEFR label in captured entry extract.",
+          "search_extract": "many in number; involving many different people or things",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn257396search6",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "တစ်ခုထက်ပိုသော၊ အများအပြားဖြစ်သော",
+        "observation": "The definition and example are close; 'multiple languages' means several languages. Myanmar gloss could be shortened to 'ဘာသာစကားအများအပြား' in this context.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The website supports multiple languages.",
+        "grammar": "The definition and example are close; 'multiple languages' means several languages. Myanmar gloss could be shortened to 'ဘာသာစကားအများအပြား' in this context.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: the captured Cambridge and Oxford dictionary entries support the broad adjective sense but supply no CEFR label. Do not infer B1 from a missing label."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "Involving more than one person or thing.",
+        "burmese_meaning": "တစ်ခုထက်ပိုသော၊ အများအပြားဖြစ်သော",
+        "example_sentence": "The website supports multiple languages."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0419",
+      "headword": "operation",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 93,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "An activity or set of activities involved in running something.",
+      "shortlist_myanmar_meaning": "လုပ်ငန်းဆောင်ရွက်မှု",
+      "shortlist_example": "The warehouse operation begins at eight o'clock.",
+      "candidate_level_assessment": "HOLD: Cambridge's B1 learner sense 'an activity intended to achieve a particular purpose' is not identical to this row's ongoing business/warehouse-operations sense. Oxford lists operation noun at B2 at headword/POS scope. The current B1 claim is not supported for the selected sense.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/business-english/operation",
+          "observed_on": "2026-12-02",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_FOR_SELECTED_BUSINESS_SENSE",
+          "exact_sense_summary": "Operations: activities involved in a company producing goods or delivering services; the captured extract supplies no CEFR label.",
+          "search_extract": "the activities involved in a company producing goods or delivering services",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn737729search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 online wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford online wordlist lists operation noun at B2; headword/POS evidence only.",
+          "search_extract": "operation noun — B2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn189772search7",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "လုပ်ငန်းဆောင်ရွက်မှု",
+        "observation": "The current definition is broad; 'warehouse operation' is grammatical but can mean a particular organized activity or business unit. 'Warehouse operations' would more naturally express routine activities.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The warehouse operation begins at eight o'clock.",
+        "grammar": "The current definition is broad; 'warehouse operation' is grammatical but can mean a particular organized activity or business unit. 'Warehouse operations' would more naturally express routine activities.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: Cambridge's B1 learner sense 'an activity intended to achieve a particular purpose' is not identical to this row's ongoing business/warehouse-operations sense. Oxford lists operation noun at B2 at headword/POS scope. The current B1 claim is not supported for the selected sense.",
+        "Medical operation, organized operation, business operation and operation-as-working are separate senses; do not collapse them."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "An activity or set of activities involved in running something.",
+        "burmese_meaning": "လုပ်ငန်းဆောင်ရွက်မှု",
+        "example_sentence": "The warehouse operation begins at eight o'clock."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-B1-0420",
+      "headword": "organization",
+      "part_of_speech": "noun",
+      "shortlist_source": {
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 94,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc"
+      },
+      "shortlist_sense": "A group of people working together for a particular purpose.",
+      "shortlist_myanmar_meaning": "အဖွဲ့အစည်း",
+      "shortlist_example": "The organization provides free classes for adults.",
+      "candidate_level_assessment": "HOLD: Cambridge labels the selected group noun sense B1, while Oxford's current wordlist lists organization noun A2 at headword/POS scope. This is a real publisher-level discrepancy requiring editorial resolution.",
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/organization",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "exact_sense_summary": "A group of people who work together in an organized way for a shared purpose.",
+          "search_extract": "B1: a group of people who work together in an organized way for a shared purpose",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn396051search2",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000/5000 online wordlist",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "exact_sense_summary": "Oxford online wordlist lists organization noun at A2; headword/POS evidence only.",
+          "search_extract": "organization noun — A2",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+          "retrieval_ref": "turn189772search7",
+          "independent_review": false
+        }
+      ],
+      "myanmar_qa": {
+        "current_gloss": "အဖွဲ့အစည်း",
+        "observation": "The group noun definition and example are natural; the Myanmar gloss အဖွဲ့အစည်း is appropriate.",
+        "review_prompt": "AI assessment only. A fluent Myanmar editor has not independently reviewed this gloss."
+      },
+      "example_grammar_qa": {
+        "current_example": "The organization provides free classes for adults.",
+        "grammar": "The group noun definition and example are natural; the Myanmar gloss အဖွဲ့အစည်း is appropriate.",
+        "review_prompt": "AI assessment only. No independent English grammar or naturalness signoff is claimed."
+      },
+      "cross_level_and_sense_risks": [
+        "HOLD: Cambridge labels the selected group noun sense B1, while Oxford's current wordlist lists organization noun A2 at headword/POS scope. This is a real publisher-level discrepancy requiring editorial resolution."
+      ],
+      "shortlist_snapshot": {
+        "english_definition": "A group of people working together for a particular purpose.",
+        "burmese_meaning": "အဖွဲ့အစည်း",
+        "example_sentence": "The organization provides free classes for adults."
+      },
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
