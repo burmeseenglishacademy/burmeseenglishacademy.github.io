@@ -1909,3 +1909,27 @@ Read directly from the staging branch on 2026-12-03:
 - The two frozen files remain unchanged. New C1 note and A1 audit/test repairs are separate author-side documentation/QA changes.
 
 The prior known CI failures remain historical failures; no repaired result is inferred from code changes. All 1,000 entries remain editorial hold. Audio generation/listening, final approved-manifest browser/mobile regression, physical iPhone Safari evidence, hosting measurements, production deployment and production-asset preservation receipts remain outstanding. Staging only.
+
+
+## Additional stale-pin and task-provenance repairs — 3 December 2026
+
+Further job-log review found three distinct causes in the then-current staging runs:
+
+- C1 misconstrue audit job 143862557565 failed because its actual frozen review-task SHA pin still expected 2a4a098a23910ebdf56d1507fe69e5d822848477. The auditor now pins the actual unchanged task-manifest blob b69eb17ce4bef363c774024439c2e2f928e68500. Commit: bfd1ea20dfd2c5b0012ec8de0a604ce131253538.
+- AI review register integrity job 143862556838 failed because the register's frozen_inputs.review_tasks_blob_sha was stale. Updated only that provenance pointer to b69eb17ce4bef363c774024439c2e2f928e68500; AI review statuses, 105 HOLD rows, 895 pending rows and zero PASS rows were not changed. Commit: eae65049aa8a091425df78bc97c7eb65c30c8066.
+- C1 invasion/terrorism job 143862556994 showed that task CEFR1000-C1-0835 (invasion) already carries two author-side source URLs and observation date 2026-12-03 in the separate review-task manifest, while the packet auditor incorrectly demanded empty source fields. The auditor now accepts exactly those two expected publisher URLs and that date for this task only, while continuing to reject unexpected source pointers on other tasks and keeping every review dimension pending. Commit: 7667f00971e49e6e8adbddfede9aa05783f0da6d.
+
+The C1 misconstrue and invasion auditor repairs, plus the AI register provenance pointer update, are not independent review and do not confer approval. Their new Actions results must be read from completed runs before any PASS claim.
+
+## Current Actions observations after repairs
+
+- Run 46992379348 (fail-closed QA) was still executing when queried; 30 jobs were present, with research and structural jobs queued/in progress. No final conclusion was available.
+- Run 46992379417 (five-level structural QA) had a C1 misconstrue SHA-pin failure in job 143862557565; that auditor pin has since been repaired.
+- Run 46992379365 (staging structural QA) had a source-bound AI register failure in job 143862556838; the register's frozen task SHA pointer has since been repaired. Browser jobs were still running at query time.
+- Run 46992379364 (staging structural QA) had a C1 invasion/terrorism source-pointer assertion failure in job 143862556994; the auditor has since been corrected to match the documented author-side pointer.
+- Run 46992379427 (staging structural checks) had a fail-closed provisional provenance job failure. Its log also showed a C1 packet source audit failure; the exact underlying C1 packet check remains to be re-run after the provenance updates.
+- Go-live documentary run 46992583716 failed its documentary-launch gate (job 143863285025). It remains a blocker audit, not a deployment.
+- The AI register integrity run 46992591188 and AI-reviewed release-readiness run 46992591178 were queued/in progress after the register update; no conclusions were available when queried.
+- The report update itself is documentation only. No new all-green run or production evidence is claimed.
+
+The latest C1 invasion audit repair is commit 7667f00971e49e6e8adbddfede9aa05783f0da6d. The frozen shortlist and task blobs remain 475e68ae17ab97bd937e73e5ce4794e0dcd76551 and b69eb17ce4bef363c774024439c2e2f928e68500 respectively. All 1,000 entries remain on editorial hold; 0 independently checked and 0 approved. No production deployment, merge, publication or main-branch change occurred.
