@@ -1177,7 +1177,7 @@ No audio candidate generation/ASR, final-manifest browser pass, hosting measurem
 
 A new author-side packet covers CEFR1000-C1-0801–0810: tribute, trigger, racism, signature, abortion, consistently, conversion, copyright, diverse and exclusively. It records Cambridge exact-sense labels where captured, Oxford wordlist headword/POS labels, dictionary definition URLs, retrieval references, Myanmar gloss observations and example grammar notes. Four publisher-level conflicts were found; trigger and copyright have no Cambridge CEFR label in the returned extract; racism and diverse are B2/B2. The C1/C1 cases abortion and exclusively remain held pending historical WordNet/source-lineage and exhaustive named-entity/homonym checks.
 
-This packet is author-side research only and is not yet integrated into the AI Review Register. Therefore the AI register count remains **55/1,000 reviewed, 55 HOLD, 945 pending, 0 PASS, 0 independently approved**. The canonical shortlist and review tasks remain unchanged. Cambridge pages were not confirmed open; Oxford labels are headword/POS only. No CI success is claimed for this new packet until its audit is wired into the workflow and run.
+The packet is now integrated into the separate AI Review Register as ten AI_REVIEWED_HOLD rows. The canonical shortlist and human-review tasks remain unchanged; no independent approval is claimed. The canonical shortlist and review tasks remain unchanged. Cambridge pages were not confirmed open; Oxford labels are headword/POS only. No CI success is claimed for this new packet until its audit is wired into the workflow and run.
 
 
 ## CI evidence and provenance-note repair — 2 December 2026
@@ -1192,3 +1192,19 @@ On commit `ff3d2f4620467e1907969afea0f3f9e07629c7fa`, the new evidence note was 
 - [Five-level structural run 46827105731](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46827105731) — queued at report time.
 
 The new C1 packet is still research-only and not integrated into the AI Review Register; AI register totals remain 55 assessed, 55 HOLD, 945 pending, 0 PASS and 0 independently approved. No main-branch or production assets were modified.
+
+
+## C1 tranche integrated into AI Review Register — 2 December 2026
+
+The ten C1 research records CEFR1000-C1-0801–0810 are now source-bound AI assessments. All ten remain HOLD; no entry was made release-eligible. The AI register validator now loads the C1 next-tranche packet, binds its blob SHA and task IDs, and checks the frozen source observations. The AI release-readiness workflow now triggers on this packet.
+
+| Level | Written | AI reviewed | HOLD | PASS | Pending | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| A2 | 200 | 15 | 15 | 0 | 185 | 0 |
+| B1 | 200 | 10 | 10 | 0 | 190 | 0 |
+| B2 | 200 | 10 | 10 | 0 | 190 | 0 |
+| C1 | 200 | 20 | 20 | 0 | 180 | 0 |
+| **Total** | **1,000** | **65** | **65** | **0** | **935** | **0** |
+
+Release eligibility remains zero. The canonical editorial holds and independent-review tasks were not changed.

@@ -22,17 +22,16 @@
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
     "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
     "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
-    "ai_review_register_blob_sha": "c2128cd26e2602d57ee67c8813234b327dce921e"
+    "ai_review_register_blob_sha": "12007cf05dcc55cfb361187fc683577445722ea5"
   },
   "gates": {
     "ai_editorial_review": {
       "status": "NOT_VERIFIED",
       "required_assessments": 1000,
       "current_counts": {
-        "total": 1000,
-        "ai_reviewed": 55,
-        "pending": 945,
-        "hold": 55,
+        "ai_reviewed": 65,
+        "pending": 935,
+        "hold": 65,
         "pass": 0
       },
       "source_packet_paths": [
@@ -188,12 +187,72 @@
     }
   },
   "current_blockers": [
-    "Only 55 of 1,000 entries have AI assessments; all 55 remain HOLD and 945 are pending.",
+    "Only 65 of 1,000 entries have AI assessments; all 65 remain HOLD and 935 are pending.",
     "George and Emma final British-English audio has not been generated; complete manifests, media-integrity reports and ASR reports are missing.",
     "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
     "Before/after hashes are missing for 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets.",
     "No authorised production deployment evidence exists."
   ],
-  "latest_preflight_run": null
+  "latest_preflight_run": null,
+  "current_observations": {
+    "ai_review_register_counts_by_level": {
+      "A1": {
+        "total": 200,
+        "ai_reviewed": 10,
+        "pending": 190,
+        "hold": 10,
+        "pass": 0
+      },
+      "A2": {
+        "total": 200,
+        "ai_reviewed": 15,
+        "pending": 185,
+        "hold": 15,
+        "pass": 0
+      },
+      "B1": {
+        "total": 200,
+        "ai_reviewed": 10,
+        "pending": 190,
+        "hold": 10,
+        "pass": 0
+      },
+      "B2": {
+        "total": 200,
+        "ai_reviewed": 10,
+        "pending": 190,
+        "hold": 10,
+        "pass": 0
+      },
+      "C1": {
+        "total": 200,
+        "ai_reviewed": 20,
+        "pending": 180,
+        "hold": 20,
+        "pass": 0
+      }
+    },
+    "latest_ai_register_integration": {
+      "observed_on": "2026-12-02",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+      "packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+      "records_added": 10,
+      "task_ids": [
+        "CEFR1000-C1-0801",
+        "CEFR1000-C1-0802",
+        "CEFR1000-C1-0803",
+        "CEFR1000-C1-0804",
+        "CEFR1000-C1-0805",
+        "CEFR1000-C1-0806",
+        "CEFR1000-C1-0807",
+        "CEFR1000-C1-0808",
+        "CEFR1000-C1-0809",
+        "CEFR1000-C1-0810"
+      ],
+      "all_ai_hold": true,
+      "release_eligible": 0,
+      "independent_approvals": 0
+    }
+  }
 }

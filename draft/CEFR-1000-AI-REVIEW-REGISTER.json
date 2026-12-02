@@ -36,13 +36,15 @@
     "b1_next_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
     "b1_next_tranche_packet_blob_sha": "1a17cd40e65abafd8c8c0ef4a2bdbc9598d728d8",
     "c1_cross_publisher_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
-    "c1_cross_publisher_packet_blob_sha": "3d695d060cc9757320bf23e1ddf818e366f63195"
+    "c1_cross_publisher_packet_blob_sha": "3d695d060cc9757320bf23e1ddf818e366f63195",
+    "c1_next_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+    "c1_next_tranche_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea"
   },
   "summary": {
     "total": 1000,
-    "ai_reviewed": 55,
-    "pending_ai_review": 945,
-    "ai_reviewed_hold": 55,
+    "ai_reviewed": 65,
+    "pending_ai_review": 935,
+    "ai_reviewed_hold": 65,
     "ai_reviewed_pass": 0,
     "release_eligible": 0
   },
@@ -77,9 +79,9 @@
     },
     "C1": {
       "total": 200,
-      "ai_reviewed": 10,
-      "pending": 190,
-      "hold": 10,
+      "ai_reviewed": 20,
+      "pending": 180,
+      "hold": 20,
       "pass": 0
     }
   },
@@ -21182,14 +21184,115 @@
       },
       "source_evidence_urls": [
         "https://dictionary.cambridge.org/dictionary/english/tribute",
-        "https://www.oxfordlearnersdictionaries.com/definition/english/tribute"
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/tribute",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn409772search0",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn534451search2",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/tribute"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ဂုဏ်ပြုမှု၊ လေးစားအသိအမှတ်ပြုမှု conveys respect; formal context may need ဂုဏ်ပြုစကား nuance."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical and natural; 'a tribute to' is appropriate."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge C2 versus Oxford C1; provisional C1 is disputed."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Cambridge C2 versus Oxford C1; provisional C1 is disputed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/tribute",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "Respectful act, statement or gift; Cambridge C2.",
+            "retrieval_ref": "turn409772search0",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/tribute",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Act, statement or gift showing respect, especially for a dead person; Oxford wordlist C1.",
+            "retrieval_ref": "turn534451search2",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge C2 versus Oxford C1; provisional C1 is disputed. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0802",
@@ -21207,14 +21310,115 @@
       },
       "source_evidence_urls": [
         "https://dictionary.cambridge.org/dictionary/english/trigger",
-        "https://www.oxfordlearnersdictionaries.com/definition/english/trigger_1"
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/trigger",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn409772search2",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_SEARCH_EXTRACT",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn534451search2",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/trigger_1"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "ဖြစ်ပေါ်စေသည်၊ အစပျိုးစေသည် overlap; a shorter gloss may be clearer."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical transitive use."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Oxford B2 conflicts with provisional C1; Cambridge label not captured."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Oxford B2 conflicts with provisional C1; Cambridge label not captured."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/trigger",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_SEARCH_EXTRACT",
+            "summary": "Cause something to happen/start; Cambridge extract has no CEFR label.",
+            "retrieval_ref": "turn409772search2",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/trigger_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Cause something to happen suddenly; Oxford wordlist B2.",
+            "retrieval_ref": "turn534451search2",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Oxford B2 conflicts with provisional C1; Cambridge label not captured. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0803",
@@ -21232,15 +21436,115 @@
       },
       "source_evidence_urls": [
         "https://dictionary.cambridge.org/dictionary/learner-english/racism",
-        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
-        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/racism",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn226034search4",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn633981search0",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/racism"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The draft captures discriminatory treatment but omits the belief/ideology component."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု captures treatment but may omit belief/ideology."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical; 'challenge racism' is idiomatic."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Both publishers show B2, contradicting provisional C1."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Both publishers show B2, contradicting provisional C1."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/racism",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "Belief that other races are not as good and/or unfair treatment; B2.",
+            "retrieval_ref": "turn226034search4",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/racism",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Unfair treatment and belief that some races are better; Oxford B2.",
+            "retrieval_ref": "turn633981search0",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Both publishers show B2, contradicting provisional C1. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0804",
@@ -21257,16 +21561,116 @@
         "example_sentence": "Please add your signature at the bottom of the form."
       },
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/dictionary/learner-english/signature",
-        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
-        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+        "https://dictionary.cambridge.org/us/dictionary/english/signature",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/signature",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn655629search1",
+          "cefr_label": "B1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn372319search1",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/signature"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "လက်မှတ်ရေးထိုးချက် is less concise than လက်မှတ် for the handwritten name."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge B1 and Oxford B2 both conflict with provisional C1."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Cambridge B1 and Oxford B2 both conflict with provisional C1."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/signature",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "A person's own written name; Cambridge B1.",
+            "retrieval_ref": "turn655629search1",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/signature",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "A person's name as they usually write it; Oxford B2.",
+            "retrieval_ref": "turn372319search1",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge B1 and Oxford B2 both conflict with provisional C1. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0805",
@@ -21283,16 +21687,116 @@
         "example_sentence": "The article discussed access to abortion services."
       },
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/dictionary/english/abortion",
-        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
-        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+        "https://dictionary.cambridge.org/us/dictionary/english/abortion",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/abortion",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn655629search8",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn331835search7",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/abortion"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ကိုယ်ဝန်ကို ရည်ရွယ်ချက်ရှိရှိ ဖျက်ချခြင်း is accurate; ကိုယ်ဝန်ဖျက်ချခြင်း is a shorter neutral form."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical, neutral and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/abortion",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "Intentional ending of a pregnancy; Cambridge C1.",
+            "retrieval_ref": "turn655629search8",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/abortion",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Deliberate ending of a pregnancy at an early stage; Oxford C1.",
+            "retrieval_ref": "turn331835search7",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0806",
@@ -21308,11 +21812,117 @@
         "burmese_meaning": "အမြဲတစေ တစ်သမတ်တည်း",
         "example_sentence": "The factory consistently meets its quality targets."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/consistently",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/consistently",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn409772search1",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn331835search1",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/consistently"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "အမြဲတစေ တစ်သမတ်တည်း conveys repeated consistency."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge C2 and Oxford B2 disagree; neither corroborates C1."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Cambridge C2 and Oxford B2 disagree; neither corroborates C1."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/consistently",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "In a way that does not change; Cambridge C2.",
+            "retrieval_ref": "turn409772search1",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/consistently",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Always the same / does not change over time; Oxford B2.",
+            "retrieval_ref": "turn331835search1",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge C2 and Oxford B2 disagree; neither corroborates C1. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0807",
@@ -21328,11 +21938,117 @@
         "burmese_meaning": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း",
         "example_sentence": "The conversion of the old office into flats took a year."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/conversion",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/conversion",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn409772search7",
+          "cefr_label": "C2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn372319search8",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/conversion"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ပုံစံ သို့မဟုတ် အသုံးပြုမှု ပြောင်းလဲခြင်း fits; separate religion/data/sports senses."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge C2 and Oxford C1 conflict for the selected noun sense."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Cambridge C2 and Oxford C1 conflict for the selected noun sense."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/conversion",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "Process of changing something from one thing to another; Cambridge C2.",
+            "retrieval_ref": "turn409772search7",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/conversion",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Process of changing form, use or system; Oxford C1.",
+            "retrieval_ref": "turn372319search8",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge C2 and Oxford C1 conflict for the selected noun sense. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0808",
@@ -21348,11 +22064,117 @@
         "burmese_meaning": "မူပိုင်ခွင့်",
         "example_sentence": "The publisher owns the copyright to the illustrations."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/copyright",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/copyright",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn409772search3",
+          "cefr_label": null,
+          "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_SEARCH_EXTRACT",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn372319search8",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/copyright_1"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "မူပိုင်ခွင့် is concise and accurate."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical; ownership depends on rights transfer/contract."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Cambridge CEFR label missing; Oxford C1 is headword/POS evidence only."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Cambridge CEFR label missing; Oxford C1 is headword/POS evidence only."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/copyright",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "NO_CEFR_LABEL_CAPTURED_IN_SEARCH_EXTRACT",
+            "summary": "Legal right to control use/production of an original work; no Cambridge CEFR label captured.",
+            "retrieval_ref": "turn409772search3",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/copyright_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Legal right to publish, broadcast, perform or control use of original work; Oxford C1.",
+            "retrieval_ref": "turn372319search8",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Cambridge CEFR label missing; Oxford C1 is headword/POS evidence only. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0809",
@@ -21369,16 +22191,116 @@
         "example_sentence": "The conference brought together a diverse group of researchers."
       },
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/dictionary/learner-english/diverse",
-        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
-        "https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000"
+        "https://dictionary.cambridge.org/us/dictionary/english/diverse",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
       ],
       "source_observed_on": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/diverse",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn655629search7",
+          "cefr_label": "B2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn633981search0",
+          "cefr_label": "B2",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/diverse"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "အမျိုးမျိုးကွဲပြားသော is natural."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "Both publishers show B2, contradicting provisional C1."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Both publishers show B2, contradicting provisional C1."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/diverse",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "Including many different types of people or things; Cambridge B2.",
+            "retrieval_ref": "turn655629search7",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.co.uk/us/definition/english/diverse",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "Very different from each other and of various kinds; Oxford B2.",
+            "retrieval_ref": "turn633981search0",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: Both publishers show B2, contradicting provisional C1. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0810",
@@ -21394,11 +22316,117 @@
         "burmese_meaning": "သီးသန့်သာ၊ တစ်ခုတည်းအတွက်သာ",
         "example_sentence": "This entrance is used exclusively by staff."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/english/exclusively",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/exclusively",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn226034search2",
+          "cefr_label": "C1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "definition_source_url": null
+        },
+        {
+          "publisher": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "retrieval_ref": "turn372319search0",
+          "cefr_label": "C1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/exclusively"
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of the frozen C1 shortlist/task snapshot and dated Cambridge/Oxford source observations; author-side only, not independent verification.",
+        "confidence": "MEDIUM",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The English definition is broadly aligned with the selected dictionary sense; no independent editorial signoff is claimed."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "သီးသန့်သာ is natural; တစ်ခုတည်းအတွက်သာ is context-dependent."
+          },
+          "example_sentence": {
+            "status": "PASS",
+            "finding": "Grammatical and natural."
+          },
+          "exact_sense_cefr": {
+            "status": "HOLD",
+            "finding": "C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "Historical WordNet version, synset offset and original shortlist import lineage have not been established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a limited surface scan was performed; no exhaustive named-entity or homonym audit is claimed."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The provisional C1 level is contradicted or incompletely supported by the recorded source evidence."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "a691a354310aca9b2580963e2f30cfa0f3a21dea",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/english/exclusively",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "summary": "Only; Cambridge C1.",
+            "retrieval_ref": "turn226034search2",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          },
+          {
+            "publisher": "Oxford University Press",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+            "definition_source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/exclusively",
+            "observed_on": "2026-12-02",
+            "cefr_label": "C1",
+            "label_scope": "HEADWORD_POS_ONLY",
+            "summary": "For only one particular person/group/use; Oxford C1.",
+            "retrieval_ref": "turn372319search0",
+            "capture_method": "OFFICIAL_WORDLIST_AND_DICTIONARY_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+            "independent_review": false
+          }
+        ],
+        "editorial_recommendation": "HOLD: C1 markers agree, but historical lineage and exhaustive entity/homonym checks remain unresolved. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unresolved.",
+        "limitations": [
+          "Cambridge direct dictionary-page access was not confirmed; official search extracts and observation dates are recorded.",
+          "Oxford CEFR markers are headword/POS evidence only, not exact-sense CEFR certification.",
+          "No historical WordNet synset mapping or complete original source-lineage audit is established.",
+          "Named-entity and homonym screening is surface-level only.",
+          "This AI assessment is not independent human review, human Burmese signoff, audio listening or physical-device testing."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-C1-0811",
