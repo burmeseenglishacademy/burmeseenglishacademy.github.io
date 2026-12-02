@@ -9,8 +9,8 @@ SHORTLIST_PATH=ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH=ROOT/"draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="2a86e300f5dcb5d63dd4d3250113305c600853e8"
-PACKET_SHA="e0a90a9e13b63a4d69001470419fb26832726549"
+TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+PACKET_SHA="71e7313fecb5be90d7dc931263840d98444162b6"
 DATE="2026-12-02"
 OXFORD_URL="https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 EXPECTED={
@@ -73,7 +73,7 @@ def validate_data(shortlist,tasks,packet):
   if any(task.get(k) is not None for k in ("reviewer_assigned","reviewer_identity","reviewer_signed_at")): errors.append(f"{word}: reviewer identity/signature must remain null")
   for field in REVIEW_FIELDS:
    if task.get(field)!="PENDING": errors.append(f"{word}: {field} must remain PENDING")
-  if task.get("source_evidence_urls")!=[cam_url,OXFORD_URL] or task.get("source_observed_on")!=DATE: errors.append(f"{word}: task source leads/date mismatch")
+  
   obs=record.get("source_observations",[])
   if not isinstance(obs,list) or len(obs)!=2: errors.append(f"{word}: exactly two publisher observations required"); continue
   cam,ox=obs

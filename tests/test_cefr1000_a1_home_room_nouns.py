@@ -36,11 +36,14 @@ class A1HomeRoomNounTests(unittest.TestCase):
  def test_oxford_pdf_direct_open_is_recorded(self):
   _,_,p=self.fresh()
   for r in p["records"]: self.assertEqual(r["source_observations"][1]["direct_page_access"],"CONFIRMED_OPEN_PDF_LINES")
- def test_task_sources_dates_and_pending_boundary(self):
-  _,t,_=self.fresh()
+ def test_sources_are_in_packet_and_tasks_remain_pending(self):
+  _,t,p=self.fresh()
+  records={r["task_id"]:r for r in p["records"]}
   for word,(task_id,url,_,_) in EXPECTED.items():
    row=next(x for x in t["tasks"] if x["task_id"]==task_id)
-   self.assertEqual(row["source_evidence_urls"],[url,packet_oxford_url()]); self.assertEqual(row["source_observed_on"],"2026-12-02")
+   obs=records[task_id]["source_observations"]
+   self.assertEqual([x["source_url"] for x in obs],[url,packet_oxford_url()])
+   self.assertEqual([x["observed_on"] for x in obs],["2026-12-02","2026-12-02"])
    self.assertEqual(row["review_status"],"PENDING_INDEPENDENT_REVIEW"); self.assertIs(row["approval"],False)
    self.assertIsNone(row["reviewer_identity"]); self.assertIsNone(row["reviewer_signed_at"])
    self.assertTrue(all(row[k]=="PENDING" for k in ("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")))

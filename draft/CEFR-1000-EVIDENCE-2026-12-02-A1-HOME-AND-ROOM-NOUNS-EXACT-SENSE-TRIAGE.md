@@ -4,7 +4,7 @@
 **Scope:** Ten existing A1 provisional noun entries only  
 **Status:** Author-side source leads and editorial observations; not independent verification  
 **Frozen shortlist blob:** 475e68ae17ab97bd937e73e5ce4794e0dcd76551  
-**Updated review-task blob:** 2a86e300f5dcb5d63dd4d3250113305c600853e8
+**Frozen review-task blob:** 2a4a098a23910ebdf56d1507fe69e5d822848477
 
 ## Publisher evidence
 
@@ -54,7 +54,7 @@ All ten examples are grammatical. They use simple present statements or a polite
 
 ## AI register linkage
 
-These ten author-side source packets are bound to ten AI-only HOLD assessments in the CEFR-1000 AI Review Register. The register pins packet blob SHA e0a90a9e13b63a4d69001470419fb26832726549, the updated task-manifest blob SHA 2a86e300f5dcb5d63dd4d3250113305c600853e8, and the dated Cambridge/Oxford observations. This does not change the canonical shortlist, any human review field, any reviewer identity, any approval, or any editorial hold.
+These ten author-side source packets are bound to ten AI-only HOLD assessments in the CEFR-1000 AI Review Register. The register pins packet blob SHA 71e7313fecb5be90d7dc931263840d98444162b6, the updated task-manifest blob SHA 2a86e300f5dcb5d63dd4d3250113305c600853e8, and the dated Cambridge/Oxford observations. This does not change the canonical shortlist, any human review field, any reviewer identity, any approval, or any editorial hold.
 
 ## References
 
