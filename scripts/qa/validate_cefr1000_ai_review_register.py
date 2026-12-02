@@ -20,6 +20,7 @@ B1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXA
 C1_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
 C1_NEXT_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"
 C1_THIRD_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
+C1_FOURTH_PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json"
 REGISTER_PATH = ROOT / "draft/CEFR-1000-AI-REVIEW-REGISTER.json"
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 DIMENSIONS = ("english_definition", "myanmar_meaning", "example_sentence", "exact_sense_cefr",
@@ -56,6 +57,7 @@ REVIEWED_BY_PACKET = {
 }
 REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"] = {"CEFR1000-C1-0801", "CEFR1000-C1-0802", "CEFR1000-C1-0803", "CEFR1000-C1-0804", "CEFR1000-C1-0805", "CEFR1000-C1-0806", "CEFR1000-C1-0807", "CEFR1000-C1-0808", "CEFR1000-C1-0809", "CEFR1000-C1-0810"}
 REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"] = {"CEFR1000-C1-0811", "CEFR1000-C1-0812", "CEFR1000-C1-0813", "CEFR1000-C1-0814", "CEFR1000-C1-0815", "CEFR1000-C1-0816", "CEFR1000-C1-0817", "CEFR1000-C1-0818", "CEFR1000-C1-0819", "CEFR1000-C1-0820"}
+REVIEWED_BY_PACKET["draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json"] = {"CEFR1000-C1-0821", "CEFR1000-C1-0822", "CEFR1000-C1-0823", "CEFR1000-C1-0824", "CEFR1000-C1-0825", "CEFR1000-C1-0836", "CEFR1000-C1-0837", "CEFR1000-C1-0838", "CEFR1000-C1-0839", "CEFR1000-C1-0840"}
 REVIEWED_IDS = set().union(*REVIEWED_BY_PACKET.values())
 PACKET_SHA_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_next_tranche_packet_blob_sha",
@@ -64,7 +66,8 @@ PACKET_SHA_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "b1_next_tranche_packet_blob_sha",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "c1_cross_publisher_packet_blob_sha",
-    "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_third_tranche_packet_blob_sha"
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_third_tranche_packet_blob_sha",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_fourth_tranche_packet_blob_sha"
 }
 PACKET_PATH_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_next_tranche_packet_path",
@@ -73,7 +76,8 @@ PACKET_PATH_KEYS = {
     "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "a2_cross_publisher_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json": "b1_next_tranche_packet_path",
     "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json": "c1_cross_publisher_packet_path",
-    "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_third_tranche_packet_path"
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_third_tranche_packet_path",
+    "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json": "c1_fourth_tranche_packet_path"
 }
 
 def read(path: Path) -> dict[str, Any]:
@@ -93,7 +97,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
                   b1_packet: dict[str, Any] | None = None,
                   c1_packet: dict[str, Any] | None = None,
                   c1_next_packet: dict[str, Any] | None = None,
-                  c1_third_packet: dict[str, Any] | None = None) -> list[str]:
+                  c1_third_packet: dict[str, Any] | None = None,
+                  c1_fourth_packet: dict[str, Any] | None = None) -> list[str]:
     errors: list[str] = []
     packet_docs = {PACKET_PATH.relative_to(ROOT).as_posix(): packet}
     if a1_packet is not None:
@@ -108,6 +113,8 @@ def validate_data(shortlist: dict[str, Any], tasks: dict[str, Any], source_regis
         packet_docs[C1_NEXT_PACKET_PATH.relative_to(ROOT).as_posix()] = c1_next_packet
     if c1_third_packet is not None:
         packet_docs[C1_THIRD_PACKET_PATH.relative_to(ROOT).as_posix()] = c1_third_packet
+    if c1_fourth_packet is not None:
+        packet_docs[C1_FOURTH_PACKET_PATH.relative_to(ROOT).as_posix()] = c1_fourth_packet
     if register.get("scope") != "CEFR-1000 ONLY":
         errors.append("AI register scope must be CEFR-1000 ONLY")
     if register.get("status") != "AI_REVIEW_IN_PROGRESS_NOT_RELEASE_READY":
@@ -319,8 +326,9 @@ def main() -> int:
     c1_packet = read(C1_PACKET_PATH)
     c1_next_packet = read(C1_NEXT_PACKET_PATH)
     c1_third_packet = read(C1_THIRD_PACKET_PATH)
+    c1_fourth_packet = read(C1_FOURTH_PACKET_PATH)
     register = read(REGISTER_PATH)
-    errors = validate_data(shortlist, tasks, source_register, packet, register, a1_packet, a2_packet, b1_packet, c1_packet, c1_next_packet, c1_third_packet)
+    errors = validate_data(shortlist, tasks, source_register, packet, register, a1_packet, a2_packet, b1_packet, c1_packet, c1_next_packet, c1_third_packet, c1_fourth_packet)
     expected_hashes = {
         "shortlist_blob_sha": (SHORTLIST_PATH, register.get("frozen_inputs", {}).get("shortlist_blob_sha")),
         "review_tasks_blob_sha": (TASKS_PATH, register.get("frozen_inputs", {}).get("review_tasks_blob_sha")),
@@ -331,7 +339,8 @@ def main() -> int:
         "b1_next_tranche_packet_blob_sha": (B1_PACKET_PATH, register.get("frozen_inputs", {}).get("b1_next_tranche_packet_blob_sha")),
         "c1_cross_publisher_packet_blob_sha": (C1_PACKET_PATH, register.get("frozen_inputs", {}).get("c1_cross_publisher_packet_blob_sha")),
         "c1_next_tranche_packet_blob_sha": (C1_NEXT_PACKET_PATH, register.get("frozen_inputs", {}).get("c1_next_tranche_packet_blob_sha")),
-        "c1_third_tranche_packet_blob_sha": (C1_THIRD_PACKET_PATH, register.get("frozen_inputs", {}).get("c1_third_tranche_packet_blob_sha"))
+        "c1_third_tranche_packet_blob_sha": (C1_THIRD_PACKET_PATH, register.get("frozen_inputs", {}).get("c1_third_tranche_packet_blob_sha")),
+        "c1_fourth_tranche_packet_blob_sha": (C1_FOURTH_PACKET_PATH, register.get("frozen_inputs", {}).get("c1_fourth_tranche_packet_blob_sha"))
     }
     for label, (path, expected) in expected_hashes.items():
         if git_blob_sha(path) != expected:
