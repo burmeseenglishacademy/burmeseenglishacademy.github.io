@@ -9,7 +9,8 @@ SHORTLIST_PATH=DRAFT/"CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH=DRAFT/"CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH=DRAFT/"CEFR-1000-EVIDENCE-2026-12-02-A2-VERB-NOUN-POS-AND-EXACT-SENSE-CONFLICTS.json"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era snapshot
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 PACKET_SHA="8e351742859cd710c41549d5c1956f3eaa469768"; DATE="2026-12-02"; LEVELS=("A1","A2","B1","B2","C1")
 EXPECTED={
 "believe":("CEFR1000-A2-0221","verb",{"A2","B1"},{"A1"}),
@@ -107,7 +108,7 @@ def validate_data(shortlist,tasks_data,packet):
  if packet.get("release_boundary")!=boundary: errors.append("release boundary must remain blocked")
  return errors
 def main():
- for path,sha in ((SHORTLIST_PATH,SHORTLIST_SHA),(TASKS_PATH,TASKS_SHA),(PACKET_PATH,PACKET_SHA)):
+ for path,sha in ((SHORTLIST_PATH,SHORTLIST_SHA),(TASKS_PATH,CURRENT_TASKS_SHA),(PACKET_PATH,PACKET_SHA)):
   if not path.exists() or blob_sha(path)!=sha: print(f"FAIL: frozen blob SHA mismatch: {path.relative_to(ROOT)}"); return 1
  errors=validate_data(load(SHORTLIST_PATH),load(TASKS_PATH),load(PACKET_PATH))
  if errors:
