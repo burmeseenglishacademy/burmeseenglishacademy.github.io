@@ -1,0 +1,823 @@
+{
+  "schema": 1,
+  "project_scope": "USER_APPROVED_1000_TOTAL_A1_C1_NOT_SUPERSEDED_5000",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW_OR_APPROVAL",
+  "observed_on": "2026-12-02",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+  "source_access_limitations": {
+    "cambridge": "Ten official Cambridge Dictionary entries were captured from publisher-owned search-result extracts. Direct opens of all ten target URLs returned HTTP 403 in this run; no direct Cambridge page inspection is claimed.",
+    "oxford": "The official Oxford 3000 by CEFR level PDF was directly opened. The A1/A2/B1 section boundaries and each headword/POS line were inspected. Oxford evidence is a headword/POS word-list placement, not exact-sense CEFR certification."
+  },
+  "interpretation": {
+    "scope": "Ten unresearched provisional A2 shortlist tasks are compared against Cambridge exact-sense search extracts and Oxford 3000 headword/POS placements. Findings are editorial challenges only; they do not change a provisional level or approve a word.",
+    "counts": {
+      "records": 10,
+      "cambridge_A1_exact_sense_challenges": 1,
+      "cambridge_A2_exact_sense_observations": 7,
+      "cambridge_B1_exact_sense_observations": 2,
+      "oxford_A1_headword_pos_challenges": 5,
+      "oxford_A2_headword_pos_observations": 4,
+      "oxford_B1_headword_pos_observations": 1,
+      "cross_publisher_level_disagreements": 7,
+      "definition_example_alignment_risks": 4,
+      "independent_approvals": 0
+    },
+    "risks": [
+      "Cambridge and Oxford use distinct learner word-list frameworks; publisher differences must be recorded, not averaged or automatically resolved.",
+      "Oxford PDF levels are headword/POS placements only; they do not prove the CEFR level of every sense.",
+      "The provisional important definition blends Cambridge A1 valuable/necessary and B1 powerful/influential senses; its example selects A1.",
+      "The cost example is structurally grammatical but semantically awkward because the cost, rather than the ticket, is said to include lunch.",
+      "The project example selects school/college work; the generic definition may be broader than the example's sense.",
+      "The offer example selects the Cambridge B1 provide/supply sense, not the A2 agree-to-give/willingness sense in the definition.",
+      "Season, account, price, contact, plan, cost and project have cross-publisher CEFR label differences."
+    ]
+  },
+  "historical_wordnet": {
+    "status": "UNRESOLVED",
+    "synset_mapping_performed": false,
+    "rule": "No historical WordNet synset mapping or sense-order inference was performed. Do not infer CEFR from legacy WordNet sense order, frequency or an unspecified database version."
+  },
+  "named_entity_screen": {
+    "status": "NOT_A_COMPREHENSIVE_MANUAL_SCREEN",
+    "rule": "This ten-word tranche was not subjected to comprehensive manual named-entity or canonical-form adjudication."
+  },
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_modified": false,
+    "review_tasks_modified": false,
+    "audio_generated": false,
+    "audio_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "counts_by_level": {
+    "A1": 200,
+    "A2": 200,
+    "B1": 200,
+    "B2": 200,
+    "C1": 200
+  },
+  "independently_approved_by_level": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 0,
+    "B2": 0,
+    "C1": 0
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A2-0228",
+      "headword": "season",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "SPECIAL TIME: a period of the year when a particular thing happens; the entry explicitly gives rainy/dry season as examples.",
+      "candidate_level_assessment": "Cambridge B1 versus Oxford A2; retain the A2 provisional level only as a hypothesis pending independent adjudication.",
+      "frozen_shortlist": {
+        "english_definition": "A period of the year with a particular type of weather.",
+        "burmese_meaning": "ရာသီ",
+        "example_sentence": "The rainy season starts in June.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 207,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/season",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "part_of_speech": "noun",
+              "summary": "SPECIAL TIME: a period of the year when a particular thing happens; the entry explicitly gives rainy/dry season as examples."
+            }
+          ],
+          "search_extract_summary": "SPECIAL TIME: a period of the year when a particular thing happens; the entry explicitly gives rainy/dry season as examples.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "part_of_speech": "noun",
+          "line_reference": 1604,
+          "section_label": "A2",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": true,
+      "example_sense_alignment": "The rainy-season example selects the Cambridge B1 special-time sense; Oxford lists the noun at A2.",
+      "myanmar_editorial_prompt": "ရာသီ is broad; မိုးရာသီ is the more specific natural equivalent for this example.",
+      "example_grammar_editorial_prompt": "The rainy season is a singular count noun phrase; starts is correct present simple for a recurring annual pattern.",
+      "cross_level_and_cefr_risk": "Cambridge B1 versus Oxford A2; retain the A2 provisional level only as a hypothesis pending independent adjudication.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0241",
+      "headword": "important",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "VALUABLE: valuable, useful or necessary; a separate B1 POWERFUL sense means having a lot of power, influence or effect.",
+      "candidate_level_assessment": "Both publishers place the selected sense/headword at A1; the provisional A2 level is challenged. Narrow the definition to the example's value/necessity sense.",
+      "frozen_shortlist": {
+        "english_definition": "Having great value or influence in a situation.",
+        "burmese_meaning": "အရေးကြီးသော",
+        "example_sentence": "It is important to check the address before sending the parcel.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 296,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/important",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A1",
+              "part_of_speech": "adjective",
+              "summary": "VALUABLE: valuable, useful or necessary; a separate B1 POWERFUL sense means having a lot of power, influence or effect."
+            }
+          ],
+          "search_extract_summary": "VALUABLE: valuable, useful or necessary; a separate B1 POWERFUL sense means having a lot of power, influence or effect.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "part_of_speech": "adjective",
+          "line_reference": 397,
+          "section_label": "A1",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": false,
+      "example_sense_alignment": "The example selects the A1 valuable/necessary sense, while the provisional definition also mentions influence and may blur the separate B1 powerful sense.",
+      "myanmar_editorial_prompt": "အရေးကြီးသော is natural for the A1 value/necessity sense. Do not use it to imply the separate B1 powerful/influential sense without context.",
+      "example_grammar_editorial_prompt": "It is + adjective + to-infinitive is correct; before sending the parcel is a well-formed time clause.",
+      "cross_level_and_cefr_risk": "Both publishers place the selected sense/headword at A1; the provisional A2 level is challenged. Narrow the definition to the example's value/necessity sense.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0302",
+      "headword": "price",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "COST: the amount of money that you pay to buy something.",
+      "candidate_level_assessment": "Cambridge A2 versus Oxford A1 headword/POS. Do not treat either publisher's label as universal certification.",
+      "frozen_shortlist": {
+        "english_definition": "The amount of money needed to buy something.",
+        "burmese_meaning": "ဈေးနှုန်း",
+        "example_sentence": "The price of this notebook is five dollars.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 589,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/price",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "part_of_speech": "noun",
+              "summary": "COST: the amount of money that you pay to buy something."
+            }
+          ],
+          "search_extract_summary": "COST: the amount of money that you pay to buy something.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "part_of_speech": "noun",
+          "line_reference": 630,
+          "section_label": "A1",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": true,
+      "example_sense_alignment": "Definition and example select the ordinary cost noun sense; Cambridge labels it A2 while Oxford lists the noun at A1.",
+      "myanmar_editorial_prompt": "ဈေးနှုန်း is a clear sense-aligned gloss; ဈေး can be more context-dependent.",
+      "example_grammar_editorial_prompt": "The price of this notebook is five dollars is grammatical; price is singular and takes is.",
+      "cross_level_and_cefr_risk": "Cambridge A2 versus Oxford A1 headword/POS. Do not treat either publisher's label as universal certification.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0303",
+      "headword": "account",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "BANK: an arrangement with a bank to keep money and withdraw it when needed; a separate B2 REPORT sense is a description of something that happened.",
+      "candidate_level_assessment": "Cambridge B1 bank sense versus Oxford A2 noun listing. The Cambridge B2 report sense is separate and must not be merged.",
+      "frozen_shortlist": {
+        "english_definition": "An arrangement with a bank for keeping and using money.",
+        "burmese_meaning": "ဘဏ်စာရင်း",
+        "example_sentence": "She opened a savings account last month.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 590,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/account",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "B1",
+              "part_of_speech": "noun",
+              "summary": "BANK: an arrangement with a bank to keep money and withdraw it when needed; a separate B2 REPORT sense is a description of something that happened."
+            }
+          ],
+          "search_extract_summary": "BANK: an arrangement with a bank to keep money and withdraw it when needed; a separate B2 REPORT sense is a description of something that happened.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "part_of_speech": "noun",
+          "line_reference": 1802,
+          "section_label": "A2",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": true,
+      "example_sense_alignment": "Definition and example clearly select the bank-account sense; do not confuse it with the B2 report sense.",
+      "myanmar_editorial_prompt": "ဘဏ်စာရင်း is precise for the bank sense; avoid an unqualified အကောင့် if the learning target is specifically banking.",
+      "example_grammar_editorial_prompt": "Open a savings account is natural; opened is past simple and last month is a completed past-time marker.",
+      "cross_level_and_cefr_risk": "Cambridge B1 bank sense versus Oxford A2 noun listing. The Cambridge B2 report sense is separate and must not be merged.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0306",
+      "headword": "clear",
+      "level": "A2",
+      "part_of_speech": "adjective",
+      "exact_sense_summary": "UNDERSTAND: easy to understand; separate A2 hear/see and transparent senses, and B1 certain/cloudless senses, are listed independently.",
+      "candidate_level_assessment": "Publisher A2 labels agree, but the English definition combines two distinct A2 senses. Keep the exact sense narrow.",
+      "frozen_shortlist": {
+        "english_definition": "Easy to understand or see.",
+        "burmese_meaning": "ရှင်းလင်းသော",
+        "example_sentence": "The instructions are clear and easy to follow.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 593,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Learner's Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/clear",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "part_of_speech": "adjective",
+              "summary": "UNDERSTAND: easy to understand; separate A2 hear/see and transparent senses, and B1 certain/cloudless senses, are listed independently."
+            }
+          ],
+          "search_extract_summary": "UNDERSTAND: easy to understand; separate A2 hear/see and transparent senses, and B1 certain/cloudless senses, are listed independently.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "part_of_speech": "adjective",
+          "line_reference": 1062,
+          "section_label": "A2",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": false,
+      "example_sense_alignment": "The example selects the A2 easy-to-understand adjective sense, not the separate easy-to-see sense.",
+      "myanmar_editorial_prompt": "ရှင်းလင်းသော fits instructions; ကြည်လင်သော is more suitable for transparent water or a clear image.",
+      "example_grammar_editorial_prompt": "The instructions is plural, so are is correct; easy to follow is a natural adjective complement.",
+      "cross_level_and_cefr_risk": "Publisher A2 labels agree, but the English definition combines two distinct A2 senses. Keep the exact sense narrow.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0309",
+      "headword": "contact",
+      "level": "A2",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "COMMUNICATE verb: to communicate with someone by calling, writing or sending a message.",
+      "candidate_level_assessment": "Cambridge A2 versus Oxford B1 verb listing. The Oxford entry also lists a B1 noun; POS must remain verb.",
+      "frozen_shortlist": {
+        "english_definition": "To communicate with someone by phone, email, or another method.",
+        "burmese_meaning": "ဆက်သွယ်သည်",
+        "example_sentence": "Please contact the office before Friday.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 596,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/contact",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "part_of_speech": "verb",
+              "summary": "COMMUNICATE verb: to communicate with someone by calling, writing or sending a message."
+            }
+          ],
+          "search_extract_summary": "COMMUNICATE verb: to communicate with someone by calling, writing or sending a message.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "part_of_speech": "verb",
+          "line_reference": 1952,
+          "section_label": "B1",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": true,
+      "example_sense_alignment": "The sentence selects the A2 communicate verb sense; Oxford lists the verb at B1.",
+      "myanmar_editorial_prompt": "ဆက်သွယ်သည် is natural and broad enough for phone, email or message.",
+      "example_grammar_editorial_prompt": "Contact is transitive here and correctly takes the object the office; the imperative is polite with Please.",
+      "cross_level_and_cefr_risk": "Cambridge A2 versus Oxford B1 verb listing. The Oxford entry also lists a B1 noun; POS must remain verb.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0297",
+      "headword": "plan",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "DECISION noun: a set of decisions about how to do something in the future; plan for and plan + to-infinitive patterns are shown.",
+      "candidate_level_assessment": "Cambridge A2 noun sense versus Oxford A1 headword/POS. Oxford's combined n./v. line is not sense-specific.",
+      "frozen_shortlist": {
+        "english_definition": "An arrangement of actions you intend to take.",
+        "burmese_meaning": "အစီအစဉ်",
+        "example_sentence": "Our plan is to visit the museum on Saturday.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 584,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/plan",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "part_of_speech": "noun",
+              "summary": "DECISION noun: a set of decisions about how to do something in the future; plan for and plan + to-infinitive patterns are shown."
+            }
+          ],
+          "search_extract_summary": "DECISION noun: a set of decisions about how to do something in the future; plan for and plan + to-infinitive patterns are shown.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "part_of_speech": "noun",
+          "line_reference": 607,
+          "section_label": "A1",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": true,
+      "example_sense_alignment": "The sentence selects the A2 decision/arrangement noun sense; Oxford lists plan noun and verb at A1.",
+      "myanmar_editorial_prompt": "အစီအစဉ် is a concise, natural equivalent for an intended course of action.",
+      "example_grammar_editorial_prompt": "Our plan is to visit uses a singular subject with is and a grammatical to-infinitive complement.",
+      "cross_level_and_cefr_risk": "Cambridge A2 noun sense versus Oxford A1 headword/POS. Oxford's combined n./v. line is not sense-specific.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0307",
+      "headword": "cost",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "MONEY noun: the amount of money needed to buy or do something; a separate A2 verb sense means to require payment.",
+      "candidate_level_assessment": "Cambridge A2 money noun versus Oxford A1 noun listing. Preserve noun/verb distinction; review the example's semantic fit.",
+      "frozen_shortlist": {
+        "english_definition": "The amount of money needed to buy or do something.",
+        "burmese_meaning": "ကုန်ကျစရိတ်",
+        "example_sentence": "The cost of the ticket includes lunch.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 594,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/essential-british-english/cost",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "part_of_speech": "noun",
+              "summary": "MONEY noun: the amount of money needed to buy or do something; a separate A2 verb sense means to require payment."
+            }
+          ],
+          "search_extract_summary": "MONEY noun: the amount of money needed to buy or do something; a separate A2 verb sense means to require payment.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "part_of_speech": "noun",
+          "line_reference": 174,
+          "section_label": "A1",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": true,
+      "example_sense_alignment": "The noun definition is the A2 money sense; the example is grammatically possible but semantically awkward because the ticket, rather than its cost, includes lunch.",
+      "myanmar_editorial_prompt": "ကုန်ကျစရိတ် is appropriate for the amount of money; distinguish it from ဈေးနှုန်း where a reviewer judges that useful.",
+      "example_grammar_editorial_prompt": "The sentence is structurally grammatical, but The cost ... includes lunch is a semantic collocation problem. A clearer noun example would be The cost of the ticket is £20; this is a reviewer suggestion, not a shortlist edit.",
+      "cross_level_and_cefr_risk": "Cambridge A2 money noun versus Oxford A1 noun listing. Preserve noun/verb distinction; review the example's semantic fit.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0308",
+      "headword": "project",
+      "level": "A2",
+      "part_of_speech": "noun",
+      "exact_sense_summary": "A2 noun senses include a piece of school work involving detailed study and a planned piece of work with a particular purpose; the example selects school work.",
+      "candidate_level_assessment": "Cambridge Essential A2 school-work sense versus Oxford A1 noun listing. Cambridge Advanced search results separately label the broader planned-work sense B2; do not merge the senses.",
+      "frozen_shortlist": {
+        "english_definition": "A planned piece of work with a particular goal.",
+        "burmese_meaning": "စီမံကိန်း၊ လုပ်ငန်းအစီအစဉ်",
+        "example_sentence": "Our class project is about saving water.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 595,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge Essential British English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/essential-british-english/project",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "part_of_speech": "noun",
+              "summary": "A2 noun senses include a piece of school work involving detailed study and a planned piece of work with a particular purpose; the example selects school work."
+            }
+          ],
+          "search_extract_summary": "A2 noun senses include a piece of school work involving detailed study and a planned piece of work with a particular purpose; the example selects school work.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "part_of_speech": "noun",
+          "line_reference": 635,
+          "section_label": "A1",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": true,
+      "example_sense_alignment": "The example selects the school/class project sense; the generic definition is broader and should be checked against the exact A2 school-work sense.",
+      "myanmar_editorial_prompt": "စီမံကိန်း can suggest a larger formal undertaking. For class project, a reviewer may prefer ကျောင်းလေ့လာရေးလုပ်ငန်း or ကျောင်းပရောဂျက် depending on audience.",
+      "example_grammar_editorial_prompt": "Our class project is about saving water is grammatical; about + gerund phrase is natural.",
+      "cross_level_and_cefr_risk": "Cambridge Essential A2 school-work sense versus Oxford A1 noun listing. Cambridge Advanced search results separately label the broader planned-work sense B2; do not merge the senses.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    },
+    {
+      "task_id": "CEFR1000-A2-0310",
+      "headword": "offer",
+      "level": "A2",
+      "part_of_speech": "verb",
+      "exact_sense_summary": "AGREE TO GIVE verb: ask someone if they would like something or if you would do something for them; a separate B1 PROVIDE sense means supply something.",
+      "candidate_level_assessment": "Publisher headword/POS A2 labels agree, but the example's exact sense does not match the A2 definition. Human review should decide whether to change the example or target sense.",
+      "frozen_shortlist": {
+        "english_definition": "To say that you are willing to give or do something.",
+        "burmese_meaning": "ကမ်းလှမ်းသည်",
+        "example_sentence": "They offer free lessons every weekend.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 597,
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false
+      },
+      "task_state": {
+        "review_status": "PENDING_INDEPENDENT_REVIEW",
+        "approval": false,
+        "reviewer_identity": null,
+        "reviewer_signed_at": null
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/offer",
+          "observed_on": "2026-12-02",
+          "label_scope": "PUBLISHER_EXACT_SENSE_CEFR_LABELS_FROM_SEARCH_RESULT_EXTRACT",
+          "sense_level_observations": [
+            {
+              "cefr_label": "A2",
+              "part_of_speech": "verb",
+              "summary": "AGREE TO GIVE verb: ask someone if they would like something or if you would do something for them; a separate B1 PROVIDE sense means supply something."
+            }
+          ],
+          "search_extract_summary": "AGREE TO GIVE verb: ask someone if they would like something or if you would do something for them; a separate B1 PROVIDE sense means supply something.",
+          "capture_method": "PUBLISHER_OWNED_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "HTTP_403_FORBIDDEN_ON_DIRECT_OPEN",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "The Oxford 3000 by CEFR level PDF",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "part_of_speech": "verb",
+          "line_reference": 1446,
+          "section_label": "A2",
+          "section_boundaries": {
+            "A1_starts_line": 4,
+            "A2_starts_line": 919,
+            "B1_starts_line": 1939
+          },
+          "evidence_scope": "HEADWORD_POS_WORDLIST_LEVEL_ONLY_NOT_EXACT_SENSE",
+          "direct_page_access": "PDF_DIRECTLY_OPENED_AND_TEXT_LINES_INSPECTED",
+          "independent_review": false
+        }
+      ],
+      "cross_publisher_level_disagreement": false,
+      "example_sense_alignment": "The definition selects Cambridge A2 agree-to-give, but the example They offer free lessons selects the separate B1 provide/supply sense.",
+      "myanmar_editorial_prompt": "ကမ်းလှမ်းသည် fits the A2 willingness/offer sense; the current example's provide meaning is closer to ပေးသည် or ဝန်ဆောင်မှုပေးသည်.",
+      "example_grammar_editorial_prompt": "They offer free lessons every weekend is grammatical present simple, but it illustrates the B1 provide sense rather than the A2 agree-to-give sense. A2 alternative: She offered me a seat.",
+      "cross_level_and_cefr_risk": "Publisher headword/POS A2 labels agree, but the example's exact sense does not match the A2 definition. Human review should decide whether to change the example or target sense.",
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false
+    }
+  ]
+}
