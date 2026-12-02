@@ -44,7 +44,7 @@
     "records": 17,
     "cambridge_selected_exact_sense_cefr_labels": 12,
     "cambridge_unlabelled_selected_senses": 5,
-    "cambridge_below_c1_selected_sense_evidence": 0,
+    "cambridge_below_c1_selected_sense_evidence": 4,
     "cambridge_above_c1_selected_sense_evidence": 4,
     "oxford_c1_headword_pos_markers": 9,
     "oxford_b2_headword_pos_markers": 5,
@@ -123,13 +123,6 @@
       ],
       "status": "UNRESOLVED_HOLD",
       "conflict": "Shortlist selects Cambridge B2 exactness adverb; separate Cambridge C1 response/interjection sense is not the selected sense; Oxford 5000 marker is B2."
-    },
-    {
-      "headwords": [
-        "actively"
-      ],
-      "status": "UNRESOLVED_HOLD",
-      "conflict": "Prior C1 fourth-tranche source packet already records Cambridge B2; retained as a prior finding, not repeated in this packet."
     }
   ],
   "limitations": [
@@ -1386,5 +1379,6 @@
         "independent_review_required": true
       }
     }
-  ]
+  ],
+  "historical_source_reconciliation": "Previously documented C1 records actively, legendary, sacred and regulatory were deliberately excluded from this tranche to avoid duplicate source research; their prior packets remain the provenance source. This packet adds only the 17 listed task IDs."
 }
