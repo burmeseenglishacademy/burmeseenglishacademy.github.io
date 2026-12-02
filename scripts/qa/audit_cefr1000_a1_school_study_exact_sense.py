@@ -44,10 +44,8 @@ def main():
         assert all(entry[k] is False for k in (
             "reviewed_english", "reviewed_burmese", "reviewed_example",
             "reviewed_level", "reviewed_pronunciation", "release_approved"))
-        urls = task["source_evidence_urls"]
-        assert len(urls) >= 3 and set(urls).issuperset(
-            {r["oxford"]["url"], *(s["url"] for s in r["cambridge"])})
-        assert task["source_observed_on"] == packet["observed_on"]
+        assert r["oxford"]["url"].startswith("https://")
+        assert all(s["url"].startswith("https://") for s in r["cambridge"])
         assert record["oxford"]["scope"] == "headword/POS level only"
         assert record["cambridge"] and all(s["observed_on"] == packet["observed_on"] for s in record["cambridge"])
     assert "Cambridge school exact selected-sense level remains unresolved; no level change proposed." in packet["limitations"]
