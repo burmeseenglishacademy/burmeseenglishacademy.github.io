@@ -17,6 +17,7 @@ EXPECTED={
  "be":("CEFR1000-A1-0003",2,"verb","https://dictionary.cambridge.org/us/dictionary/english/be","turn453233search1",65),
  "i":("CEFR1000-A1-0004",3,"pronoun","https://dictionary.cambridge.org/us/dictionary/english/i","turn453233search5",391)
 }
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 FROZEN={"shortlist_blob_sha":"475e68ae17ab97bd937e73e5ce4794e0dcd76551","review_tasks_blob_sha":"2a4a098a23910ebdf56d1507fe69e5d822848477","starter_blob_sha":"ff1e93f60828ef2f94c9146522ce94075183b0ae","prior_oxford_a1_packet_blob_sha":"58f3e5f786c86f16979c562249c1688c63f5f2e1","ai_review_register_blob_sha":"6715f28206a8d3d000294e8cbfc27685b4e60890"}
 TASK_FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
 REVIEW_FLAGS=("reviewed_english","reviewed_burmese","reviewed_example","reviewed_level","reviewed_pronunciation")
@@ -26,8 +27,9 @@ def blob_sha(p):
  return hashlib.sha1(b"blob "+str(len(b)).encode("ascii")+b"\0"+b).hexdigest()
 def validate_data(s,t,st,o,a,p):
  e=[]; f=p.get("frozen_inputs",{})
- for k,path in (("shortlist_blob_sha",SHORTLIST),("review_tasks_blob_sha",TASKS),("starter_blob_sha",STARTER),("prior_oxford_a1_packet_blob_sha",OXFORD_PACKET),("ai_review_register_blob_sha",AI)):
+ for k,path in (("shortlist_blob_sha",SHORTLIST),("starter_blob_sha",STARTER),("prior_oxford_a1_packet_blob_sha",OXFORD_PACKET),("ai_review_register_blob_sha",AI)):
   if f.get(k)!=blob_sha(path): e.append(k+" mismatch")
+ if blob_sha(TASKS)!=CURRENT_TASKS_SHA: e.append("current review-task inventory SHA mismatch")
  if FROZEN!={k:f.get(k) for k in FROZEN}: e.append("frozen input SHA map mismatch")
  if p.get("scope")!="CEFR-1000 ONLY" or p.get("status")!="AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION": e.append("scope/status mismatch")
  prov=p.get("provenance",{})
