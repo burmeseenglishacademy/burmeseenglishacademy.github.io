@@ -69,7 +69,7 @@ As of 2 December 2026:
 - Independent human approvals: 0/1,000.
 - Final George/Emma candidate audio: not yet generated.
 - Machine ASR audio QA: not yet implemented or run.
-- Automated staging browser regression: latest verified matrix passed 20/20 tests on staging commit `b6e5de7a384de586d30714ddb454e5decfa0c6ef`.
+- Automated staging browser regression: latest verified matrix passed 20/20 tests on staging commit `c7c5fe8b42b2d3d2d7a941f4fd9b8541aa8578ab` (run `46811140782`, 16/16 jobs); this is staging QA, not final AI-candidate regression.
 - Hosting measurements, formal preservation hashes and production deployment: not verified.
 
 The current release state is **STAGING ONLY — NOT RELEASE READY**.
@@ -78,3 +78,7 @@ The current release state is **STAGING ONLY — NOT RELEASE READY**.
 ## 7. Automated AI-profile gate
 
 A separate staging-only validator evaluates the AI-reviewed profile without weakening the legacy human-gated release workflow. It requires 1,000 AI pass entries with zero pending/HOLD before release, machine-checked George/Emma British-English audio and ASR, exact-candidate desktop/mobile regression, measured Pages headroom, before/after protected-asset hashes and a confirmed deployment. It explicitly does **not** require human listening or physical iPhone Safari for this profile, and requires public disclosure of those limitations. The gate performs no merge, deployment or production writes.
+
+
+- Latest AI-profile staging preflight: run [46811439464](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811439464) passed the source-bound AI register checks, five CEFR structural jobs and fail-closed staging assertion. The final release-verification job was skipped because no manual release-verification dispatch was requested.
+- The AI gate now verifies the exact Git blob SHAs for the frozen shortlist, independent-review task file and AI register before evaluating release evidence. The corrected preflight passed on commit `07dc35d64d4467b05878d75596f13eaab99c849a`.

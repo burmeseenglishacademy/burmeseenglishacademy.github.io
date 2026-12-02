@@ -906,3 +906,52 @@ Key findings:
 - Bilingual refinements: health's definition/gloss adds a mind component beyond the selected body-condition sense; story needs a Myanmar gloss broad enough for real and imagined narratives; information should preserve uncountable grammar and may use the concise gloss အချက်အလက်.
 
 The Cambridge observations remain official search-index extracts with direct page access unconfirmed (HTTP 403); Oxford word-list evidence is headword/POS only. No historical WordNet mapping, exhaustive named-entity screen or independent signoff is claimed. The shortlist and canonical human-review tasks remain unchanged.
+
+
+## Current verified snapshot — 2 December 2026
+
+### AI editorial coverage
+
+The source-bound AI review register currently records the following counts. The canonical shortlist remains unchanged at 200 entries per CEFR level, all still on editorial hold. AI review is separate from independent human approval.
+
+| Level | Written | AI reviewed | AI pass | AI hold | Pending AI review | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 10 | 0 | 10 | 190 | 0 |
+| A2 | 200 | 10 | 0 | 10 | 190 | 0 |
+| B1 | 200 | 0 | 0 | 0 | 200 | 0 |
+| B2 | 200 | 10 | 0 | 10 | 190 | 0 |
+| C1 | 200 | 0 | 0 | 0 | 200 | 0 |
+| **Total** | **1,000** | **30** | **0** | **30** | **970** | **0** |
+
+All 30 AI-reviewed entries remain HOLD. No AI pass, release eligibility, human reviewer identity, human signature or canonical approval has been written. The AI register now supports a future `AI_REVIEWED_PASS` state only when all eight review dimensions have resolved findings; statuses such as HOLD, REVISE, UNVERIFIED, SURFACE_SCAN_ONLY and unresolved limitations block an AI pass. An AI pass still cannot set independent approval or release eligibility.
+
+### AI-reviewed release profile
+
+A separate fail-closed AI release profile is now implemented:
+- Evidence: `draft/CEFR-1000-AI-RELEASE-GATE-EVIDENCE.json`
+- Policy: `draft/CEFR-1000-AI-RELEASE-POLICY.md`
+- Validator: `scripts/qa/validate_cefr1000_ai_release.py`
+- Adversarial tests: `tests/test_cefr1000_ai_release.py`
+- Workflow: `.github/workflows/cefr-1000-ai-release-readiness.yml`
+
+The AI profile does not require manual independent review, human listening or physical iPhone Safari. It requires explicit public disclosure that those checks were not performed. It still requires 1,000 AI pass entries with zero HOLD/pending, complete George/Emma British-English machine-audio generation and ASR, exact-candidate desktop/mobile regression, actual Pages measurements, protected-asset before/after hashes and confirmed production deployment. The workflow performs no merge, deployment or production writes. Its final release-verification job runs only after an explicit manual workflow-dispatch input.
+
+### Verified CI evidence
+
+- [AI review register integrity — run 46811140709](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811140709): **1/1 job passed**. The log reports 20 AI-register adversarial tests, 32 A1 common-verb tests, 28 B2 third-tranche tests and 47 A2 cross-publisher tests passed. The validator confirms 30 source-packet-bound AI assessments (30 HOLD, 0 PASS), 970 pending and no human/release approval writes.
+- [AI-profile preflight — run 46811439464](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811439464), tested commit `07dc35d64d4467b05878d75596f13eaab99c849a`: **8 jobs total, 7 success and 1 intentionally skipped**. All five CEFR structural jobs and AI register integrity passed; the staging-blocked assertion passed with 13 AI-release-gate adversarial tests. Final release verification was skipped because no release dispatch was requested.
+- [Staging structural/browser regression — run 46811140782](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811140782), tested commit `c7c5fe8b42b2d3d2d7a941f4fd9b8541aa8578ab`: **16/16 jobs passed**. Desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit each passed **5/5** tests (20/20 total). This is staging regression evidence only, not final AI-manifest release-candidate regression.
+- A transient frozen-input SHA framing defect caused [run 46811401387](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811401387) to fail its staging assertion. The Git blob delimiter was corrected; [run 46811439464](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811439464) then verified the actual shortlist, review-task and AI-register blob SHA bindings successfully.
+- Earlier AI validator runs also exposed a summary-print variable error; this was fixed in commit `c7c5fe8b42b2d3d2d7a941f4fd9b8541aa8578ab`, after which the AI register and AI-profile preflight workflows passed.
+
+### Remaining release blockers
+
+The AI release evidence file remains `STAGING_HOLD_NOT_RELEASE_READY` with six blockers:
+1. Only 30/1,000 entries have AI assessments; all 30 remain HOLD and 970 are pending.
+2. Final George/Emma British-English audio has not been generated; manifests, media-integrity reports and ASR reports are absent.
+3. Final AI-manifest desktop/mobile regression has not been run against a release-candidate commit.
+4. GitHub Pages repository/site size, deployment duration, monthly bandwidth and build-rate measurements are missing.
+5. Before/after hashes are missing for the 54 lessons, separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets.
+6. No authorised production deployment evidence exists.
+
+No audio or ASR run, formal preservation receipt, hosting clearance or production deployment is claimed. No physical iPhone Safari review is required for this AI profile, and none is claimed. Main remains at `dca0db7aa30118ecc18350db8dc406e6cac91554`; staging work remains on `cefr-5000-bilingual-qa-staging`. Protected production assets were not included in the commits made during this run, but a formal before/after preservation hash receipt is still required.

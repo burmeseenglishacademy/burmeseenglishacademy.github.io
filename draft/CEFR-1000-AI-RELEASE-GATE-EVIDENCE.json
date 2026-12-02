@@ -40,7 +40,13 @@
         "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
       ],
-      "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved"
+      "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved",
+      "latest_integrity_run": {
+        "run_id": 46811439464,
+        "job_id": 143222476223,
+        "conclusion": "success",
+        "ai_register_adversarial_tests": 20
+      }
     },
     "machine_audio_qa": {
       "status": "NOT_VERIFIED",
@@ -94,7 +100,22 @@
       ],
       "test_runs": [],
       "physical_iphone_safari_required": false,
-      "disclosure": "Automated mobile WebKit is not physical iPhone Safari."
+      "disclosure": "Automated mobile WebKit is not physical iPhone Safari.",
+      "staging_matrix": {
+        "run_id": 46811140782,
+        "url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811140782",
+        "conclusion": "success",
+        "tested_commit_sha": "c7c5fe8b42b2d3d2d7a941f4fd9b8541aa8578ab",
+        "jobs_total": 16,
+        "jobs_success": 16,
+        "browser_tests": {
+          "desktop_chromium": 5,
+          "desktop_webkit": 5,
+          "mobile_chromium": 5,
+          "mobile_webkit": 5
+        },
+        "scope": "Staging regression only; not the final AI-reviewed release-candidate manifest or commit."
+      }
     },
     "github_pages_hosting": {
       "status": "NOT_VERIFIED",
@@ -163,5 +184,16 @@
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
     "Before/after hashes are missing for 54 lessons, the separate IELTS 1,000-word bank, established George/Emma production audio and privacy-sensitive assets.",
     "No authorised production deployment evidence exists."
-  ]
+  ],
+  "latest_preflight_run": {
+    "run_id": 46811439464,
+    "url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46811439464",
+    "tested_commit_sha": "07dc35d64d4467b05878d75596f13eaab99c849a",
+    "conclusion": "success",
+    "jobs_total": 8,
+    "jobs_success": 7,
+    "jobs_skipped": 1,
+    "staging_blocked_assertion": "PASS",
+    "final_release_verification": "SKIPPED_MANUAL_DISPATCH_NOT_REQUESTED"
+  }
 }
