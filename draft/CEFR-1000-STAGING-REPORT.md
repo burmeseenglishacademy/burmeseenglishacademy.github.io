@@ -1839,3 +1839,18 @@ A fresh read-back of the frozen task manifest confirms 144 source-bearing task r
 The last fully recorded staging baseline in release-gate evidence is structural run 46792171840 (15/15 jobs success; five levels and cross-level checks), and browser/mobile run 46792171987 (15/15 jobs success across desktop Chromium, desktop WebKit, mobile Chromium and mobile WebKit). The browser matrix scope is STAGING_UI_SIMULATION_NOT_APPROVED_MANIFEST_REGRESSION; physical iPhone Safari is explicitly false. Documentary go-live QC run 46791743224 passed source-note validation and protected-path diff (54 lessons/IELTS/production assets unchanged in that staging diff), but formal before/after hash receipts remain NOT_VERIFIED and this was not deployment. Release-readiness run 46792171907 passed 22 preflight jobs and correctly failed the human/production gate closed.
 
 A later push run 46934659643 on 825bc8f128d964e80b27190c734a568971ef8707 failed because stale frozen review-task SHA pins remained in older auditors; representative A2 foundational and contextual-noun logs confirm the mismatch. The branch is now 45 commits ahead of that base with auditor-pin repairs and the new A2 tranche, but fetch_commit_workflow_runs returned no run records for the new research/workflow/auditor/report commits (latest report commit before this note: 09314f323254dc67fd0b425b1bd066c3b1db00db). Therefore current-head tests are NOT VERIFIED. No new PASS is claimed.
+
+
+## B1 foundational exact-sense research tranche — 3 December 2026
+
+A separate author-side packet now records six frozen B1 entries: **direction, independent, wonder, effort, imagine, impact**. It does not alter the shortlist or independent-review task statuses.
+
+- Cambridge selected-sense evidence places **direction** (position), **wonder** (question/curiosity), **effort** (energy/activity), and **imagine** (mental picture) at B1.
+- **independent**: Cambridge distinguishes B1 self-reliance/not needing help from B2 not controlled/not influenced. The frozen shortlist wording (“not controlled by another person or organisation”) fits B2 more closely than B1.
+- **impact**: the selected “powerful effect” noun sense is B2; the collision-force noun sense is C2. The frozen B1 placement conflicts with its own effect definition.
+
+Research files:
+- [B1 JSON evidence packet](CEFR-1000-EVIDENCE-2026-12-03-B1-FOUNDATIONAL-EXACT-SENSE-TRIAGE.json)
+- [B1 Myanmar and editorial notes](CEFR-1000-EVIDENCE-2026-12-03-B1-FOUNDATIONAL-EXACT-SENSE-TRIAGE.md)
+
+The six records include author-side Myanmar proposals, original example drafts, grammar notes, source URLs, observation date 2026-12-03, and source-result provenance. They are not independent verification, example originality clearance, or approval. Oxford placements were not retrieved for this tranche; historical WordNet lineage and exhaustive named-entity screening remain unverified. The packet is separate from the review-task manifest, so the existing 144 source-bearing review tasks / 288 URL references / 201 unique URLs remain unchanged. New research packet records: 6; Cambridge source observations: 12; unique URLs in packet: 8. All six words remain editorial hold.
