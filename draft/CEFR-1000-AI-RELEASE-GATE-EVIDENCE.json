@@ -22,7 +22,7 @@
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
     "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
     "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
-    "ai_review_register_blob_sha": "e7879ec2279b5b3cddc1822c5d7f23b493c76afb"
+    "ai_review_register_blob_sha": "1a1ffba6446621822b5d45621da1968efe6c2aff"
   },
   "gates": {
     "ai_editorial_review": {
@@ -30,9 +30,9 @@
       "required_assessments": 1000,
       "current_counts": {
         "total": 1000,
-        "ai_reviewed": 75,
-        "pending": 925,
-        "hold": 75,
+        "ai_reviewed": 95,
+        "pending": 905,
+        "hold": 95,
         "pass": 0
       },
       "source_packet_paths": [
@@ -40,8 +40,11 @@
         "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-COMMON-VERB-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
-        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json"
       ],
       "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved",
       "latest_integrity_run": {
@@ -216,7 +219,7 @@
     }
   },
   "current_blockers": [
-    "Only 75 of 1,000 entries have AI assessments; all 75 remain HOLD and 925 are pending.",
+    "Only 95 of 1,000 entries have AI assessments; all 95 remain HOLD and 905 are pending.",
     "George and Emma final British-English audio has not been generated; complete manifests, media-integrity reports and ASR reports are missing.",
     "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
@@ -257,9 +260,9 @@
       },
       "B1": {
         "total": 200,
-        "ai_reviewed": 10,
-        "pending": 190,
-        "hold": 10,
+        "ai_reviewed": 20,
+        "pending": 180,
+        "hold": 20,
         "pass": 0
       },
       "B2": {
@@ -271,13 +274,36 @@
       },
       "C1": {
         "total": 200,
-        "ai_reviewed": 30,
-        "pending": 170,
-        "hold": 30,
+        "ai_reviewed": 40,
+        "pending": 160,
+        "hold": 40,
         "pass": 0
       }
     },
     "latest_ai_register_integration": {
+      "observed_on": "2026-12-02",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+      "packet_blob_sha": "67238386e41edb40e25fc47ceac74da8770e9023",
+      "records_added": 10,
+      "task_ids": [
+        "CEFR1000-B1-0402",
+        "CEFR1000-B1-0404",
+        "CEFR1000-B1-0406",
+        "CEFR1000-B1-0408",
+        "CEFR1000-B1-0410",
+        "CEFR1000-B1-0421",
+        "CEFR1000-B1-0422",
+        "CEFR1000-B1-0423",
+        "CEFR1000-B1-0425",
+        "CEFR1000-B1-0426"
+      ],
+      "all_ai_hold": true,
+      "release_eligible": 0,
+      "independent_approvals": 0,
+      "integrity_run_id": null,
+      "integrity_run_conclusion": "PENDING_VALIDATION"
+    },
+    "previous_ai_register_integration": {
       "observed_on": "2026-12-02",
       "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
       "packet_blob_sha": "b764aeb913d64daeebf3abc7dd53e4c227d27181",

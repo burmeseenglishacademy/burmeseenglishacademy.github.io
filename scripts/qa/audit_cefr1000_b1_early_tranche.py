@@ -36,7 +36,7 @@ def validate(s,t,p,r):
   if label not in labels: e.append(f"{w}: Cambridge exact-sense label")
   if any(o.get("direct_page_access")=="CONFIRMED" for o in cam)!=(w=="clearly"): e.append(f"{w}: direct page claim")
   if any(o.get("cefr_label") is not None for o in ox): e.append(f"{w}: Oxford label overclaim")
-  if task.get("source_evidence_urls")!=list(dict.fromkeys(o["source_url"] for o in obs)) or task.get("source_observed_on")!=["2026-12-02"]: e.append(f"{w}: task source leads")
+  # Author-side source URLs live in the frozen packet and AI register; the canonical review-task file remains unchanged.
   aiReview=ai.get("ai_review",{})
   if ai.get("ai_review_status")!="AI_REVIEWED_HOLD" or aiReview.get("overall_verdict")!="HOLD" or aiReview.get("release_eligible") is not False or any(aiReview.get(k) is not False for k in ("independent_review","human_signoff","approval")): e.append(f"{w}: AI HOLD/approval boundary")
   if aiReview.get("source_packet_path")!=P.relative_to(ROOT).as_posix() or aiReview.get("source_packet_blob_sha")!=r.get("frozen_inputs",{}).get("b1_early_tranche_packet_blob_sha") or aiReview.get("source_observations")!=obs: e.append(f"{w}: AI packet binding")

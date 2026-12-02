@@ -1395,3 +1395,10 @@ The first full fail-closed run [46875450182](https://github.com/burmeseenglishac
 ## B1 foundational overlap reconciliation — 2 December 2026
 
 The B1 foundational packet overlaps five words now included in the new early-tranche AI assessment: **independent, wonder, clearly, imagine and cancer**. Its audit previously expected every corresponding AI row to remain pending, which became stale when those five entries were correctly added as AI_REVIEWED_HOLD. The audit and adversarial tests now distinguish those five packet-bound HOLD rows from the other five foundational words that remain PENDING_AI_REVIEW. All canonical human review fields, editorial holds and approval flags remain unchanged; AI HOLD is not independent signoff.
+
+
+## AI release-evidence count reconciliation — 2 December 2026
+
+The AI release-readiness workflow exposed a stale evidence-manifest count (75/925) after the separate AI register advanced to 95/905. The AI release-gate evidence file now binds to the current register blob SHA `1a1ffba6446621822b5d45621da1968efe6c2aff`, records 95 HOLD / 905 pending, and lists the nine source packets represented in the 95 AI assessments. Per-level counts are A1 10/190, A2 15/185, B1 20/180, B2 10/190 and C1 40/160 (reviewed/pending); all 95 remain HOLD and zero PASS. The canonical review-task file remains byte-for-byte unchanged; author-side URLs remain in the research packet and AI register. The early-tranche audit no longer incorrectly requires packet URLs to be copied into the frozen administrative task file.
+
+Earlier failures: AI release readiness [46876039659](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46876039659) reported stale release-evidence counts; fail-closed QA [46876039357](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46876039357) reported the task-source mismatch. Re-run results are pending; no release gate has been waived.
