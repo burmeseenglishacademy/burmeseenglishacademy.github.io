@@ -7,6 +7,7 @@ on:
       - 'draft/CEFR-1000-*.json'
       - 'draft/CEFR-1000-*.md'
       - '!draft/CEFR-1000-STAGING-REPORT-*.md'
+      - '!draft/CEFR-1000-STAGING-REPORT.md'
       - 'scripts/cefr1000_staging_gate.py'
       - 'scripts/cefr1000_negative_tests.py'
       - 'scripts/cefr-1000-level-structural-qa.cjs'

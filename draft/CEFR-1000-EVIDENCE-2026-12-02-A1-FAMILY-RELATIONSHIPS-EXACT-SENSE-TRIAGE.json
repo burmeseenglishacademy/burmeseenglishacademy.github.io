@@ -1,0 +1,1092 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "created_on": "2026-12-02",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "purpose": "Twelve frozen A1 family-and-relationship noun entries were compared against Cambridge exact-sense CEFR labels, Oxford 3000 headword/POS and Oxford Advanced Learner's Dictionary topic tags. The packet records Myanmar and example QA prompts, sense boundaries, source disagreements and unlisted related-headword leads only. It does not change, review or approve any shortlist row.",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477"
+  },
+  "provenance": {
+    "observed_on": "2026-12-02",
+    "capture_method": "Official Cambridge, Oxford and LanguageCert search-result extracts. Direct Cambridge/Oxford page opens were attempted and were inaccessible in this run; no direct publisher-page or PDF inspection is claimed.",
+    "cambridge_direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+    "oxford_direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+    "languagecert_direct_pdf_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "author_side_only": true
+  },
+  "counts": {
+    "records": 12,
+    "cambridge_a1_selected_senses": 8,
+    "cambridge_a2_selected_senses": 4,
+    "unresolved_cross_publisher_level_conflicts": 4,
+    "records_with_burmese_qa_prompts": 12,
+    "records_with_example_grammar_prompts": 12,
+    "adjacent_unlisted_candidates": 3,
+    "independent_approvals": 0
+  },
+  "interpretation": {
+    "cefr": "Cambridge A1/A2 labels are recorded for the selected noun senses. Oxford 3000 labels are headword/POS-level evidence only; Oxford Advanced Learner's Dictionary Family and relationships a1 tags are topic context, not exact-sense CEFR certification. LanguageCert's A1 band is limited to its Young Learners ESOL syllabus. These sources disagree for grandmother, grandfather, aunt and uncle; the project level remains unadjudicated.",
+    "scope": "The packet covers only the twelve frozen A1 noun entries and selected kinship senses. Family has a separate B1 children-only sense; child has two A1 senses; brother/sister scope and Burmese age-based kinship terms need review. No project-wide cross-level audit is claimed.",
+    "limitations": [
+      "All publisher observations were captured from official search-result extracts; direct Cambridge/Oxford page and PDF access was not confirmed.",
+      "Oxford wordlist evidence concerns headword/POS placement and does not certify every sense.",
+      "Oxford topic tags are topic labels, not independent exact-sense CEFR labels.",
+      "LanguageCert evidence is a young-learners syllabus list and must not be generalized to all CEFR learners.",
+      "No independent English or fluent Myanmar review was performed.",
+      "No independent review of original example grammar or originality was performed.",
+      "No historical WordNet release, synset offset or original source lineage was inspected.",
+      "Named-entity screening was not performed; no project-wide or per-entry clearance is claimed.",
+      "Cross-level notes cover only this twelve-word family-and-relationship tranche."
+    ]
+  },
+  "reference_sources": {
+    "cambridge_dictionary": "https://dictionary.cambridge.org/dictionary/english/",
+    "cambridge_learners_dictionary": "https://dictionary.cambridge.org/dictionary/learner-english/",
+    "oxford_3000_wordlist": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+    "oxford_advanced_learners_dictionary": "https://www.oxfordlearnersdictionaries.com/",
+    "languagecert_young_learners_vocabulary_list": "https://www.languagecert.org/-/media/languagecert/product-information/preparation-material/english/languagecert-young-learners-esol/languagecert-young-learners-vocabulary-list.ashx#page=34"
+  },
+  "legacy_wordnet_context": {
+    "status": "NOT_MAPPED",
+    "headword_synset_mapping_performed": false,
+    "rule": "Do not infer CEFR from WordNet synset order, sense frequency or historical version-specific ordering. Recover actual source lineage before making any historical provenance claim."
+  },
+  "named_entity_screening": {
+    "status": "NOT_PERFORMED",
+    "rule": "No project-wide or per-entry exhaustive proper-name, title, brand or homonym clearance is claimed."
+  },
+  "cross_level_conflict_screening": {
+    "status": "PARTIAL_TWELVE_WORD_SENSE_AND_PUBLISHER_NOTES_ONLY",
+    "unresolved_words": [
+      "grandmother",
+      "grandfather",
+      "uncle",
+      "aunt"
+    ],
+    "other_sense_conflicts": [
+      "family",
+      "child",
+      "brother",
+      "sister"
+    ],
+    "rule": "No level has been changed. Cambridge A2 vs Oxford A1 evidence is preserved as an unresolved source conflict; Oxford topic tags and LanguageCert exam bands are not promoted to exact-sense certification."
+  },
+  "source_conflicts": [
+    {
+      "headwords": [
+        "grandmother",
+        "grandfather"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "detail": "Cambridge labels the selected kinship noun senses A2; the Oxford 3000 lists the noun headwords at A1 and Oxford Advanced Learner's Dictionary tags the family topic A1. The Oxford list is headword/POS evidence, not exact-sense certification."
+    },
+    {
+      "headwords": [
+        "aunt"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "detail": "Cambridge labels the selected kinship noun sense A2; the Oxford 3000 lists the noun headword at A1 and Oxford's family topic is A1."
+    },
+    {
+      "headwords": [
+        "uncle"
+      ],
+      "status": "UNRESOLVED_HOLD",
+      "detail": "Cambridge labels the selected kinship noun sense A2; Oxford's family topic is A1 and LanguageCert includes uncle in its Young Learners A1 band. These are not equivalent evidence types."
+    },
+    {
+      "headwords": [
+        "family"
+      ],
+      "status": "SENSE_BOUNDARY_RECORDED",
+      "detail": "The selected A1 related-people sense is distinct from the Cambridge Learner's Dictionary B1 sense meaning the children in a family."
+    },
+    {
+      "headwords": [
+        "child"
+      ],
+      "status": "SENSE_BOUNDARY_RECORDED",
+      "detail": "The selected young-person sense is distinct from the separate A1 son-or-daughter-of-any-age sense."
+    },
+    {
+      "headwords": [
+        "brother",
+        "sister"
+      ],
+      "status": "SENSE_SCOPE_REVIEW_REQUIRED",
+      "detail": "The current male/female sibling gloss may be broader than Cambridge Learner's Dictionary same-parents wording; half- and step-sibling boundaries need adjudication."
+    }
+  ],
+  "adjacent_unlisted_candidates": [
+    {
+      "headword": "parent",
+      "part_of_speech": "noun",
+      "not_in_shortlist": true,
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/parent",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A mother or father of a person or animal.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn979755search21",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 by CEFR level current online word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "sense_role": "HEADWORD_LEVEL_LEAD",
+          "exact_sense_summary": "The parent noun headword appears in the Oxford 3000 A1 list; headword/POS only.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn410335search51",
+          "independent_review": false
+        }
+      ],
+      "recommendation": "REVIEW_AS_POSSIBLE_REPLACEMENT_ONLY_NO_AUTOMATIC_INSERTION"
+    },
+    {
+      "headword": "mum",
+      "part_of_speech": "noun",
+      "not_in_shortlist": true,
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/mum",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "UK informal word for a mother.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn441024search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/mum_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The British informal mother sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn201696search5",
+          "independent_review": false
+        }
+      ],
+      "recommendation": "REVIEW_AS_POSSIBLE_REPLACEMENT_ONLY_NO_AUTOMATIC_INSERTION"
+    },
+    {
+      "headword": "dad",
+      "part_of_speech": "noun",
+      "not_in_shortlist": true,
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/dad",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "Informal word for a father.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn979755search13",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/dad",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The informal father sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn523995search0",
+          "independent_review": false
+        }
+      ],
+      "recommendation": "REVIEW_AS_POSSIBLE_REPLACEMENT_ONLY_NO_AUTOMATIC_INSERTION"
+    }
+  ],
+  "release_boundary": {
+    "editorial_hold": true,
+    "independent_approvals": 0,
+    "shortlist_or_task_fields_changed": false,
+    "audio_generated_or_listened": false,
+    "physical_iphone_safari_review": false,
+    "production_deployment": false
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0024",
+      "headword": "family",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "Parents, children and other relatives.",
+        "burmese_meaning": "မိသားစု",
+        "example_sentence": "My family lives here."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/family",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A group of people related to one another, such as parents and children.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn979755search12",
+          "independent_review": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/family",
+          "observed_on": "2026-12-02",
+          "cefr_label": "B1",
+          "label_scope": "ALTERNATE_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "CONTRAST_ONLY",
+          "exact_sense_summary": "A family understood specifically as the children in a family.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn441024search3",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/family_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The family group sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn523995search1",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_SELECTED_SENSE; B1 ALTERNATE SENSE EXISTS; OXFORD A1 TOPIC CONTEXT",
+      "myanmar_qa": {
+        "current_gloss": "မိသားစု",
+        "observation": "မိသားစု is the natural general equivalent. Keep it distinct from မိသားစုဝင်များ (family members), which names the individual members rather than the collective group.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My family lives here.",
+        "grammar": "Grammatical with singular collective agreement when the family is viewed as one unit. British English also permits My family live here when the members are viewed individually; Cambridge examples show both singular and plural agreement patterns.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "The A1 related-people sense is not the B1 sense meaning the children in a family.",
+        "Family also has biological/taxonomic and other extended senses; do not transfer those meanings into this entry.",
+        "The current example uses singular collective agreement; plural agreement can also be natural in British English."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0025",
+      "headword": "mother",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A female parent.",
+        "burmese_meaning": "အမေ၊ မိခင်",
+        "example_sentence": "My mother is kind."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/mother",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A female parent.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn201696search10",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_PARENT_SENSE",
+      "myanmar_qa": {
+        "current_gloss": "အမေ၊ မိခင်",
+        "observation": "အမေ is everyday and familiar; မိခင် is more formal or neutral. A fluent Myanmar editor should confirm whether both are useful in the learner-facing gloss.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My mother is kind.",
+        "grammar": "Correct simple present copular clause with a possessive determiner and singular subject. The parent noun sense is selected; mother as a verb and Mother as a title are separate.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Mother also has verb uses and capitalised religious/title uses; keep the ordinary parent noun sense.",
+        "The two Burmese equivalents differ in register and should not be presented as perfectly interchangeable without a note."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0026",
+      "headword": "father",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A male parent.",
+        "burmese_meaning": "အဖေ၊ ဖခင်",
+        "example_sentence": "My father works here."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/father",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A male parent.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn979755search3",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_PARENT_SENSE",
+      "myanmar_qa": {
+        "current_gloss": "အဖေ၊ ဖခင်",
+        "observation": "အဖေ is everyday and familiar; ဖခင် is more formal or neutral. Confirm register and whether both are needed.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My father works here.",
+        "grammar": "Correct simple present clause; the third-person singular subject takes works. Father as a religious title and father as a verb are different senses.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Keep the ordinary parent noun distinct from Father as a religious title and the verb father.",
+        "The Burmese pair differs by register."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0087",
+      "headword": "child",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A young person who is not yet an adult.",
+        "burmese_meaning": "ကလေး",
+        "example_sentence": "The child is sleeping."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/child",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A boy or girl from birth until adulthood; this is the young-person sense selected by the shortlist.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn201696search16",
+          "independent_review": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/child",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "ALTERNATE_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "CONTRAST_ONLY",
+          "exact_sense_summary": "A person's son or daughter, including an adult son or daughter.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn201696search4",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 by CEFR level current online word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "sense_role": "HEADWORD_LEVEL_LEAD",
+          "exact_sense_summary": "The child noun headword appears in the Oxford 3000 A1 list; this is headword/POS evidence, not separate certification of both senses.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn378473search2",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_SELECTED_YOUNG_PERSON_SENSE; ANOTHER A1 SON/DAUGHTER SENSE ALSO EXISTS",
+      "myanmar_qa": {
+        "current_gloss": "ကလေး",
+        "observation": "ကလေး fits the selected young-person sense. သား/သမီး normally express a parent-child relation and can refer to adult offspring, so they should not replace ကလေး indiscriminately.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "The child is sleeping.",
+        "grammar": "Correct present-progressive clause with a singular count noun and definite article. It selects the young-person reading.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge also labels the son-or-daughter-of-any-age sense A1; the shortlist definition intentionally selects only the young-person sense.",
+        "Do not merge child with children as a separate headword or infer that every use means a minor."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0148",
+      "headword": "brother",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A male sibling.",
+        "burmese_meaning": "အစ်ကို၊ မောင်၊ ညီ",
+        "example_sentence": "My brother lives here."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/brother",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A boy or man who has the same parents as the person speaking.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn441024search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/brother_1",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The family-relative sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn523995search5",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SAME-PARENTS SENSE; OXFORD A1 TOPIC CONTEXT",
+      "myanmar_qa": {
+        "current_gloss": "အစ်ကို၊ မောင်၊ ညီ",
+        "observation": "အစ်ကို, ညီ and မောင် depend on relative age, speaker position and usage. They are not interchangeable gender-only equivalents; a fluent Myanmar reviewer should confirm the most useful neutral gloss.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My brother lives here.",
+        "grammar": "Correct simple present clause with third-person singular agreement. The family-relative sense is selected.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "The current English gloss male sibling may be broader than Cambridge's same-parents definition; half-brother and stepbrother boundaries need an explicit editorial decision.",
+        "Myanmar sibling terms encode age/relationship distinctions that English brother does not encode in the headword."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0149",
+      "headword": "sister",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A female sibling.",
+        "burmese_meaning": "အစ်မ၊ ညီမ",
+        "example_sentence": "My sister is a student."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/sister",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A girl or woman who has the same parents as the person speaking.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn979755search19",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/sister",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The family-relative sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn378473search3",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_SAME-PARENTS SENSE; OXFORD A1 TOPIC CONTEXT",
+      "myanmar_qa": {
+        "current_gloss": "အစ်မ၊ ညီမ",
+        "observation": "အစ်မ and ညီမ distinguish older and younger female siblings. The learner-facing gloss needs to explain this age relation rather than imply one fixed Burmese equivalent.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My sister is a student.",
+        "grammar": "Correct simple present clause with a singular count noun, possessive determiner and article in the complement.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "The current English gloss female sibling may be broader than Cambridge's same-parents definition; half-sister and stepsister boundaries need review.",
+        "Myanmar equivalents encode relative age."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0150",
+      "headword": "son",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A male child of a parent.",
+        "burmese_meaning": "သား",
+        "example_sentence": "Their son is five."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/son",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A person's male child.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn979755search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/son",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The parent-child noun sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn523995search3",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_PARENT-CHILD SENSE; OXFORD A1 TOPIC CONTEXT",
+      "myanmar_qa": {
+        "current_gloss": "သား",
+        "observation": "သား is the natural parent-child equivalent; check that the learner note makes the male-child relation explicit.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "Their son is five.",
+        "grammar": "Natural age predicate; five is understood as five years old. The sentence is grammatical and concise.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Son also has literary geographic and forms-of-address senses; keep the ordinary parent-child noun sense.",
+        "The word sun is a homophone, not a related sense."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0151",
+      "headword": "daughter",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "A female child of a parent.",
+        "burmese_meaning": "သမီး",
+        "example_sentence": "Her daughter is at school."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/daughter",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A person's female child.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn979755search4",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/daughter",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The parent-child noun sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn378473search9",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "CAMBRIDGE_A1_EXACT_PARENT-CHILD SENSE; OXFORD A1 TOPIC CONTEXT",
+      "myanmar_qa": {
+        "current_gloss": "သမီး",
+        "observation": "သမီး is the natural parent-child equivalent; check that the learner note makes the female-child relation explicit.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "Her daughter is at school.",
+        "grammar": "Correct simple present clause. In British English at school commonly describes a pupil's school status, not only physical location.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Daughter also has a literary sense for a woman associated with a place or country; keep the parent-child noun sense."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0152",
+      "headword": "grandmother",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The mother of someone's parent.",
+        "burmese_meaning": "အဘွား၊ အဖွား",
+        "example_sentence": "My grandmother is kind."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/grandmother",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "The mother of a person's father or mother.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn441024search12",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 by CEFR level current online word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "sense_role": "HEADWORD_LEVEL_LEAD",
+          "exact_sense_summary": "The grandmother noun headword appears in the Oxford 3000 A1 list; headword/POS only.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn795029search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/grandmother",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The grandmother relative sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn795029search4",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: CAMBRIDGE_A2_EXACT_SENSE vs OXFORD_A1_HEADWORD_POS_AND_TOPIC",
+      "myanmar_qa": {
+        "current_gloss": "အဘွား၊ အဖွား",
+        "observation": "အဘွား/အဖွား are plausible common equivalents, but regional, family and register preferences should be checked by a fluent Myanmar editor.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My grandmother is kind.",
+        "grammar": "Correct simple present copular clause with a possessive determiner and singular subject.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge assigns A2 to the selected relative noun sense, while the Oxford 3000 list shows the headword/POS at A1 and Oxford's topic tag is A1; do not silently resolve this conflict.",
+        "Maternal and paternal grandmother are not distinguished in the English headword; a Myanmar gloss may need a note if side-specific terms are taught."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0153",
+      "headword": "grandfather",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The father of someone's parent.",
+        "burmese_meaning": "အဘိုး",
+        "example_sentence": "My grandfather is seventy."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/grandfather",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "The father of a person's father or mother.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn441024search7",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 by CEFR level current online word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "sense_role": "HEADWORD_LEVEL_LEAD",
+          "exact_sense_summary": "The grandfather noun headword appears in the Oxford 3000 A1 list; headword/POS only.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn795029search1",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/grandfather",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The grandfather relative sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn795029search0",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: CAMBRIDGE_A2_EXACT_SENSE vs OXFORD_A1_HEADWORD_POS_AND_TOPIC",
+      "myanmar_qa": {
+        "current_gloss": "အဘိုး",
+        "observation": "အဘိုး is a natural general equivalent. Confirm whether a learner note should distinguish maternal and paternal sides.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My grandfather is seventy.",
+        "grammar": "Correct age predicate; seventy is understood as seventy years old. The fuller form is also natural.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge assigns A2 to the selected relative noun sense, while the Oxford 3000 list shows the headword/POS at A1 and Oxford's topic tag is A1; do not silently resolve this conflict.",
+        "The English headword does not distinguish maternal and paternal grandfather."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0154",
+      "headword": "uncle",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The brother of a parent or the husband of an aunt.",
+        "burmese_meaning": "ဦးလေး",
+        "example_sentence": "My uncle lives nearby."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/uncle",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A parent's brother or the husband of an aunt or uncle.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn164151search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/uncle",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The family-relative sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn201696search15",
+          "independent_review": false
+        },
+        {
+          "publisher": "LanguageCert",
+          "resource": "Young Learners ESOL vocabulary list",
+          "source_url": "https://www.languagecert.org/-/media/languagecert/product-information/preparation-material/english/languagecert-young-learners-esol/languagecert-young-learners-vocabulary-list.ashx#page=34",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "EXAM_SPECIFIC_VOCABULARY_BAND",
+          "part_of_speech": "noun",
+          "sense_role": "SUPPLEMENTARY_EXAM_LIST_ONLY",
+          "exact_sense_summary": "The word appears in the Owl (A1) band of a young-learners exam vocabulary list; this is syllabus-specific evidence, not a universal CEFR word-sense assignment.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn201696search67",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "UNRESOLVED_CONTEXT_CONFLICT: CAMBRIDGE_A2_EXACT_SENSE vs OXFORD_A1_TOPIC_AND LANGUAGECERT_YOUNG_LEARNERS_A1",
+      "myanmar_qa": {
+        "current_gloss": "ဦးလေး",
+        "observation": "ဦးလေး is a useful broad equivalent, but Burmese kinship terms may encode maternal/paternal side, relative age and marriage relationship. The English word also has a South-East Asian/Indian address use that must be kept separate from the kinship sense.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My uncle lives nearby.",
+        "grammar": "Correct simple present clause with third-person singular agreement and a natural place adverb.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the kinship noun sense A2; Oxford's A1 topic tag and LanguageCert's young-learners A1 list are context-specific and do not settle the CEFR conflict.",
+        "Cambridge also records an Indian English address use for an older male adult; do not merge that regional use with the family-relative sense.",
+        "The Burmese equivalent may not preserve all maternal/paternal and age distinctions."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    },
+    {
+      "task_id": "CEFR1000-A1-0155",
+      "headword": "aunt",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "shortlist_snapshot": {
+        "english_definition": "The sister of a parent or the wife of an uncle.",
+        "burmese_meaning": "အဒေါ်",
+        "example_sentence": "My aunt is a teacher."
+      },
+      "source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "resource": "Cambridge English Dictionary",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/aunt",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A2",
+          "label_scope": "EXACT_SENSE_CEFR",
+          "part_of_speech": "noun",
+          "sense_role": "SELECTED_SENSE",
+          "exact_sense_summary": "A parent's sister or the wife of an uncle or aunt.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn807645search0",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford 3000 by CEFR level current online word list",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "HEADWORD_POS_ONLY",
+          "part_of_speech": "noun",
+          "sense_role": "HEADWORD_LEVEL_LEAD",
+          "exact_sense_summary": "The aunt noun headword appears in the Oxford 3000 A1 list; headword/POS only.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn795029search19",
+          "independent_review": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "resource": "Oxford Advanced Learner's Dictionary topic tag",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/aunt",
+          "observed_on": "2026-12-02",
+          "cefr_label": "A1",
+          "label_scope": "TOPIC_TAG_NOT_WORD_SENSE_CEFR",
+          "topic_tag": "Family and relationships a1",
+          "part_of_speech": "noun",
+          "sense_role": "TOPIC_LEVEL_CONTEXT_ONLY",
+          "exact_sense_summary": "The family-relative sense is tagged under the A1 family-and-relationships topic.",
+          "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_access": "NOT_CONFIRMED_SEARCH_INDEX_ONLY",
+          "retrieval_ref": "turn807645search6",
+          "independent_review": false
+        }
+      ],
+      "candidate_level_assessment": "UNRESOLVED_CONFLICT: CAMBRIDGE_A2_EXACT_SENSE vs OXFORD_A1_HEADWORD_POS_AND_TOPIC",
+      "myanmar_qa": {
+        "current_gloss": "အဒေါ်",
+        "observation": "အဒေါ် is a broad everyday equivalent, but Burmese terms may encode maternal/paternal side, relative age and relationship by marriage. A fluent editor should confirm whether the generic gloss is sufficient.",
+        "review_prompt": "Author-side linguistic observation only. A fluent Myanmar editor must independently assess exact meaning, naturalness, register, age/kinship distinctions and sense boundary."
+      },
+      "example_grammar_qa": {
+        "current_example": "My aunt is a teacher.",
+        "grammar": "Correct simple present clause with a singular count noun, possessive determiner and article in the complement.",
+        "originality_check": "NOT_PERFORMED",
+        "review_prompt": "Author-side grammar observation only. An independent English editor must verify grammar, idiomaticity, originality, level suitability and exact-sense selection."
+      },
+      "cross_level_and_sense_risks": [
+        "Cambridge labels the kinship noun sense A2 while Oxford 3000 lists the noun headword at A1 and Oxford's topic tag is A1; keep unresolved.",
+        "Aunt can mean a parent's sister or the wife of a parent's sibling; Burmese kinship mapping may need side- and age-specific notes."
+      ],
+      "independent_review_status": "NOT_REVIEWED",
+      "independent_reviewer": null,
+      "independent_signoff": false,
+      "release_approval": false,
+      "status": "AUTHOR_SIDE_OBSERVATION_NOT_REVIEWED"
+    }
+  ]
+}
