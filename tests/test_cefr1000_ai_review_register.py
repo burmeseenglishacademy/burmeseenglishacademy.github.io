@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from validate_cefr1000_ai_review_register import (
-    A1_PACKET_PATH, A2_PACKET_PATH, B1_PACKET_PATH, C1_PACKET_PATH, C1_NEXT_PACKET_PATH, C1_THIRD_PACKET_PATH, C1_FOURTH_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
+    A1_PACKET_PATH, A2_PACKET_PATH, B1_PACKET_PATH, B1_EARLY_PACKET_PATH, C1_PACKET_PATH, C1_NEXT_PACKET_PATH, C1_THIRD_PACKET_PATH, C1_FOURTH_PACKET_PATH, DIMENSIONS, PACKET_PATH, REGISTER_PATH, SHORTLIST_PATH,
     SOURCE_REGISTER_PATH, TASKS_PATH, read, validate_data
 )
 
@@ -23,6 +23,7 @@ class AIReviewRegisterTests(unittest.TestCase):
         cls.a1_packet = read(A1_PACKET_PATH)
         cls.a2_packet = read(A2_PACKET_PATH)
         cls.b1_packet = read(B1_PACKET_PATH)
+        cls.b1_early_packet = read(B1_EARLY_PACKET_PATH)
         cls.c1_packet = read(C1_PACKET_PATH)
         cls.c1_next_packet = read(C1_NEXT_PACKET_PATH)
         cls.c1_third_packet = read(C1_THIRD_PACKET_PATH)
@@ -38,7 +39,7 @@ class AIReviewRegisterTests(unittest.TestCase):
     def errors(self, values, c1_fourth_packet=None):
         s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third = values
         fourth = copy.deepcopy(c1_fourth_packet if c1_fourth_packet is not None else self.c1_fourth_packet)
-        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, fourth)
+        return validate_data(s, t, sr, p, r, a1, a2, b1, c1, c1_next, c1_third, fourth, copy.deepcopy(self.b1_early_packet))
 
     def test_register_is_valid_and_not_release_ready(self):
         self.assertEqual(self.errors(self.fresh()), [])
@@ -49,13 +50,13 @@ class AIReviewRegisterTests(unittest.TestCase):
             self.assertEqual(sum(x["level"] == level for x in s["entries"]), 200)
             self.assertEqual(sum(x["level"] == level for x in r["entries"]), 200)
 
-    def test_eighty_five_records_are_ai_reviewed_across_all_five_levels(self):
+    def test_ninety_five_records_are_ai_reviewed_across_all_five_levels(self):
         _, _, _, _, r, _, _, _, _, _, _ = self.fresh()
         reviewed = [x for x in r["entries"] if x["ai_review_status"] != "PENDING_AI_REVIEW"]
-        self.assertEqual(len(reviewed), 85)
+        self.assertEqual(len(reviewed), 95)
         self.assertEqual(sum(x["level"] == "A1" for x in reviewed), 10)
         self.assertEqual(sum(x["level"] == "A2" for x in reviewed), 15)
-        self.assertEqual(sum(x["level"] == "B1" for x in reviewed), 10)
+        self.assertEqual(sum(x["level"] == "B1" for x in reviewed), 20)
         self.assertEqual(sum(x["level"] == "B2" for x in reviewed), 10)
         self.assertEqual(sum(x["level"] == "C1" for x in reviewed), 40)
         self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in reviewed))
@@ -82,11 +83,21 @@ class AIReviewRegisterTests(unittest.TestCase):
     def test_b1_review_rows_are_bound_to_the_b1_next_tranche_packet(self):
         _, _, _, _, r, _, _, b1, _, _, _ = self.fresh()
         packet_ids = {x["task_id"] for x in b1["records"]}
-        rows = [x for x in r["entries"] if x["level"] == "B1" and x["ai_review"] is not None]
+        rows = [x for x in r["entries"] if x["task_id"] in packet_ids and x["ai_review"] is not None]
         self.assertEqual({x["task_id"] for x in rows}, packet_ids)
         self.assertEqual(len(rows), 10)
         self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in rows))
         self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json") for x in rows))
+
+
+    def test_b1_early_tranche_rows_are_bound_to_the_early_packet(self):
+        _, _, _, _, r, _, _, _, _, _, _ = self.fresh()
+        packet_ids = {x["task_id"] for x in self.b1_early_packet["records"]}
+        rows = [x for x in r["entries"] if x["task_id"] in packet_ids]
+        self.assertEqual(len(rows), 10)
+        self.assertEqual({x["task_id"] for x in rows}, packet_ids)
+        self.assertTrue(all(x["ai_review_status"] == "AI_REVIEWED_HOLD" for x in rows))
+        self.assertTrue(all(x["ai_review"]["source_packet_path"].endswith("B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json") for x in rows))
 
     def test_b1_packet_observation_tampering_fails(self):
         values = self.fresh()

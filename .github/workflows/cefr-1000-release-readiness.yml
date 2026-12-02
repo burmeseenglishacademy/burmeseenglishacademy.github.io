@@ -86,6 +86,10 @@ on:
       - "scripts/qa/audit_cefr1000_b1_cross_publisher_conflicts.py"
       - "tests/test_cefr1000_b1_cross_publisher_conflicts.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json'
+      - 'draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.md'
+      - 'scripts/qa/audit_cefr1000_b1_early_tranche.py'
+      - 'tests/test_cefr1000_b1_early_tranche.py'
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_c1_cross_publisher_tranche.py"
@@ -419,7 +423,7 @@ jobs:
 
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity, a2-verb-noun-pos-sense-conflict-research-integrity, a2-noun-function-word-exact-sense-research-integrity, a2-foundational-level-sense-conflicts-research-integrity, b1-cross-publisher-level-sense-research-integrity, b1-next-tranche-research-integrity, b1-foundational-level-sense-conflicts-research-integrity, b2-third-tranche-research-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity, a2-verb-noun-pos-sense-conflict-research-integrity, a2-noun-function-word-exact-sense-research-integrity, a2-foundational-level-sense-conflicts-research-integrity, b1-cross-publisher-level-sense-research-integrity, b1-next-tranche-research-integrity, b1-early-tranche-research-integrity, b1-foundational-level-sense-conflicts-research-integrity, b2-third-tranche-research-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -496,6 +500,22 @@ jobs:
       - name: Validate frozen B1 source observations and AI HOLD bindings
         run: python scripts/qa/audit_cefr1000_b1_next_tranche.py
 
+
+
+  b1-early-tranche-research-integrity:
+    name: B1 early-tranche source and AI-HOLD integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run B1 early-tranche source and approval-boundary tests
+        run: python tests/test_cefr1000_b1_early_tranche.py
+      - name: Validate frozen B1 source observations and AI-HOLD bindings
+        run: python scripts/qa/audit_cefr1000_b1_early_tranche.py
 
   b1-foundational-level-sense-conflicts-research-integrity:
     name: B1 foundational level/sense conflict integrity (author-side only)

@@ -13,12 +13,12 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | A1 | 200 | 10 | 10 | 0 | 0 | 0 | 32 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 15 |
-| B1 | 200 | 10 | 10 | 0 | 0 | 0 | 15 |
+| B1 | 200 | 20 | 20 | 0 | 0 | 0 | 25 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 42 |
-| **Total** | **1,000** | **85** | **85** | **0** | **0** | **0** | **127** |
+| **Total** | **1,000** | **95** | **95** | **0** | **0** | **0** | **137** |
 
-The separate AI Review Register now contains **85 source-packet-bound AI assessments**: A1 10, A2 15, B1 10, B2 10 and C1 40. All 85 remain **HOLD**; 915 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
+The separate AI Review Register now contains **95 source-packet-bound AI assessments**: A1 10, A2 15, B1 20, B2 10 and C1 40. All 95 remain **HOLD**; 905 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
 ## Previously verified CI before the C1 fourth tranche — 2 December 2026
 
@@ -1366,3 +1366,12 @@ Subsequent metadata-only corrections: commit `134d2f8ee14cf4bdada1521351fd1f49f3
 
 The Oxford explanatory-source wording was subsequently tightened in packet commit `ffb9fcb49ae93350a129ebe5b036b9280723c67b` and matching Markdown commit `4bba415a89e9ba26c4c9d71dc9eca815458dc60d`: it now describes the Oxford 3000/5000 as CEFR-aligned learner word lists and explicitly limits the PDF evidence to headword/POS placements. No Cambridge label, Oxford level, exact-sense finding, shortlist entry, task or review/approval state changed. Combined status reads for both follow-up commits also returned no status records. The latest source/documentation commit before this report refresh is `4bba415a89e9ba26c4c9d71dc9eca815458dc60d`; CI remains **NOT_VERIFIED** for the new A2 tranche.
 
+
+
+## Additional substantive B1 early-tranche research — 2 December 2026
+
+Ten entries were triaged: **independent, wonder, clearly, imagine, cancer, protect, secret, address, learning and anyway**. Cambridge evidence supports five selected B1 senses (**wonder, imagine, cancer, protect, secret**) and challenges five current B1 selections (**independent** selects B2 control/rule rather than B1 self-reliance; **clearly** selects A2 understandable rather than B1 certainty; **address** selects A1 location-details noun; **learning** selects B2 process noun; **anyway** selects A2 despite rather than B1 reason-giving). Oxford dictionary extracts corroborate meaning but provide no selected-sense CEFR labels. Oxford topic tags are not CEFR grades.
+
+Files: `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json`, `draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.md`, `scripts/qa/audit_cefr1000_b1_early_tranche.py`, `tests/test_cefr1000_b1_early_tranche.py`. Source URLs and observation dates were added to ten review tasks; all human review fields remain PENDING, reviewer identities null, approvals false and editorial holds unchanged. The separate AI register now contains **95 assessments** (A1 10, A2 15, B1 20, B2 10, C1 40); all 95 HOLD, 905 pending, 0 PASS and 0 release-eligible. This is AI-assisted author-side assessment, not independent approval.
+
+**CI for this tranche is pending verification after the staging commit.** Do not treat its audit/tests as passed until actual GitHub Actions job conclusions and logs are inspected.

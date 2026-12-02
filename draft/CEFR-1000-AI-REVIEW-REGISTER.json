@@ -24,7 +24,7 @@
     "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
     "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
-    "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
+    "review_tasks_blob_sha": "d8b21bc6c7552cf30934f80355a36b51822b44a2",
     "source_register_path": "draft/CEFR-1000-SOURCE-EVIDENCE-REGISTER.json",
     "source_register_blob_sha": "0d2f469fa6a79e91725c73a1d7cda3a7518dddac",
     "b2_third_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B2-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
@@ -42,13 +42,15 @@
     "c1_third_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
     "c1_third_tranche_packet_blob_sha": "b764aeb913d64daeebf3abc7dd53e4c227d27181",
     "c1_fourth_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
-    "c1_fourth_tranche_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842"
+    "c1_fourth_tranche_packet_blob_sha": "4567b973b23b18995a93b0d7c0734a62daee6842",
+    "b1_early_tranche_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+    "b1_early_tranche_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07"
   },
   "summary": {
     "total": 1000,
-    "ai_reviewed": 85,
-    "pending_ai_review": 915,
-    "ai_reviewed_hold": 85,
+    "ai_reviewed": 95,
+    "pending_ai_review": 905,
+    "ai_reviewed_hold": 95,
     "ai_reviewed_pass": 0,
     "release_eligible": 0
   },
@@ -69,9 +71,9 @@
     },
     "B1": {
       "total": 200,
-      "ai_reviewed": 10,
-      "pending": 190,
-      "hold": 10,
+      "ai_reviewed": 20,
+      "pending": 180,
+      "hold": 20,
       "pass": 0
     },
     "B2": {
@@ -10784,11 +10786,145 @@
         "burmese_meaning": "အမှီအခိုကင်းသော၊ လွတ်လပ်သော",
         "example_sentence": "The team made an independent decision."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/independent_1"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Not controlled or ruled by anyone else.",
+          "source_cefr_label": "B2",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Not taking help or money from other people.",
+          "source_cefr_label": "B1",
+          "evidence_status": "ALTERNATE_SENSE_CEFR",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/independent_1",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "The captured Oxford excerpt shows a country/self-government sense; no CEFR label for the selected meaning.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "NEEDS_REFINEMENT",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "The current definition selects B2 not-controlled sense, not B1 self-reliance."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "အမှီအခိုကင်းသော၊ လွတ်လပ်သော is broad; distinguish ကိုယ့်အားကိုယ်ကိုးနိုင်သော from အခြားသူ၏ထိန်းချုပ်မှုအောက်မရှိသော. The current example is grammatical but 'independent decision' is semantically broad."
+          },
+          "example_sentence": {
+            "status": "HOLD",
+            "finding": "After moving out, she became more independent. Suggested example: LOW"
+          },
+          "exact_sense_cefr": {
+            "finding": "The current definition selects B2 not-controlled sense, not B1 self-reliance."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The current definition selects B2 not-controlled sense, not B1 self-reliance. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The current definition selects B2 not-controlled sense, not B1 self-reliance."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "Not controlled or ruled by anyone else.",
+            "search_extract": "B2: not controlled or ruled by anyone else",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search20"
+          },
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "ALTERNATE_SENSE_CEFR",
+            "exact_sense_summary": "Not taking help or money from other people.",
+            "search_extract": "B1: not taking help or money from other people",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search20"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/independent_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "The captured Oxford excerpt shows a country/self-government sense; no CEFR label for the selected meaning.",
+            "search_extract": "(of a country) having its own government",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn444960search8"
+          }
+        ],
+        "editorial_recommendation": "The current definition selects B2 not-controlled sense, not B1 self-reliance.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0403",
@@ -10829,11 +10965,121 @@
         "burmese_meaning": "သိချင်မိသည်၊ စဉ်းစားမိသည်",
         "example_sentence": "I wonder why the shop is closed today."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/wonder",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/wonder_1"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/wonder",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "To want to know something or try to understand the reason for it.",
+          "source_cefr_label": "B1",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/wonder_1",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford describes thinking about something and trying to decide what is true; no CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "PASS",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "The selected verb sense and current example align with Cambridge B1; keep noun and polite-request uses separate."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "သိချင်မိသည် is a direct everyday gloss; စဉ်းစားမိသည် may broaden it. Natural wonder + why-clause construction."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "I wonder whether the new route will save us time. Suggested example: MEDIUM"
+          },
+          "exact_sense_cefr": {
+            "finding": "The selected verb sense and current example align with Cambridge B1; keep noun and polite-request uses separate."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The selected verb sense and current example align with Cambridge B1; keep noun and polite-request uses separate. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The selected verb sense and current example align with Cambridge B1; keep noun and polite-request uses separate."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/wonder",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "To want to know something or try to understand the reason for it.",
+            "search_extract": "B1: to want to know something or to try to understand the reason for something",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search12"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/wonder_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford describes thinking about something and trying to decide what is true; no CEFR label.",
+            "search_extract": "to think about something and try to decide what is true",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn985773search1"
+          }
+        ],
+        "editorial_recommendation": "The selected verb sense and current example align with Cambridge B1; keep noun and polite-request uses separate.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0405",
@@ -10873,11 +11119,153 @@
         "burmese_meaning": "ရှင်းလင်းစွာ",
         "example_sentence": "Please speak clearly during the presentation."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/pl/dictionary/english/clearly",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/clearly"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/pl/dictionary/english/clearly",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "In a way that is easy to see, hear, read or understand.",
+          "source_cefr_label": "A2",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "DIRECT_OPENED_PAGE_LINES",
+          "direct_page_inspection": true
+        },
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/pl/dictionary/english/clearly",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Used to show that the speaker thinks something is obvious or certain.",
+          "source_cefr_label": "B1",
+          "evidence_status": "ALTERNATE_SENSE_CEFR",
+          "source_observation_type": "DIRECT_OPENED_PAGE_LINES",
+          "direct_page_inspection": true
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/clearly",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford distinguishes easy-to-see/hear, easy-to-understand and obvious/true uses; no CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "NEEDS_REFINEMENT",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "Current definition and 'Please speak clearly' select Cambridge A2, not B1 certainty."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ရှင်းလင်းစွာ selects A2; B1 certainty may need သိသာထင်ရှားစွာ or ထင်ရှားစွာ. Current sentence is grammatical but illustrates A2 speak clearly."
+          },
+          "example_sentence": {
+            "status": "HOLD",
+            "finding": "The figures clearly show that costs have increased. Suggested example: LOW"
+          },
+          "exact_sense_cefr": {
+            "finding": "Current definition and 'Please speak clearly' select Cambridge A2, not B1 certainty."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Current definition and 'Please speak clearly' select Cambridge A2, not B1 certainty. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Current definition and 'Please speak clearly' select Cambridge A2, not B1 certainty."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/pl/dictionary/english/clearly",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "In a way that is easy to see, hear, read or understand.",
+            "search_extract": "A2: in a way that is easy to see, hear, read, or understand",
+            "capture_method": "DIRECT_OPENED_PAGE_LINES",
+            "direct_page_access": "CONFIRMED",
+            "line_range": [
+              51,
+              100
+            ],
+            "independent_review": false,
+            "capture_ref": "turn792026view3"
+          },
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/pl/dictionary/english/clearly",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "ALTERNATE_SENSE_CEFR",
+            "exact_sense_summary": "Used to show that the speaker thinks something is obvious or certain.",
+            "search_extract": "B1: used to show that you think something is obvious or certain",
+            "capture_method": "DIRECT_OPENED_PAGE_LINES",
+            "direct_page_access": "CONFIRMED",
+            "line_range": [
+              51,
+              100
+            ],
+            "independent_review": false,
+            "capture_ref": "turn792026view3"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/clearly",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford distinguishes easy-to-see/hear, easy-to-understand and obvious/true uses; no CEFR label.",
+            "search_extract": "used to emphasize that what you are saying is obvious and true",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn444960search1"
+          }
+        ],
+        "editorial_recommendation": "Current definition and 'Please speak clearly' select Cambridge A2, not B1 certainty.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0407",
@@ -10928,11 +11316,145 @@
         "burmese_meaning": "စိတ်ကူးကြည့်သည်",
         "example_sentence": "Can you imagine living beside the sea?"
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/imagine",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/imagine"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/imagine",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "To form or have a mental picture or idea of something.",
+          "source_cefr_label": "B1",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/imagine",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "To believe that something is probably true.",
+          "source_cefr_label": "B2",
+          "evidence_status": "ALTERNATE_SENSE_CEFR",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/imagine",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford defines forming a picture in the mind; no CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "PASS",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The B1 mental-picture sense matches the shortlist definition and imagine + -ing example; keep B2 belief sense distinct."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "စိတ်ကူးကြည့်သည် is natural for the selected mental-picture sense. The imagine + gerund pattern is grammatical and idiomatic."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "Can you imagine working in a place with no mobile signal? Suggested example: MEDIUM"
+          },
+          "exact_sense_cefr": {
+            "finding": "The B1 mental-picture sense matches the shortlist definition and imagine + -ing example; keep B2 belief sense distinct."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The B1 mental-picture sense matches the shortlist definition and imagine + -ing example; keep B2 belief sense distinct. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The B1 mental-picture sense matches the shortlist definition and imagine + -ing example; keep B2 belief sense distinct."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/imagine",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "To form or have a mental picture or idea of something.",
+            "search_extract": "B1: to form or have a mental picture or idea of something",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search19"
+          },
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/imagine",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "ALTERNATE_SENSE_CEFR",
+            "exact_sense_summary": "To believe that something is probably true.",
+            "search_extract": "B2: to believe that something is probably true",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search19"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/imagine",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford defines forming a picture in the mind; no CEFR label.",
+            "search_extract": "to form a picture in your mind of what something might be like",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn444960search5"
+          }
+        ],
+        "editorial_recommendation": "The B1 mental-picture sense matches the shortlist definition and imagine + -ing example; keep B2 belief sense distinct.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0409",
@@ -10983,11 +11505,121 @@
         "burmese_meaning": "ကင်ဆာရောဂါ",
         "example_sentence": "The doctor explained how cancer treatment works."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/cancer",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/cancer_1"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/cancer",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "A serious disease caused by uncontrolled and abnormal cell growth.",
+          "source_cefr_label": "B1",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/cancer_1",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford defines the serious disease noun; no CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "PASS",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The B1 disease noun sense matches; keep it separate from figurative harmful-activity use."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ကင်ဆာရောဂါ is accurate and natural. Grammatical and neutral; avoid implying every cancer is fatal or has one treatment."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "The hospital offers support to people living with cancer. Suggested example: MEDIUM"
+          },
+          "exact_sense_cefr": {
+            "finding": "The B1 disease noun sense matches; keep it separate from figurative harmful-activity use."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The B1 disease noun sense matches; keep it separate from figurative harmful-activity use. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The B1 disease noun sense matches; keep it separate from figurative harmful-activity use."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/cancer",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "A serious disease caused by uncontrolled and abnormal cell growth.",
+            "search_extract": "B1: a serious disease that is caused when cells in the body grow in a way that is uncontrolled and not normal",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search1"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/cancer_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford defines the serious disease noun; no CEFR label.",
+            "search_extract": "a serious disease in which growths of cells form in the body",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn444960search13"
+          }
+        ],
+        "editorial_recommendation": "The B1 disease noun sense matches; keep it separate from figurative harmful-activity use.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0411",
@@ -12333,11 +12965,121 @@
         "burmese_meaning": "ကာကွယ်သည်",
         "example_sentence": "Wear gloves to protect your hands from sharp edges."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/protect",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/protect"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/protect",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "To keep someone or something safe from injury, damage or loss.",
+          "source_cefr_label": "B1",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/protect",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford covers preventing harm, injury or damage; no CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "PASS",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "The protect-from-harm sense matches the shortlist; retain protect + object + from/against."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "ကာကွယ်သည် is correct; context can distinguish physical, legal and privacy protection. Protect + object + from is grammatical and natural."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "A simple cover can protect the equipment from dust. Suggested example: MEDIUM"
+          },
+          "exact_sense_cefr": {
+            "finding": "The protect-from-harm sense matches the shortlist; retain protect + object + from/against."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The protect-from-harm sense matches the shortlist; retain protect + object + from/against. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The protect-from-harm sense matches the shortlist; retain protect + object + from/against."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/protect",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "To keep someone or something safe from injury, damage or loss.",
+            "search_extract": "B1: to keep someone or something safe from injury, damage, or loss",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search2"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/protect",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford covers preventing harm, injury or damage; no CEFR label.",
+            "search_extract": "to make sure that somebody/something is not harmed, injured, damaged",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn444960search3"
+          }
+        ],
+        "editorial_recommendation": "The protect-from-harm sense matches the shortlist; retain protect + object + from/against.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0422",
@@ -12353,11 +13095,121 @@
         "burmese_meaning": "လျှို့ဝှက်ချက်",
         "example_sentence": "They kept the birthday surprise a secret."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/english/secret",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/secret_2"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/secret",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "A piece of information known only by one person or a few people and not told to others.",
+          "source_cefr_label": "B1",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/secret_2",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford defines information known by a few people and not told to others; no CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "PASS_WITH_NOTE",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The countable information noun is supported at B1; keep 'secret of success' and adjective secret separate."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "လျှို့ဝှက်ချက် is natural for the countable information noun. Keep a secret construction is grammatical and idiomatic."
+          },
+          "example_sentence": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "They agreed to keep the plan a secret until Friday. Suggested example: MEDIUM"
+          },
+          "exact_sense_cefr": {
+            "finding": "The countable information noun is supported at B1; keep 'secret of success' and adjective secret separate."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The countable information noun is supported at B1; keep 'secret of success' and adjective secret separate. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The countable information noun is supported at B1; keep 'secret of success' and adjective secret separate."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Dictionary",
+            "source_url": "https://dictionary.cambridge.org/dictionary/english/secret",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "A piece of information known only by one person or a few people and not told to others.",
+            "search_extract": "B1: a piece of information that is only known by one person or a few people and should not be told to others",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search7"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/secret_2",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford defines information known by a few people and not told to others; no CEFR label.",
+            "search_extract": "something that is known about by only a few people and not told to others",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn985773search0"
+          }
+        ],
+        "editorial_recommendation": "The countable information noun is supported at B1; keep 'secret of success' and adjective secret separate.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0423",
@@ -12373,11 +13225,121 @@
         "burmese_meaning": "လိပ်စာ",
         "example_sentence": "Please check the delivery address before confirming."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/address",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/address_1"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/address",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Details of where a building or person is, including number, road and town.",
+          "source_cefr_label": "A1",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/address_1",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford defines location details for a person/place; no CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "NEEDS_REFINEMENT",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "The current noun definition and delivery-address example select the basic A1 location-details sense, not B1; do not borrow the C1 verb."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "လိပ်စာ is accurate for the current A1 noun sense; distinguish from verb address. The delivery-address sentence is grammatical and natural."
+          },
+          "example_sentence": {
+            "status": "HOLD",
+            "finding": "Please send the signed form to the address printed on the invoice. Suggested example: LOW"
+          },
+          "exact_sense_cefr": {
+            "finding": "The current noun definition and delivery-address example select the basic A1 location-details sense, not B1; do not borrow the C1 verb."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The current noun definition and delivery-address example select the basic A1 location-details sense, not B1; do not borrow the C1 verb. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The current noun definition and delivery-address example select the basic A1 location-details sense, not B1; do not borrow the C1 verb."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/address",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A1",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "Details of where a building or person is, including number, road and town.",
+            "search_extract": "A1: the details of where a building is, including the building number, road name, town, etc",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn961494search2"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/address_1",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "DICTIONARY_SENSE_NO_CEFR_LABEL_CAPTURED",
+            "exact_sense_summary": "Oxford defines location details for a person/place; no CEFR label.",
+            "search_extract": "details of where somebody lives or works and where letters can be sent",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn985773search14"
+          }
+        ],
+        "editorial_recommendation": "The current noun definition and delivery-address example select the basic A1 location-details sense, not B1; do not borrow the C1 verb.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0424",
@@ -12428,11 +13390,122 @@
         "burmese_meaning": "သင်ယူလေ့လာခြင်း",
         "example_sentence": "Learning a new language takes time."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/learning",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/learning"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/learning",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "The process of getting knowledge or a new skill.",
+          "source_cefr_label": "B2",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/learning",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford defines the process of learning; Education a2 is a topic tag, not a CEFR label.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "PASS",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "PASS",
+            "finding": "The selected process noun is Cambridge B2, not B1; Oxford Education a2 is topical metadata, not CEFR."
+          },
+          "myanmar_meaning": {
+            "status": "PASS",
+            "finding": "သင်ယူလေ့လာခြင်း is natural for the process noun. Gerund subject and 'takes time' predicate are grammatical; the selected noun is Cambridge B2."
+          },
+          "example_sentence": {
+            "status": "HOLD",
+            "finding": "Learning a new language takes time. Suggested example: LOW"
+          },
+          "exact_sense_cefr": {
+            "finding": "The selected process noun is Cambridge B2, not B1; Oxford Education a2 is topical metadata, not CEFR."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "The selected process noun is Cambridge B2, not B1; Oxford Education a2 is topical metadata, not CEFR. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "The selected process noun is Cambridge B2, not B1; Oxford Education a2 is topical metadata, not CEFR."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/learning",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "The process of getting knowledge or a new skill.",
+            "search_extract": "B2: the process of getting knowledge or a new skill",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn961494search9"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/learning",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "TOPIC_TAG_ONLY_NOT_CEFR",
+            "exact_sense_summary": "Oxford defines the process of learning; Education a2 is a topic tag, not a CEFR label.",
+            "search_extract": "the process of learning something",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn985773search4",
+            "topic_tag": "Education a2"
+          }
+        ],
+        "editorial_recommendation": "The selected process noun is Cambridge B2, not B1; Oxford Education a2 is topical metadata, not CEFR.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0426",
@@ -12448,11 +13521,146 @@
         "burmese_meaning": "ဘာပဲဖြစ်ဖြစ်၊ သို့ပေမယ့်လည်း",
         "example_sentence": "It was raining, but we went anyway."
       },
-      "source_evidence_urls": [],
-      "source_observed_on": [],
-      "evidence_refs": [],
-      "ai_review_status": "PENDING_AI_REVIEW",
-      "ai_review": null
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/anyway",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/anyway"
+      ],
+      "source_observed_on": [
+        "2026-12-02"
+      ],
+      "evidence_refs": [
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/anyway",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Despite a situation or reason already mentioned.",
+          "source_cefr_label": "A2",
+          "evidence_status": "EXACT_SENSE_LABEL_RECORDED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Cambridge University Press",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/anyway",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Used to give a more important reason for something being said.",
+          "source_cefr_label": "B1",
+          "evidence_status": "ALTERNATE_SENSE_CEFR",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        },
+        {
+          "source_name": "Oxford University Press",
+          "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/anyway",
+          "observed_on": "2026-12-02",
+          "exact_sense_summary": "Oxford distinguishes argument-support from despite; Opinion and argument a2 is a topic tag, not CEFR.",
+          "source_cefr_label": null,
+          "evidence_status": "NO_CEFR_LABEL_CAPTURED",
+          "source_observation_type": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+          "direct_page_inspection": false
+        }
+      ],
+      "ai_review_status": "AI_REVIEWED_HOLD",
+      "ai_review": {
+        "reviewer_kind": "AI_MODEL",
+        "model_name": "GPT-6",
+        "reviewed_on": "2026-12-02",
+        "review_context": "AI-assisted editorial assessment of frozen B1 shortlist snapshot and dated Cambridge/Oxford source-extract packet; not independent verification.",
+        "confidence": "NEEDS_REFINEMENT",
+        "overall_verdict": "HOLD",
+        "release_eligible": false,
+        "independent_review": false,
+        "human_signoff": false,
+        "approval": false,
+        "dimensions": {
+          "english_definition": {
+            "status": "NEEDS_REFINEMENT",
+            "finding": "Current definition and rainy-weather example select Cambridge A2 despite usage; B1 reason-giving needs a new definition/example."
+          },
+          "myanmar_meaning": {
+            "status": "PASS_WITH_NOTE",
+            "finding": "ဘာပဲဖြစ်ဖြစ်၊ သို့ပေမယ့်လည်း matches A2 despite; B1 reason-giving needs a context-bound translation. Current sentence is grammatical but selects A2 despite, not B1 reason-giving."
+          },
+          "example_sentence": {
+            "status": "HOLD",
+            "finding": "We should take the earlier train; the later one is usually crowded anyway. Suggested example: LOW"
+          },
+          "exact_sense_cefr": {
+            "finding": "Current definition and rainy-weather example select Cambridge A2 despite usage; B1 reason-giving needs a new definition/example."
+          },
+          "cross_level_conflict": {
+            "status": "HOLD",
+            "finding": "Current definition and rainy-weather example select Cambridge A2 despite usage; B1 reason-giving needs a new definition/example. No project-wide WordNet, named-entity or cross-level resolution is claimed."
+          },
+          "legacy_wordnet_provenance": {
+            "status": "UNVERIFIED",
+            "finding": "No historical WordNet synset or original source lineage is established."
+          },
+          "named_entity_risk": {
+            "status": "SURFACE_SCAN_ONLY",
+            "finding": "Only a surface scan was performed; exhaustive entity/title/brand/homograph screening is absent."
+          },
+          "unsubstantiated_cefr_risk": {
+            "status": "HOLD",
+            "finding": "Current definition and rainy-weather example select Cambridge A2 despite usage; B1 reason-giving needs a new definition/example."
+          }
+        },
+        "source_packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "source_packet_blob_sha": "6a0ee494934650472def0c08629aff78c8218b07",
+        "source_observations": [
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/anyway",
+            "observed_on": "2026-12-02",
+            "cefr_label": "A2",
+            "label_scope": "EXACT_SENSE_CEFR",
+            "exact_sense_summary": "Despite a situation or reason already mentioned.",
+            "search_extract": "A2: despite that",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search11"
+          },
+          {
+            "publisher": "Cambridge University Press",
+            "resource": "Cambridge Learner's Dictionary",
+            "source_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/anyway",
+            "observed_on": "2026-12-02",
+            "cefr_label": "B1",
+            "label_scope": "ALTERNATE_SENSE_CEFR",
+            "exact_sense_summary": "Used to give a more important reason for something being said.",
+            "search_extract": "B1: used to give a more important reason for something that you are saying",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn249069search11"
+          },
+          {
+            "publisher": "Oxford University Press",
+            "resource": "Oxford Advanced Learner's Dictionary",
+            "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/anyway",
+            "observed_on": "2026-12-02",
+            "cefr_label": null,
+            "label_scope": "TOPIC_TAG_ONLY_NOT_CEFR",
+            "exact_sense_summary": "Oxford distinguishes argument-support from despite; Opinion and argument a2 is a topic tag, not CEFR.",
+            "search_extract": "used when adding something to support an idea or argument; despite something; even so",
+            "capture_method": "OFFICIAL_SEARCH_RESULT_EXTRACT",
+            "direct_page_access": "NOT_CONFIRMED",
+            "independent_review": false,
+            "capture_ref": "turn444960search2",
+            "topic_tag": "Opinion and argument a2"
+          }
+        ],
+        "editorial_recommendation": "Current definition and rainy-weather example select Cambridge A2 despite usage; B1 reason-giving needs a new definition/example.",
+        "limitations": [
+          "AI-assisted author-side assessment only, not independent review or approval.",
+          "Cambridge direct-page access confirmed only for clearly; other Cambridge observations are search-result extracts.",
+          "Oxford dictionary extracts have no selected-sense CEFR labels; topic tags are not CEFR labels.",
+          "Historical WordNet mapping is absent and named-entity screening is not exhaustive.",
+          "No fluent-human Myanmar signoff, human audio listening, physical iPhone Safari testing or production release signoff is claimed."
+        ]
+      }
     },
     {
       "task_id": "CEFR1000-B1-0427",
