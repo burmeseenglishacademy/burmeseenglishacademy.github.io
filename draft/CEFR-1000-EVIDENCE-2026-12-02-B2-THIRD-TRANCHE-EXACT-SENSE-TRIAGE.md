@@ -10,6 +10,12 @@ Ten frozen B2 shortlist entries were compared with official Cambridge Dictionary
 
 Oxford PDF: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf
 
+## Frozen input provenance
+
+- Provisional shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Independent review-task manifest Git blob SHA: `2a4a098a23910ebdf56d1507fe69e5d822848477`
+- Research packet Git blob SHA: `ef03f7c52b5b62e8102247502269b411758e05d5`
+
 ## Ten-record findings
 
 | Headword | Selected shortlist sense | Cambridge evidence | Oxford 3000 PDF | Editorial risk |
