@@ -1873,3 +1873,19 @@ A fail-closed packet auditor and 10 adversarial tests were added:
 - `tests/test_cefr1000_b1_notice_basic.py`
 
 The new packet, auditor and tests are included in the release-readiness workflow's push path filters. The report's inventory remains unchanged: 200 written per level, 0 independently checked, 0 approved; all 1,000 remain on editorial hold. The new auditor/test job has not yet produced a verified Actions run in this update.
+
+
+## CI repair — stale A2 task-manifest pins (3 December 2026)
+
+The previously unreported push run [46966155894](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46966155894) was inspected at job and log level. All five level-specific structural jobs passed (A1, A2, B1, B2, C1), as did the other research integrity jobs except two A2 research jobs. The A2 comparative lexical-conflict job (143769217014; 42/43 tests passed) and A2 noun/function-word job (143769217239; 53/54 passed) each failed only because their frozen-task test constant still expected the obsolete task blob `2a4a098a23910ebdf56d1507fe69e5d822848477`, while the unchanged current review-task manifest blob is `b69eb17ce4bef363c774024439c2e2f928e68500`. The log confirms the mismatch; it does not indicate a content or review-status mutation.
+
+Repaired the two auditor constants to pin the actual current manifest:
+- Comparative auditor commit: `c83a31c31a4636784999fd35203b25f6520445c2`
+- Noun/function-word auditor commit: `6d559142de6a4a8c11f2ae810fd818ad82c1ad83`
+
+Added both auditor paths and the noun/function-word test path to the release-readiness workflow push filters so auditor-only changes trigger verification:
+- Workflow commit: `b640f34c23df14e6d4309707c1bc8494a09429f7`
+
+A new Actions run for the workflow/path-filter repair commit was not returned by the GitHub run lookup at report time. Therefore the repaired A2 jobs and the current combined workflow remain **NOT YET VERIFIED**; do not infer a pass from the code change. The earlier run 46966155894 remains failed and must not be relabelled.
+
+The canonical shortlist remains blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the independent-review task manifest remains blob `b69eb17ce4bef363c774024439c2e2f928e68500`. Both were read back unchanged. All 1,000 entries remain on editorial hold; independent checks and approvals remain zero. No production files, main branch, merge, publication or deployment were changed.
