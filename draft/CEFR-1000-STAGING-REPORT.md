@@ -20,16 +20,18 @@
 
 The separate AI Review Register now contains **85 source-packet-bound AI assessments**: A1 10, A2 15, B1 10, B2 10 and C1 40. All 85 remain **HOLD**; 915 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
-## Latest verified AI-review and release-preflight CI — 2 December 2026
+## Previously verified CI before the C1 fourth tranche — 2 December 2026
 
 - [AI review-register integrity run 46836657694](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836657694) — **success** on commit `35df31887b63a27c68596e77e39e326f1859cb8d`. The source-bound validator reported 75 AI assessments (75 HOLD, 0 PASS), 925 pending, and no human/release approvals. The AI-register adversarial suite passed 32 tests; B2 28; A1 common-verb 32; A2 cross-publisher 47; B1 next-tranche 24; C1 cross-publisher 10; C1 third-tranche 13. Both C1 third-tranche audit and B1 source audit passed.
 - [AI-reviewed release-readiness run 46838827400](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838827400) — **success** on commit `2f86ffec6db96bbce4cd880503d7057c60658c7c`. AI source-binding integrity, all five parallel A1–C1 structural jobs and the AI-profile staging-only assertion passed. The final AI-reviewed release evidence gate was **skipped** because this was a push/preflight run, not an authorized final verification.
 - [Five-level staging structural QA run 46836316353](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836316353) — **success** on commit `f6fae93b78af71d0bab2fb032bcd903f957b4213`.
 - [Intermediate AI release workflow run 46836786132](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46836786132) failed because the workflow referenced C1 next-tranche test/audit files that do not exist. Those nonexistent targets were removed; the corrected workflow run 46837064953 passed.
 
+These runs predate the current C1 fourth-tranche integration and validate an earlier 75-assessment snapshot. They are historical evidence only; they do not establish that the new fourth-tranche audit/tests or 85-assessment register have passed CI.
+
 The latest C1 third-tranche audit now explicitly requires the packet to retain limitations that historical WordNet lineage is unrecovered, named-entity/homonym screening is not exhaustive, and independent human/audio/device/release signoff is not claimed. The B1 next-tranche audit's stale global count assertion was corrected from 65/935 to 75/925. The C1 third-tranche tests and audit were added to the AI-register workflow; C1 next- and third-tranche evidence checks are included only where actual scripts/tests exist.
 
-**Current release blockers remain:** 925 AI assessments pending; all 75 completed AI assessments held; 0 independently checked/approved; no final shortlist George/Emma audio candidates or ASR verification; no physical iPhone Safari evidence; no final-manifest browser regression; no measured Pages artifact/build/bandwidth headroom; no formal production-preservation hash receipt; no production deployment. Automated browser simulations do not establish physical iPhone testing.
+**Current release blockers remain:** 915 AI assessments pending; all 85 completed AI assessments held; 0 independently checked/approved; no final shortlist George/Emma audio candidates or ASR verification; no physical iPhone Safari evidence; no final-manifest browser regression; no measured Pages artifact/build/bandwidth headroom; no formal production-preservation hash receipt; no production deployment. Automated browser simulations do not establish physical iPhone testing.
 
 ## AI-reviewed profile boundary: vocabulary review versus device/audio signoff — 2 December 2026
 
@@ -1286,7 +1288,7 @@ A new ten-record C1 exact-sense packet was added for **terrorism, treasury, upgr
 - `scripts/qa/audit_cefr1000_c1_fourth_tranche.py`
 - `tests/test_cefr1000_c1_fourth_tranche.py`
 
-The official Cambridge search-result extracts and Oxford dictionary/wordlist observations are dated 2026-12-02. The Oxford 5000 PDF was directly opened and its headword/POS lines were inspected; Cambridge and OALD dictionary-page opens were not confirmed. Oxford wordlist levels are headword/POS corroboration only. Oxford topic tags (Money c2, Law and justice c1, Time b2, People in society c1) are topic labels, not CEFR levels.
+The latest Cambridge search-result extracts and Oxford dictionary/wordlist observations are dated 2026-12-02, supplemented by retained 2026-11-02 and 2026-12-01 source observations for upgrade, warrant, treasury and legendary. The Oxford 5000 PDF was directly opened and its headword/POS lines were inspected; Cambridge and the current OALD dictionary-page opens were not confirmed. The earlier Oxford warrant page inspection is retained with its 2026-11-02 date and line range. Oxford wordlist levels are headword/POS corroboration only. Oxford topic tags (Money c2, Law and justice c1, Time b2, People in society c1) are topic labels, not CEFR levels.
 
 Important level conflicts and sense risks:
 - **terrorism:** Cambridge exact noun B2 and Oxford 5000 B2; C1 is challenged.
@@ -1305,3 +1307,24 @@ The AI register now has **85/1,000** source-packet-bound assessments: A1 10, A2 
 The C1 fourth-tranche audit/tests and the complete AI-register validator/tests were added to the staging release-readiness workflow's shared source-integrity job. CI results for the new integration must be verified from the resulting run's actual job conclusions and logs before claiming these tests passed.
 
 **Current blockers remain:** 915 AI assessments pending; all 85 completed assessments held; no final George/Emma audio generation or ASR verification; no real listening signoff; no final-manifest browser/mobile regression; no physical iPhone Safari evidence; no Pages hosting measurements; no formal protected-asset hash receipt; and no production deployment. Staging only.
+
+
+### Historical source reconciliation and CI integration status
+
+Seven earlier source observations are retained in the fourth-tranche JSON with their original dates and prior packet blob SHAs:
+- **upgrade:** Cambridge B2 verb evidence from 2026-11-02, including the verb/noun stress distinction.
+- **warrant:** Oxford's legal noun sense was directly opened on 2026-11-02 (lines 88–119); Law and justice c1 remains a topic tag, not a CEFR badge.
+- **treasury:** 2026-12-01 Cambridge/Oxford extracts record the capitalized institutional form “the Treasury” and Oxford Money C2 topic metadata; neither provides an exact-sense CEFR label.
+- **legendary:** 2026-12-01 Cambridge C1 and Oxford's separate famous/ancient-story sense observations are preserved.
+
+The fourth-tranche checks are now wired into:
+- `.github/workflows/cefr-1000-ai-review-register.yml`
+- `.github/workflows/cefr-1000-ai-release-readiness.yml`
+- `.github/workflows/cefr-1000-release-readiness.yml`
+- `.github/workflows/cefr-1000-five-level-structural-qa.yml`
+
+The five-level matrix remains A1/A2/B1/B2/C1 with fail-fast disabled. The AI register validator and its adversarial tests now bind the fourth packet SHA and 85 reviewed rows; a dedicated C1 fourth-tranche job checks historical source dates, the Treasury capitalization risk, the warrant direct-page line range, frozen shortlist/task identity and no-approval boundaries.
+
+For the latest code commit `1bca252ff242e06dc3463cf0e4b79036169fb9c2`, the repository's combined commit-status read returned no status/check records. The available workflow-run reader did not provide a push-run ID or job logs for this commit. Therefore the new 85-row validator/tests and C1 fourth-tranche audit are **NOT_VERIFIED in CI**; they are not reported as passed. The previously cited 75-row runs remain historical only.
+
+The latest code commit is on the staging branch; the main branch remains at `dca0db7aa30118ecc18350db8dc406e6cac91554`. No merge, production write, public deployment or protected-asset modification was made.
