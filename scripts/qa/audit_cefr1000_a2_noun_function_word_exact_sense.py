@@ -188,6 +188,11 @@ def audit_documents(shortlist: dict[str, Any], tasks: dict[str, Any],
         if ox.get("section_label") not in ("A1", "A2", "B1"):
             errors.append(f"{word}: Oxford section label missing")
 
+    limitations = packet.get("source_access_limitations", {})
+    if "HTTP 403" not in limitations.get("cambridge", ""):
+        errors.append("Cambridge direct-page access limitation must be explicit")
+    if "directly opened" not in limitations.get("oxford", "").lower():
+        errors.append("Oxford direct-PDF inspection provenance must be explicit")
     if packet.get("historical_wordnet", {}).get("synset_mapping_performed") is not False:
         errors.append("historical WordNet mapping must not be claimed")
     if packet.get("named_entity_screen", {}).get("status") != "NOT_A_COMPREHENSIVE_MANUAL_SCREEN":
