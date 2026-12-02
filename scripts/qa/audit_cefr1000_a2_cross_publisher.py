@@ -9,7 +9,8 @@ SHORTLIST_PATH=ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH=ROOT/"draft/CEFR-1000-EVIDENCE-2026-12-02-A2-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
 SHORTLIST_SHA="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era task snapshot
+CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
 DATE="2026-12-02"
 OXFORD_URL="https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 REVIEW_FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
@@ -300,7 +301,7 @@ def audit()->list[str]:
   if not path.is_file(): return [f"required file missing: {path.relative_to(ROOT)}"]
  s=read_json(SHORTLIST_PATH); t=read_json(TASKS_PATH); p=read_json(PACKET_PATH)
  if git_blob_sha(SHORTLIST_PATH)!=SHORTLIST_SHA: return ["actual shortlist blob SHA mismatch"]
- if git_blob_sha(TASKS_PATH)!=TASKS_SHA: return ["actual task blob SHA mismatch"]
+ if git_blob_sha(TASKS_PATH)!=CURRENT_TASKS_SHA: return ["actual task blob SHA mismatch"]
  return validate_data(s,t,p)
 if __name__=="__main__":
  errors=audit()
