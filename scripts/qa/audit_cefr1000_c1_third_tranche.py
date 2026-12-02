@@ -123,7 +123,7 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
         errors.append("AI register frozen C1 third-tranche SHA mismatch")
     if register.get("counts_by_level",{}).get("C1") != {"total":200,"ai_reviewed":40,"pending":160,"hold":40,"pass":0}:
         errors.append("C1 AI register counts mismatch")
-    if register.get("summary") != {"total":1000,"ai_reviewed":95,"pending_ai_review":905,"ai_reviewed_hold":95,"ai_reviewed_pass":0,"release_eligible":0}:
+    if register.get("summary") != {"total":1000,"ai_reviewed":105,"pending_ai_review":895,"ai_reviewed_hold":105,"ai_reviewed_pass":0,"release_eligible":0}:
         errors.append("AI register summary counts mismatch")
     if packet.get("counts",{}).get("records") != 10 or packet.get("counts",{}).get("independent_approvals") != 0:
         errors.append("packet counts/approval boundary mismatch")

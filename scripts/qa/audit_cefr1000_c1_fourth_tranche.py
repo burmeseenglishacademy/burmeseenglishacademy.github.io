@@ -182,8 +182,8 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
     warrant = next((r for r in records if r.get("headword") == "warrant"), {})
     if not any(o.get("direct_page_access") == "CONFIRMED_DIRECT_PAGE_OPEN" and o.get("line_range_start") == 88 and o.get("cefr_label") is None for o in warrant.get("source_observations", [])):
         errors.append("historical direct Oxford warrant page observation is missing")
-    if register.get("summary", {}).get("ai_reviewed") != 95 or register.get("summary", {}).get("pending_ai_review") != 905:
-        errors.append("AI register summary must be 95 reviewed and 905 pending")
+    if register.get("summary", {}).get("ai_reviewed") != 105 or register.get("summary", {}).get("pending_ai_review") != 895:
+        errors.append("AI register summary must be 105 reviewed and 895 pending")
     if register.get("counts_by_level", {}).get("C1") != {"total": 200, "ai_reviewed": 40, "pending": 160, "hold": 40, "pass": 0}:
         errors.append("C1 AI register count must be 40 reviewed, 40 HOLD, 160 pending")
     frozen_register = register.get("frozen_inputs", {})

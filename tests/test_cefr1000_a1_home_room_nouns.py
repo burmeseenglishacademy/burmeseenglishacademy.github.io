@@ -58,7 +58,7 @@ class A1HomeRoomNounTests(unittest.TestCase):
   self.assertTrue(any("B1 computer-screen window" in x for x in r["cross_level_and_sense_risks"]))
  def test_room_b1_space_sense_is_separate(self):
   _,_,p=self.fresh(); r=next(x for x in p["records"] if x["headword"]=="room")
-  self.assertTrue(any("B1 room meaning available space" in x for x in r["cross_level_and_sense_risks"]))
+  self.assertTrue(any("available space or capacity B1" in x for x in r["cross_level_and_sense_risks"]))
  def test_chair_role_and_verb_senses_are_separate(self):
   _,_,p=self.fresh(); r=next(x for x in p["records"] if x["headword"]=="chair")
   self.assertTrue(any("academic position" in x for x in r["cross_level_and_sense_risks"]))

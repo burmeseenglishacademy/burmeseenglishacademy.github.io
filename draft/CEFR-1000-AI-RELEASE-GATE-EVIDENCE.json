@@ -22,7 +22,7 @@
     "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
     "review_tasks_blob_sha": "2a4a098a23910ebdf56d1507fe69e5d822848477",
     "ai_review_register_path": "draft/CEFR-1000-AI-REVIEW-REGISTER.json",
-    "ai_review_register_blob_sha": "1a1ffba6446621822b5d45621da1968efe6c2aff"
+    "ai_review_register_blob_sha": "6715f28206a8d3d000294e8cbfc27685b4e60890"
   },
   "gates": {
     "ai_editorial_review": {
@@ -30,9 +30,9 @@
       "required_assessments": 1000,
       "current_counts": {
         "total": 1000,
-        "ai_reviewed": 95,
-        "pending": 905,
-        "hold": 95,
+        "ai_reviewed": 105,
+        "pending": 895,
+        "hold": 105,
         "pass": 0
       },
       "source_packet_paths": [
@@ -44,7 +44,8 @@
         "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json",
         "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json",
-        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json"
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-FOURTH-TRANCHE-EXACT-SENSE-TRIAGE.json",
+        "draft/CEFR-1000-EVIDENCE-2026-12-02-A1-HOME-AND-ROOM-NOUNS-EXACT-SENSE-TRIAGE.json"
       ],
       "release_rule": "1,000 AI_REVIEWED_PASS, 0 pending and 0 HOLD; AI pass never sets independent approval or canonical release_approved",
       "latest_integrity_run": {
@@ -219,7 +220,7 @@
     }
   },
   "current_blockers": [
-    "Only 95 of 1,000 entries have AI assessments; all 95 remain HOLD and 905 are pending.",
+    "Only 105 of 1,000 entries have AI assessments; all 105 remain HOLD and 895 are pending.",
     "George and Emma final British-English audio has not been generated; complete manifests, media-integrity reports and ASR reports are missing.",
     "Final-manifest desktop/mobile browser regression has not been verified against a release-candidate commit.",
     "GitHub Pages repository/site size, build duration, bandwidth and build-rate measurements are missing.",
@@ -246,9 +247,9 @@
     "ai_review_register_counts_by_level": {
       "A1": {
         "total": 200,
-        "ai_reviewed": 10,
-        "pending": 190,
-        "hold": 10,
+        "ai_reviewed": 20,
+        "pending": 180,
+        "hold": 20,
         "pass": 0
       },
       "A2": {
