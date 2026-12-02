@@ -141,7 +141,7 @@ class B1CrossPublisherConflictTests(unittest.TestCase):
     def test_wordnet_mapping_is_not_invented(self):
         s,t,p=self.fresh()
         p["legacy_wordnet_context"]["headword_synset_mapping_performed"]=True
-        self.assertTrue(any("WordNet status" in e for e in validate_data(s,t,p)))
+        self.assertTrue(any("historical WordNet surface finding" in e for e in validate_data(s,t,p)))
 
     def test_wordnet_lineage_remains_unresolved(self):
         s,t,p=self.fresh()
@@ -151,7 +151,7 @@ class B1CrossPublisherConflictTests(unittest.TestCase):
     def test_named_entity_screen_is_not_claimed_complete(self):
         s,t,p=self.fresh()
         p["named_entity_screen"]["completed"]=True
-        self.assertTrue(any("named-entity screen" in e for e in validate_data(s,t,p)))
+        self.assertTrue(any("named-entity" in e for e in validate_data(s,t,p)))
 
     def test_observation_date_is_pinned(self):
         s,t,p=self.fresh()

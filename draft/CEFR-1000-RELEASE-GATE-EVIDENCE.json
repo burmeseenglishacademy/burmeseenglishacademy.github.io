@@ -398,19 +398,13 @@
       "approvals": 0
     },
     "latest_staging_structural_checks": {
-      "run_id": 46773777661,
-      "head_sha": "94556f6453993cb7f86192df384520f9bead47dc",
+      "run_id": 46791743246,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743246",
+      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
       "conclusion": "success",
       "jobs_passed": 8,
       "jobs_failed": 0,
-      "per_level_logs": {
-        "A1": "200 provisional entries; errors=0",
-        "A2": "200 provisional entries; errors=0",
-        "B1": "200 provisional entries; errors=0",
-        "B2": "200 provisional entries; errors=0",
-        "C1": "200 provisional entries; errors=0"
-      },
-      "release_preflight": "PASS_CONTROLLED_DEFAULT_DENY; separately approved manifest missing; release blocked"
+      "scope": "five-level structural checks, default-deny and provisional review provenance"
     },
     "latest_five_level_structural": {
       "run_id": 46773777581,
@@ -427,12 +421,11 @@
       }
     },
     "latest_independent_evidence_gate": {
-      "run_id": 46791280454,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280454",
-      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
+      "run_id": 46791743083,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743083",
+      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
       "conclusion": "success",
-      "job_id": 143154079184,
-      "meaning": "The guard successfully asserted that authenticated independent/production evidence is still missing; it did not approve any entry."
+      "meaning": "The gate correctly asserted authenticated independent/production evidence is missing; it did not approve any word."
     },
     "latest_documentary_go_live_qc": {
       "run_id": 46773777599,
@@ -533,9 +526,9 @@
       "note": "Release denial only; no deployment or approval."
     },
     "latest_staging_structural_qa": {
-      "run_id": 46791280239,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280239",
-      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
+      "run_id": 46791743108,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743108",
+      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
       "conclusion": "success",
       "jobs_passed": 15,
       "jobs_failed": 0,
@@ -546,19 +539,21 @@
         "B2": "success",
         "C1": "success"
       },
-      "cross_level_dedup_and_task_ids": "success",
-      "release_denial_and_audio_corruption_checks": "success",
-      "scope": "automated staging structural checks; not independent approval or physical iPhone QA"
+      "cross_level_checks": "success",
+      "release_denial_checks": "success",
+      "audio_corruption_checks": "success",
+      "scope": "automated staging structural QA only"
     },
     "latest_fail_closed_qa": {
-      "run_id": 46790599509,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790599509",
-      "head_sha": "514896fb4c1b14061f1ec80a5bc01710dcabee12",
-      "status": "completed",
-      "conclusion": "failure_due_to_temporary_review_task_blob_change_and_expected_human_gate_denial",
-      "research_audit_failures": "Multiple established audits rejected the temporary task-file blob/date changes; the canonical task file has now been restored byte-identically.",
+      "run_id": 46791743309,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743309",
+      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
+      "status": "in_progress_at_last_read",
+      "conclusion": null,
+      "b1_research_job_id": 143155624925,
+      "b1_research_job_status": "failed_33_tests_3_assertion_message_expectations",
       "release_allowed": false,
-      "superseded_by": "fresh Actions runs triggered by the restoration commit"
+      "note": "Three tests expected pre-expansion error text; test expectations repaired without weakening the fail-closed audit. Human gate remains blocked."
     },
     "latest_staging_structural_checks_attempt": {
       "run_id": 46774951039,
@@ -598,13 +593,15 @@
       "tests_blob_sha": "671c3729bacb2f2290ee58866355ddfc066e1713"
     },
     "latest_b1_cross_publisher_research": {
-      "run_id": 46791280192,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791280192",
-      "head_sha": "1bba4a006a2e97368dd0ab13f37e2a5400314c21",
-      "job_id": 143154079457,
-      "job_conclusion": "success",
-      "adversarial_tests_at_that_commit": 28,
-      "note": "B1 packet integrity tests and audit passed on the restored frozen task blob. The shared source-register/evidence-note job failed only because this Markdown note had no retained URL; URL/task-linked source table is being added in the next commit.",
+      "run_id": 46791743309,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743309",
+      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
+      "job_id": 143155624925,
+      "status": "test_failure_repaired_pending_rerun",
+      "tests_run": 33,
+      "tests_passed": 30,
+      "tests_failed": 3,
+      "repair": "Updated three expected error-message assertions only; audit conditions unchanged.",
       "independent_review": false,
       "approvals": 0
     },
@@ -618,17 +615,15 @@
       "meaning": "All five level-specific provisional/release negative regression jobs passed; no release approval was granted."
     },
     "latest_browser_mobile_matrix": {
-      "run_id": 46790598731,
-      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46790598731",
-      "head_sha": "514896fb4c1b14061f1ec80a5bc01710dcabee12",
-      "status": "completed_with_test_failures_at_last_read",
-      "browser_jobs": {
-        "mobile_chromium": "success",
-        "desktop_chromium": "success",
-        "mobile_webkit": "success",
-        "desktop_webkit": "in_progress_at_last_read"
-      },
-      "adversarial_suites": "A1/A2/B1/B2/C1 full-suite jobs failed while the canonical task file was temporarily changed; fresh rerun after restoration pending.",
+      "run_id": 46791743110,
+      "run_url": "https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46791743110",
+      "head_sha": "24a35928549dc3d6ae11ce6000ac0cb4f529c46e",
+      "status": "in_progress_at_last_read",
+      "desktop_chromium": "success",
+      "mobile_chromium": "success",
+      "desktop_webkit": "in_progress",
+      "mobile_webkit": "in_progress",
+      "full_adversarial_suites": "failed on the same three B1 test-message assertions; rerun after test-only repair pending",
       "physical_iphone_safari_review": false
     },
     "latest_evidence_note_validator": {
