@@ -82,6 +82,10 @@ on:
       - "scripts/qa/audit_cefr1000_b1_cross_publisher_conflicts.py"
       - "tests/test_cefr1000_b1_cross_publisher_conflicts.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-CROSS-PUBLISHER-EXACT-SENSE-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_c1_cross_publisher_tranche.py"
+      - "tests/test_cefr1000_c1_cross_publisher_tranche.py"
       - "draft/CEFR-1000-EVIDENCE-2026-12-02-B1-NEXT-TRANCHE-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_b1_next_tranche.py"
       - "tests/test_cefr1000_b1_next_tranche.py"
@@ -293,6 +297,10 @@ jobs:
           done
       - name: Run all C1 author-side adversarial tests
         run: python -m unittest discover -s tests -p 'test_cefr1000_c1_*.py' -v
+      - name: Run C1 cross-publisher tranche tests
+        run: python tests/test_cefr1000_c1_cross_publisher_tranche.py
+      - name: Audit C1 cross-publisher exact-sense evidence and AI HOLD bindings
+        run: python scripts/qa/audit_cefr1000_c1_cross_publisher_tranche.py
 
   a2-lexical-conflict-tranche-research-integrity:
     name: A2 lexical-conflict tranche research integrity (author-side only)
