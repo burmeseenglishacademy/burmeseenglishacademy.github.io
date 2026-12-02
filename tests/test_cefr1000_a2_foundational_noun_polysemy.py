@@ -23,8 +23,8 @@ class A2FoundationalNounPolysemyTests(unittest.TestCase):
     def test_git_blob_sha_uses_git_object_nul_header(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "sample.txt"
-            path.write_bytes(b"test\\n")
-            expected = hashlib.sha1(b"blob 5\\0test\\n").hexdigest()
+            path.write_bytes(b"test\n")
+            expected = hashlib.sha1(b"blob 5\0test\n").hexdigest()
             self.assertEqual(git_blob_sha(path), expected)
 
     def test_baseline_packet_is_valid_and_non_independent(self):
