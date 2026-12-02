@@ -1518,3 +1518,13 @@ Observed failures that prompted the correction:
 - [Go-live evidence QC run 46893244311](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46893244311), job “documentary-launch-gate” (job 143502671480), also stopped at the same missing-URL/SHA note validation. No deployment was attempted.
 
 The corrected note and integrated A1 audit/tests are in the next staging commit; their post-fix CI outcome must be read from the subsequent run before claiming a pass.
+
+  
+## Post-fix CI evidence — 2 December 2026
+
+- [Fail-closed QA run 46893244376](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46893244376), A1 articles/copula/first-person job 143502673640 — **success** on commit 22a2206f4f93fc3f82882f05c1bcda0ba29025ff. The dedicated author-side suite ran **17/17 adversarial tests** and the audit printed PASS for all four frozen source snapshots, Cambridge exact-sense labels, Oxford headword/POS lines and no-approval boundaries. The overall run still failed because the shared source-note validator found the Markdown URL/SHA omissions; that specific issue was fixed in the next commit.
+- [Staging structural checks run 46893529292](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46893529292) — the provisional-review provenance job now **passed** after the Markdown source URLs and frozen SHAs were added. Its intake consistency check reported zero independent approvals; the structural A1, A2, B1, B2 and C1 jobs and adversarial fail-closed checks also completed successfully.
+- [Independent-evidence denial run 46893529115](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46893529115) — **success by design**: the authenticated-evidence-missing assertion verified that the 1,000 entries remain provisional and zero independently approved. It produced a denial artifact, not a release approval.
+- The go-live evidence QC run 46893529204 was still in progress at report capture. Its final conclusion must be checked before any claim about the documentary launch gate.
+
+The A1 release-readiness job now also runs the pre-existing ten-word pronoun/determiner audit and adversarial tests, so both A1 function-word packets are dependencies of the fail-closed release-readiness job. This integration is part of the current workflow change and still requires its own post-commit run.
