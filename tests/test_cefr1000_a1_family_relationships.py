@@ -72,6 +72,17 @@ class A1FamilyRelationshipTests(unittest.TestCase):
             record = next(r for r in packet["records"] if r["headword"] == word)
             self.assertTrue(any("same-parents" in x or "same parents" in x for x in record["cross_level_and_sense_risks"]))
 
+    def test_aunt_uncle_affinal_definitions_keep_correct_gender_and_relation(self):
+        _, _, packet = self.fresh()
+        aunt = next(r for r in packet["records"] if r["headword"] == "aunt")
+        uncle = next(r for r in packet["records"] if r["headword"] == "uncle")
+        aunt_summary = next(o for o in aunt["source_observations"] if o["publisher"] == "Cambridge University Press" and o["sense_role"] == "SELECTED_SENSE")["exact_sense_summary"]
+        uncle_summary = next(o for o in uncle["source_observations"] if o["publisher"] == "Cambridge University Press" and o["sense_role"] == "SELECTED_SENSE")["exact_sense_summary"]
+        self.assertIn("wife of an uncle", aunt_summary)
+        self.assertNotIn("wife of an uncle or aunt", aunt_summary)
+        self.assertIn("husband of an aunt", uncle_summary)
+        self.assertNotIn("husband of an aunt or uncle", uncle_summary)
+
     def test_myanmar_kinship_notes_are_present(self):
         _, _, packet = self.fresh()
         for record in packet["records"]:

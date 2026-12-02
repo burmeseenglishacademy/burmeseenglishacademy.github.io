@@ -6,7 +6,7 @@
 
 Frozen shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 Frozen independent-review task blob SHA: `2a4a098a23910ebdf56d1507fe69e5d822848477`  
-Research packet blob SHA: `08240ff6b3c2cb99d67f8c6a076acffac9a0d70e`
+Research packet blob SHA: `ade0849c20a9d86811f0d989ba2c28a014140e31`
 
 ## Main findings
 
@@ -31,8 +31,8 @@ Research packet blob SHA: `08240ff6b3c2cb99d67f8c6a076acffac9a0d70e`
 | CEFR1000-A1-0151 | daughter | A1 female child |
 | CEFR1000-A1-0152 | grandmother | **A2** mother of a parent |
 | CEFR1000-A1-0153 | grandfather | **A2** father of a parent |
-| CEFR1000-A1-0154 | uncle | **A2** parent's brother / aunt's or uncle's husband |
-| CEFR1000-A1-0155 | aunt | **A2** parent's sister / uncle's or aunt's wife |
+| CEFR1000-A1-0154 | uncle | **A2** parent's brother / aunt's husband |
+| CEFR1000-A1-0155 | aunt | **A2** parent's sister / uncle's wife |
 
 ## Editorial review prompts
 
