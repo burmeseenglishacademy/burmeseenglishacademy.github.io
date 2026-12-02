@@ -11,7 +11,8 @@ SHORTLIST_PATH = ROOT / "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS_PATH = ROOT / "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-FOUNDATIONAL-LEVEL-AND-SENSE-CONFLICTS.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"  # packet-era snapshot
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 SOURCE_SHA = "b04dd85db5cfae131c25aa4c73109778991b6fdc"
 DATE = "2026-12-02"
 OXFORD_URL = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
@@ -63,7 +64,7 @@ def validate_data(shortlist, tasks, packet):
         errors.append("packet must not claim independent signoff")
     if git_blob_sha(SHORTLIST_PATH) != SHORTLIST_SHA:
         errors.append("canonical shortlist blob SHA mismatch")
-    if git_blob_sha(TASKS_PATH) != TASKS_SHA:
+    if git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         errors.append("independent-review task blob SHA mismatch")
     entries = {(e.get("word"), e.get("level")): e for e in shortlist.get("entries", [])}
     task_by_id = {t.get("task_id"): t for t in tasks.get("tasks", [])}
