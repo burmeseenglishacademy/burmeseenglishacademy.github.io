@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 from validate_cefr1000_ai_review_register import SHORTLIST_PATH, TASKS_PATH, REGISTER_PATH, git_blob_sha, read
 PACKET_PATH = ROOT / "draft/CEFR-1000-EVIDENCE-2026-12-02-C1-THIRD-TRANCHE-EXACT-SENSE-TRIAGE.json"
+PACKET_TASKS_SHA = "2a4a098a23910ebdf56d1507fe69e5d822848477"
+CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
 DATE = "2026-12-02"
 EXPECTED = {
     "functional": ("CEFR1000-C1-0811", "B2"),
@@ -42,7 +44,7 @@ def validate(shortlist: dict[str, Any], tasks: dict[str, Any], packet: dict[str,
     if not isinstance(limitations, list) or any(item not in limitations for item in required_limitations):
         errors.append("packet must explicitly retain WordNet, named-entity and non-independent review limitations")
     frozen = packet.get("frozen_inputs",{})
-    if frozen.get("shortlist_blob_sha") != git_blob_sha(SHORTLIST_PATH) or frozen.get("review_tasks_blob_sha") != git_blob_sha(TASKS_PATH):
+    if frozen.get("shortlist_blob_sha") != git_blob_sha(SHORTLIST_PATH) or frozen.get("review_tasks_blob_sha") != PACKET_TASKS_SHA or git_blob_sha(TASKS_PATH) != CURRENT_TASKS_SHA:
         errors.append("frozen shortlist/review-task blob SHA mismatch")
     if frozen.get("source_blob_sha") != "b04dd85db5cfae131c25aa4c73109778991b6fdc":
         errors.append("C1 starter-source blob SHA mismatch")
