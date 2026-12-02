@@ -1360,3 +1360,6 @@ For `49e66bdbac40fe83bd121356763fd5a6bfc101d3`, the repository combined commit-s
 
 The canonical shortlist and review-task blobs remain unchanged (`475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `2a4a098a23910ebdf56d1507fe69e5d822848477`). The 1,000 editorial holds and zero independent approvals remain unchanged. No merge, main-branch write, production deployment, audio generation, physical iPhone QA or protected production asset modification was performed.
 
+
+Subsequent metadata-only corrections: commit `134d2f8ee14cf4bdada1521351fd1f49f35ce555` corrected the Oxford explanatory-source URL in the JSON packet, and `b5a110c9117ba8a07a6ff699fcff8dfa07e36490` corrected the matching Markdown link. These edits did not change any headword, CEFR observation, shortlist snapshot, review task, editorial hold or approval state. Combined commit-status reads for `49e66bdbac40fe83bd121356763fd5a6bfc101d3`, `134d2f8ee14cf4bdada1521351fd1f49f35ce555` and `b5a110c9117ba8a07a6ff699fcff8dfa07e36490` all returned no status records; the available workflow-run reader still exposes only pull-request-triggered runs. Consequently, push-triggered Actions job conclusions and logs remain unavailable and **CI_NOT_VERIFIED** for this tranche.
+
