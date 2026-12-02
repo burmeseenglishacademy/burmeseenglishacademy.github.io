@@ -525,9 +525,24 @@ jobs:
       - name: Validate frozen Cambridge/Oxford observations and pending review state
         run: python scripts/qa/audit_cefr1000_b2_publisher_level_sense_conflicts.py
 
+  c1-publisher-level-sense-conflict-research-integrity:
+    name: C1 publisher-level and exact-sense conflict integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run C1 publisher-conflict source and no-approval adversarial tests
+        run: python tests/test_cefr1000_c1_publisher_level_sense_conflicts.py
+      - name: Validate frozen C1 Cambridge/Oxford observations and pending review state
+        run: python scripts/qa/audit_cefr1000_c1_publisher_level_sense_conflicts.py
+
   release-readiness:
     name: Human evidence and production release gates
-    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, a1-home-nouns-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity, a2-verb-noun-pos-sense-conflict-research-integrity, a2-noun-function-word-exact-sense-research-integrity, a2-foundational-level-sense-conflicts-research-integrity, b1-cross-publisher-level-sense-research-integrity, b1-next-tranche-research-integrity, b1-early-tranche-research-integrity, b1-foundational-level-sense-conflicts-research-integrity, b2-third-tranche-research-integrity, a2-foundational-noun-polysemy-research-integrity, a1-articles-copula-first-person-research-integrity, b2-publisher-level-sense-conflict-research-integrity]
+    needs: [level-structure, manifest-structure, c1-second-pass-research-integrity, a2-second-pass-research-integrity, a2-cross-publisher-exact-sense-research-integrity, a2-lexical-conflict-tranche-research-integrity, a2-core-sense-conflict-research-integrity, a2-contextual-nouns-quantifiers-research-integrity, a1-food-animal-exact-sense-research-integrity, a1-common-verb-exact-sense-research-integrity, a1-home-nouns-exact-sense-research-integrity, b1-foundational-exact-sense-research-integrity, b2-core-exact-sense-research-integrity, b2-second-tranche-research-integrity, a1-locomotion-sense-conflict-research-integrity, shared-source-register-and-c1-provenance-integrity, a2-comparative-lexical-conflict-research-integrity, a2-verb-noun-pos-sense-conflict-research-integrity, a2-noun-function-word-exact-sense-research-integrity, a2-foundational-level-sense-conflicts-research-integrity, b1-cross-publisher-level-sense-research-integrity, b1-next-tranche-research-integrity, b1-early-tranche-research-integrity, b1-foundational-level-sense-conflicts-research-integrity, b2-third-tranche-research-integrity, a2-foundational-noun-polysemy-research-integrity, a1-articles-copula-first-person-research-integrity, b2-publisher-level-sense-conflict-research-integrity, c1-publisher-level-sense-conflict-research-integrity]
     if: always()
     runs-on: ubuntu-latest
     steps:
