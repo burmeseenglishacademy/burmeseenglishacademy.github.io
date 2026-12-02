@@ -73,8 +73,8 @@ class C1ThirdTrancheTests(unittest.TestCase):
         self.assertTrue(self.errors(v))
     def test_c1_and_total_counts_are_exact(self):
         v=self.fresh()
-        self.assertEqual(v[3]["counts_by_level"]["C1"],{"total":200,"ai_reviewed":30,"pending":170,"hold":30,"pass":0})
-        self.assertEqual(v[3]["summary"],{"total":1000,"ai_reviewed":75,"pending_ai_review":925,"ai_reviewed_hold":75,"ai_reviewed_pass":0,"release_eligible":0})
+        self.assertEqual(v[3]["counts_by_level"]["C1"],{"total":200,"ai_reviewed":40,"pending":160,"hold":40,"pass":0})
+        self.assertEqual(v[3]["summary"],{"total":1000,"ai_reviewed":85,"pending_ai_review":915,"ai_reviewed_hold":85,"ai_reviewed_pass":0,"release_eligible":0})
 
 if __name__=="__main__":
     unittest.main(verbosity=2)
