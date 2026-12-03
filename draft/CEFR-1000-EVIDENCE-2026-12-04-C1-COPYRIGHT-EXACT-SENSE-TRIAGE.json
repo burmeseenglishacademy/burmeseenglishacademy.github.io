@@ -1,0 +1,90 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "8fb630b6f75fa96262c249baf0afb794ec472169",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-C1-0808",
+  "headword": "copyright",
+  "part_of_speech": "noun [countable or uncountable]",
+  "shortlist_snapshot": {
+    "level": "C1",
+    "english_definition": "The legal right to control how an original creative work is copied or used.",
+    "burmese_meaning": "မူပိုင်ခွင့်",
+    "example_sentence": "The publisher owns the copyright to the illustrations.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/copyright_1",
+      "observation": "The noun sense is defined as the exclusive legal right to publish, broadcast, perform or otherwise authorise use of a work; page displays Topics Law and justice C1, but this topic marker is not itself a CEFR label.",
+      "cefr_label": "TOPIC_MARKER_C1_NOT_CEFR",
+      "access": "Search-index result; exact entry content retrieved"
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries — Oxford 3000/5000 searchable wordlist",
+      "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+      "observation": "Searchable list excerpt explicitly shows 'copyright noun' followed by 'c1'.",
+      "cefr_label": "C1",
+      "access": "Search-index result; wordlist extract"
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary entry — wordlist attribution",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/copyright_1",
+      "observation": "The same dictionary entry also displays 'From the Word list Oxford 5000 B2'. This conflicts with the separate searchable Oxford 3000/5000 extract showing copyright noun C1.",
+      "cefr_label": "B2",
+      "access": "Search-index result; entry attribution"
+    },
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/copyright",
+      "observation": "Noun [C, U]: the legal right to control the use of an original piece of work such as a book, play or song.",
+      "cefr_label": "NOT_DISPLAYED_IN_RETRIEVED_ENTRY",
+      "access": "Search-index result; direct page inspection not established"
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/copyright",
+      "observation": "Noun [C or U]: the legal right to control all use of an original work; UK entry also describes control over production and selling of creative works.",
+      "cefr_label": "NOT_DISPLAYED_IN_RETRIEVED_ENTRY",
+      "access": "Search-index result; direct page inspection not established"
+    },
+    {
+      "publisher": "Oxford CEFR explanation",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+      "observation": "Oxford states CEFR grades language skills, not specific vocabulary items; its core wordlists are aligned to CEFR as learner guidance.",
+      "cefr_label": "FRAMEWORK_LIMITATION",
+      "access": "Search-index result"
+    },
+    {
+      "publisher": "Cambridge Dictionary help — CEFR labels",
+      "url": "https://dictionary.cambridge.org/help.htm",
+      "observation": "Cambridge explains that A1–C2 symbols indicate English Profile level of a word, phrase or meaning.",
+      "cefr_label": "LABEL_GUIDANCE",
+      "access": "Search-index result"
+    }
+  ],
+  "editorial_findings": {
+    "english": "The shortlist definition is semantically sound for the legal noun sense. 'Original creative work' is a useful concise scope; avoid implying copyright controls every possible use in every jurisdiction without qualification.",
+    "proposed_english_definition": "The legal right to control how an original work is copied or used.",
+    "burmese": "'မူပိုင်ခွင့်' is the established concise legal equivalent for copyright. The example's 'ပုံများ' may be a more accessible Myanmar rendering for illustrations, but the existing English example is clear. Fluent Myanmar legal-register review remains necessary.",
+    "grammar": "'The publisher owns the copyright to the illustrations.' is grammatical: subject + own + direct object; 'to the illustrations' identifies the protected works. 'Owns the copyright in the illustrations' is also a conventional legal collocation and may be preferable in formal British usage.",
+    "proposed_example": "The publisher owns the copyright in the illustrations.",
+    "cefr": "The C1 placement is not cleanly corroborated. Oxford's entry attaches a C1 Law and justice topic marker, but the same entry attributes the headword to Oxford 5000 B2; another Oxford searchable wordlist extract displays copyright noun C1. Cambridge supports the sense but the retrieved entries show no CEFR label. Treat this as an unresolved within-publisher level discrepancy, not as a confirmed C1 exact-sense assignment.",
+    "wordnet": "No historical WordNet lineage or synset/version mapping collected in this tranche; provenance remains unresolved.",
+    "named_entities": "No exhaustive named-entity, proper-name, acronym or homonym screen performed.",
+    "cross_level": "No complete A1-C1 same-headword/sense collision audit performed. The current task is C1 noun only."
+  },
+  "limitations": [
+    "Author-side source research only; not independent verification.",
+    "Oxford sources conflict on the level associated with the copyright noun; exact Oxford list version and entry-level scope need adjudication.",
+    "Cambridge retrieved entries support the meaning but do not display a CEFR label in the captured extracts.",
+    "No reviewer identity, signature, approval or editorial-hold change.",
+    "Direct manual inspection of Cambridge pages is not claimed.",
+    "Historical WordNet lineage and exhaustive named-entity screening remain incomplete."
+  ]
+}
