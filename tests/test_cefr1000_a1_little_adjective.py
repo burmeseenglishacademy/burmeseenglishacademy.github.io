@@ -22,7 +22,7 @@ class LittleAdjectiveEvidenceTests(unittest.TestCase):
         self.assertTrue(any(x["label"]=="A1" and x["sense"]=="adjective (SMALL)" for x in self.record["cambridge"]))
 
     def test_quantifier_is_separate_b1_use(self):
-        self.assertTrue(any("quantifier" in x["sense"] and "B1" in x["observation"] for x in self.record["level_conflicts"]))
+        self.assertTrue(any("quantifier" in x["form"] and x["level"] == "B1" for x in self.record["level_conflicts"]))
 
     def test_adverbial_publisher_disagreement_is_retained(self):
         self.assertTrue(any("publisher/variety" in x["resolution"] for x in self.record["level_conflicts"]))
