@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "scope": "BEA USER-APPROVED CEFR-1000 ONLY",
+  "title": "C1 publisher level conflict triage: signature and subsequently",
+  "observed_on": "2026-12-03",
+  "provenance": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+    "branch": "cefr-5000-bilingual-qa-staging",
+    "source_method": "Official Oxford publisher PDF search extract; page 3; PDF direct visual inspection not performed",
+    "limitations": [
+      "Oxford list evidence is headword/POS-level, not proof of exact-sense CEFR level",
+      "No independent human review performed",
+      "No WordNet provenance or exhaustive named-entity screening performed",
+      "No shortlist or review-task records changed"
+    ]
+  },
+  "records": [
+    {
+      "task_id": "CEFR1000-C1-0804",
+      "word": "signature",
+      "level": "C1",
+      "part_of_speech": "noun",
+      "selected_sense": "A person's name written in their own handwriting.",
+      "current_myanmar_proposal": "လက်မှတ်ရေးထိုးချက်",
+      "current_example": "Please add your signature at the bottom of the form.",
+      "source_observation": {
+        "publisher": "Oxford University Press",
+        "list": "The Oxford 5000 by CEFR level",
+        "observed_level": "B2",
+        "observed_pos": "noun",
+        "scope": "headword/POS list placement; not a sense-level CEFR certificate",
+        "source_url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/American_Oxford_5000_by_CEFR_level.pdf",
+        "observation_date": "2026-12-03",
+        "access_method": "web search extract of official publisher PDF; PDF page 3; direct page visual verification not performed"
+      },
+      "editorial_assessment": "The shortlist selects the handwritten-name noun sense. Oxford places signature noun in the B2 section, creating a C1-vs-B2 headword/POS conflict. Do not auto-demote: independent adjudication must check whether the selected sense and target curriculum justify the level.",
+      "myanmar_review_note": "လက်မှတ်ရေးထိုးချက် is understandable; a fluent reviewer should confirm naturalness and distinguish the act of signing (လက်မှတ်ရေးထိုးခြင်း) from the handwritten mark (လက်မှတ်).",
+      "review_state": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+      "approval": false
+    },
+    {
+      "task_id": "CEFR1000-C1-0838",
+      "word": "subsequently",
+      "level": "C1",
+      "part_of_speech": "adverb",
+      "selected_sense": "After something else has happened.",
+      "current_myanmar_proposal": "နောက်ပိုင်းတွင်၊ ထို့နောက်",
+      "current_example": "The design was tested and subsequently improved.",
+      "source_observation": {
+        "publisher": "Oxford University Press",
+        "list": "The Oxford 5000 by CEFR level",
+        "observed_level": "B2",
+        "observed_pos": "adverb",
+        "scope": "headword/POS list placement; not a sense-level CEFR certificate",
+        "source_url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/American_Oxford_5000_by_CEFR_level.pdf",
+        "observation_date": "2026-12-03",
+        "access_method": "web search extract of official publisher PDF; PDF page 3; direct page visual verification not performed"
+      },
+      "editorial_assessment": "The shortlist selects the temporal adverb meaning after an earlier event. Oxford places subsequently adverb in the B2 section, creating a C1-vs-B2 headword/POS conflict. The example uses the adverb correctly after a coordinated passive verb phrase; the exact sense still needs independent review.",
+      "myanmar_review_note": "နောက်ပိုင်းတွင်၊ ထို့နောက် is broadly suitable; a fluent reviewer should confirm whether the connective meaning is sufficiently precise for the selected adverb.",
+      "review_state": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+      "approval": false
+    }
+  ]
+}
