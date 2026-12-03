@@ -2396,3 +2396,7 @@ The isolated workflow's push-run lookup for commit `f3d3504b7683556c8e470a608529
 
 No shortlist or review-task content was changed. All 1,000 entries remain on editorial hold; independently checked 0, approved 0. No reviewer identities/signatures were added. No production, main-branch, audio, device-QA or deployment state was changed.
 
+The isolated affable evidence workflow was observed as [run 47218181152](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218181152), on workflow commit `f3d3504b7683556c8e470a6085291db7ffd4735a`. At the latest inspection it was **queued** with one job, `affable-evidence-integrity`, also queued; no conclusion or test logs were yet available. This confirms the isolated workflow is being scheduled, but not that its tests pass.
+
+The previous main release-readiness workflow run [47210275316](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47210275316) remains a completed failure with zero jobs. Its workflow-level blocker is still unresolved. The separate affable workflow is a narrow research-integrity check only; it does not replace the full five-level release workflow or any human/audio/device/hosting/deployment gate.
+
