@@ -2245,3 +2245,17 @@ Run [47136241388](https://github.com/burmeseenglishacademy/burmeseenglishacademy
 - Human evidence and production release gate `144359641930`: correctly failed closed because independent review and production/device/audio evidence are not complete.
 
 The earlier run 47126332148 had a different A1 test/schema mismatch, repaired in `55ee42d92603c4cfa34475a03635e60bae58e043`; the current run confirms that A1 repair now passes. The remaining C1 shared-audit failure requires its exact step log before a safe targeted repair; it has not been guessed or bypassed. The final release gate remains a genuine blocker, not a test to suppress.
+
+
+## Substantive C1 research added — 4 December 2026
+
+A dated exact-sense packet was added for **alacrity** (task `CEFR1000-C1-1000`):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.md`
+
+Cambridge Learner's Dictionary defines the selected sense as doing something in a “very quick and willing way”; Cambridge Dictionary gives “speed and eagerness” and marks the noun formal. Neither retrieved entry displays a CEFR label. Thus the selected sense is supported, but **C1 placement remains unsubstantiated by this evidence**; formality/rarity is not treated as CEFR proof. Retrieved Cambridge results were search-index extracts, not claimed direct page inspection. Oxford's CEFR explanation explicitly says CEFR grades language skills, not individual vocabulary items, while its aligned lists provide learner guidance.
+
+Editorial triage: the current English definition's “cheerful” is not supported by the retrieved Cambridge definitions. Proposed wording is “A strong willingness to do something quickly and eagerly.” The Myanmar gloss's “ပျော်ရွှင်စွာ” may add an unsupported happy nuance; a more focused Myanmar proposal is “တစ်စုံတစ်ရာကို စိတ်ပါလက်ပါ၊ လျင်မြန်စွာ လုပ်ဆောင်လိုသည့် စိတ်အားထက်သန်မှု”. Fluent Myanmar review remains pending. The existing example is grammatical; a more concrete alternative is recorded in the packet as a proposal only.
+
+No shortlist, review-task, reviewer, approval or editorial-hold fields were changed. Historical WordNet lineage, exhaustive named-entity screening, cross-level adjudication and all independent signoffs remain outstanding. This is author-side research only, not an independent check.
