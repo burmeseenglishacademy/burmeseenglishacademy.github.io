@@ -2259,3 +2259,18 @@ Cambridge Learner's Dictionary defines the selected sense as doing something in 
 Editorial triage: the current English definition's “cheerful” is not supported by the retrieved Cambridge definitions. Proposed wording is “A strong willingness to do something quickly and eagerly.” The Myanmar gloss's “ပျော်ရွှင်စွာ” may add an unsupported happy nuance; a more focused Myanmar proposal is “တစ်စုံတစ်ရာကို စိတ်ပါလက်ပါ၊ လျင်မြန်စွာ လုပ်ဆောင်လိုသည့် စိတ်အားထက်သန်မှု”. Fluent Myanmar review remains pending. The existing example is grammatical; a more concrete alternative is recorded in the packet as a proposal only.
 
 No shortlist, review-task, reviewer, approval or editorial-hold fields were changed. Historical WordNet lineage, exhaustive named-entity screening, cross-level adjudication and all independent signoffs remain outstanding. This is author-side research only, not an independent check.
+
+
+## Additional C1 exact-sense research — affable (4 December 2026)
+
+A dated author-side packet was added for task `CEFR1000-C1-0999`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-AFFABLE-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-AFFABLE-EXACT-SENSE-TRIAGE.md`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-AFFABLE-AUDIT-CONTRACT.json`
+
+Cambridge Learner's Dictionary and Cambridge Dictionary search extracts support the selected meaning (“pleasant and friendly” / “friendly and easy to talk to”) but show no CEFR label in the retrieved extracts. Oxford Advanced Learner's Dictionary search extract shows a **C2 Personal qualities topic marker**, creating a material conflict with the provisional C1 placement. This is a conflict lead, not proof of a universal C2 word-level assignment. Cambridge's label guide explains its A1–C2 symbols; Oxford's CEFR page explains that CEFR grades language skills and its wordlists are aligned as learner guidance.
+
+Editorially, the current English definition is broadly sound; “friendly and easy to talk to” tracks Cambridge more closely. The Myanmar gloss appears plausible but still needs fluent independent review. The example's “remain + adjective complement” is grammatical; “with new staff” is grammatical, though a more direct alternative was proposed in the packet. Historical WordNet lineage remains unrecovered and exhaustive named-entity/homonym screening was not performed.
+
+The task received five source URLs and observation date 2026-12-04. All review dimensions remain PENDING, reviewer identity/signature remain null, approval remains false, and the shortlist entry remains on editorial hold. This is not independent verification.
