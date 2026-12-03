@@ -8,7 +8,7 @@ T=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 EXPECTED_SHORTLIST="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 EXPECTED_TASKS="8fb630b6f75fa96262c249baf0afb794ec472169"
 def git_blob_sha(data: bytes) -> str:
-    return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\\0"+data).hexdigest()
+    return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
 def main():
     errors=[]
     packet=json.loads(P.read_text(encoding="utf-8"))
@@ -35,7 +35,7 @@ def main():
     if "B2" not in labels: errors.append("missing B2 publisher evidence")
     if not packet.get("limitations"): errors.append("limitations missing")
     if errors:
-        print("\\n".join(errors)); return 1
+        print("\n".join(errors)); return 1
     print("PASS: frozen source bindings, exact task, B2 evidence and pending/no-approval boundaries verified.")
     return 0
 if __name__=="__main__": sys.exit(main())
