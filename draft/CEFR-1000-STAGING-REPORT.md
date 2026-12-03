@@ -2420,3 +2420,19 @@ Current editorial inventory remains A1–C1: 200 written each; 0 independently c
 ### Follow-up verification after assertion repair
 
 The assertion fix was committed as `5e13f50ebde3a5c37ce62da519ec8782d207d56b`. The subsequent staging-report commit is `ed6ca652dd956a863538a6025de7ed68b2cf096f`. The push-triggered full release-readiness run [47224918580](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47224918580) completed with failure and again exposed **zero job records** through the Jobs API. It therefore does not verify the repaired isolated test. The earlier isolated run [47218181152](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218181152) had 10/11 tests pass and one assertion mismatch; that exact assertion is now corrected, but a successful rerun has not been observed. Keep CI status unverified and the release gate closed.
+
+
+## Parallel QA findings — run 47224913541
+
+[Run 47224913541](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47224913541) checked commit `5e13f50ebde3a5c37ce62da519ec8782d207d56b`. Its job records are materially more informative than the separate zero-job release-readiness run:
+
+- Provisional structural QA A1, A2, B1 and B2: **success**.
+- Provisional structural QA C1: **failure** in the report-only C1 dignity/harassment source audit; its log says the frozen review-task blob SHA is stale.
+- Source-bound AI review-register integrity: **failure**; its log says `review_tasks_blob_sha` does not match the frozen input expected by the validator.
+- Provisional corruption/release-refusal regressions: **success**.
+- Desktop/mobile Chromium regression: **success**.
+- The C1, B2, B1 and A1 adversarial-regression jobs, and mobile/desktop WebKit jobs, were still in progress when inspected; do not infer their final conclusions.
+
+The two SHA failures point to stale provenance pins after the review-task manifest evolved to blob `8fb630b6f75fa96262c249baf0afb794ec472169`. The task manifest itself still contains 1,000 pending tasks and zero approvals. The safe repair is to reconcile each validator's intended frozen baseline and its downstream packet bindings explicitly—not to weaken checks or alter reviewer/approval state. This reconciliation remains outstanding.
+
+The affable isolated test fix commit `5e13f50ebde3a5c37ce62da519ec8782d207d56b` has therefore not yet been proven green: the parallel staging run surfaced independent SHA-integrity blockers, and its all-suite adversarial jobs were not yet complete at inspection time.
