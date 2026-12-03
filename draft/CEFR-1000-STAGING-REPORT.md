@@ -1982,3 +1982,18 @@ The initial run also had a B1 foundational baseline failure, an A2 comparative f
 Workflow reads for the repair commits showed the first consolidated push-triggered runs queued/in progress or cancelled while successive commits arrived; no post-repair successful run/log has yet been verified. In particular, do not treat the repairs as CI-passed until a completed run checks these jobs against the repaired tree. The research packet and review task state remain unsigned/pending; no shortlist rows or approval flags were changed.
 
 Current AI-register accounting remains 105 AI assessments (A1 20, A2 15, B1 20, B2 10, C1 40), all HOLD; 895 pending; AI PASS 0. Independent checks and approvals remain 0/1,000. The five structural jobs passed in run 46992727999, but that run overall failed and is not a release pass.
+
+
+## 3 December 2026 — latest CI failure investigation and provenance repairs
+
+Inspected push run [47021651671](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47021651671) on branch commit `3829fe40ea9618b32ffc4bcd926a4a976b4faeff`. The five parallel structural jobs (A1, A2, B1, B2, C1) all completed SUCCESS. Research-integrity jobs also passed for A2 exact-sense, A2 contextual nouns, A2 core-sense, A2 lexical-conflict, A2 cross-publisher, A2 verb/noun POS, A2 foundational noun/polysemy, B1 foundational, B1 early/next tranche, C1 second-pass and C1 publisher-conflict, A1 food/animal, A1 school/study, A1 body-parts, A1 family, A1 common verbs and B2 core/second/third/publisher-conflict.
+
+Three jobs failed and their decoded logs were inspected:
+
+1. Shared source-register/C1 provenance job `143965030686`: A1 school/study Markdown note lacked explicit non-independent-signoff wording and a 40-character provenance SHA. Repaired the note with an explicit author-side/non-signoff boundary and the frozen shortlist SHA. Commit `d7464c58ea2fbf4307d4d4930b0e7c86dec8cc42`.
+2. A1 articles/copula/first-person job `143965030843`: baseline fixture exposed stale frozen task and AI-register hashes in its research packet. Updated only the packet's read-only provenance pointers to the current frozen review-task SHA `b69eb17ce4bef363c774024439c2e2f928e68500` and the observed AI-register blob SHA `f3ab220b52af4691384f31681ddec69916f9fdd8`. Commit `6c418436ed02c17e3eab63278ea06e2d7345898d`.
+3. A2 noun/function-word job `143965030921`: one of 54 adversarial tests failed because its packet's review-task pointer still named the superseded `2a4a098a23910ebdf56d1507fe69e5d822848477`. Updated the packet pointer to the frozen task SHA and refreshed the auditor's expected packet blob pin to `82a1d6724f6ef7a1cbbda33ac48001579139fae8`. Packet commit `a5101c996515472626ed8de392c944063a1dd6d5`; auditor commit `400e64a147fdcb24eccc230e0a3bbf11576987a7`.
+
+The repairs update author-side provenance only. They do not alter the canonical shortlist, independent-review task manifest, reviewer fields, approval flags or CEFR placements. The run's overall conclusion was FAILURE; repaired changes require a fresh completed Actions run before any PASS claim. The branch head at the start of this investigation was `3829fe40ea9618b32ffc4bcd926a4a976b4faeff`; the repair commits above are staging-only.
+
+No independent human review, real George/Emma listening, physical iPhone Safari review, final-manifest mobile/browser regression, measured Pages capacity, production-preservation receipts or production deployment is evidenced by this run. All 1,000 entries remain on editorial hold; independent approvals remain zero.
