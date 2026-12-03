@@ -2381,3 +2381,18 @@ Final author-side audit source commit: `14f611ca93f9e480922cc21ce060a96ee5e78424
 Push run [47210120873](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47210120873) on `1a5a57935e0925a365bb411ccd84580101260aec` concluded **failure**; the Jobs API returned `total_count: 0`. The earlier run [47195321112](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47195321112) also failed with zero jobs. Therefore no job logs or test conclusions are available for these runs. The new racism test/audit integration is **not CI-verified**; do not describe it as passing. A workflow-level validation/dispatch issue remains unresolved.
 
 The release-readiness `needs` list now explicitly includes both C1 implement and C1 racism research-integrity jobs. Path filters include the racism packet, audit, tests and workflow file. The release gate remains fail-closed. No manifest, task review state, reviewer identity, approval or editorial-hold field was changed.
+
+## C1 affable exact-sense and CEFR-risk research — 4 December 2026
+
+Added a dated author-side packet for `CEFR1000-C1-0999` (`affable` adjective). Cambridge Learner's Dictionary and Cambridge Dictionary both support the broad sense “pleasant/friendly/easy to talk to”, but the retrieved extracts provide no explicit CEFR label. Oxford Advanced Learner's Dictionary carries a **Personal qualities C2 topic marker**; this is not a word-level C2 classification. The current C1 placement is therefore not substantiated by the collected evidence. The entry remains C1 on editorial hold pending source-backed level adjudication; no automatic releveling was performed.
+
+Proposed English: “Friendly, pleasant, and easy to talk to.” Proposed Myanmar: “ဖော်ရွေပြီး အလွယ်တကူ စကားပြောဆိုနိုင်သော။” Original illustrative example: “The new manager was affable and made everyone feel welcome.” Its adjective complement after *was* and *make + object + bare infinitive* construction are grammatical. These are author-side proposals, not independent signoffs.
+
+Sources observed 2026-12-04: Cambridge Learner's Dictionary affable; Cambridge Dictionary affable; Oxford Advanced Learner's Dictionary affable; Oxford CEFR methodology. Search-result extracts only; direct page inspection is not claimed. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unperformed.
+
+Research JSON commit: `980524aa1e174160842654ed94a06bc6484e4ecc`. Editorial notes commit: `c7771aa82afbb125177f34cc66ba259ace899b4f`. Audit script: `2442aaf83dc526fc633b98e1c3c3c49c2b679e60`. Adversarial tests: `b79d47d6939691a6cdafd7a57857ac6983e8130c`. Isolated CI workflow: `f3d3504b7683556c8e470a6085291db7ffd4735a`.
+
+The isolated workflow's push-run lookup for commit `f3d3504b7683556c8e470a6085291db7ffd4735a` returned no run at the time of inspection. Thus the new audit and tests are **not CI-verified**. The previous main release-readiness push run `47210275316` (commit `89e51b0151af553cd975a463b0ef78a593c71d43`) failed with zero jobs; the Jobs API returned an empty array. This is a workflow-level execution blocker, not evidence that the underlying tests passed.
+
+No shortlist or review-task content was changed. All 1,000 entries remain on editorial hold; independently checked 0, approved 0. No reviewer identities/signatures were added. No production, main-branch, audio, device-QA or deployment state was changed.
+
