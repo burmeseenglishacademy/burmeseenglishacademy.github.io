@@ -7,7 +7,7 @@ S=ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 T=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 def blob_sha(path):
     data=path.read_bytes()
-    return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\\0"+data).hexdigest()
+    return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
 def main():
     p=json.loads(P.read_text()); s=json.loads(S.read_text()); t=json.loads(T.read_text())
     errors=[]
