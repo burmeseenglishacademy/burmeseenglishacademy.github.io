@@ -1,6 +1,9 @@
 # C1 unlabelled-entry and explicit C2 conflict triage — 3 December 2026
 
-Author-side publisher evidence only; no independent review or approval.
+**Observation date:** 2026-12-03  
+**Status:** author-side publisher evidence only; not independent review, signoff or approval.  
+**Frozen shortlist SHA:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
+**Frozen review-task SHA:** `b69eb17ce4bef363c774024439c2e2f928e68500`
 
 ## Highest-priority conflict
 
@@ -27,6 +30,16 @@ Author-side publisher evidence only; no independent review or approval.
 - alacrity: စိတ်ပါလက်ပါနှင့် လျင်မြန်စွာ ဆောင်ရွက်ခြင်း is closer than explicitly cheerful willingness.
 - All six examples are grammatical in context; originality and independent example approval are not established.
 
-Cambridge source URLs and access provenance, observed 2026-12-03, are preserved in the companion JSON. Cambridge help explains CEFR badge scope. Missing badges are recorded as not observed, never inferred. No Oxford level, WordNet lineage, exhaustive named-entity screening, corpus analysis or independent signoff is claimed.
+## Cambridge sources and access provenance
 
-Frozen shortlist SHA: 475e68ae17ab97bd937e73e5ce4794e0dcd76551. Frozen review-task SHA: b69eb17ce4bef363c774024439c2e2f928e68500. All six tasks remain pending and all six entries remain on editorial hold.
+- [inadvertent](https://dictionary.cambridge.org/dictionary/english/inadvertent)
+- [obfuscate](https://dictionary.cambridge.org/dictionary/english/obfuscate)
+- [perpetuate](https://dictionary.cambridge.org/dictionary/english/perpetuate)
+- [superfluous](https://dictionary.cambridge.org/dictionary/english/superfluous)
+- [salience](https://dictionary.cambridge.org/dictionary/english/salience)
+- [alacrity](https://dictionary.cambridge.org/dictionary/learner-english/alacrity)
+- [Cambridge CEFR help](https://dictionary.cambridge.org/help.htm)
+
+All sources were observed 2026-12-03 from publisher search extracts; direct page opens were not confirmed. No Oxford level, WordNet lineage, exhaustive named-entity screening, corpus analysis or independent signoff is claimed. Missing CEFR badges remain NOT OBSERVED and are not inferred from synonyms or formality.
+
+This is author-side evidence collection only; it does not constitute independent review or signoff. All six tasks remain pending and all six entries remain on editorial hold.
