@@ -17,6 +17,10 @@ on:
       - "scripts/qa/validate_cefr1000_ai_review_register.py"
       - "tests/test_cefr1000_ai_review_register.py"
       - "draft/CEFR-1000-RELEASE-GATE-EVIDENCE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-03-C1-COMMON-WORD-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-03-C1-COMMON-WORD-EXACT-SENSE-TRIAGE.md"
+      - "scripts/qa/audit_cefr1000_c1_common_word_exact_sense.py"
+      - "tests/test_cefr1000_c1_common_word_exact_sense.py"
       - "draft/CEFR-1000-STAGING-REPORT.md"
       - "draft/CEFR-1000-EVIDENCE-2026-12-03-A2-DEGREE-ADVERBS-QUANTIFIER-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-03-A2-DEGREE-ADVERBS-QUANTIFIER-TRIAGE.md"
@@ -219,6 +223,20 @@ jobs:
       - name: Validate 1,000 total, 200 per level and cross-level deduplication
         run: python scripts/qa/validate_cefr_1000_release.py --all-structure
 
+  c1-common-word-research-integrity:
+    name: C1 common-word source packet integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate frozen packet binding and no approval promotion
+        run: python scripts/qa/audit_cefr1000_c1_common_word_exact_sense.py
+      - name: Run adversarial integrity tests
+        run: python -m unittest tests/test_cefr1000_c1_common_word_exact_sense.py
   c1-second-pass-research-integrity:
     name: C1 second-pass source research integrity (author-side only)
     runs-on: ubuntu-latest
