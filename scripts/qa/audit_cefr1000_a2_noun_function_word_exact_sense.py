@@ -20,7 +20,7 @@ PACKET = "draft/CEFR-1000-EVIDENCE-2026-12-02-A2-NOUN-FUNCTION-WORD-EXACT-SENSE-
 EXPECTED_SHORTLIST_BLOB = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 EXPECTED_TASKS_BLOB = "b69eb17ce4bef363c774024439c2e2f928e68500"  # current frozen review-task manifest
 CURRENT_TASKS_BLOB = "b69eb17ce4bef363c774024439c2e2f928e68500"
-EXPECTED_PACKET_BLOB = "8d496a852762d5c927cede3f49dafc1a5154d7b0"
+EXPECTED_PACKET_BLOB = "82a1d6724f6ef7a1cbbda33ac48001579139fae8"
 OXFORD_URL = "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"
 EXPECTED = {
     "season": ("CEFR1000-A2-0228", "noun", "B1", "A2", 1604, True),
