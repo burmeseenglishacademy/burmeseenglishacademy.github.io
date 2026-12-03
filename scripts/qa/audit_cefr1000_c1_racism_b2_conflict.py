@@ -8,7 +8,7 @@ T=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 EXPECTED_SHORTLIST="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 EXPECTED_TASKS="8fb630b6f75fa96262c249baf0afb794ec472169"
 def git_blob_sha(data):
-    return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\\0"+data).hexdigest()
+    return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
 def main():
     errors=[]
     packet=json.loads(P.read_text(encoding="utf-8"))
@@ -39,7 +39,7 @@ def main():
     if "WordNet" not in packet["editorial_findings"]["wordnet"]: errors.append("WordNet limitation missing")
     if "named-entity" not in packet["editorial_findings"]["named_entities"]: errors.append("named-entity limitation missing")
     if errors:
-        print("\\n".join(errors)); return 1
+        print("\n".join(errors)); return 1
     print("PASS: frozen source bindings, C1 racism task, B2 evidence and pending/no-approval boundaries verified.")
     return 0
 if __name__=="__main__": sys.exit(main())
