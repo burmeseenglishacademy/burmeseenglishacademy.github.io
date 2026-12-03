@@ -2049,3 +2049,18 @@ A source-triangulated author-side packet was added for **avoid** (task `CEFR1000
 Files: `draft/CEFR-1000-EVIDENCE-2026-12-03-B1-AVOID-EXACT-SENSE-TRIAGE.json` and `.md`. The packet records four official publisher/reference URLs, observation date 2026-12-03, source access type, limitations and frozen input SHAs. Workflow path filters include both packet files. The frozen shortlist and review-task manifest were not changed; all review fields and approval flags remain pending/false.
 
 The current branch inventory remains A1–C1 written 200 each (1,000 total), independently checked 0 and independently approved 0. This author-side source packet does not change those counts. CI for this new integration must be verified from the actual Actions run and job logs before claiming success.
+
+
+## Additional C1 publisher-level conflict research — 3 December 2026
+
+Added author-side research for two existing C1 shortlist tasks in:
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-C1-SIGNATURE-SUBSEQUENTLY-PUBLISHER-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-C1-SIGNATURE-SUBSEQUENTLY-PUBLISHER-TRIAGE.md`
+
+The official Oxford 5000 by CEFR level PDF search extract places **signature** (noun) and **subsequently** (adverb) in its B2 section, conflicting with their provisional C1 shortlist placements. This is headword/POS-level list evidence, not exact-sense CEFR certification; the PDF page was not visually inspected in this run. The conflict is recorded for independent adjudication, with no automatic level change. The notes also flag Myanmar nuance for *signature* (handwritten mark versus act of signing) and the formal connective register of *subsequently*. Current examples are grammatical; this is not independent example approval.
+
+Source URL: https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/American_Oxford_5000_by_CEFR_level.pdf (Oxford University Press; observed 2026-12-03; search extract, page 3). Oxford's word-list overview: https://www.oxfordlearnersdictionaries.com/us/about/wordlists/oxford3000-5000.html. Cambridge exact-sense evidence was not obtained for these two entries in this tranche. Historical WordNet provenance and exhaustive named-entity screening remain unresolved.
+
+Task IDs: `CEFR1000-C1-0804` (*signature*) and `CEFR1000-C1-0838` (*subsequently*). The frozen shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and frozen review-task blob `b69eb17ce4bef363c774024439c2e2f928e68500` were read-only inputs and remain unchanged. Both tasks remain pending; no reviewer, signature or approval was added. Workflow path filters now include both research files (workflow commit `8b0681dcadaed7e731380ef9dafc17bf8c51b4b5`).
+
+CI for this new integration must be checked from the actual Actions run and job logs before any PASS claim.
