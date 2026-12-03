@@ -2274,3 +2274,24 @@ Cambridge Learner's Dictionary and Cambridge Dictionary search extracts support 
 Editorially, the current English definition is broadly sound; “friendly and easy to talk to” tracks Cambridge more closely. The Myanmar gloss appears plausible but still needs fluent independent review. The example's “remain + adjective complement” is grammatical; “with new staff” is grammatical, though a more direct alternative was proposed in the packet. Historical WordNet lineage remains unrecovered and exhaustive named-entity/homonym screening was not performed.
 
 The task received five source URLs and observation date 2026-12-04. All review dimensions remain PENDING, reviewer identity/signature remain null, approval remains false, and the shortlist entry remains on editorial hold. This is not independent verification.
+
+
+## 2026-12-04 — C1 copyright exact-sense and Oxford level discrepancy
+
+Added a dated author-side evidence packet for task `CEFR1000-C1-0808`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-COPYRIGHT-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-COPYRIGHT-EXACT-SENSE-TRIAGE.md`
+
+Cambridge Learner's Dictionary and Cambridge Dictionary search extracts support the selected legal noun sense, but the captured entries do not display a CEFR label. Oxford evidence is internally inconsistent: the Oxford Advanced Learner's Dictionary entry shows a Law and justice C1 topic marker but attributes the headword to Oxford 5000 B2; a separate Oxford 3000/5000 searchable-wordlist extract shows copyright noun C1. The topic marker is not a CEFR label. This discrepancy is recorded as unresolved; the provisional C1 assignment is not independently or conclusively substantiated by this packet.
+
+Editorial findings: the frozen English definition is broadly sound; `မူပိုင်ခွင့်` is a concise Myanmar equivalent, subject to fluent legal-register review. The current example is grammatical; “The publisher owns the copyright in the illustrations.” is recorded as a formal collocation alternative only. No frozen shortlist wording was changed.
+
+Sources observed 2026-12-04; URLs, access modes and exact label scope are preserved in the JSON. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unperformed. No reviewer, signature, approval or editorial-hold field was changed. This is author-side research only.
+
+Commits on the designated staging branch:
+- Research JSON: `90f1a4c6b9992707992ad75c79e062b5a7bc95e2`
+- Editorial notes: `b74a00c6acc41d0ee6b573fc7016eab4d46883d7`
+- Workflow path-filter integration: `b823494160e3f9c72032ddfe61620d3e58319905`
+
+A matching completed push-event Actions run for the new evidence integration has not yet been verified. No CI pass is claimed for these additions.
