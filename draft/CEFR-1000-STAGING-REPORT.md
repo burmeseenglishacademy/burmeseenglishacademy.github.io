@@ -1964,3 +1964,21 @@ The evidence packet and auditor preserve the original shortlist and review tasks
 - New A1 school/study research workflow integration: `3afa6ea6950027c2bf02778030fe2bb527849b23`. The new workflow and auditor/tests have not yet returned an Actions run result; no PASS is claimed.
 
 The task-manifest restoration and C1 pin repairs are author-side integrity maintenance only. They do not create independent review evidence or release approvals.
+
+
+## 3 December 2026 — latest Actions failure triage and provenance repairs
+
+Inspected the completed push run [46992727999](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46992727999) at staging commit `9662c7468a90a3e67746c171aa604404c9faced8`, including job conclusions and decoded logs. The five level-structure jobs (A1, A2, B1, B2, C1) succeeded. Several author-side research jobs also succeeded, including A1 food/animal, A1 locomotion, A1 home/room nouns, A1 family relationships, A1 body parts, A2 temporal/quantifier, A2 core-sense, A2 foundational, B1 cross-publisher and C1 publisher-conflict checks.
+
+Four concrete stale-provenance/validator failures were diagnosed and repaired on this staging branch:
+
+- B1 foundational audit baseline failed because its packet pinned an obsolete AI Review Register blob. Updated the packet pin to current register blob `f3ab220b52af4691384f31681ddec69916f9fdd8` (commit `400d35e40c30a39ba5f6574d6f47ba13bee90809`).
+- A1 article/copula/first-person audit baseline failed for the same obsolete AI-register pin; updated the auditor's frozen pin to the current register blob (commit `f45907864d7117754709ec8a544016c3f3e37079`).
+- A2 comparative lexical-conflict audit conflated the packet's historical task snapshot (`2a4a098a23910ebdf56d1507fe69e5d822848477`) with the current task manifest (`b69eb17ce4bef363c774024439c2e2f928e68500`). Corrected the expected historical packet SHA while retaining the separate current-manifest pin (commit `a5b0af39e4701c3b91ee45fa96cc0dd71ddbec4d`).
+- A1 education/reading/social-noun audit computed the Git blob header with a literal backslash-zero rather than a NUL byte, causing a false shortlist SHA mismatch. Corrected the hash header to use an actual zero byte (commit `82cbaeb6723fa3703da5fb81ec66a1cecf74e8dc`). Its 43 adversarial tests passed in run 46992727999; the subsequent audit step was the failing step.
+
+The initial run also had a B1 foundational baseline failure, an A2 comparative frozen-packet failure and A1 article baseline failure; their decoded logs confirm the precise pin mismatches above. A1 education's test suite itself passed (43 tests), but the follow-on audit failed at the Git blob SHA check. These are repairs, not evidence of independent review or release approval.
+
+Workflow reads for the repair commits showed the first consolidated push-triggered runs queued/in progress or cancelled while successive commits arrived; no post-repair successful run/log has yet been verified. In particular, do not treat the repairs as CI-passed until a completed run checks these jobs against the repaired tree. The research packet and review task state remain unsigned/pending; no shortlist rows or approval flags were changed.
+
+Current AI-register accounting remains 105 AI assessments (A1 20, A2 15, B1 20, B2 10, C1 40), all HOLD; 895 pending; AI PASS 0. Independent checks and approvals remain 0/1,000. The five structural jobs passed in run 46992727999, but that run overall failed and is not a release pass.
