@@ -2117,3 +2117,42 @@ The addendum distinguishes the institution/place sense from uncountable schoolin
 - Workflow path filters include both files (workflow update below).
 
 This is author-side source evidence only. The frozen shortlist/task SHAs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `b69eb17ce4bef363c774024439c2e2f928e68500`. No review status, reviewer identity, approval, level, or editorial hold was changed. Historical WordNet provenance and exhaustive named-entity screening remain unperformed.
+
+
+## 3 December 2026 — current-run failure analysis and provenance repairs
+
+The current branch snapshot at the start of this run was `e59c06fe2a49bed194aa18c060bd0cd26c7fbe23`. Actions run [47106015553](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47106015553) completed with **failure**. Actual job logs were inspected.
+
+Observed failures:
+- A2 comparative lexical-conflict research integrity: the audit/test pinned obsolete review-task blob `2a4a098a23910ebdf56d1507fe69e5d822848477`; the actual frozen review-task blob is `b69eb17ce4bef363c774024439c2e2f928e68500`.
+- A2 degree-adverb/quantifier research integrity: a case-sensitive test incorrectly rejected the existing `Author-side` scope note. Test corrected to case-fold before checking.
+- A1 articles/copula/first-person research integrity: the packet/audit frozen input map retained the obsolete review-task SHA; both were rebound to the current frozen task blob.
+- Shared source register and C1 provenance integrity: nine documentary provenance errors across five 3-Dec evidence notes (missing machine-recognisable observation-date/non-independence wording, source URL, or SHA markers).
+
+Repairs committed to this staging branch:
+- `83c074b8342522f351c263796d36ad952f322279` — A2 degree test case-insensitive scope assertion.
+- `c2c90a58d572650ac364cff4f2e70dee76f50a20` — A2 degree note provenance/source links.
+- `6443dee19a8a62b5e21ed1c74f842c23c22e19b2` — B1 avoid note provenance.
+- `fe1f8db963da06ad2b915d69bbb22319dab20955` — B1 improve note provenance.
+- `43484614bfbcc472bd1ffaa220886866d93ec2da` — C1 common-word note provenance.
+- `05aad88328283550866d8a641d0f793d2c8c63d6` — C1 unlabelled/C2-risk note source URLs and provenance.
+- `6973efc655b61a0ebd2001fb79c54551d960b4a5` — A2 comparative packet rebound to frozen review-task SHA.
+- `5e561ce67427f11b6fcfd383398647fa0d6d146f` — A2 comparative audit pins repaired.
+- `ae5a1c05b9926d1f2e9aae245d1d4f7d7435edea` — A1 article packet rebound to frozen review-task SHA.
+- `bd1bf4e3753bb3a1a37edbfc147be14435895ff3` — A1 article audit frozen task pin repaired.
+
+These are provenance/test repairs only. No shortlist content, review-task status, reviewer identity, independent review dimension, editorial hold or approval was changed. The repaired commits' matching push-event workflow runs have not yet been returned by the available commit-run lookup; therefore **all repairs remain CI NOT VERIFIED** until actual run IDs, job conclusions and logs are obtained.
+
+The 47106015553 logs showed the five-level structural jobs passing their count/uniqueness/task-link checks where completed. Several research-integrity jobs passed, while the A1/A2 failures above and shared source-register validation blocked the run. A successful structural job does not clear the broader research regression or release gate.
+
+## Current release boundary
+
+The canonical shortlist and review-task files remain frozen at:
+- Shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Review-task blob SHA: `b69eb17ce4bef363c774024439c2e2f928e68500`
+
+Counts remain A1 200, A2 200, B1 200, B2 200, C1 200; all 1,000 provisional entries remain on editorial hold; independent checks completed 0; independent approvals 0. No AI or author-side research is counted as independent review.
+
+Remaining blockers: historical WordNet lineage recovery and exhaustive named-entity screening; genuine independent English/Myanmar/example/CEFR signoff; complete final-shortlist George/Emma audio plus real listening receipts; final-manifest browser/mobile regression; physical iPhone Safari review; measured Pages build/artifact/bandwidth headroom; formal preservation hashes for the 54 lessons, separate IELTS 1,000-word bank and established production audio; and confirmed production deployment.
+
+No merge, main-branch change, publication or production deployment occurred. This report remains staging-only and fail-closed.
