@@ -1,0 +1,70 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "8fb630b6f75fa96262c249baf0afb794ec472169",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-C1-0856",
+  "headword": "implement",
+  "part_of_speech": "verb [transitive]",
+  "shortlist_snapshot": {
+    "level": "C1",
+    "english_definition": "To put a plan, decision, or system into practice.",
+    "burmese_meaning": "အစီအစဉ် သို့မဟုတ် ဆုံးဖြတ်ချက်ကို လက်တွေ့အကောင်အထည်ဖော်သည်",
+    "example_sentence": "The team will implement the new safety procedure next month.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/implement",
+      "observation": "The selected transitive sense is labelled B2: to start using a plan or system. Cambridge example describes changes to a national health system being implemented the following year.",
+      "cefr_label": "B2",
+      "access": "Search-index result retrieved 2026-12-04; direct page inspection not claimed"
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries — Oxford 5000 by CEFR level",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+      "observation": "The Oxford 5000 table lists 'implement v. B2'. Search result table row also places implement under B2.",
+      "cefr_label": "B2",
+      "access": "Publisher PDF search extract; direct PDF page inspection not claimed"
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries — Oxford 3000/5000 searchable wordlist",
+      "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+      "observation": "Search result explicitly lists implement verb as B2.",
+      "cefr_label": "B2",
+      "access": "Search-index result"
+    },
+    {
+      "publisher": "Oxford CEFR wordlist methodology",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/about/wordlists/oxford3000-5000.html",
+      "observation": "Oxford describes the Oxford 5000 as an expanded list whose additional 2,000 words are aligned to B2-C1; list alignment is learner guidance, not universal certification of every contextual sense.",
+      "cefr_label": "FRAMEWORK_SCOPE",
+      "access": "Search-index result"
+    }
+  ],
+  "editorial_findings": {
+    "english": "The provisional definition is concise and matches the plan/system implementation sense. 'Put into practice' is natural, although implementation can involve introducing or carrying out a plan, policy, or system.",
+    "proposed_english_definition": "To put a plan, decision, or system into practice.",
+    "burmese": "The existing gloss is semantically appropriate. 'လက်တွေ့အကောင်အထည်ဖော်သည်' is a natural formal equivalent for implementing a plan or procedure; the preceding list of objects is clear but can be streamlined in a learner glossary.",
+    "proposed_burmese": "အစီအစဉ်၊ ဆုံးဖြတ်ချက် သို့မဟုတ် စနစ်တစ်ခုကို လက်တွေ့အကောင်အထည်ဖော်သည်။",
+    "grammar": "The frozen example is grammatical: subject + future auxiliary will + base verb implement + direct object noun phrase + time adjunct. 'Implement a procedure' is a conventional collocation. It is an original illustrative sentence in this packet, not a quoted dictionary example.",
+    "proposed_example": "The hospital will implement the new booking system in January.",
+    "cefr": "Strong cross-publisher support points to B2 for the selected transitive plan/system sense. The provisional shortlist places it at C1, so this is a material cross-level discrepancy. Do not silently relevel the frozen shortlist; retain C1 editorial hold and request adjudication against the project's level allocation policy.",
+    "wordnet": "No historical WordNet version, synset offset, lemma lineage or mapping captured. Do not infer a synset from the headword alone.",
+    "named_entities": "No exhaustive proper-name, acronym, named-entity or homonym screening performed.",
+    "cross_level": "The current shortlist has this lemma as C1 verb. Publisher evidence places the selected sense at B2; a same-headword/sense sweep across all five frozen levels remains outstanding."
+  },
+  "limitations": [
+    "Author-side publisher research only; not independent verification.",
+    "Both Cambridge and Oxford evidence point to B2, conflicting with the provisional C1 assignment.",
+    "Cambridge page content was retrieved as a search extract; direct page inspection is not claimed.",
+    "Oxford evidence is wordlist-level verb evidence and does not certify every contextual sense.",
+    "No historical WordNet provenance or exhaustive named-entity screening.",
+    "No reviewer identity, signature, approval or editorial-hold change."
+  ]
+}
