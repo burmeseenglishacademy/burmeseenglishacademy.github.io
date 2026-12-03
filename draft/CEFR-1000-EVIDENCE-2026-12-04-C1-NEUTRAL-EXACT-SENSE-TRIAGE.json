@@ -1,0 +1,75 @@
+{
+  "schema": "bea.cefr1000.c1.neutral.exact-sense-cefr-triage.v1",
+  "created_on": "2026-12-04",
+  "scope": "CEFR-1000 ONLY",
+  "status": "AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "frozen_inputs": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+    "task_id": "CEFR1000-C1-0815"
+  },
+  "provenance": {
+    "observed_on": "2026-12-04",
+    "capture_method": "Official publisher dictionary/search-result pages retrieved through web search",
+    "direct_page_access": "CAMBRIDGE_SEARCH_RESULT_CONTENT_AVAILABLE; OXFORD_WORDLIST_SEARCH_EXTRACT",
+    "independent_reviewer": null,
+    "independent_signoff": false
+  },
+  "shortlist_snapshot": {
+    "headword": "neutral",
+    "level": "C1",
+    "pos": "adjective",
+    "definition": "Not supporting either side in a disagreement.",
+    "burmese": "ဘက်မလိုက်သော",
+    "example": "The mediator remained neutral during the talks."
+  },
+  "source_observations": [
+    {
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/neutral",
+      "observed_on": "2026-12-04",
+      "label": "C1",
+      "label_scope": "neutral adjective (NO OPINION): not saying or doing anything that would encourage or help groups involved in an argument or war",
+      "capture_method": "SEARCH_RESULT_CONTENT",
+      "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+      "retrieval_ref": "turn468765search0"
+    },
+    {
+      "publisher": "Oxford University Press",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/us/wordlists/oxford3000-5000",
+      "observed_on": "2026-12-04",
+      "label": "A2",
+      "label_scope": "neutral adjective headword/POS listing; retrieved list extract does not identify which adjective sense receives the label",
+      "capture_method": "OFFICIAL_WORDLIST_SEARCH_EXTRACT",
+      "direct_page_access": "NOT_CONFIRMED_DIRECT_PAGE_OPEN",
+      "retrieval_ref": "turn451821search7"
+    },
+    {
+      "publisher": "Oxford University Press",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-04",
+      "label": null,
+      "label_scope": "Oxford explains CEFR levels grade language ability and its wordlists are aligned to guide learners; not universal word certification",
+      "capture_method": "OFFICIAL_EXPLANATORY_PAGE_SEARCH_RESULT",
+      "direct_page_access": "SEARCH_RESULT_CONTENT",
+      "retrieval_ref": "turn451821search0"
+    }
+  ],
+  "editorial_triage": {
+    "finding": "Cambridge explicitly labels the NO OPINION adjective sense C1, matching the shortlist meaning and example. Oxford's searchable list returns neutral adjective at A2, but the captured list result does not distinguish senses. Treat this as a publisher/headword-level discrepancy requiring sense-level Oxford verification, not proof that Cambridge's C1 sense is wrong.",
+    "myanmar": "ဘက်မလိုက်သော is a concise, natural equivalent for the selected impartiality sense. A fluent Myanmar reviewer should still check register and context.",
+    "example": "The mediator remained neutral during the talks. Grammatically sound; remained + adjective complement is natural and directly illustrates impartiality.",
+    "risk": "Do not conflate impartiality with the separate colour, chemistry, physics, electrical, or gear-position senses."
+  },
+  "limitations": [
+    "Oxford A2 result is headword/POS-level in the retrieved extract; exact Oxford sense not established.",
+    "Cambridge result content was retrieved, but a direct manual page-open audit is not claimed.",
+    "No independent English, Myanmar, example or CEFR signoff.",
+    "No WordNet lineage recovery or exhaustive named-entity/homonym screening.",
+    "No shortlist/task status, level, hold or approval changes."
+  ],
+  "counts": {
+    "records": 1,
+    "independent_approvals": 0
+  }
+}
