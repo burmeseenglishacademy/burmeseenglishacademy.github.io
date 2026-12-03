@@ -2156,3 +2156,52 @@ Counts remain A1 200, A2 200, B1 200, B2 200, C1 200; all 1,000 provisional entr
 Remaining blockers: historical WordNet lineage recovery and exhaustive named-entity screening; genuine independent English/Myanmar/example/CEFR signoff; complete final-shortlist George/Emma audio plus real listening receipts; final-manifest browser/mobile regression; physical iPhone Safari review; measured Pages build/artifact/bandwidth headroom; formal preservation hashes for the 54 lessons, separate IELTS 1,000-word bank and established production audio; and confirmed production deployment.
 
 No merge, main-branch change, publication or production deployment occurred. This report remains staging-only and fail-closed.
+
+
+## 3 December 2026 — A1 little adjective exact-sense tranche and C1 stale-pin repair
+
+A dated A1 research packet was added for `little` (adjective, SMALL), task `CEFR1000-A1-0061`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-LITTLE-ADJECTIVE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-LITTLE-ADJECTIVE-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary and Cambridge Dictionary search-index extracts both label the selected adjective SMALL sense A1. Cambridge Grammar Today separately explains the adjective/quantifier distinction. The Cambridge page observations are dated 2026-12-03; direct page inspection is not claimed. Cambridge's separate quantifier/pronoun B1 uses and adverbial A2/B2/C1 uses (including publisher differences) are explicitly separated from the A1 adjective sense.
+
+The current Myanmar gloss `သေးငယ်သော၊ နည်းသော` may over-broaden the size sense; `သေးငယ်သော` is more precise for the existing example “I have a little dog.” This is an author-side suggestion only. A possible alternative example and Myanmar translation are recorded but not applied to the frozen shortlist. Fluent Myanmar, originality and example suitability signoff remain pending.
+
+The frozen shortlist/task blob pins remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `b69eb17ce4bef363c774024439c2e2f928e68500`. No shortlist/task content or review status changed. WordNet lineage is not recovered; named-entity screening is not exhaustive; no independent review or universal CEFR certification is claimed.
+
+New fail-closed author-side safeguards:
+- `scripts/qa/audit_cefr1000_a1_little_adjective.py`
+- `tests/test_cefr1000_a1_little_adjective.py` (10 adversarial test methods)
+- Parallel workflow job `a1-little-adjective-exact-sense-research-integrity` added to `.github/workflows/cefr-1000-release-readiness.yml`.
+
+### C1 provenance failure repair
+
+Run [47117933937](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47117933937) on branch head `cce1daef17d21e7dafd05adbd29395f1239325e8` completed with failure. Actual job records show 29 jobs successful and one failed: “Shared source register and C1 provenance integrity”. Its source-note date/URL validation and A1 yes/no tests passed; step 6, “Run all C1 author-side provenance audits”, failed; subsequent C1 test/audit steps were skipped.
+
+Nine C1 audit scripts contained the obsolete review-task SHA `2a4a098a23910ebdf56d1507fe69e5d822848477`. Those stale pins were rebound to the frozen task blob SHA `b69eb17ce4bef363c774024439c2e2f928e68500` without changing research data or review decisions:
+- `f281562d2b1442a26cd9e7d432f04afe57f7313e`
+- `b478d0e14af037337b2e42deb66df6769d139922`
+- `8448e89ccbad368ea7ccabc59a812d56d833a6c1`
+- `6107cc669b480d7a489fbaa2f911710240de04da`
+- `426d260b8dfe6647cf75d05ade4b751608f15f78`
+- `9914d7b6b9d0c7d9a082fa9ff60abe0bfcf66ae3`
+- `9bbf64120515fbcc1e79a21218ce2069b2bf7e07`
+- `75d31362f3f5b6349a65fcafc2d9ff14d5a7d39f`
+- `44146278d0a88cfc4891c55c9b1078c7d5d4c5e4`
+
+The repair and new A1 job require a fresh push-event Actions run; its final job conclusions and logs are not yet available. No test pass is claimed for these new commits.
+
+### Current inventory remains unchanged
+
+| Level | Written | AI reviewed | AI HOLD | AI PASS | Independently checked | Independently approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 |
+| A2 | 200 | 15 | 15 | 0 | 0 | 0 |
+| B1 | 200 | 20 | 20 | 0 | 0 | 0 |
+| B2 | 200 | 10 | 10 | 0 | 0 | 0 |
+| C1 | 200 | 40 | 40 | 0 | 0 | 0 |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** |
+
+895 remain pending AI review. All 1,000 remain on editorial hold. No merge, main-branch change, publication or deployment occurred. Release remains staging-only.
