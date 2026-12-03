@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-03  
+**Latest update:** 2026-12-03 (B1 improve exact-sense conflict tranche)  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -2079,3 +2079,16 @@ A four-record Cambridge source packet was added for trigger, racism, tribute and
 Research files: `draft/CEFR-1000-EVIDENCE-2026-12-03-C1-COMMON-WORD-EXACT-SENSE-TRIAGE.json` and `.md`. Observation date 2026-12-03. Official Cambridge search extracts only; direct page access not confirmed; Oxford corroboration not performed. Myanmar glosses and examples received author-side triage only. WordNet lineage remains unrecovered; named-entity/homonym screening is not exhaustive.
 
 New fail-closed integrity files: `scripts/qa/audit_cefr1000_c1_common_word_exact_sense.py` and `tests/test_cefr1000_c1_common_word_exact_sense.py`. The parallel workflow job validates frozen manifest/task binding and rejects any review/approval promotion. Its result must be verified from a completed Actions run and logs before claiming CI success. All four remain on editorial hold.
+
+## Additional B1 source-backed conflict research — improve (3 December 2026)
+
+A one-record research packet was added for task `CEFR1000-B1-0536`. The frozen B1 shortlist definition (“To become better or make something better”) closely matches the broad verb sense in both Cambridge Dictionary and Cambridge Learner's Dictionary, each explicitly labelled **A2**. This is a substantive B1/A2 placement conflict. No level was changed; the item remains on editorial hold pending independent adjudication and an exact Oxford list lookup.
+
+The packet also flags a valency/translation mismatch: the current Myanmar gloss `တိုးတက်ကောင်းမွန်စေသည်` expresses the transitive/causative frame but not intransitive “become better”. A two-frame Myanmar proposal and an original workplace example are recorded for fluent independent review. Oxford's CEFR explanation cautions that CEFR grades language skills rather than individual words; aligned publisher lists are guidance, not universal certification.
+
+- JSON: `draft/CEFR-1000-EVIDENCE-2026-12-03-B1-IMPROVE-A2-LEVEL-CONFLICT-TRIAGE.json`
+- Notes: `draft/CEFR-1000-EVIDENCE-2026-12-03-B1-IMPROVE-A2-LEVEL-CONFLICT-TRIAGE.md`
+- Auditor: `scripts/qa/audit_cefr1000_b1_improve_a2_level_conflict.py`
+- Tests: `tests/test_cefr1000_b1_improve_a2_level_conflict.py`
+
+The auditor pins the frozen shortlist/task blob SHAs and the exact task/entry snapshots, verifies Cambridge A2 labels, and rejects any altered approval/hold state. Workflow path filters include all four new files. This is author-side evidence, not independent review. WordNet provenance and exhaustive named-entity screening remain unverified.
