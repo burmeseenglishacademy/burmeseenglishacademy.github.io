@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 only; author-side research, not independent review or approval",
+  "observed_on": "2026-12-03",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+  "evidence": [
+    {
+      "headword": "follow",
+      "level_in_shortlist": "A2",
+      "part_of_speech": "verb",
+      "shortlist_definition": "To go behind someone who is moving.",
+      "shortlist_myanmar": "နောက်က လိုက်သည်",
+      "shortlist_example": "Follow me along this path to the garden.",
+      "publisher_evidence": [
+        {
+          "publisher": "Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/follow",
+          "observed_on": "2026-12-03",
+          "label": "A2",
+          "sense": "GO: move behind someone or something and go where they go",
+          "evidence_example": "She followed me into the kitchen."
+        },
+        {
+          "publisher": "Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/follow",
+          "observed_on": "2026-12-03",
+          "label": "A2",
+          "sense": "GO: move behind someone or something and go where it goes",
+          "evidence_example": "A dog followed us home."
+        },
+        {
+          "publisher": "Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/follow",
+          "observed_on": "2026-12-03",
+          "label": "No CEFR label captured in observed extract",
+          "sense": "go after: come or go after or behind somebody/something",
+          "evidence_example": "Follow me, please."
+        }
+      ],
+      "assessment": "Strong exact-sense alignment with Cambridge A2 for the shortlist's GO sense. Do not transfer B1 labels for happen-after, obey, or understand senses to this entry. Cambridge A2 Key wordlist separately includes a social-media FOLLOW sense; that is not the shortlist's selected sense and must not be conflated.",
+      "risk_flags": [
+        "same-headword polysemy",
+        "social-media sense must remain separate",
+        "WordNet historical provenance not independently checked"
+      ],
+      "author_example_grammar": "Imperative Follow + object + prepositional path phrase is grammatical. Garden destination is natural, though 'Follow this path to the garden' is a more concise alternative; do not replace the provisional example without editorial review."
+    },
+    {
+      "headword": "film",
+      "level_in_shortlist": "A2",
+      "part_of_speech": "noun",
+      "shortlist_definition": "A story shown through moving pictures.",
+      "shortlist_myanmar": "ရုပ်ရှင်ဇာတ်ကား",
+      "shortlist_example": "We watched a funny film last night.",
+      "publisher_evidence": [
+        {
+          "publisher": "Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/film?q=film_2",
+          "observed_on": "2026-12-03",
+          "label": "A1",
+          "sense": "PICTURES: a story shown in moving pictures, shown at the cinema or on television",
+          "evidence_example": "What was the last film you saw?"
+        },
+        {
+          "publisher": "Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/film",
+          "observed_on": "2026-12-03",
+          "label": "No CEFR label captured in observed extract",
+          "sense": "PICTURE noun: a movie"
+        },
+        {
+          "publisher": "Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/film_1",
+          "observed_on": "2026-12-03",
+          "label": "No CEFR label captured in observed extract",
+          "sense": "countable series of moving pictures recorded with sound that tells a story"
+        }
+      ],
+      "assessment": "Material A2-vs-A1 conflict. Cambridge Learner's Dictionary explicitly labels the exact story/moving-pictures noun sense A1, matching the shortlist definition closely. Cambridge English A2 Key wordlist includes film (n & v) at headword/POS-list level, but that exam vocabulary list does not establish this particular sense as A2. Recommend independent review of the shortlist's A2 placement; do not silently move it.",
+      "risk_flags": [
+        "cross-level exact-sense conflict",
+        "Cambridge exam list is not sense-level certification",
+        "WordNet historical provenance not independently checked"
+      ],
+      "author_example_grammar": "We watched a funny film last night is grammatical and natural: past simple watched + object noun phrase, with funny attributive before the singular count noun film. Example is authored for this shortlist; no independent originality check."
+    }
+  ],
+  "limitations": [
+    "Publisher extracts were observed via search-indexed dictionary content on 2026-12-03; no independent reviewer accessed or signed these records.",
+    "Oxford extracts supplied lexical definitions but no CEFR label in the observed material.",
+    "No shortlist, review-task, AI-review, or approval flags changed.",
+    "Historical WordNet lineage and exhaustive named-entity/canonical-form screening remain unresolved."
+  ]
+}
