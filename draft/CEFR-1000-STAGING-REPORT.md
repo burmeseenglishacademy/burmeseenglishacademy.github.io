@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-04 (C1 racism B2 exact-sense conflict and CI integration)  
+**Latest update:** 2026-12-04 (affable CEFR-risk CI assertion repaired after inspecting job logs)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -2400,3 +2400,18 @@ The isolated affable evidence workflow was observed as [run 47218181152](https:/
 
 The previous main release-readiness workflow run [47210275316](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47210275316) remains a completed failure with zero jobs. Its workflow-level blocker is still unresolved. The separate affable workflow is a narrow research-integrity check only; it does not replace the full five-level release workflow or any human/audio/device/hosting/deployment gate.
 
+
+
+## Latest CI investigation — 2026-12-04
+
+The isolated affable evidence workflow run [47218181152](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218181152) executed one job and failed in its unit-test step. Job log identified one defective test expectation: it searched for the phrase “not substantiated”, while the research packet accurately says “unsubstantiated”. The packet's substantive finding was not changed. The assertion was corrected to match the documented evidence wording; this is a test repair, not a review or approval.
+
+- Failed run commit: `f3d3504b7683556c8e470a6085291db7ffd4735a`
+- Failed job: `144653089495`
+- Failure: `test_c1_is_provisional` only; 10 other tests passed.
+- Repair commit: `5e13f50ebde3a5c37ce62da519ec8782d207d56b`
+- Verification: rerun/push-triggered result pending; do not claim PASS until a completed run and its job conclusion are inspected.
+
+The full release-readiness workflow remains separately blocked: run [47218280575](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218280575) concluded failure with zero job records. No inference about test-level outcomes is possible from that run.
+
+Current editorial inventory remains A1–C1: 200 written each; 0 independently checked and 0 approved at every level. All 1,000 remain on editorial hold. No shortlist, review-task, reviewer, or approval fields were changed.
