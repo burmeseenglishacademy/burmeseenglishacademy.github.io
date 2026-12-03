@@ -791,3 +791,19 @@ jobs:
         run: python tests/test_cefr1000_a1_school_study_exact_sense.py
       - name: Validate frozen shortlist, source provenance and pending review state
         run: python scripts/qa/audit_cefr1000_a1_school_study_exact_sense.py
+
+
+  a1-little-adjective-exact-sense-research-integrity:
+    name: A1 little adjective SMALL exact-sense evidence integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run A1 little adjective source and approval-boundary adversarial tests
+        run: python tests/test_cefr1000_a1_little_adjective.py
+      - name: Validate frozen shortlist, task, Cambridge observations and pending review state
+        run: python scripts/qa/audit_cefr1000_a1_little_adjective.py
