@@ -816,4 +816,20 @@ jobs:
       - name: Validate frozen shortlist, task, Cambridge observations and pending review state
         run: python scripts/qa/audit_cefr1000_a1_little_adjective.py
 
+
+  c1-implement-b2-level-conflict-research-integrity:
+    name: C1 implement B2 publisher conflict integrity (author-side only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run implement exact-sense and no-approval adversarial tests
+        run: python tests/test_cefr1000_c1_implement_b2_conflict.py
+      - name: Validate frozen shortlist/task source bindings and pending review state
+        run: python scripts/qa/audit_cefr1000_c1_implement_b2_conflict.py
+
 # Staging note: all author-side evidence jobs are non-approval checks; the final release gate remains fail-closed.
