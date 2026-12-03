@@ -1,7 +1,7 @@
 # A1 school and study vocabulary — exact-sense triage
 
 **Observed:** 2026-12-03  
-**Status:** author-side publisher evidence only; all four tasks remain pending independent review.
+**Status:** author-side publisher evidence only; all four tasks remain pending independent review. This packet is not independent signoff, review, verification or approval.
 
 | Headword | Cambridge evidence | Oxford 3000 | Main issue |
 |---|---|---|---|
@@ -29,6 +29,6 @@ Cambridge school: https://dictionary.cambridge.org/dictionary/english/school?q=s
 
 Oxford official Oxford 3000 PDF: https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf
 
-All observations dated 2026-12-03. Oxford extracted locators: school 2356; student 2624; teacher 2698; book 323. Oxford is headword/POS corroboration, not exact-sense CEFR certification. Cambridge evidence was retrieved as publisher search extracts; direct publisher-page inspection is not claimed.
+All observations dated 2026-12-03. Frozen shortlist provenance SHA-1: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Oxford extracted locators: school 2356; student 2624; teacher 2698; book 323. Oxford is headword/POS corroboration, not exact-sense CEFR certification. Cambridge evidence was retrieved as publisher search extracts; direct publisher-page inspection is not claimed.
 
 **No review flags, reviewer identities, approvals, shortlist entries or CEFR placements were changed.** Historical WordNet provenance and exhaustive named-entity screening remain unperformed.
