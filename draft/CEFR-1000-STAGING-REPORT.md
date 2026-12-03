@@ -2104,3 +2104,16 @@ The current branch head at this update is `ee4c97372083dc38172b2b05f95c321aa84bd
 Current source files were re-read from the named staging branch: shortlist blob SHA `475e68ae17ab97bd937e73e5ce4794e0dcd76551`, review-task blob SHA `b69eb17ce4bef363c774024439c2e2f928e68500`. Both contain exactly 1,000 records/tasks with 200 per level. The review tasks remain pending, reviewer assignments and signatures are unset, and approvals remain zero. All shortlist entries retain editorial hold. The previous report inventory remains author-side only: 105 AI assessments on HOLD, 895 AI assessments pending, 0 AI PASS, 0 independent checks and 0 approvals.
 
 No attempt was made to bypass the stale auditor failures by weakening SHA checks, deleting tests, or altering approval state. Main remains untouched; no merge, publication or deployment occurred.
+
+
+## A1 school place-sense evidence resolution — 3 December 2026
+
+A dated addendum resolves the exact-sense uncertainty recorded in the earlier A1 school/study packet for task `CEFR1000-A1-0027`. Fresh Cambridge publisher search extracts explicitly label the shortlist's countable institution/place sense A1: Cambridge Learner's Dictionary (PLACE), Cambridge Essential British English, and Cambridge English Dictionary (A1 [C or U]). Oxford 3000 also lists school noun A1 (previously recorded extracted line 2356; headword/POS corroboration only). Cambridge observations were captured on 2026-12-03; direct page inspection is not claimed.
+
+The addendum distinguishes the institution/place sense from uncountable schooling/activities (A1), school-time during a day (A2), and specialist-subject schools (A2). Myanmar `ကျောင်း` is a natural concise equivalent for the selected institution sense. “Our school is near my home.” is grammatical and selects a particular institution. Fluent Myanmar and example signoff remain pending.
+
+- JSON: `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-SCHOOL-PLACE-SENSE-RESOLUTION.json`
+- Notes: `draft/CEFR-1000-EVIDENCE-2026-12-03-A1-SCHOOL-PLACE-SENSE-RESOLUTION.md`
+- Workflow path filters include both files (workflow update below).
+
+This is author-side source evidence only. The frozen shortlist/task SHAs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `b69eb17ce4bef363c774024439c2e2f928e68500`. No review status, reviewer identity, approval, level, or editorial hold was changed. Historical WordNet provenance and exhaustive named-entity screening remain unperformed.
