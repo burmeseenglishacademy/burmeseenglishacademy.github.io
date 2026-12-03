@@ -2205,3 +2205,18 @@ The repair and new A1 job require a fresh push-event Actions run; its final job 
 | **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** |
 
 895 remain pending AI review. All 1,000 remain on editorial hold. No merge, main-branch change, publication or deployment occurred. Release remains staging-only.
+
+
+## 2026-12-03 staging automation verification (run 11)
+
+Branch head at start of this verification: `b0441708750dc8503388e8923b191794988c2593`. Workflow run [47126332148](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47126332148) completed with conclusion **failure**. The 30 jobs returned on the first page were successful; the complete 42-job listing identified three failed jobs:
+
+- Shared source register/C1 provenance job `144326662613`: C1 publisher-level conflict audit failed for task `CEFR1000-C1-0815` because its task source pointers did not match the dated packet context. Other preceding C1 audits and the 34 source-register tests passed.
+- A1 little adjective job `144326662716`: 9 of 10 tests passed; one test errored because it expected conflict keys `sense` and `observation`, while the packet schema uses `form` and `level`. This was a test/schema mismatch, not evidence supporting an editorial change.
+- Final release gate `144328169174`: correctly failed closed. It reported no independent review roster/signoffs, no real George/Emma listening signoff for 2,000 clips per voice, no browser/mobile run evidence, no physical iPhone Safari attestation, no measured GitHub Pages hosting evidence, no confirmed production deployment, and incomplete preservation receipts for the 54 lessons, IELTS bank and existing production audio. These are genuine blockers, not failures to suppress.
+
+A narrow test-only repair was committed on the same staging branch: `55ee42d92603c4cfa34475a03635e60bae58e043`. It changes the A1 little test to assert against the actual `form`/`level` schema. No shortlist, review task, approval, editorial hold, production asset, or main-branch file was changed. A matching push workflow run was not yet returned by the GitHub API at report time; the repair is therefore **not yet CI-verified**. The C1 task-source mismatch remains unresolved.
+
+Current editorial inventory remains: A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. The author-side AI register remains 105 HOLD, 0 PASS, 895 pending. All 1,000 remain on editorial hold. No independent approval is inferred from source research or passing author-side checks.
+
+Release state remains `STAGING_HOLD_NOT_RELEASE_READY`. No merge, publication, main-branch modification, or production deployment was performed.
