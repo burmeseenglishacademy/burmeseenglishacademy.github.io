@@ -2330,3 +2330,43 @@ The new author-side audit checks frozen shortlist/task blob hashes, the exact C1
 No push-triggered workflow run was returned for final audit commit `0e27275e0af293e8aa74f934db76ed84e34ab3c2` at the time of this report update. CI for the new job is therefore NOT_VERIFIED; do not infer a pass. Existing run `47136241388` exposes only the first 30 job records through the available jobs read; all 30 returned records succeeded, but this does not establish the outcome of jobs beyond that page or the entire run.
 
 Current frozen inventory remains A1 200, A2 200, B1 200, B2 200, C1 200 written; independent checks 0 at every level; approvals 0. All 1,000 remain on editorial hold. The new C1 discrepancy is additional evidence for adjudication only and does not change the frozen level allocation.
+
+
+## Substantive C1 research added — racism B2 conflict (4 December 2026)
+
+A dated exact-sense packet was added for `CEFR1000-C1-0803` (`racism`, uncountable noun):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-RACISM-B2-LEVEL-CONFLICT.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-RACISM-B2-LEVEL-CONFLICT.md`
+
+Cambridge Learner's Dictionary and Cambridge Dictionary label the selected noun senses **B2**. The official Oxford 5000 by CEFR level extract lists `racism n. B2`; the Oxford Advanced Learner's Dictionary entry also carries Social issues B2 / People in society B2 topic markers. This conflicts with the frozen C1 assignment. The shortlist was not silently relevelled.
+
+The frozen English gloss covers unfair treatment but omits the belief/ideology component in the publisher definitions. The frozen Myanmar `လူမျိုးရေးခွဲခြားဆက်ဆံမှု` is natural for discriminatory treatment but may not express the belief component. The frozen example “The organisation runs programmes to challenge racism.” is grammatical; `challenge racism` is a natural collocation. A fuller English/Myanmar wording and an original alternative example are recorded as editorial proposals only, not approved replacements.
+
+Source URLs and observation date 2026-12-04 are retained in the JSON. Cambridge/Oxford entry observations are publisher search extracts; direct page/PDF inspection is not claimed. Historical WordNet lineage and exhaustive named-entity/homonym screening remain unverified.
+
+Author-side safeguards added:
+- `scripts/qa/audit_cefr1000_c1_racism_b2_conflict.py`
+- `tests/test_cefr1000_c1_racism_b2_conflict.py`
+- Parallel `c1-racism-b2-level-conflict-research-integrity` workflow job.
+
+The audit pins frozen shortlist/task blob hashes, task ID, bilingual/example snapshot, all pending review dimensions, empty reviewer identity/signature and false approval. It cannot write or promote approvals. The new workflow now makes the release-readiness gate depend on both the existing C1 implement audit and this racism audit.
+
+## Verification of previous workflow failure
+
+Push run [47195321112](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47195321112) on commit `3da41c46d9693d32b0c2e5ae45cfaeb71ef3a2d0` concluded **failure** and its Jobs API returned `total_count: 0`. No job-level logs exist for that run, so it cannot be described as a test failure or a pass. The workflow dependency list was updated to include the existing implement job and new racism job before the next run. New integration remains CI-unverified until the push-triggered run returns actual job conclusions and logs.
+
+## Current frozen inventory — 4 December 2026
+
+| Level | Written | AI HOLD | AI pending | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 20 | 180 | 0 | 0 |
+| A2 | 200 | 15 | 185 | 0 | 0 |
+| B1 | 200 | 20 | 180 | 0 | 0 |
+| B2 | 200 | 10 | 190 | 0 | 0 |
+| C1 | 200 | 40 | 160 | 0 | 0 |
+| **Total** | **1,000** | **105** | **895** | **0** | **0** |
+
+The 144 author-side source-lead tasks (A1 32, A2 15, B1 15, B2 23, C1 59) are research leads, not independent checks. All 1,000 remain on editorial hold; the 105 AI assessments remain HOLD, with AI PASS 0. The shortlist and review-task manifests remain frozen.
+
+Release remains staging-only. Outstanding blockers include independent review/approval, completion of the remaining AI assessments, historical WordNet and named-entity screening, all 3,992 unique George/Emma MP3 files covering 4,000 voice-use slots plus real listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages headroom, production preservation hashes, and confirmed production deployment.
