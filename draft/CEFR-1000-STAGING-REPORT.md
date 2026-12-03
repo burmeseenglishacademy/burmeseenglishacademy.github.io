@@ -1997,3 +1997,39 @@ Three jobs failed and their decoded logs were inspected:
 The repairs update author-side provenance only. They do not alter the canonical shortlist, independent-review task manifest, reviewer fields, approval flags or CEFR placements. The run's overall conclusion was FAILURE; repaired changes require a fresh completed Actions run before any PASS claim. The branch head at the start of this investigation was `3829fe40ea9618b32ffc4bcd926a4a976b4faeff`; the repair commits above are staging-only.
 
 No independent human review, real George/Emma listening, physical iPhone Safari review, final-manifest mobile/browser regression, measured Pages capacity, production-preservation receipts or production deployment is evidenced by this run. All 1,000 entries remain on editorial hold; independent approvals remain zero.
+
+
+## Additional substantive A2 degree-adverb and quantifier research — 3 December 2026
+
+A four-record author-side exact-sense packet covers the existing A2 shortlist entries **almost, enough, quite, rather**:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-A2-DEGREE-ADVERBS-QUANTIFIER-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-03-A2-DEGREE-ADVERBS-QUANTIFIER-TRIAGE.md`
+
+The official Oxford 3000 PDF was opened and exact headword/POS line locations recorded: **almost** A2 adverb (line 90), **enough** A1 determiner/pronoun/adverb (line 916), **quite** A1 adverb (line 2145), **rather** A2 adverb (line 2162). These are Oxford list labels, not exact-sense CEFR certification. Cambridge search-index evidence for **quite** labels the selected “a little or a lot but not completely” sense A2 and a separate “completely” sense B1. Cambridge Grammar Today explains how *quite* varies with gradable/non-gradable complements. Direct Cambridge entry-page access was not confirmed for this tranche; no unsupported Cambridge level was inferred for *almost*, *enough* or *rather*.
+
+The most important unresolved conflict is **enough**: the provisional A2 determiner sense (“as much or as many as needed”) is listed by Oxford at A1. **Quite** also has a publisher-list A1/A2 discrepancy, but Cambridge's selected partial-degree sense is A2 while its separate complete-degree sense is B1. **Almost** and **rather** receive Oxford A2 headword/POS support only. English examples are grammatically sound in context; Myanmar nuance notes are author-side observations only and need fluent review.
+
+The packet retains publisher URLs, observation date 2026-12-03, exact task IDs, frozen bilingual/example snapshots and explicit evidence limitations. No historical WordNet lineage or exhaustive named-entity screening is claimed. The shortlist and review-task manifest were not edited; all four tasks remain pending, with no reviewer identity, signature or approval.
+
+New safeguards:
+- `scripts/qa/audit_cefr1000_a2_degree_adverbs_quantifier.py`
+- `tests/test_cefr1000_a2_degree_adverbs_quantifier.py` — 10 adversarial checks
+- Parallel `a2-degree-adverbs-quantifier-research-integrity` job added to `.github/workflows/cefr-1000-release-readiness.yml`, included in the final gate dependencies and push path filters.
+
+The auditor pins the actual Git blob SHAs of the frozen shortlist and review-task files, checks each of the four entry snapshots and task IDs, requires all independent review dimensions to remain pending, and rejects reviewer/signature/approval fabrication. Its Git blob SHA separator was corrected to the required NUL byte before workflow integration. The new tests and auditor are **not claimed as passed** until a real Actions run completes and its job logs are checked.
+
+## Current verified inventory and release blockers — 3 December 2026
+
+| Level | Written shortlist | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+The prior report snapshot lists 105 AI-reviewed records, all HOLD, 895 pending and AI PASS 0; AI assessments are author-side and do not count as independent checks. The frozen shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the frozen review-task blob remains `b69eb17ce4bef363c774024439c2e2f928e68500`.
+
+Release remains blocked by missing independent human signoffs, final George/Emma audio generation and real listening receipts, final-manifest browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages hosting capacity, formal production-asset preservation receipts, and confirmed production deployment. No merge, publication, main-branch change or deployment is authorized before every required gate is genuinely evidenced.
