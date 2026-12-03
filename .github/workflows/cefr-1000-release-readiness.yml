@@ -6,6 +6,8 @@ on:
       - cefr-5000-bilingual-qa-staging
     paths:
       - "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-03-A2-FOLLOW-FILM-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-03-A2-FOLLOW-FILM-EXACT-SENSE-TRIAGE.md"
       - "draft/CEFR-1000-EVIDENCE-2026-12-03-A1-SCHOOL-STUDY-EXACT-SENSE-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-03-A1-SCHOOL-STUDY-EXACT-SENSE-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_a1_school_study_exact_sense.py"
