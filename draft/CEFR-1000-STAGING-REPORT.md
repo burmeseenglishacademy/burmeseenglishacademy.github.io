@@ -2064,3 +2064,10 @@ Source URL: https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/
 Task IDs: `CEFR1000-C1-0804` (*signature*) and `CEFR1000-C1-0838` (*subsequently*). The frozen shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and frozen review-task blob `b69eb17ce4bef363c774024439c2e2f928e68500` were read-only inputs and remain unchanged. Both tasks remain pending; no reviewer, signature or approval was added. Workflow path filters now include both research files (workflow commit `8b0681dcadaed7e731380ef9dafc17bf8c51b4b5`).
 
 CI for this new integration must be checked from the actual Actions run and job logs before any PASS claim.
+
+
+## Additional C1 unlabelled-entry and explicit C2 conflict research — 3 December 2026
+
+Added six author-side records for inadvertent, obfuscate, perpetuate, superfluous, salience and alacrity in the new JSON/Markdown packet. Cambridge explicitly labels superfluous C2, directly conflicting with provisional C1. For the other five, definitions were found but no CEFR badge was visible in the captured results; they are recorded as CEFR NOT OBSERVED, not assumed C1. The B2 label for accidental is not transferred to inadvertent merely because Cambridge lists it as a synonym. The packet also flags unsupported cheerful nuance in alacrity, possible overstatement of intentional concealment for obfuscate, added duration in perpetuate, and added prominence nuance in salience.
+
+Sources and access provenance are dated 2026-12-03 in the packet. Cambridge help explains CEFR badge scope. Task IDs CEFR1000-C1-0988, -0991, -0992, -0994, -0995 and -1000 remain pending. Frozen shortlist and review-task blob SHAs remain unchanged. No WordNet lineage or exhaustive named-entity review is claimed. The packet paths were added to the staging workflow push filters. CI must be checked from a completed Actions run and actual logs before any PASS claim.
