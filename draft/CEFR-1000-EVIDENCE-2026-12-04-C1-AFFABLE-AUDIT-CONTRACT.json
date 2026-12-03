@@ -1,0 +1,28 @@
+{
+  "schema": "bea.cefr1000.research-audit.v1",
+  "task_id": "CEFR1000-C1-0999",
+  "headword": "affable",
+  "observed_on": "2026-12-04",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "source_urls": [
+    "https://dictionary.cambridge.org/dictionary/learner-english/affable",
+    "https://dictionary.cambridge.org/dictionary/english/affable",
+    "https://www.oxfordlearnersdictionaries.co.uk/definition/english/affable",
+    "https://dictionary.cambridge.org/help/?dict=P",
+    "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html"
+  ],
+  "required_state": {
+    "editorial_hold": true,
+    "release_approved": false,
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "approval": false,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null
+  },
+  "risk_flags": [
+    "CAMBRIDGE_CEFR_LABEL_NOT_VISIBLE",
+    "OXFORD_C2_TOPIC_MARKER_CONFLICTS_WITH_PROVISIONAL_C1",
+    "WORDNET_LINEAGE_UNRECOVERED",
+    "NAMED_ENTITY_SCREEN_NOT_PERFORMED"
+  ]
+}
