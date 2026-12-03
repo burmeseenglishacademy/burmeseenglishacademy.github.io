@@ -2314,3 +2314,19 @@ Added author-side safeguards:
 - Parallel `c1-implement-b2-level-conflict-research-integrity` workflow job.
 
 The audit pins the frozen shortlist and review-task blob SHAs, task ID, exact bilingual/example snapshot and pending/no-approval boundaries. No shortlist, review, reviewer, approval or editorial-hold field was changed. This is not independent review. The new Actions run and logs must be checked before claiming CI success.
+
+
+### C1 implement packet integration and verification boundary — 4 December 2026
+
+The `implement` B2 discrepancy packet was committed on the staging branch:
+- JSON: `5e888a61dd80a215c7e5dbe38cda323fcf20132b`
+- Markdown: `561397abd34c256730437294407d071bdc4d6bbd`
+- Audit: `18511d42fc2ae6bc031040af19766be25486abb6`, corrected Git blob NUL-byte handling in `79903d3eb6603a9419a629b4244fc0ef4e0a8707`, final audit commit `0e27275e0af293e8aa74f934db76ed84e34ab3c2`
+- Adversarial tests: `23815de1678b1e0e1c64f29b54b208ddda0e057a`
+- Workflow job integration: `d5a36854ef5110fb0622b86c6bdfde03b96fad3a`
+
+The new author-side audit checks frozen shortlist/task blob hashes, the exact C1 task and bilingual/example snapshot, all review dimensions pending, empty reviewer identity/signature and false approval. The test suite contains 14 assertions. The audit's Git blob separator was corrected after source inspection; this repair is not a test result.
+
+No push-triggered workflow run was returned for final audit commit `0e27275e0af293e8aa74f934db76ed84e34ab3c2` at the time of this report update. CI for the new job is therefore NOT_VERIFIED; do not infer a pass. Existing run `47136241388` exposes only the first 30 job records through the available jobs read; all 30 returned records succeeded, but this does not establish the outcome of jobs beyond that page or the entire run.
+
+Current frozen inventory remains A1 200, A2 200, B1 200, B2 200, C1 200 written; independent checks 0 at every level; approvals 0. All 1,000 remain on editorial hold. The new C1 discrepancy is additional evidence for adjudication only and does not change the frozen level allocation.
