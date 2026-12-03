@@ -2220,3 +2220,28 @@ A narrow test-only repair was committed on the same staging branch: `55ee42d9260
 Current editorial inventory remains: A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. The author-side AI register remains 105 HOLD, 0 PASS, 895 pending. All 1,000 remain on editorial hold. No independent approval is inferred from source research or passing author-side checks.
 
 Release state remains `STAGING_HOLD_NOT_RELEASE_READY`. No merge, publication, main-branch modification, or production deployment was performed.
+
+
+## 2026-12-04 — C1 neutral exact-sense publisher discrepancy
+
+Added a dated author-side evidence packet for task `CEFR1000-C1-0815`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.md`
+
+Cambridge's retrieved dictionary content explicitly labels the **NO OPINION** adjective sense of `neutral` C1; this matches the frozen definition “Not supporting either side in a disagreement” and the example “The mediator remained neutral during the talks.” Oxford's searchable wordlist returns `neutral adjective` at A2, but the captured extract does not identify which adjective sense receives that label. This is documented as a publisher/headword-level discrepancy requiring Oxford sense-level verification, not as a proven exact-sense conflict. Oxford's CEFR explanation is also recorded to prevent treating list labels as universal word certification.
+
+Myanmar `ဘက်မလိုက်သော` is a concise, plausible equivalent for the selected impartiality sense. Example grammar is sound (`remain + adjective complement`). Both remain proposals pending independent review. Other colour, chemistry, physics, electrical and vehicle-gear senses are explicitly excluded from this record.
+
+Sources were observed 2026-12-04; retrieval refs and URLs are preserved in the packet. Cambridge direct manual page inspection is not claimed. Frozen shortlist/task blobs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `b69eb17ce4bef363c774024439c2e2f928e68500`. No shortlist or review-task state changed; no approval was added. WordNet lineage and exhaustive named-entity/homonym screening remain incomplete.
+
+The two packet paths were added to the staging workflow push filters. The new research integration is not CI-verified until a completed matching Actions run and logs are inspected.
+
+## 2026-12-04 — latest run 47136241388 verification
+
+Run [47136241388](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47136241388) on branch commit `69ea40b6d663f10e23fbd2428f4c74d1f9513313` completed with failure. The full 42-job API listing (not just the first page) shows 40 successful jobs and two failures:
+
+- Shared source register/C1 provenance job `144359019040`: step 6, “Run all C1 author-side provenance audits”, failed. The A1 little adjective job passed (10/10); all five level-specific structural jobs and whole-manifest structural checks passed.
+- Human evidence and production release gate `144359641930`: correctly failed closed because independent review and production/device/audio evidence are not complete.
+
+The earlier run 47126332148 had a different A1 test/schema mismatch, repaired in `55ee42d92603c4cfa34475a03635e60bae58e043`; the current run confirms that A1 repair now passes. The remaining C1 shared-audit failure requires its exact step log before a safe targeted repair; it has not been guessed or bypassed. The final release gate remains a genuine blocker, not a test to suppress.
