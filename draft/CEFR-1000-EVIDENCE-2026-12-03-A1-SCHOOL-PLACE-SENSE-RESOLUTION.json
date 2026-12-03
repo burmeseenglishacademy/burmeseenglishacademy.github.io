@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "tranche": "A1 school noun exact-sense resolution addendum",
+  "observed_on": "2026-12-03",
+  "status": "AUTHOR_SIDE_SOURCE_EVIDENCE_ONLY_NOT_INDEPENDENTLY_REVIEWED",
+  "source_scope_note": "Fresh Cambridge publisher search extracts now resolve the previously uncertain countable institution/place sense. Cambridge Learner's Dictionary labels school noun (PLACE) A1; Cambridge Essential British labels the same basic place sense A1; Cambridge English Dictionary gives A1 [C or U] for the education/place sense. Oxford 3000 independently corroborates school noun A1 at headword/POS level. These are publisher evidence observations, not independent editorial signoff.",
+  "frozen_inputs": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500"
+  },
+  "record": {
+    "task_id": "CEFR1000-A1-0027",
+    "headword": "school",
+    "pos": "noun",
+    "shortlist_level": "A1",
+    "selected_sense": "a place where children go to be educated",
+    "evidence": [
+      {
+        "publisher": "Cambridge Learner's Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/school",
+        "observed_on": "2026-12-03",
+        "access": "publisher search extract",
+        "label": "A1",
+        "sense": "PLACE: a place where children go to be educated",
+        "example": "Which school do you go to?"
+      },
+      {
+        "publisher": "Cambridge Essential British English",
+        "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/school",
+        "observed_on": "2026-12-03",
+        "access": "publisher search extract",
+        "label": "A1",
+        "sense": "a place where children go to learn things",
+        "example": "I ride my bike to school."
+      },
+      {
+        "publisher": "Cambridge English Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/school?q=school_3",
+        "observed_on": "2026-12-03",
+        "access": "publisher search extract",
+        "label": "A1 [C or U]",
+        "sense": "a place where children go to be educated"
+      },
+      {
+        "publisher": "Oxford 3000",
+        "url": "https://www.oxfordlearnersdictionaries.com/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf",
+        "observed_on": "2026-12-03",
+        "access": "previously recorded official PDF extraction",
+        "label": "A1",
+        "sense": "school noun; headword/POS corroboration only",
+        "locator": "PDF extracted line 2356"
+      }
+    ],
+    "editorial_resolution": "The earlier A1 packet's unresolved exact-sense note is superseded by these newer publisher extracts for the selected countable place sense. Do not confuse it with school as the uncountable period/activities of schooling (also A1), school-time during a day (A2), or a specialist-subject school (A2).",
+    "myanmar_observation": "ကျောင်း is the natural concise Myanmar equivalent for the institution/place sense. In the example, 'Our school is near my home.' the possessive phrase identifies a particular institution; the sentence is grammatical and clear. A fluent Myanmar reviewer should still check register and naturalness.",
+    "example": "Our school is near my home.",
+    "example_grammar": "Possessive determiner + singular count noun + present simple copular clause + near prepositional phrase. The example selects the institution/place sense and avoids the uncountable schooling sense.",
+    "unresolved": [
+      "Human-independent English/Myanmar/example/CEFR review remains pending.",
+      "The source extracts do not replace review of the whole 1,000-word manifest.",
+      "Historical WordNet lineage and exhaustive named-entity screening remain unperformed."
+    ]
+  }
+}
