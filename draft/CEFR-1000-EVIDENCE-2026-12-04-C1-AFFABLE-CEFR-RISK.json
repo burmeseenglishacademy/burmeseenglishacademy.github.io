@@ -1,0 +1,64 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "8fb630b6f75fa96262c249baf0afb794ec472169",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-C1-0999",
+  "headword": "affable",
+  "part_of_speech": "adjective",
+  "shortlist_snapshot": {
+    "level": "C1",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/affable",
+      "observation": "Defines the adjective as pleasant and friendly. The retrieved entry extract does not provide a CEFR label; do not infer one.",
+      "cefr_label": "NOT_STATED",
+      "access": "Publisher search extract observed 2026-12-04; direct page inspection not claimed."
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/affable",
+      "observation": "Defines affable as friendly and easy to talk to; gives natural usage examples. No CEFR label is shown in the retrieved extract.",
+      "cefr_label": "NOT_STATED",
+      "access": "Publisher search extract observed 2026-12-04; direct page inspection not claimed."
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/affable",
+      "observation": "Defines the adjective as pleasant, friendly and easy to talk to; marks topic Personal qualities C2. The C2 marker is a topic tag, not an explicit CEFR word-level label.",
+      "cefr_label": "C2_TOPIC_MARKER_NOT_WORD_LEVEL",
+      "access": "Publisher search extract observed 2026-12-04; direct page inspection not claimed."
+    },
+    {
+      "publisher": "Oxford CEFR wordlist methodology",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+      "observation": "Oxford explains its CEFR-aligned wordlists as learner guidance; CEFR formally describes language ability, not an intrinsic universal level for every isolated word.",
+      "cefr_label": "FRAMEWORK_SCOPE",
+      "access": "Publisher methodology search extract observed 2026-12-04."
+    }
+  ],
+  "editorial_findings": {
+    "english": "The selected interpersonal adjective sense is supported by both Cambridge definitions. The current shortlist definition should be compared against 'pleasant, friendly and easy to talk to'; avoid reducing the sense to merely polite or cheerful.",
+    "proposed_english_definition": "Friendly, pleasant, and easy to talk to.",
+    "burmese": "Suggested Myanmar gloss: ဖော်ရွေပြီး အလွယ်တကူ စကားပြောဆိုနိုင်သော။ This conveys approachability better than a gloss limited to politeness; fluent Myanmar review remains required.",
+    "grammar": "Proposed original example: 'The new manager was affable and made everyone feel welcome.' Grammar: subject + linking verb was + coordinated adjective complement; the second clause uses made + object + bare infinitive feel. This is an original illustrative sentence, not a dictionary quotation.",
+    "cefr": "The frozen shortlist assigns C1, but no explicit Cambridge CEFR label was retrieved. Oxford's C2 Personal qualities topic marker is not a C2 word-level classification. It is not evidence that affable is C2, nor does it substantiate C1. The current C1 placement is therefore unsubstantiated by the collected evidence and must remain on hold pending exact-sense CEFR evidence and level-allocation adjudication.",
+    "wordnet": "No historical WordNet version, synset offset, lemma lineage or mapping captured; do not infer a synset from the headword alone.",
+    "named_entities": "No exhaustive proper-name, acronym, named-entity or homonym screening performed.",
+    "cross_level": "This packet binds the C1 adjective task only. Same-headword/sense sweep across all five levels remains required."
+  },
+  "limitations": [
+    "Author-side publisher research only; not independent verification.",
+    "Cambridge extracts provide no explicit CEFR label.",
+    "Oxford C2 marker is a topic tag, not a word-level CEFR rating.",
+    "No historical WordNet provenance or exhaustive named-entity screening.",
+    "No reviewer identity, signature, approval or editorial-hold change."
+  ]
+}
