@@ -1,0 +1,77 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "8fb630b6f75fa96262c249baf0afb794ec472169",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-C1-0803",
+  "headword": "racism",
+  "part_of_speech": "noun [uncountable]",
+  "shortlist_snapshot": {
+    "level": "C1",
+    "english_definition": "Unfair treatment of people because of their race.",
+    "burmese_meaning": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု",
+    "example_sentence": "The organisation runs programmes to challenge racism.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/racism",
+      "observation": "The selected uncountable noun is explicitly labelled B2. Its definition includes both the belief that other races are inferior and unfair treatment based on race.",
+      "cefr_label": "B2",
+      "access": "Publisher search extract retrieved 2026-12-04; direct page inspection not claimed"
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/racism",
+      "observation": "Both the policies/behaviours sense and harmful acts/thoughts sense are labelled B2.",
+      "cefr_label": "B2",
+      "access": "Publisher search extract retrieved 2026-12-04; direct page inspection not claimed"
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries — Oxford 5000 by CEFR level PDF",
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000.pdf",
+      "observation": "The official Oxford 5000 by CEFR level extract explicitly lists racism n. B2.",
+      "cefr_label": "B2",
+      "access": "Official publisher PDF search extract; direct PDF page inspection not claimed"
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/racism",
+      "observation": "The noun entry defines unfair treatment and the belief that races have different characteristics/abilities; topic markers are Social issues B2 and People in society B2.",
+      "cefr_label": "B2_TOPIC_MARKERS",
+      "access": "Publisher search extract retrieved 2026-12-04; direct page inspection not claimed"
+    },
+    {
+      "publisher": "Oxford CEFR wordlist methodology",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observation": "Oxford explains that CEFR formally grades language ability, while Oxford 3000/5000 vocabulary lists are aligned to CEFR to guide learners; a word-list label is not universal certification of every contextual sense.",
+      "cefr_label": "FRAMEWORK_SCOPE",
+      "access": "Publisher page search extract retrieved 2026-12-04"
+    }
+  ],
+  "editorial_findings": {
+    "english": "The frozen definition covers unfair treatment but omits the belief/ideology component present in Cambridge and Oxford definitions. It is narrower than the full selected noun sense.",
+    "proposed_english_definition": "The belief that people of some races are inferior, and the unfair treatment of people because of their race.",
+    "burmese": "လူမျိုးရေးခွဲခြားဆက်ဆံမှု is concise and natural for discriminatory treatment, but it may underrepresent racism as an ideology or belief system.",
+    "proposed_burmese": "လူမျိုးရေးအရ အထင်သေးခွဲခြားသည့် အယူအဆနှင့် ထိုအယူအဆအပေါ် အခြေခံသော ခွဲခြားဆက်ဆံမှု။",
+    "grammar": "The frozen example is grammatical: subject + present simple verb phrase runs + plural direct object programmes + infinitive complement to challenge + object racism. 'Challenge racism' is a natural collocation. The sentence is an original illustrative example in this packet, not a quoted dictionary example.",
+    "proposed_example": "The new policy aims to reduce racism in the workplace.",
+    "cefr": "Cambridge Learner's Dictionary, Cambridge Dictionary and Oxford 5000 all point to B2 for the uncountable noun. The frozen shortlist assigns C1. This is a strong cross-publisher level conflict and a likely overplacement for the selected general noun sense. Do not silently relevel the frozen manifest; retain the C1 editorial hold and require level-allocation adjudication.",
+    "wordnet": "No historical WordNet version, synset offset, lemma lineage or mapping captured. Do not infer a synset from the headword alone.",
+    "named_entities": "No exhaustive proper-name, acronym, named-entity or homonym screening performed.",
+    "cross_level": "The frozen shortlist assigns this noun to C1. A full same-headword and sense sweep across A1-A2-B1-B2-C1 remains outstanding; this packet is evidence for C1-vs-B2 adjudication only."
+  },
+  "limitations": [
+    "Author-side publisher research only; not independent verification.",
+    "Three publisher-level CEFR observations point to B2, conflicting with the provisional C1 assignment.",
+    "Cambridge and Oxford dictionary content was retrieved as publisher search extracts; direct page inspection is not claimed.",
+    "Oxford topic markers support the domain, while the Oxford 5000 label is the explicit B2 wordlist evidence.",
+    "No historical WordNet provenance or exhaustive named-entity screening.",
+    "No reviewer identity, signature, approval or editorial-hold change."
+  ]
+}
