@@ -1,0 +1,67 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-C1-1000",
+  "headword": "alacrity",
+  "part_of_speech": "noun [uncountable]",
+  "shortlist_snapshot": {
+    "level": "C1",
+    "english_definition": "Cheerful willingness and speed in doing something.",
+    "burmese_meaning": "အလုပ်တစ်ခုကို စိတ်အားထက်သန်ပျော်ရွှင်စွာနှင့် လျင်မြန်စွာ ဆောင်ရွက်လိုစိတ်",
+    "example_sentence": "The volunteers responded with alacrity when help was requested.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/alacrity",
+      "observation": "If you do something with alacrity, you do it in a very quick and willing way.",
+      "cefr_label": "NOT_DISPLAYED_IN_RETRIEVED_ENTRY",
+      "access": "Search-index result; direct page inspection not established"
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/alacrity",
+      "observation": "speed and eagerness; noun [U], formal",
+      "cefr_label": "NOT_DISPLAYED_IN_RETRIEVED_ENTRY",
+      "access": "Search-index result; direct page inspection not established"
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+      "observation": "Oxford explains that CEFR grades language skills, not individual vocabulary items; Oxford aligns its wordlists to CEFR as learner guidance.",
+      "cefr_label": "FRAMEWORK_LIMITATION",
+      "access": "Search-index result"
+    },
+    {
+      "publisher": "Oxford 5000",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+      "observation": "No positive alacrity match was established in this search; absence from retrieved extract is not proof of exclusion from all Oxford resources.",
+      "cefr_label": "NO_POSITIVE_LABEL_EVIDENCE",
+      "access": "Search-index extract; no claim of exhaustive PDF inspection"
+    }
+  ],
+  "editorial_findings": {
+    "english": "The shortlist adds 'cheerful', which is not supported by the two retrieved Cambridge definitions. The shared semantic core is willingness/eagerness plus speed or promptness.",
+    "proposed_english_definition": "A strong willingness to do something quickly and eagerly.",
+    "burmese": "လက်ရှိ gloss ထဲက 'ပျော်ရွှင်စွာ' သည် cheerful/happy nuance ကို ပိုမိုထည့်သွင်းထားနိုင်သည်။ ပိုမိုတိကျသော editorial proposal: 'တစ်စုံတစ်ရာကို စိတ်ပါလက်ပါ၊ လျင်မြန်စွာ လုပ်ဆောင်လိုသည့် စိတ်အားထက်သန်မှု'။ Fluent Myanmar reviewer လိုအပ်သည်။",
+    "grammar": "'respond with alacrity' is a grammatical and idiomatic prepositional phrase; 'when help was requested' is a temporal clause. The sentence is grammatical, but the example may be more concrete if it shows a specific response action.",
+    "proposed_example": "When the manager asked for volunteers, Maya agreed with alacrity.",
+    "cefr": "The C1 placement is not substantiated by the retrieved Cambridge entries because neither displays a CEFR label. Cambridge wording supports the sense, not the C1 level. Do not infer a level from formality or perceived rarity.",
+    "wordnet": "No historical WordNet lineage evidence collected in this tranche; provenance remains unresolved.",
+    "named_entities": "No exhaustive named-entity or homonym screen performed.",
+    "cross_level": "No cross-level exact-sense comparison completed in this tranche."
+  },
+  "limitations": [
+    "Author-side research only; not independent verification.",
+    "No source in this packet directly certifies the selected sense as C1.",
+    "No reviewer identity, signature, approval or editorial-hold change.",
+    "Cambridge pages were retrieved as search-index extracts; direct page inspection is not claimed."
+  ]
+}
