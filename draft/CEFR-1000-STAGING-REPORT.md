@@ -2295,3 +2295,22 @@ Commits on the designated staging branch:
 - Workflow path-filter integration: `b823494160e3f9c72032ddfe61620d3e58319905`
 
 A matching completed push-event Actions run for the new evidence integration has not yet been verified. No CI pass is claimed for these additions.
+
+
+## 2026-12-04 — C1 implement B2 publisher-level conflict
+
+Added a dated author-side packet for task `CEFR1000-C1-0856`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-IMPLEMENT-B2-LEVEL-CONFLICT.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-IMPLEMENT-B2-LEVEL-CONFLICT.md`
+
+Cambridge Dictionary labels the selected transitive plan/system sense B2. Oxford's Oxford 5000 by CEFR level and searchable wordlist also list `implement v.` as B2. The frozen shortlist currently places this verb at C1. This is a clear publisher-supported cross-level discrepancy; the frozen record is not silently relevelled and remains on editorial hold. Oxford's lists are learner guidance, not universal certification of every contextual sense.
+
+Editorial triage: the existing English definition is suitable; `လက်တွေ့အကောင်အထည်ဖော်သည်` is a natural formal Myanmar equivalent, pending fluent review. The original example uses grammatical `will + base verb + direct object` and a conventional `implement a procedure` collocation. A fresh example proposal is included in the packet. Historical WordNet lineage and exhaustive named-entity screening remain unperformed.
+
+Added author-side safeguards:
+- `scripts/qa/audit_cefr1000_c1_implement_b2_conflict.py`
+- `tests/test_cefr1000_c1_implement_b2_conflict.py` (14 adversarial assertions)
+- Parallel `c1-implement-b2-level-conflict-research-integrity` workflow job.
+
+The audit pins the frozen shortlist and review-task blob SHAs, task ID, exact bilingual/example snapshot and pending/no-approval boundaries. No shortlist, review, reviewer, approval or editorial-hold field was changed. This is not independent review. The new Actions run and logs must be checked before claiming CI success.
