@@ -1,0 +1,74 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-C1-0999",
+  "headword": "affable",
+  "part_of_speech": "adjective",
+  "shortlist_snapshot": {
+    "level": "C1",
+    "english_definition": "Friendly and easy to speak to.",
+    "burmese_meaning": "ဖော်ရွေပြီး စကားပြောဆက်ဆံရလွယ်ကူသော",
+    "example_sentence": "Despite his senior position, the director remained affable with new staff.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/affable",
+      "observation": "pleasant and friendly",
+      "cefr_label": "NOT_DISPLAYED_IN_RETRIEVED_ENTRY",
+      "access": "Search-index extract; direct page inspection not claimed"
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/affable",
+      "observation": "friendly and easy to talk to; examples include 'affable at the meeting'",
+      "cefr_label": "NOT_DISPLAYED_IN_RETRIEVED_ENTRY",
+      "access": "Search-index extract; direct page inspection not claimed"
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/affable",
+      "observation": "pleasant, friendly and easy to talk to; topic marker Personal qualities C2",
+      "cefr_label": "C2_TOPIC_MARKER",
+      "access": "Search-index extract"
+    },
+    {
+      "publisher": "Cambridge Dictionary help",
+      "url": "https://dictionary.cambridge.org/help/?dict=P",
+      "observation": "A1-C2 symbols indicate English Profile level of a word, phrase or meaning",
+      "cefr_label": "LABEL_INTERPRETATION_GUIDANCE",
+      "access": "Search-index extract"
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries CEFR explanation",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+      "observation": "CEFR grades language skills; Oxford aligns its core wordlists to CEFR as learner guidance",
+      "cefr_label": "FRAMEWORK_LIMITATION",
+      "access": "Search-index extract"
+    }
+  ],
+  "editorial_findings": {
+    "english": "The provisional definition is broadly aligned with the dictionary sense. 'Easy to speak to' is understandable; 'easy to talk to' more closely matches the publisher wording.",
+    "proposed_english_definition": "Friendly and easy to talk to.",
+    "burmese": "လက်ရှိ gloss သည် အဓိပ္ပါယ်အရ သင့်လျော်ပုံရသော်လည်း 'စကားပြောဆက်ဆံရလွယ်ကူသော' ထက် 'ရင်းနှီးဖော်ရွေပြီး အလွယ်တကူ စကားပြောနိုင်သော' ဟု ပိုသဘာဝကျမကျ fluent Myanmar reviewer က ဆုံးဖြတ်ရန်လိုသည်။",
+    "grammar": "The example uses 'remain + adjective complement' correctly. 'With new staff' is grammatical; a more natural, direct alternative is 'The director was affable when he met the new staff.' This is an editorial proposal, not an approved replacement.",
+    "proposed_example": "The director was affable when he met the new staff.",
+    "cefr": "The current C1 placement is not substantiated by the retrieved Cambridge entries because they show no CEFR symbol in the extracts. Oxford's C2 topic marker is a material warning against assuming C1; it is not, by itself, proof that every sense of the headword is universally C2. Retain C1 as provisional and flag for cross-publisher exact-sense adjudication.",
+    "wordnet": "No historical WordNet version, synset, lemma or lineage was recovered in this tranche.",
+    "named_entities": "No exhaustive named-entity, proper-name or homonym screen was performed.",
+    "cross_level": "No cross-level shortlist comparison was performed in this tranche."
+  },
+  "limitations": [
+    "Author-side source research only; not independent verification.",
+    "Cambridge entries retrieved as search extracts; direct inspection not claimed.",
+    "Oxford C2 marker is a topic marker in the retrieved result; exact CEFR scope needs inspection in the full dictionary entry.",
+    "No reviewer identity, signature, approval or editorial-hold change."
+  ]
+}
