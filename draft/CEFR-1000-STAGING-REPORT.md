@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-04 (C1 alacrity exact-sense and CEFR-evidence triage)  
+**Latest update:** 2026-12-04 (C1 racism B2 exact-sense conflict and CI integration)  
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -2370,3 +2370,14 @@ Push run [47195321112](https://github.com/burmeseenglishacademy/burmeseenglishac
 The 144 author-side source-lead tasks (A1 32, A2 15, B1 15, B2 23, C1 59) are research leads, not independent checks. All 1,000 remain on editorial hold; the 105 AI assessments remain HOLD, with AI PASS 0. The shortlist and review-task manifests remain frozen.
 
 Release remains staging-only. Outstanding blockers include independent review/approval, completion of the remaining AI assessments, historical WordNet and named-entity screening, all 3,992 unique George/Emma MP3 files covering 4,000 voice-use slots plus real listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages headroom, production preservation hashes, and confirmed production deployment.
+
+
+## Follow-up integrity and CI status — 4 December 2026
+
+The C1 racism audit was corrected to use the exact Git blob header NUL byte in its SHA-1 calculation. The audit now compares the actual frozen shortlist and review-task blob IDs, exact C1 task/snapshot, pending review dimensions, empty reviewer identity/signature and false approval. The corresponding tests cover publisher B2 labels, the English belief-component omission, Myanmar scope, example grammar, WordNet/entity limitations and no-approval state.
+
+Final author-side audit source commit: `14f611ca93f9e480922cc21ce060a96ee5e78424`. Research packet commits: JSON `4e061a315da15b659a3699686dbcc6d8cde39ad5`; Markdown `2214e309028eb6860950727eb535984f8d76ebd4`. Test commit: `f704695ae96850a11e941d30eec9d498a46b3ef9`. Workflow integration commits: `7182035f1d930972f5ae27cc999e361392669e73` and path-filter follow-up `1a5a57935e0925a365bb411ccd84580101260aec`.
+
+Push run [47210120873](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47210120873) on `1a5a57935e0925a365bb411ccd84580101260aec` concluded **failure**; the Jobs API returned `total_count: 0`. The earlier run [47195321112](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47195321112) also failed with zero jobs. Therefore no job logs or test conclusions are available for these runs. The new racism test/audit integration is **not CI-verified**; do not describe it as passing. A workflow-level validation/dispatch issue remains unresolved.
+
+The release-readiness `needs` list now explicitly includes both C1 implement and C1 racism research-integrity jobs. Path filters include the racism packet, audit, tests and workflow file. The release gate remains fail-closed. No manifest, task review state, reviewer identity, approval or editorial-hold field was changed.
