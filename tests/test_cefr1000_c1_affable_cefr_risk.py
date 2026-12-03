@@ -7,7 +7,7 @@ class AffableRiskTests(unittest.TestCase):
  def setUpClass(cls): cls.p=json.loads(P.read_text(encoding="utf-8"))
  def test_task_binding(self): self.assertEqual(self.p["task_id"],"CEFR1000-C1-0999")
  def test_headword(self): self.assertEqual(self.p["headword"],"affable")
- def test_c1_is_provisional(self): self.assertIn("not substantiated",self.p["editorial_findings"]["cefr"].lower())
+ def test_c1_is_provisional(self): self.assertIn("unsubstantiated",self.p["editorial_findings"]["cefr"].lower())
  def test_cambridge_has_no_cefr_label(self): self.assertTrue(any(x["cefr_label"]=="NOT_STATED" for x in self.p["evidence"]))
  def test_oxford_c2_is_topic_only(self): self.assertTrue(any(x["cefr_label"]=="C2_TOPIC_MARKER_NOT_WORD_LEVEL" for x in self.p["evidence"]))
  def test_myanmar_proposal(self): self.assertIn("ဖော်ရွေ",self.p["editorial_findings"]["burmese"])
