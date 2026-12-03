@@ -807,3 +807,5 @@ jobs:
         run: python tests/test_cefr1000_a1_little_adjective.py
       - name: Validate frozen shortlist, task, Cambridge observations and pending review state
         run: python scripts/qa/audit_cefr1000_a1_little_adjective.py
+
+# Staging note: all author-side evidence jobs are non-approval checks; the final release gate remains fail-closed.
