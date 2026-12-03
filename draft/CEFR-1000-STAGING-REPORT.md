@@ -2033,3 +2033,10 @@ The auditor pins the actual Git blob SHAs of the frozen shortlist and review-tas
 The prior report snapshot lists 105 AI-reviewed records, all HOLD, 895 pending and AI PASS 0; AI assessments are author-side and do not count as independent checks. The frozen shortlist blob remains `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; the frozen review-task blob remains `b69eb17ce4bef363c774024439c2e2f928e68500`.
 
 Release remains blocked by missing independent human signoffs, final George/Emma audio generation and real listening receipts, final-manifest browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages hosting capacity, formal production-asset preservation receipts, and confirmed production deployment. No merge, publication, main-branch change or deployment is authorized before every required gate is genuinely evidenced.
+
+
+## A2 exact-sense research tranche — 3 December 2026
+
+Added author-side publisher evidence for two existing A2 shortlist entries in [the JSON packet](CEFR-1000-EVIDENCE-2026-12-03-A2-FOLLOW-FILM-EXACT-SENSE-TRIAGE.json) and [editorial notes](CEFR-1000-EVIDENCE-2026-12-03-A2-FOLLOW-FILM-EXACT-SENSE-TRIAGE.md). Cambridge Learner's Dictionary explicitly supports the selected GO sense of **follow** at A2. The selected movie/story noun sense of **film** is explicitly A1 in Cambridge Learner's Dictionary, creating an unresolved A2 shortlist placement conflict; the Cambridge A2 Key headword list is not treated as exact-sense certification. Oxford extracts support lexical meanings but supplied no CEFR label in the observed material. Source observations dated 2026-12-03. No shortlist or review-task changes and no approval flags were set. The new evidence files are included in the release-readiness workflow path triggers.
+
+This research does not count as independent review. Both rows remain on editorial hold; the film level conflict requires independent adjudication. WordNet historical provenance, exhaustive named-entity screening and independent Myanmar/example review remain open.
