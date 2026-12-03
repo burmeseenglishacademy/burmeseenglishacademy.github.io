@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "level_focus": "A2",
+  "packet_id": "2026-12-03-A2-DEGREE-ADVERBS-AND-QUANTIFIER",
+  "observed_on": "2026-12-03",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "source_shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "source_task_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+  "scope_note": "Author-side publisher evidence triage only. No shortlist, review status, approval or release field is changed.",
+  "sources": [
+    {
+      "publisher": "Oxford University Press",
+      "kind": "official Oxford 3000 PDF",
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf",
+      "observed_on": "2026-12-03",
+      "method": "Opened official PDF and located exact headword/POS lines; Oxford labels are list-level evidence, not independent sense certification."
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "kind": "official dictionary entry and English Grammar Today",
+      "url": "https://dictionary.cambridge.org/dictionary/english/quite",
+      "observed_on": "2026-12-03",
+      "method": "Search-index extract for exact CEFR labels; Cambridge entry pages not directly opened in this run."
+    },
+    {
+      "publisher": "Cambridge English Grammar Today",
+      "kind": "official grammar reference",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/quite",
+      "observed_on": "2026-12-03",
+      "method": "Search-index grammar extract used for degree/gradable-vs-non-gradable interpretation, not CEFR classification."
+    }
+  ],
+  "records": [
+    {
+      "word": "almost",
+      "task_id": "CEFR1000-A2-0254",
+      "pos": "adverb",
+      "shortlist_definition": "Very nearly, but not completely.",
+      "burmese": "နီးပါး၊ လုနီးပါး",
+      "example": "The classroom was almost empty.",
+      "oxford": {
+        "level": "A2",
+        "line": 90,
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf"
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/almost",
+        "result": "No usable entry-level extract recovered in this run; direct page access not confirmed."
+      },
+      "finding": "Oxford headword/adverb placement supports A2. This is POS-level list evidence, not proof of this precise near-completion sense. Existing example places almost before adjective phrase 'empty', a natural degree/finality use."
+    },
+    {
+      "word": "enough",
+      "task_id": "CEFR1000-A2-0218",
+      "pos": "determiner",
+      "shortlist_definition": "As much or as many as needed.",
+      "burmese": "လုံလောက်သော",
+      "example": "We have enough chairs for everyone.",
+      "oxford": {
+        "level": "A1",
+        "line": 916,
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf"
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/enough",
+        "result": "No exact CEFR-labelled entry extract recovered in this run; direct page access not confirmed."
+      },
+      "finding": "Material A2-vs-A1 publisher-list conflict: Oxford labels enough determiner/pronoun/adverb A1, whereas the provisional shortlist assigns the determiner sense A2. Example grammar is sound; countable plural chairs is licensed by enough + plural noun. Treat level as unresolved, not downgrade automatically."
+    },
+    {
+      "word": "quite",
+      "task_id": "CEFR1000-A2-0340",
+      "pos": "adverb",
+      "shortlist_definition": "To a fairly large degree, but not completely.",
+      "burmese": "အတော်အတန်",
+      "example": "The journey was quite long.",
+      "oxford": {
+        "level": "A1",
+        "line": 2145,
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf"
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/quite",
+        "result": "Cambridge search extract labels the selected 'a little or a lot but not completely' adverb/predeterminer sense A2; a separate 'completely' sense is B1. Cambridge Grammar explains degree varies with the following expression.",
+        "evidence_url": "https://dictionary.cambridge.org/grammar/british-grammar/quite"
+      },
+      "finding": "Strong cross-publisher label conflict: Oxford quite adv A1 vs Cambridge selected moderate/partial degree sense A2. Cambridge also has a distinct B1 'completely' sense. The shortlist's 'fairly large degree, but not completely' fits the A2 selected sense better than the B1 complete sense. Existing example is grammatical but 'quite long' can mean moderately long or, in some contexts, very long; Myanmar အတော်အတန် may over-fix the weaker reading."
+    },
+    {
+      "word": "rather",
+      "task_id": "CEFR1000-A2-0276",
+      "pos": "adverb",
+      "shortlist_definition": "To a noticeable degree, often more than expected.",
+      "burmese": "အတော်လေး၊ ထင်ထားသည်ထက်ပို၍",
+      "example": "The instructions were rather difficult to follow.",
+      "oxford": {
+        "level": "A2",
+        "line": 2162,
+        "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf"
+      },
+      "cambridge": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/rather",
+        "result": "No exact CEFR-labelled selected-sense extract recovered in this run; direct page access not confirmed."
+      },
+      "finding": "Oxford A2 adverb placement aligns with shortlist level at headword/POS granularity. Existing example is grammatical; rather modifies difficult and naturally signals a higher-than-expected degree. Myanmar wording should be checked for naturalness and whether ထင်ထားသည်ထက်ပို၍ is over-explicit."
+    }
+  ]
+}
