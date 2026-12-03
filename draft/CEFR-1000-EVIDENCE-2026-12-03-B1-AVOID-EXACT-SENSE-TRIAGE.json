@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "tranche": "B1 avoid exact-sense and construction split",
+  "created_on": "2026-12-03",
+  "status": "AUTHOR_SIDE_SOURCE_RESEARCH_ONLY_NOT_INDEPENDENT_VERIFICATION",
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500"
+  },
+  "provenance": {
+    "observed_on": "2026-12-03",
+    "researcher_role": "author-side source research; not independent reviewer",
+    "independent_reviewer": null,
+    "independent_signoff": false,
+    "sources": [
+      {
+        "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/avoid",
+        "publisher": "Cambridge Learner's Dictionary",
+        "observation": "B1 transitive STAY AWAY sense: stay away from a person, place or situation; example pattern includes avoid the city centre. Separate B2 PREVENT sense and B2 avoid doing sth construction.",
+        "access": "official publisher search extract",
+        "observed_on": "2026-12-03"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/english/avoid",
+        "publisher": "Cambridge English Dictionary",
+        "observation": "B1 stay-away sense; B2 prevent / not allow yourself to do something sense; B2 avoid + -ing construction.",
+        "access": "official publisher search extract",
+        "observed_on": "2026-12-03"
+      },
+      {
+        "url": "https://dictionary.cambridge.org/us/dictionary/essential-british-english/avoid",
+        "publisher": "Cambridge Essential British English",
+        "observation": "Single B1 summary entry groups stay-away, prevention and not-doing senses; this broader grouping conflicts in granularity with the learner/standard entries.",
+        "access": "official publisher search extract",
+        "observed_on": "2026-12-03"
+      },
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+        "publisher": "Oxford Learner's Dictionaries",
+        "observation": "Oxford explains CEFR grades language skills rather than individual vocabulary items; its lists are aligned as learner guidance.",
+        "access": "official publisher search extract",
+        "observed_on": "2026-12-03"
+      }
+    ],
+    "limitations": [
+      "Oxford 3000/5000 exact avoid verb placement was not retrieved in this tranche; no Oxford level is claimed.",
+      "No direct corpus frequency analysis or English Profile validation.",
+      "No historical WordNet lineage recovered.",
+      "No exhaustive named-entity/canonical-form screening.",
+      "Myanmar wording and example are author-side proposals requiring fluent independent review.",
+      "Example originality/plagiarism review not performed."
+    ]
+  },
+  "record": {
+    "task_id": "CEFR1000-B1-0469",
+    "word": "avoid",
+    "pos": "verb",
+    "shortlist_level": "B1",
+    "shortlist_definition": "To keep away from something or prevent it from happening.",
+    "shortlist_myanmar": "ရှောင်ရှားသည်၊ မဖြစ်အောင် ကာကွယ်သည်",
+    "shortlist_example": "We leave early to avoid heavy traffic.",
+    "selected_B1_sense": "to stay away from a person, place or situation",
+    "publisher_evidence": "Cambridge Learner's Dictionary and standard Cambridge English Dictionary label the stay-away sense B1. Both distinguish prevent/not-allow senses and avoid + -ing construction as B2. Cambridge Essential British English groups these senses under one B1 entry, so source granularity differs.",
+    "finding": "The shortlist definition combines a B1 stay-away sense with B2 prevention wording. Keep the B1 record sense-narrow if retained at B1; do not teach 'prevent something from happening' or avoid + gerund as if both were unambiguously B1.",
+    "myanmar_proposal": "တစ်စုံတစ်ယောက်၊ တစ်နေရာရာ သို့မဟုတ် အခြေအနေတစ်ခုခုကို မကြုံရအောင်၊ မသွားမိအောင် ရှောင်သည်။",
+    "example_proposal": "We took a different road to avoid the city centre.",
+    "grammar": "Transitive verb + noun phrase; the example selects a place as the avoided object. Do not use an avoid + -ing complement in this B1 example because Cambridge labels that construction B2.",
+    "risks": [
+      "Definition currently merges distinct CEFR-labelled senses/constructions.",
+      "Cambridge Essential B1 summary is less granular than Learner/standard entries.",
+      "Myanmar gloss currently merges avoid (stay away) with prevent (cause not to happen).",
+      "Oxford corroboration absent; no level change recommended from this packet alone."
+    ]
+  },
+  "release_boundary": "This packet is author-side evidence only. It does not alter the frozen shortlist or review task, assign a reviewer, complete any review dimension, or approve/release the entry."
+}
