@@ -1,8 +1,10 @@
 # B1 exact-sense research: improve
 
-**Observed:** 2026-12-03  
+**Observation date:** 2026-12-03  
 **Task:** `CEFR1000-B1-0536`  
-**Status:** author-side source lead only; independent review pending.
+**Status:** author-side source lead only; independent review pending. This is not independent review, signoff or approval.  
+**Frozen shortlist SHA:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
+**Frozen review-task SHA:** `b69eb17ce4bef363c774024439c2e2f928e68500`
 
 ## CEFR conflict
 
@@ -22,4 +24,6 @@ Proposed original example: **“The team changed its schedule to improve communi
 
 ## Boundaries
 
-No shortlist/task edits, no review flags, no reviewer identity, no approval. Oxford-specific improve level not yet captured; WordNet history and exhaustive named-entity/homonym screening remain open. The packet auditor verifies the evidence binding and hold state only.
+No shortlist/task edits, no review flags, no reviewer identity, no approval. Oxford-specific improve level not yet captured; WordNet history and exhaustive named-entity/homonym screening remain open. The packet auditor verifies evidence binding and hold state only.
+
+This is author-side research and does not constitute independent verification or signoff. All review dimensions remain pending.
