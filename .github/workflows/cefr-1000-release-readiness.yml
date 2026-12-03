@@ -199,6 +199,9 @@ concurrency:
       - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.md"
 
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.md"
+
 jobs:
   level-structure:
     name: ${{ matrix.level }} structural checks
