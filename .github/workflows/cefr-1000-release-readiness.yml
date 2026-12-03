@@ -5,6 +5,8 @@ on:
     branches:
       - cefr-5000-bilingual-qa-staging
     paths:
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-COPYRIGHT-EXACT-SENSE-TRIAGE.md"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-COPYRIGHT-EXACT-SENSE-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-03-B1-IMPROVE-A2-LEVEL-CONFLICT-TRIAGE.json"
       - "draft/CEFR-1000-EVIDENCE-2026-12-03-B1-IMPROVE-A2-LEVEL-CONFLICT-TRIAGE.md"
       - "scripts/qa/audit_cefr1000_b1_improve_a2_level_conflict.py"
