@@ -1,0 +1,23 @@
+name: CEFR-1000 affable evidence integrity
+on:
+  push:
+    branches: [cefr-5000-bilingual-qa-staging]
+    paths:
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-AFFABLE-CEFR-RISK.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-AFFABLE-CEFR-RISK.md"
+      - "scripts/qa/audit_cefr1000_c1_affable_cefr_risk.py"
+      - "tests/test_cefr1000_c1_affable_cefr_risk.py"
+      - ".github/workflows/cefr-1000-affable-evidence.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  affable-evidence-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest tests/test_cefr1000_c1_affable_cefr_risk.py
+      - run: python scripts/qa/audit_cefr1000_c1_affable_cefr_risk.py
