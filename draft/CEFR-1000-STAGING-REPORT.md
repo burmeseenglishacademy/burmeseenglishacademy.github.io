@@ -2415,3 +2415,8 @@ The isolated affable evidence workflow run [47218181152](https://github.com/burm
 The full release-readiness workflow remains separately blocked: run [47218280575](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218280575) concluded failure with zero job records. No inference about test-level outcomes is possible from that run.
 
 Current editorial inventory remains A1–C1: 200 written each; 0 independently checked and 0 approved at every level. All 1,000 remain on editorial hold. No shortlist, review-task, reviewer, or approval fields were changed.
+
+
+### Follow-up verification after assertion repair
+
+The assertion fix was committed as `5e13f50ebde3a5c37ce62da519ec8782d207d56b`. The subsequent staging-report commit is `ed6ca652dd956a863538a6025de7ed68b2cf096f`. The push-triggered full release-readiness run [47224918580](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47224918580) completed with failure and again exposed **zero job records** through the Jobs API. It therefore does not verify the repaired isolated test. The earlier isolated run [47218181152](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218181152) had 10/11 tests pass and one assertion mismatch; that exact assertion is now corrected, but a successful rerun has not been observed. Keep CI status unverified and the release gate closed.
