@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-04 (affable CEFR-risk CI assertion repaired after inspecting job logs)
+**Latest update:** 2026-12-04 (A2 `world` Earth-sense/A1 conflict research added; CI pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -12,11 +12,11 @@
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | A1 | 200 | 20 | 20 | 0 | 0 | 0 | 32 |
-| A2 | 200 | 15 | 15 | 0 | 0 | 0 | 15 |
+| A2 | 200 | 15 | 15 | 0 | 0 | 0 | 16 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **144** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **145** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -2494,3 +2494,24 @@ A dated evidence packet was added for **change** (verb), task `CEFR1000-A2-0217`
 Cambridge Dictionary and Cambridge Learner's Dictionary retrieved publisher extracts both explicitly label the selected “make or become different” verb sense **A2**. Cambridge separately labels an exchange/replacement sense **A1**; this is a polysemy distinction and must not be used to relevel the selected A2 sense. Oxford Advanced Learner's Dictionary distinguishes the relevant verb senses and supplies topic labels, but the retrieved extract does not give an explicit CEFR grade for this exact sense. Source URLs and 4 December 2026 observation dates are retained in the packet.
 
 Editorial notes: the English definition is a good concise match. Myanmar `ပြောင်းလဲသည်` is a natural general gloss, but context-specific wording may be more idiomatic in the example; fluent Myanmar review remains outstanding. “We need to change the meeting time.” is grammatical (`need + to-infinitive`; `change + direct object`) and selects the make-different sense. Historical WordNet lineage and exhaustive named-entity screening remain unverified. These are author-side research leads, not independent review. The frozen shortlist, editorial hold, pending review fields and false approval flags were not changed.
+
+
+## Additional A2 exact-sense challenge — world (4 December 2026)
+
+A new author-side research packet covers task `CEFR1000-A2-0201` (**world**, noun):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A2-WORLD-A1-SENSE-CONFLICT.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A2-WORLD-A1-SENSE-CONFLICT.md`
+- `scripts/qa/audit_cefr1000_a2_world_a1_sense_conflict.py`
+- `tests/test_cefr1000_a2_world_a1_sense_conflict.py`
+
+The frozen A2 entry defines “The Earth and all the people and places on it”, uses Myanmar `ကမ္ဘာကြီး`, and gives “People around the world speak different languages.” These all select the Earth sense. Cambridge Learner's Dictionary labels that exact sense A1, while its distinct “your life and experiences” sense is A2 and its activity/subject-domain sense is B1. Cambridge Dictionary independently labels the Earth sense A1 and the group/activity sense B1. Oxford's searchable wordlist places `world noun` at A1 (headword/POS list evidence only). Sources observed 2026-12-04:
+
+- https://dictionary.cambridge.org/dictionary/learner-english/world
+- https://dictionary.cambridge.org/dictionary/english/world
+- https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
+- https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html
+
+This is a strong A2 exact-sense challenge, not permission to mutate the frozen shortlist. The task now carries four source URLs and the observation date; all review dimensions remain PENDING, reviewer identity/signature remain empty, approval remains false, and editorial hold remains true. The audit is read-only and verifies the source-bound packet and pending state. The four new tests are authored but have not yet been verified in Actions.
+
+The author-side source-lead inventory is now 145 tasks (A1 32, A2 16, B1 15, B2 23, C1 59). These are not independent checks. Historical WordNet lineage and exhaustive named-entity screening remain incomplete.
