@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-04 (A2 `change` focused CI passed; malformed release-workflow path indentation repaired; temporal/quantifier task-SHA pin reconciled; full workflow re-run pending)
+**Latest update:** 2026-12-05 (A1 `it` exact-sense evidence added; all review states remain pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -2819,3 +2819,19 @@ Inspected latest-attempt jobs and failure logs for [run 47366724421](https://git
 Representative research-integrity log failures are stale provenance/input pins rather than evidence of reviewer signoff: C1 publisher-level audit reports missing `packet_path` in an expected evidence-update record plus current/post-research review-task blob SHA mismatch; A1 articles/copula/first-person audit reports current review-task inventory SHA and frozen input SHA map mismatch; A2 temporal/quantifier audit reports review-task blob SHA mismatch; A2 degree-adverb/quantifier audit reports task SHA mismatch; B1 next-tranche audit reports review-task frozen blob SHA mismatch. Other failed author-side audits span A1, A2, B1, B2 and C1. The five-level structural matrix is not inferred to pass from these failures; use the exact per-job conclusions above. This run predates the 5 December “that” packet and does not validate it.
 
 No frozen provenance pins were weakened or rewritten in this run. The new packet's push lookup returned no associated run, so its CI status remains unverified. Release remains fail-closed.
+
+
+## Substantive research added — 5 December 2026: A1 `it`
+
+Added a dated exact-sense packet for **`CEFR1000-A1-0012`**:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-IT-PRONOUN-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-IT-PRONOUN-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary labels the selected anaphoric thing/situation/idea pronoun sense A1 and separately labels time/date/weather/distance `it` A2. Cambridge Grammar distinguishes referential from dummy/anticipatory `it`. Oxford supports the animal/thing antecedent sense; its Oxford 3000 listing is headword/POS corroboration only, not proof that every sense is A1. British Council beginner grammar is corroborative but is not itself a CEFR label. Cambridge observations in this run are search-index extracts; direct page access was not independently confirmed.
+
+The current example `It is a small cat.` is grammatical but does not supply an antecedent. A candidate replacement pair is: `I found a small key. It was under the chair.` The Myanmar explanation is a candidate only: `အရင်က ဖော်ပြထားသော သို့မဟုတ် အခြေအနေအရ သိသာနေသော အရာဝတ္ထု၊ တိရစ္ဆာန်၊ အခြေအနေ သို့မဟုတ် အယူအဆကို ပြန်လည်ညွှန်းရာတွင် သုံးသော နာမ်စား။` Register and pronoun omission require fluent Myanmar review.
+
+The task now records six publisher/teaching-source URLs and observation date 2026-12-05. **All review dimensions remain PENDING; reviewer identity/signature remain null; approval remains false; editorial hold remains true.** No WordNet lineage recovery or exhaustive named-entity screening is claimed.
+
+The latest shortlist snapshot remains 1,000 written entries (200 each A1–C1), with 0 independently checked and 0 approved. This research does not alter the shortlist or promote any entry.
