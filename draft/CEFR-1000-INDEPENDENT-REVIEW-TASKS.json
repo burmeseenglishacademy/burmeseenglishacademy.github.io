@@ -36,8 +36,15 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/a",
+        "https://dictionary.cambridge.org/dictionary/english/a?topic=marks-and-results",
+        "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+        "https://dictionary.cambridge.org/grammar/british-grammar/a-and-the",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article",
+        "https://dictionaryblog.cambridge.org/2015/08/19/a-an-and-the-how-to-use-articles-in-english/"
+      ],
+      "source_observed_on": "2026-12-05",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
@@ -26644,6 +26651,16 @@
       "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-04-A1-FAMILY-EXACT-SENSE.json",
       "packet_commit": "65c95341f007f7f53c29082ee28e94625421d948",
       "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-04-A1-FAMILY-EXACT-SENSE.md",
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
+    },
+    {
+      "task_id": "CEFR1000-A1-0001",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-05-A1-A-ARTICLE-EXACT-SENSE.json",
+      "packet_commit": "e6bbaee069dc461aacff05b9d66109a3f4314013",
+      "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-05-A1-A-ARTICLE-EXACT-SENSE.md",
+      "notes_commit": "172f77d864cff77c118cc584016c1ae50c474fe6",
+      "observed_on": "2026-12-05",
+      "author_side_only": true,
       "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
     }
   ]
