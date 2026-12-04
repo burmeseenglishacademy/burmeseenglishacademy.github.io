@@ -19,3 +19,8 @@ The shortlist's English definition is broadly sound. “Friendly and easy to tal
 The C1 placement has no positive Cambridge level evidence in the retrieved extracts. Oxford's C2 topic marker is a significant conflict lead, but a topic marker alone does not prove a universal word-level C2 assignment. Keep the provisional C1 label on hold pending exact-entry inspection and independent adjudication; do not promote or silently re-level it.
 
 Historical WordNet lineage and exhaustive named-entity/homonym screening were not performed. All evidence is author-side only. No review flags, reviewer identities, approvals or editorial holds were changed.
+
+
+## Provenance and signoff boundary
+
+Observed 2026-12-04. This is author-side research only and **not independent signoff**. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`.
