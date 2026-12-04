@@ -2514,4 +2514,9 @@ The frozen A2 entry defines “The Earth and all the people and places on it”,
 
 This is a strong A2 exact-sense challenge, not permission to mutate the frozen shortlist. The task now carries four source URLs and the observation date; all review dimensions remain PENDING, reviewer identity/signature remain empty, approval remains false, and editorial hold remains true. The audit is read-only and verifies the source-bound packet and pending state. The four new tests are authored but have not yet been verified in Actions.
 
-The author-side source-lead inventory is now 145 tasks (A1 32, A2 16, B1 15, B2 23, C1 59). These are not independent checks. Historical WordNet lineage and exhaustive named-entity screening remain incomplete.
+The author-side source-lead inventory is now 145 tasks (A1 32, A2 16, B1 15, B2 23, C1 59), 296 URL references and 207 unique URLs, recomputed from the current task JSON. These are not independent checks. Historical WordNet lineage and exhaustive named-entity screening remain incomplete.
+
+
+### CI execution note for A2 world packet
+
+The release-readiness push run [47265051376](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47265051376), associated with workflow integration commit `b1a08935e2b2af610d6f30d3b4897ab97b71c3e0`, completed with failure and returned zero job records through the available Jobs API. No test/job conclusion or log can therefore be claimed for this run. The packet's review-task SHA was refreshed after source intake; the read-only audit now checks that exact task-manifest SHA, exact four source URLs, shortlist text snapshot, editorial hold and all pending/no-reviewer/no-approval fields. The regression test now executes the audit rather than only inspecting its source. These code changes still require a real successful Actions execution.
