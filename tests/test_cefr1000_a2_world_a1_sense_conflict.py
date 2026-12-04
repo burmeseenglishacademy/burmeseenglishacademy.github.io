@@ -3,7 +3,7 @@ import subprocess
 import sys
 import unittest
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts/qa/audit_cefr1000_a2_world_a1_sense_conflict.py"
 
 class WorldA2AuditTests(unittest.TestCase):
