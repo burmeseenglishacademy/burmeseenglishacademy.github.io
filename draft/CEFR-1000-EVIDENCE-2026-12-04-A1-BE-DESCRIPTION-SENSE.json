@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-BE-DESCRIPTION-SENSE-2026-12-04",
+  "project_scope": "USER-APPROVED CEFR-1000 ONLY; not the superseded 5000-word plan",
+  "observed_on": "2026-12-04",
+  "status": "AUTHOR_SIDE_RESEARCH_LEAD_ONLY_NOT_INDEPENDENTLY_REVIEWED",
+  "task": {
+    "task_id": "CEFR1000-A1-0003",
+    "headword": "be",
+    "level": "A1",
+    "part_of_speech": "verb"
+  },
+  "frozen_inputs": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "tasks_blob_sha": "65eba56ded2367065c69c0aaf7e7a07a5eff2d72"
+  },
+  "provisional_snapshot": {
+    "english_definition": "To exist or to have a particular quality or identity.",
+    "burmese_meaning": "ဖြစ်သည်၊ ရှိသည်",
+    "example_sentence": "I want to be a teacher."
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/be",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "direct_page_access": "NOT_CONFIRMED_IN_THIS_RUN",
+      "scope": "A1 linking verb (DESCRIBE): used to describe or give information about someone or something; examples include age, identity and occupation. Cambridge separately labels existence (there is/are) A1 and position A1. Auxiliary be with a present participle is A2.",
+      "supports": "The selected description/linking use is explicitly labelled A1; the word has distinct A1 and A2 grammatical uses that must not be conflated."
+    },
+    {
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/be",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "direct_page_access": "NOT_CONFIRMED_IN_THIS_RUN",
+      "scope": "A1 linking verb for qualities, states, jobs and identity; other grammatical patterns are separately described.",
+      "supports": "Corroborates A1 for the description/linking use, not a blanket level for every use of be."
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/be_1",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "direct_page_access": "NOT_CONFIRMED_IN_THIS_RUN",
+      "scope": "Linking verb for naming/describing/giving information; separate uses include existence, location, origin, events, cost, equality and composition.",
+      "supports": "Semantic and grammatical sense separation; no CEFR label claimed from this entry."
+    },
+    {
+      "source": "Oxford CEFR methodology",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "direct_page_access": "NOT_CONFIRMED_IN_THIS_RUN",
+      "scope": "Oxford states CEFR grades language skills rather than individual grammar points or vocabulary items; its wordlists are aligned as learner guidance.",
+      "supports": "Prevents treating a word-level list placement as universal certification of all grammatical senses."
+    }
+  ],
+  "editorial_analysis": {
+    "exact_sense": "A1 linking verb used to identify a person or give their occupation/identity, rather than every sense and construction of be.",
+    "level_conflict": "The provisional definition combines existence and qualities/identity. Cambridge separately identifies description, existence, and position at A1, while auxiliary be with the present participle is A2. The current example selects a be + noun-complement pattern with an infinitive expressing future identity/become; it does not cleanly illustrate a simple present identity statement.",
+    "myanmar_candidate": "လူတစ်ဦး သို့မဟုတ် အရာတစ်ခု၏ အမည်၊ အမျိုးအစား၊ အလုပ်အကိုင် သို့မဟုတ် အခြေအနေကို ဖော်ပြရာတွင် သုံးသော linking verb။ မြန်မာဘာသာသို့ ပြန်ဆိုရာတွင် ဝါကျအလိုက် “ဖြစ်သည်”၊ “...ပါသည်” စသည်ဖြင့် ပြောင်းလဲနိုင်ပြီး တစ်လုံးတည်းသော တိုက်ရိုက်ဘာသာပြန် မရှိပါ။",
+    "example_grammar": "Current sentence “I want to be a teacher.” is grammatical, but it selects the become/future-identity construction and adds want + infinitive complexity.",
+    "original_example_candidate": "Mya is a nurse.",
+    "example_rationale": "A short, grammatical A1 identity/occupation clause; subject + be + singular count noun with the required article. It aligns more directly with the selected linking-verb description sense.",
+    "reviewer_questions": [
+      "Should the A1 entry isolate identity/description rather than combine existence and position?",
+      "Is the Myanmar explanatory gloss sufficiently natural and concise for beginner learners?",
+      "Should the original example replace the current want-to-be construction to better isolate the target use?"
+    ]
+  },
+  "limitations": {
+    "wordnet": "No historical WordNet version, synset ID or provenance mapping was inspected or claimed.",
+    "named_entities": "No exhaustive named-entity/canonical-form screening was performed.",
+    "cefr": "Publisher CEFR labels are exact-use evidence, not universal CEFR certification for every sense or grammatical construction.",
+    "independence": "No independent reviewer, signoff, review flag or approval is claimed."
+  },
+  "release_effect": "NONE; shortlist unchanged; task remains pending; editorial hold remains true."
+}
