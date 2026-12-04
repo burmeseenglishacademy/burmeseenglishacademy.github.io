@@ -2520,3 +2520,15 @@ The author-side source-lead inventory is now 145 tasks (A1 32, A2 16, B1 15, B2 
 ### CI execution note for A2 world packet
 
 The release-readiness push run [47265051376](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47265051376), associated with workflow integration commit `b1a08935e2b2af610d6f30d3b4897ab97b71c3e0`, completed with failure and returned zero job records through the available Jobs API. No test/job conclusion or log can therefore be claimed for this run. The packet's review-task SHA was refreshed after source intake; the read-only audit now checks that exact task-manifest SHA, exact four source URLs, shortlist text snapshot, editorial hold and all pending/no-reviewer/no-approval fields. The regression test now executes the audit rather than only inspecting its source. These code changes still require a real successful Actions execution.
+
+
+### Final inventory and focused-workflow verification note (4 December 2026)
+
+A repository-content recount after the `world` task update confirms exactly 1,000 shortlist entries and 1,000 review tasks: A1=200, A2=200, B1=200, B2=200, C1=200. Every shortlist `release_approved` flag remains false and each task-level approval remains false; independently approved counts remain A1–C1 = 0. The current review-task JSON contains 145 source-lead tasks, 296 URL references and 207 unique URLs (A1 32, A2 16, B1 15, B2 23, C1 59). These are author-side research leads only.
+
+The updated main release-readiness workflow push run [47265136730](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47265136730), on commit `0fbd95ab13a193bf321bc17f99f6ed7aacb23654`, completed with failure and returned zero job records from the available Jobs API. No test conclusion or log is claimed. To isolate the new audit from the large release workflow, a minimal read-only focused workflow was added:
+
+- `.github/workflows/cefr-1000-a2-world-evidence.yml`
+- Workflow commit: `ba113628ef65152c77fbb1f8a901dd400f1dd566`
+
+At the latest check, no push workflow run or commit status was returned for that focused workflow commit. Its execution remains NOT_VERIFIED. The focused audit/test changes are committed, but they are not claimed as passing CI. The release gate remains blocked.
