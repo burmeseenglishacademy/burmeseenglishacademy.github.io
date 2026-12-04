@@ -18,7 +18,7 @@ SHORTLIST = "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 TASKS = "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 SHORTLIST_SHA = "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
 TASKS_SHA = "d9b5dc04b3632ee263a6332b53f9c0d7b5990726"
-CURRENT_TASKS_SHA = "b69eb17ce4bef363c774024439c2e2f928e68500"
+CURRENT_TASKS_SHA = "65eba56ded2367065c69c0aaf7e7a07a5eff2d72"
 OBSERVED = "2026-12-01"
 FLAGS = ("reviewed_english", "reviewed_burmese", "reviewed_example",
          "reviewed_level", "reviewed_pronunciation", "release_approved")
