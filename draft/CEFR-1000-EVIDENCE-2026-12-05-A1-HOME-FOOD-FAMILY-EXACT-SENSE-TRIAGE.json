@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "project": "BEA user-approved CEFR 1000 A1-C1",
+  "observed_on": "2026-12-05",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "600a7555bb1f00c994cdba42a374bd3815bc15fa",
+  "provenance": {
+    "method": "Official Cambridge Learner's Dictionary and Cambridge Dictionary search results retrieved in this run; CEFR labels scoped to the specified POS/sense.",
+    "limitations": "Author-side evidence triage only, not independent review. Search extracts are not independent human adjudication. No WordNet mapping or exhaustive named-entity screening is claimed."
+  },
+  "records": [
+    {
+      "headword": "goodbye",
+      "task_id": "CEFR1000-A1-0019",
+      "part_of_speech": "exclamation",
+      "publisher_cefr_observation": "A1",
+      "source_observation": "Cambridge Learner's Dictionary explicitly labels the leave-taking exclamation A1.",
+      "myanmar_editorial_candidate": "နှုတ်ဆက်စကားအဖြစ် ပြောသော “သွားတော့မယ်”၊ “တာ့တာ” စသည် (အခြေအနေအလိုက်)",
+      "original_example_candidate": "We said goodbye at the station.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/goodbye"
+      ],
+      "editorial_risk": "Do not equate goodbye with only one Burmese farewell phrase; register and relationship affect the natural rendering."
+    },
+    {
+      "headword": "water",
+      "task_id": "CEFR1000-A1-0021",
+      "part_of_speech": "noun [U]",
+      "publisher_cefr_observation": "A1 liquid sense; A2 sea/river area sense",
+      "source_observation": "Cambridge labels the clear-liquid mass noun A1 and an area/body of water A2.",
+      "myanmar_editorial_candidate": "ရေ (အရည်အဖြစ် ယေဘုယျရည်ညွှန်းရာတွင်)",
+      "original_example_candidate": "There is some water in the glass.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/water",
+        "https://dictionary.cambridge.org/dictionary/english/water?q=water_1"
+      ],
+      "editorial_risk": "Keep A1 liquid sense distinct from A2 waters; avoid countable 'a water' except a serving/type."
+    },
+    {
+      "headword": "food",
+      "task_id": "CEFR1000-A1-0022",
+      "part_of_speech": "noun [C,U]",
+      "publisher_cefr_observation": "A1",
+      "source_observation": "Cambridge labels edible substance A1 and marks countable and uncountable uses.",
+      "myanmar_editorial_candidate": "အစားအစာ၊ စားစရာ",
+      "original_example_candidate": "We need food for the trip.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/food",
+        "https://dictionary.cambridge.org/dictionary/english/food"
+      ],
+      "editorial_risk": "Do not teach food as exclusively uncountable; food and foods differ by general substance versus kinds/items."
+    },
+    {
+      "headword": "home",
+      "task_id": "CEFR1000-A1-0023",
+      "part_of_speech": "noun",
+      "publisher_cefr_observation": "A1 living/belonging place",
+      "source_observation": "Cambridge labels the place where one lives or belongs A1; care-home and idiomatic senses are separate.",
+      "myanmar_editorial_candidate": "အိမ်၊ မိမိနေထိုင်ရာ သို့မဟုတ် မိမိအိမ်ဟု ခံစားရသောနေရာ",
+      "original_example_candidate": "After work, I went straight home.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/home",
+        "https://dictionary.cambridge.org/dictionary/english/home"
+      ],
+      "editorial_risk": "Distinguish home from house (physical building); retain the belonging nuance."
+    },
+    {
+      "headword": "mother",
+      "task_id": "CEFR1000-A1-0025",
+      "part_of_speech": "noun [C]",
+      "publisher_cefr_observation": "A1 female-parent sense",
+      "source_observation": "Cambridge labels female-parent noun A1; capitalised Mother as title/address is separate.",
+      "myanmar_editorial_candidate": "အမေ၊ မိခင်",
+      "original_example_candidate": "My mother works at a school.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/mother",
+        "https://dictionary.cambridge.org/dictionary/english/mother"
+      ],
+      "editorial_risk": "Keep common noun mother distinct from capitalised title/address Mother; Burmese kinship register varies."
+    },
+    {
+      "headword": "father",
+      "task_id": "CEFR1000-A1-0026",
+      "part_of_speech": "noun [C]",
+      "publisher_cefr_observation": "A1 male-parent sense",
+      "source_observation": "Cambridge labels male-parent noun A1; priest-title Father, metaphorical founder and verb are separate.",
+      "myanmar_editorial_candidate": "အဖေ၊ ဖခင်",
+      "original_example_candidate": "Her father is a teacher.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/father",
+        "https://dictionary.cambridge.org/dictionary/english/father"
+      ],
+      "editorial_risk": "Do not merge parent noun with religious title, metaphorical founder sense or verb father."
+    },
+    {
+      "headword": "school",
+      "task_id": "CEFR1000-A1-0027",
+      "part_of_speech": "noun",
+      "publisher_cefr_observation": "A1 educational place; A2 time-at-school sense",
+      "source_observation": "Cambridge labels educational place A1 and time spent at school A2.",
+      "myanmar_editorial_candidate": "ကျောင်း၊ ပညာသင်ကြားရာနေရာ",
+      "original_example_candidate": "The school is near the market.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/school"
+      ],
+      "editorial_risk": "Phrases like 'I like school' and 'after school' may select the A2 time/institutional-life sense."
+    },
+    {
+      "headword": "student",
+      "task_id": "CEFR1000-A1-0029",
+      "part_of_speech": "noun [C]",
+      "publisher_cefr_observation": "A1 learner sense; regional scope caution",
+      "source_observation": "Cambridge Learner labels a person studying at a school or university A1; the general Cambridge entry foregrounds college/university and distinguishes UK pupil usage.",
+      "myanmar_editorial_candidate": "ကျောင်းသား၊ ကျောင်းသူ၊ ပညာသင်ယူနေသူ",
+      "original_example_candidate": "The students are in the classroom.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/student",
+        "https://dictionary.cambridge.org/dictionary/english/student"
+      ],
+      "editorial_risk": "Do not imply student is the only British everyday term for schoolchildren; pupil is common in UK primary/secondary contexts."
+    },
+    {
+      "headword": "thank",
+      "task_id": "CEFR1000-A1-0020",
+      "part_of_speech": "verb [T]",
+      "publisher_cefr_observation": "A2 exact verb sense — conflicts with A1 shortlist",
+      "source_observation": "Cambridge Learner's Dictionary labels the transitive gratitude verb A2, not A1; this directly challenges the provisional A1 placement.",
+      "myanmar_editorial_candidate": "ကျေးဇူးတင်ကြောင်း ပြောသည်၊ ကျေးဇူးတင်သည်",
+      "original_example_candidate": "I thanked her for the help.",
+      "source_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/thank"
+      ],
+      "editorial_risk": "High-priority A1/A2 conflict. Do not confuse verb thank with interjection thanks or fixed phrase thank you; do not auto-move."
+    }
+  ]
+}
