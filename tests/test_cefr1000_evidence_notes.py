@@ -175,7 +175,7 @@ class SourceRegisterTests(unittest.TestCase):
 
     def test_mixed_observation_dates_are_valid_when_each_task_matches(self):
         dates = {record["source_observed_on"] for record in SOURCE_REGISTER["records"]}
-        self.assertEqual(dates, {"2026-11-30", "2026-12-01", "2026-12-02"})
+        self.assertEqual(dates, {"2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04"})
         self.assertEqual(self.validate(), [])
 
     def test_record_observation_date_must_match_its_task(self):
