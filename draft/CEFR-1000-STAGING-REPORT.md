@@ -2685,3 +2685,15 @@ This is author-side source triage only. The task remains `PENDING_INDEPENDENT_RE
 ## Current evidence boundary
 
 The shortlist snapshot remains 1,000 written entries, 200 per level, and 0 independently approved. No new CI run has been counted as passing merely because files were committed. Final George/Emma generation and real listening, final-manifest browser/mobile regression, physical iPhone Safari evidence, measured Pages hosting headroom, production-preservation receipts and confirmed production deployment remain release blockers. Staging only; no merge, publication, main-branch change or deployment.
+
+
+## CI reconciliation — 4 December 2026
+
+The previously referenced push runs have now completed; their actual latest-attempt jobs were inspected:
+
+- [Run 47314747684](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314747684): all 16 returned jobs succeeded, including five level-specific structural QA jobs and existing author-side research-integrity audits. This is a successful staging snapshot, not independent review or final-manifest release QA.
+- [Run 47314747603](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314747603): all five structural jobs (A1–C1), preflight and adversarial fail-closed checks succeeded. The provisional review-provenance job failed. Its log shows the C1 tenth/fourth Oxford-topic audit rejected a stale `review_tasks_blob_sha` pin. This is an integrity failure, not a reason to weaken or bypass the pin.
+- [Run 47314747598](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314747598): the explicit “authenticated evidence is missing” denial assertion succeeded; this confirms the gate denies absent evidence, not that evidence exists.
+- [Run 47314747686](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314747686): documentary launch-gate job failed. Its log shows the individual evidence-note validation tests passed, but a subsequent C1 source-register audit failed on the same stale review-task blob SHA. Launch remains denied.
+
+The A1 “you” packet was committed after these runs, so it is not covered by them. A push-run lookup for report commit `bb4ecda29b1eac625781100dbd5af0b761321a63` returned no associated runs; no CI pass is claimed for the new packet or the report commit. The next repair must refresh only the affected C1 audit's frozen review-task blob pin to the exact canonical task-file blob, then rerun the affected audit and full matrix; approval flags must remain untouched.
