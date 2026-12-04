@@ -200,6 +200,10 @@ on:
       - "scripts/qa/audit_cefr1000_a1_education_social_nouns.py"
       - "tests/test_cefr1000_a1_education_social_nouns.py"
       - ".github/workflows/cefr-1000-release-readiness.yml"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.md"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.md"
   workflow_dispatch:
 
 permissions:
@@ -208,12 +212,6 @@ permissions:
 concurrency:
   group: cefr-1000-staging-${{ github.ref }}
   cancel-in-progress: false
-
-      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.json"
-      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-NEUTRAL-EXACT-SENSE-TRIAGE.md"
-
-      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.json"
-      - "draft/CEFR-1000-EVIDENCE-2026-12-04-C1-ALACRITY-EXACT-SENSE-TRIAGE.md"
 
 jobs:
   level-structure:
