@@ -2467,3 +2467,18 @@ The two research files are included in the release-readiness workflow path filte
 ### Latest observed CI limitation for prior affable evidence
 
 The affable evidence push commit `4bc5aa26f8f8d6e9c9df877086bc00d0baf2523f` has workflow run [47218280575](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218280575), conclusion **failure**. The Jobs API returned an empty job list (zero jobs), so no test-level failure can be diagnosed from job logs. The new signature research workflow integration has not yet produced a verified run; its CI status is pending/not verified. Do not interpret zero jobs or historical successful structural runs as a pass for this change.
+
+
+## Refreshed signature evidence and latest full-run failure — 4 December 2026
+
+A supplementary exact-sense evidence note was added for `CEFR1000-C1-0804`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-SIGNATURE-REFRESHED-B1-C1-SENSE-CONFLICT.md`
+- Commit: `bb0a3bbb229904c3b1421dd8be88d6d40a87c485`.
+
+Fresh retrieved extracts observed 2026-12-04 confirm Cambridge Learner's Dictionary and Cambridge Dictionary both explicitly label the handwritten-name noun sense B1. Oxford Advanced Learner's Dictionary confirms the same sense but the retrieved extract contains no explicit CEFR label. Oxford's by-CEFR list places `signature n.` in C1, but that list is headword/POS-level and does not disambiguate this handwritten-name sense. The evidence therefore supports a real B1/C1 publisher discrepancy, not an exact-sense Oxford C1 verdict. Keep the frozen C1 shortlist entry on editorial hold; no automatic relevel or approval was made. Sources and observation date are in the supplemental note.
+
+The latest release-readiness push run [47243141106](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47243141106), commit `adab2db48bec39304355e2acf8cfacd40602d86f`, completed with **failure and zero job records**. This is a workflow-level/dispatch failure with no test logs available; it must not be treated as a code-test pass or a diagnosed test failure.
+
+The separate staging structural run [47242967573](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47242967573) did create jobs. A1, A2, B1, B2 and C1 structural jobs, adversarial fail-closed tests and release preflight were successful. However, the `Fail-closed provisional review provenance` job failed at `Validate dated author-side source notes and C1 exact-sense packet`. Its log reported seven provenance errors: missing 40-character source/provenance SHAs in two affable notes and the implement note; missing explicit non-independent-signoff wording in one affable note; a missing retained source URL in the copyright note; and invalid/mismatched observation date and source-lead/date for task `CEFR1000-C1-0999`. This is a genuine blocking audit result. No provenance validator was weakened and no reviewer/approval state was changed.
+
+Current inventory remains 200 written per level; AI assessments 105 (A1 20, A2 15, B1 20, B2 10, C1 40), all HOLD; 895 AI assessments pending; independently checked 0; independently approved 0. Browser simulation results from this structural run do not establish physical iPhone Safari QA. Audio/listening, hosting, asset-preservation and deployment gates remain open.
