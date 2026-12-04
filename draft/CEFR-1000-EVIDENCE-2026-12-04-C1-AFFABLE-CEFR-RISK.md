@@ -25,3 +25,15 @@ These are publisher search extracts observed on 2026-12-04; direct page inspecti
 ## Provenance anchor
 
 Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
+
+
+
+## Fresh Oxford topic-list verification — 2026-12-04
+
+Fresh Oxford Learner's Dictionaries search extracts:
+
+- https://www.oxfordlearnersdictionaries.co.uk/topic/personal-qualities — lists **affable adjective — C2** in the Personal qualities topic list.
+- https://www.oxfordlearnersdictionaries.co.uk/definition/english/affable — confirms the core sense “pleasant, friendly and easy to talk to”; its entry result carries a Personal qualities C2 topic link.
+- https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr — clarifies that CEFR grades language skills, while Oxford's 3000/5000 lists are CEFR-aligned learner guidance.
+
+This is stronger than the earlier wording that treated C2 only as a generic topic marker: the topic list explicitly tags the exact headword/POS C2. It materially challenges the provisional C1 placement, but it is not itself a full adjudication against Oxford's core list or the Cambridge unlabelled sense evidence. Keep C1 on editorial hold. This remains author-side source research, not independent signoff.
