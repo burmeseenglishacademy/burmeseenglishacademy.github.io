@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "project": "CEFR-1000",
+  "packet_id": "A1-HAVE-OWNERSHIP-EXACT-SENSE",
+  "observed_on": "2026-12-05",
+  "provenance": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "shortlist_entry_index": 33,
+    "task_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "task_id": "CEFR1000-A1-0034",
+    "task_blob_sha_before_update": "736f536b5318b00806c5d10bede8cd1eaf6d9c0a",
+    "observation_method": "Cambridge Learner's Dictionary search-index result and publisher grammar result; no independent human verification"
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge University Press",
+      "resource": "Cambridge Learner's Dictionary — have",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/have",
+      "observed_on": "2026-12-05",
+      "finding": "The verb sense 'to own something' is explicitly labelled A1. The same entry separately labels illness and eat/drink senses A1; holding is B1; have a bath/sleep/walk and experience constructions are A2; perfect auxiliary and obligation have are A2.",
+      "access_limit": "Search-index extract retrieved; direct publisher page was not separately opened in this run."
+    },
+    {
+      "publisher": "Cambridge University Press",
+      "resource": "English Grammar Today — Have got and have",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/have-got-and-have",
+      "observed_on": "2026-12-05",
+      "finding": "Have and have got express possession, relationships, characteristics and illnesses. Have got is more informal; do not use possession have in the continuous form."
+    },
+    {
+      "publisher": "British Council",
+      "resource": "Present simple: have got",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple-have-got",
+      "observed_on": "2026-12-05",
+      "finding": "A1–A2 grammar resource describes have got for possession, with present forms have/has got, negatives and inversion in questions. Pedagogical level range is not a standalone exact-sense CEFR certification."
+    },
+    {
+      "publisher": "Cambridge University Press",
+      "resource": "Cambridge Essential English Dictionary — have",
+      "url": "https://dictionary.cambridge.org/us/dictionary/essential-british-english/have",
+      "observed_on": "2026-12-05",
+      "finding": "A1 ownership sense also appears in the Essential British English entry, including examples with we have and Laura has.",
+      "access_limit": "Search-index extract; exact entry extract supports ownership label."
+    },
+    {
+      "publisher": "Cambridge University Press",
+      "resource": "Cambridge English Young Learners handbook — grammar and structures",
+      "url": "https://www.cambridgeenglish.org/cz/Images/153612-yle-handbook-for-teachers.pdf",
+      "observed_on": "2026-12-05",
+      "finding": "Beginner grammar syllabus includes have (got) for possession with examples Have you got a pen? and She hasn't got a dog.",
+      "access_limit": "Pre-A1/A1 young-learner grammar corroboration, not a direct CEFR lexical sense label."
+    }
+  ],
+  "exact_sense_assessment": {
+    "candidate_level": "A1",
+    "pos": "verb",
+    "sense": "To own or possess something.",
+    "boundary": "Keep this ownership sense separate from other entries/senses of have: illness and eat/drink are separately labelled A1 by Cambridge; have + noun activity/experience and have to are A2; perfect auxiliary is A2; holding and have something done are B1. Do not infer that every construction containing have is A1.",
+    "cefr_basis": "Cambridge Learner's Dictionary directly labels the ownership sense A1; Cambridge Essential English Dictionary corroborates the A1 label. British Council and Cambridge English grammar materials corroborate beginner possession patterns but do not independently certify the lexical CEFR level."
+  },
+  "editorial_findings": {
+    "english": "The shortlist definition 'To own or possess something.' accurately matches the selected A1 sense. Avoid broadening it to every use of have.",
+    "myanmar": "Candidate meaning: 'ပိုင်ဆိုင်ထားသည်၊ မိမိတွင် ရှိသည်။' This is a semantic gloss, not a fixed one-to-one translation; the natural Myanmar wording depends on the possessed noun and context. A fluent Myanmar reviewer must check register and naturalness.",
+    "example": "Current 'I have a book.' is grammatical and directly illustrates ownership. Original alternative 'Nilar has a small shop.' is also grammatical and demonstrates third-person singular has; use only if a fresh example is desired. For British English, both have and have got are acceptable; have got is more informal in the present.",
+    "grammar": "Present simple ownership: I/you/we/they have; he/she/it has. Negative and question forms with lexical have vary by variety and construction; do not mix do-support and have-got inversion in one rule."
+  },
+  "risk_register": {
+    "cross_level": "High polysemy/construction risk. A1 ownership must not be used as evidence that auxiliary have, have to, have + activity/experience noun, holding, or causative have are A1.",
+    "named_entity": "No named-entity mapping is asserted for the common verb headword.",
+    "wordnet": "No WordNet synset or historical WordNet lineage is asserted or mapped; provenance remains unresolved.",
+    "cefr": "Cambridge exact-sense A1 label is present. British Council A1–A2 and Cambridge Young Learners materials are pedagogical corroboration only, not substitute CEFR evidence."
+  },
+  "release_status": "AUTHOR_SIDE_RESEARCH_LEAD_ONLY_NOT_INDEPENDENT_REVIEW",
+  "review_status": "PENDING_INDEPENDENT_REVIEW",
+  "reviewer_identity": null,
+  "reviewer_signed_at": null,
+  "approval": false,
+  "editorial_hold": true
+}
