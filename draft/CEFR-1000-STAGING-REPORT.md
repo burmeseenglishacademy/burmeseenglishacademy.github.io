@@ -2804,3 +2804,18 @@ Commits: research JSON `d32a371e216e57dbca5ef5e34b8b5262b3ceab31`; research note
 The shortlist and task manifest each contain 1,000 records, exactly 200 per level. Independently checked/approved counts remain 0/0 at A1, A2, B1, B2 and C1. All review fields remain pending, reviewer identity/signature null, approval false and editorial hold unchanged. This is author-side research only. Historical WordNet and exhaustive named-entity screening remain unverified. A push workflow lookup for addendum commit `5063bd8b24b081cb042b4b8846be3d19f26932b7` returned no associated run; no CI pass is claimed for this packet.
 
 Audio generation and real George/Emma listening, final browser/mobile regression, physical iPhone Safari review, GitHub Pages hosting measurements, production preservation evidence and confirmed production deployment remain blockers. Staging only; no merge, publication, main-branch change or deployment.
+
+
+## Actual Actions failure-log reconciliation — run 47366724421
+
+Inspected latest-attempt jobs and failure logs for [run 47366724421](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47366724421). GitHub returned 30 jobs: 11 success and 19 failure. Structural jobs observed:
+
+- C1 structural checks: **success**
+- A2 structural checks: **success**
+- A1 structural checks: **success**
+- B1 structural checks: **success**
+- B2 structural checks: **success**
+
+Representative research-integrity log failures are stale provenance/input pins rather than evidence of reviewer signoff: C1 publisher-level audit reports missing `packet_path` in an expected evidence-update record plus current/post-research review-task blob SHA mismatch; A1 articles/copula/first-person audit reports current review-task inventory SHA and frozen input SHA map mismatch; A2 temporal/quantifier audit reports review-task blob SHA mismatch; A2 degree-adverb/quantifier audit reports task SHA mismatch; B1 next-tranche audit reports review-task frozen blob SHA mismatch. Other failed author-side audits span A1, A2, B1, B2 and C1. The five-level structural matrix is not inferred to pass from these failures; use the exact per-job conclusions above. This run predates the 5 December “that” packet and does not validate it.
+
+No frozen provenance pins were weakened or rewritten in this run. The new packet's push lookup returned no associated run, so its CI status remains unverified. Release remains fail-closed.
