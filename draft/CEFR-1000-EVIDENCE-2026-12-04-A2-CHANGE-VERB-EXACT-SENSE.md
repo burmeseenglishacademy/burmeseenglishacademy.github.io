@@ -27,3 +27,8 @@ Cambridge also labels a different exchange/replacement sense **A1**. That is a p
 ## Evidence limitations and release effect
 
 The Cambridge material is a retrieved publisher search-index extract; direct live-page rendering was not confirmed in this run. This is author-side evidence collection, not independent review. The shortlist remains frozen. Editorial hold, all review-pending fields and `release_approved: false` remain unchanged. No release effect.
+
+
+## Provenance anchor
+
+Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
