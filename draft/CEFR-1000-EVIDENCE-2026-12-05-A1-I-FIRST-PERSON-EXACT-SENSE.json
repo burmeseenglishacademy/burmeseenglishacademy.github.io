@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "project": "USER-APPROVED CEFR-1000 ONLY",
+  "packet_id": "A1-I-FIRST-PERSON-SINGULAR-EXACT-SENSE",
+  "observed_on": "2026-12-05",
+  "task_id": "CEFR1000-A1-0004",
+  "headword": "I",
+  "part_of_speech": "pronoun",
+  "shortlist_snapshot": {
+    "word": "i",
+    "level": "A1",
+    "english_definition": "The person who is speaking or writing.",
+    "burmese_meaning": "ကျွန်တော်၊ ကျွန်မ (မိမိကိုယ်ကို ရည်ညွှန်းသောစကား)",
+    "example_sentence": "I am a student.",
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/i",
+      "observation": "Search-index extract explicitly labels the first-person singular subject-pronoun sense A1 and defines it as the speaker/writer used as verb subject.",
+      "access_limit": "Search result inspected; direct publisher page not independently opened in this run.",
+      "supports": ["exact_sense", "A1_label", "subject_function"]
+    },
+    {
+      "source": "Cambridge Essential English Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/i",
+      "observation": "Search-index extract independently reproduces the A1 subject-pronoun sense and gives short everyday examples.",
+      "access_limit": "Search result inspected; direct publisher page not independently opened in this run.",
+      "supports": ["A1_label", "learner_sense"]
+    },
+    {
+      "source": "Cambridge Grammar — personal pronouns",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/pronouns-personal-i-me-you-him-it-they-",
+      "observation": "Grammar reference distinguishes I as first-person singular subject form from me as object form; it also notes informal nonstandard coordination patterns.",
+      "access_limit": "Search-result extract inspected.",
+      "supports": ["grammar", "contrast_with_me", "register_risk"]
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/i_1",
+      "observation": "Entry identifies I as a pronoun used as subject when the speaker/writer refers to themself; examples distinguish subject I from object me.",
+      "access_limit": "Search-result extract inspected; no Oxford CEFR label claimed.",
+      "supports": ["lexical_sense", "grammar", "contrast_with_me"]
+    },
+    {
+      "source": "British Council LearnEnglish — Personal pronouns",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+      "observation": "Beginner grammar reference lists I among subject pronouns and states that subject pronouns are used as subjects of verbs.",
+      "access_limit": "Search-result extract inspected.",
+      "supports": ["beginner_curriculum", "subject_function"]
+    },
+    {
+      "source": "British Council LearnEnglish — Capital letters and apostrophes",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/capital-letters-apostrophes",
+      "observation": "Grammar reference states that the pronoun I is capitalised.",
+      "access_limit": "Search-result extract inspected.",
+      "supports": ["orthography"]
+    }
+  ],
+  "editorial_findings": {
+    "exact_sense_boundary": "The shortlist targets only the first-person singular subject pronoun. Do not merge the object form me, possessive determiner my, possessive pronoun mine, or the noun/letter name I.",
+    "cefr_assessment": "Cambridge Learner's Dictionary and Cambridge Essential search-index extracts explicitly label this subject-pronoun sense A1. British Council beginner material corroborates beginner-level teaching relevance. Oxford corroborates the grammatical sense but is not cited as a CEFR label. This is source evidence, not independent CEFR approval.",
+    "capitalisation": "The pronoun is conventionally written with capital I even when it occurs mid-sentence; lowercase i is a different written form and may be a typographical error in this lexical entry.",
+    "myanmar_risk": "ကျွန်တော် and ကျွန်မ encode speaker/register and gender-related distinctions that English I does not encode. Neither is a universal one-to-one equivalent. Burmese may omit an explicit first-person pronoun when context makes the speaker clear; avoid teaching that every English I must always be translated overtly.",
+    "example_assessment": "Existing 'I am a student.' is grammatical and demonstrates subject I + first-person singular be + singular count-noun complement. Candidate alternative 'I work in Singapore.' is an original simple present example with I as the explicit subject; neither example is a reviewer-approved replacement.",
+    "cross_level_risks": [
+      "Do not confuse this A1 subject form with object me.",
+      "Do not transfer A1 to the whole personal-pronoun paradigm without sense/POS evidence.",
+      "Do not treat the letter-name noun I or Roman numeral I as this pronoun."
+    ],
+    "wordnet_and_named_entities": "No WordNet synset mapping or named-entity screening was performed. No claim is made that historical WordNet lineage is resolved."
+  },
+  "provenance": {
+    "repository": "burmeseenglishacademy/burmeseenglishacademy.github.io",
+    "branch": "cefr-5000-bilingual-qa-staging",
+    "base_commit": "ec7e06b09220a85a6f00d1e84039f9ba574061d7",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha_before_update": "09369b53521e107a2863a7740a7fddc7cb9353c4",
+    "researcher_role": "author-side source triage",
+    "independent_review": false,
+    "approval": false,
+    "editorial_hold": true
+  },
+  "limitations": [
+    "Publisher page access was via search-index extracts, not a recorded direct-page inspection.",
+    "No independent human review has occurred.",
+    "Myanmar wording remains a candidate requiring fluent independent review.",
+    "No audio, device, hosting, or release evidence is supplied by this packet."
+  ]
+}
