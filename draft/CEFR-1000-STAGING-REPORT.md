@@ -2532,3 +2532,12 @@ The updated main release-readiness workflow push run [47265136730](https://githu
 - Workflow commit: `ba113628ef65152c77fbb1f8a901dd400f1dd566`
 
 At the latest check, no push workflow run or commit status was returned for that focused workflow commit. Its execution remains NOT_VERIFIED. The focused audit/test changes are committed, but they are not claimed as passing CI. The release gate remains blocked.
+
+
+## 4 December 2026 — A2 world CI root-cause repair
+
+- Branch head before repair: `1151829c8d44565340d7467a97471f1b4ac41359`.
+- Isolated workflow run [47265179026](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47265179026) failed in its three-test suite. The actual job log showed the test module computed repository root with `Path(__file__).parents[2]`, one directory too high. Consequently it could not find the audit script or research packet, although both files were present in the checked-out commit tree.
+- Corrected test root to `parents[1]` in commit `760651d46e2fb6c29b8078be6d7c47115721cf47` (test file only; no shortlist, review-task, hold, or approval changes).
+- Follow-up release-readiness run [47273493933](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47273493933) completed with failure and zero jobs. It does not verify the repair. The isolated A2 workflow has not yet produced a verifiable successful run for the repaired commit.
+- Structural status and all release blockers remain unchanged. All 1,000 shortlist entries remain on editorial hold; independent checks 0/1,000; independent approvals 0/1,000. Do not treat the repair commit as a passing test.
