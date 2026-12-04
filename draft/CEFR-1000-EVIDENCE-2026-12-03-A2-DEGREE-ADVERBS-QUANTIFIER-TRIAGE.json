@@ -6,7 +6,7 @@
   "observed_on": "2026-12-03",
   "branch": "cefr-5000-bilingual-qa-staging",
   "source_shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
-  "source_task_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+  "source_task_blob_sha": "65eba56ded2367065c69c0aaf7e7a07a5eff2d72",
   "scope_note": "Author-side publisher evidence triage only. No shortlist, review status, approval or release field is changed.",
   "sources": [
     {
@@ -105,5 +105,11 @@
       },
       "finding": "Oxford A2 adverb placement aligns with shortlist level at headword/POS granularity. Existing example is grammatical; rather modifies difficult and naturally signals a higher-than-expected degree. Myanmar wording should be checked for naturalness and whether ထင်ထားသည်ထက်ပို၍ is over-explicit."
     }
-  ]
+  ],
+  "provenance_refresh": {
+    "observed_on": "2026-12-04",
+    "previous_task_manifest_blob_sha": "b69eb17ce4bef363c774024439c2e2f928e68500",
+    "current_task_manifest_blob_sha": "65eba56ded2367065c69c0aaf7e7a07a5eff2d72",
+    "note": "Rebound the live task-manifest pointer after source-intake updates; all task review dimensions, reviewer identities, and approval fields remain unchanged. The packet's source observations remain dated 2026-12-03."
+  }
 }
