@@ -2609,3 +2609,31 @@ The same run's provisional evidence validator reported ten documentary issues: m
 Follow-up Actions runs for commit `c88c9dfe749662a6c856ca9e58d0964569935ef2` were queued at inspection time: [47287702770](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47287702770), [47287702906](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47287702906), [47287702759](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47287702759), [47287702683](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47287702683), [47287702783](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47287702783), [47287702755](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47287702755). Their conclusions were not yet available at this report snapshot; do not treat them as passing.
 
 The 1,000-entry shortlist remains exactly 200 per level, all 1,000 editorial holds true, and 0 approvals. AI assessments remain author-side only. No human signoff, audio listening, physical iPhone QA, hosting measurement or production deployment is inferred from these repairs.
+
+
+## Fresh publisher re-check and audit-boundary repair — 4 December 2026
+
+**Branch head before this report update:** 0d63152c857d8c99e461928d46430ed86feec9ca  
+**Shortlist blob:** 475e68ae17ab97bd937e73e5ce4794e0dcd76551 · **Review-task blob:** 65eba56ded2367065c69c0aaf7e7a07a5eff2d72 · **Source-register blob:** c1d7ee91734edae569ad0b4faa3ac1dd891f2098.
+
+### New source observations
+
+A fresh Cambridge Learner's Dictionary extract for [world](https://dictionary.cambridge.org/dictionary/learner-english/world) explicitly separates the A1 Earth sense, A2 “your life and experiences” sense, and B1 activity/subject-domain sense. This directly challenges the frozen A2 world entry because its current definition and example select the A1 Earth sense. Oxford's [CEFR explanation](https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr) clarifies that CEFR grades language skills, while Oxford 3000/5000 lists are aligned as learner guidance.
+
+A fresh Oxford [Personal qualities topic list](https://www.oxfordlearnersdictionaries.co.uk/topic/personal-qualities) explicitly lists affable adjective — C2. This is a strong publisher challenge to the provisional C1 placement. It is more specific than a generic topic heading, but still requires adjudication against the core Oxford list and exact-sense evidence; no automatic relevel or approval was made. Research notes were refreshed in commits 0f27f0359bc837accc8befe197348546a88b6da4 and 846f2d1cd114eabcd761ab7f7765cca16479050b.
+
+### Further audit repairs
+
+- Updated 16 author-side audit scripts to the current review-task blob SHA; retained historical packet-era hashes where they identify original research snapshots.
+- Updated the C1 implement and racism audit task pins.
+- Refined B1 foundational and A1 articles/copy audits so packet-era AI/source-register hashes are treated as immutable historical provenance anchors, rather than incorrectly compared with mutable current registers. Current task/entry hold, reviewer, and approval checks remain in place.
+- Rebound the A2 degree-adverb packet's current task-manifest pointer from the previous hash to 65eba56ded2367065c69c0aaf7e7a07a5eff2d72, explicitly recording the prior hash and refresh date in the packet. No review state changed.
+- Refreshed the C1 affable source-register row to 2026-12-04; it remains NOT_REVIEWED, approval false, and direct page inspection unclaimed.
+
+Latest repair commits include 447e0f190438a937d9c65bfdc0a91d832cb616b3, 2a1088a982e907e63268a6d3a724f89b1db6fa5c, and 0d63152c857d8c99e461928d46430ed86feec9ca.
+
+### CI status at this snapshot
+
+GitHub Actions is heavily queued. Runs 47287702770, 47287702906, 47287971190, 47287971345, 47288135281, 47288135253, 47288168232, 47288168235, 47288168325, 47288168335, and 47288168243 were queued or pending when inspected; none is recorded as passing here. Earlier full run 47277746987 failed due the stale SHA pins and evidence-note validator findings described above. The new commits require actual completed run/job conclusions and logs before those repairs can be called verified.
+
+**Inventory remains:** A1 200/0 independently checked/0 approved; A2 200/0/0; B1 200/0/0; B2 200/0/0; C1 200/0/0. Total 1,000 written, 0 independently checked, 0 approved. All 1,000 editorial holds remain true. AI review remains author-side only. Audio generation/listening, physical iPhone Safari, final browser/mobile regression, Pages hosting measurements, protected-asset preservation receipts, and production deployment remain blockers.
