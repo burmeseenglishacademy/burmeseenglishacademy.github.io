@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-THIS-2026-12-04",
+  "created_on": "2026-12-04",
+  "observation_date": "2026-12-04",
+  "purpose": "Author-side source evidence and editorial triage only; not independent review or approval.",
+  "source_snapshot": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "b797bd7a505a9e242c47d62140188ae16d97f582",
+    "task_id": "CEFR1000-A1-0008",
+    "shortlist_entry": {
+      "word": "this",
+      "level": "A1",
+      "part_of_speech": "determiner",
+      "english_definition": "Used to point to a person or thing near the speaker.",
+      "burmese_meaning": "ဒီ၊ ဤ",
+      "example_sentence": "This bag is mine."
+    }
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary — this determiner (already talked about)",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/this?q=this_3",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "determiner referring to something already discussed",
+      "cefr_label": "A1",
+      "limitations": "Same entry separately marks near determiner and time determiner A1; pronoun uses are separately labelled A2. Informal story-introducer use has no A1 label in retrieved extract."
+    },
+    {
+      "source": "Cambridge Learner's Dictionary — this determiner (near)",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/this?q=this_3",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "determiner used for a person or thing near the speaker or being pointed to",
+      "cefr_label": "A1",
+      "limitations": "Do not transfer the A1 determiner label to the corresponding pronoun sense, which Cambridge separately marks A2."
+    },
+    {
+      "source": "Cambridge Learner's Dictionary — this determiner (time)",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/this?q=this_3",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "determiner for the current or coming week, month, year or similar period",
+      "cefr_label": "A1",
+      "limitations": "A separate use; shortlist definition/example presently focus on proximity, not time."
+    },
+    {
+      "source": "Cambridge Grammar — This, that, these, those",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/this-",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search result, page indexed today",
+      "exact_sense": "demonstratives used as determiners and pronouns; this/that singular, these/those plural; proximity and time uses",
+      "cefr_label": null,
+      "limitations": "Grammar corroboration, not a CEFR label."
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary — this",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/this_1",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "determiner referring to a nearby person, thing or event and to something already mentioned; also time and introduction uses",
+      "cefr_label": null,
+      "limitations": "Semantic and usage corroboration only; retrieved extract has no CEFR label."
+    },
+    {
+      "source": "British Council — Specific and general determiners",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/specific-general-determiners",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "demonstratives are specific determiners; listener/reader is expected to identify the referent",
+      "cefr_label": null,
+      "limitations": "Page says beginner; that is not itself an explicit CEFR A1 label."
+    }
+  ],
+  "editorial_analysis": {
+    "placement": "Cambridge explicitly labels several determiner senses A1: already-discussed referent, proximity/pointing, and present/coming time period. The matching pronoun senses are separately A2. Keep this task strictly determiner; do not transfer A1 to 'This is mine' or other nounless pronoun uses.",
+    "english_definition": "Current definition captures proximity but omits the already-mentioned and time uses. For a single-sense shortlist, retain proximity only and explicitly say it comes before a noun. Candidate: 'Used before a noun to point to a person or thing near the speaker.' Consider a separate A1 time-use note only if the approved manifest supports multiple senses.",
+    "myanmar_candidate": "ပြောသူနှင့် နီးသော သို့မဟုတ် ပြောသူက ညွှန်ပြနေသော လူ၊ အရာဝတ္ထုကို ရည်ညွှန်းရန် နာမ်ရှေ့တွင် သုံးသော စကားလုံး။",
+    "myanmar_note": "'ဒီ' သည် နေ့စဉ်သုံးစကားတွင် သဘာဝကျပြီး 'ဤ' သည် ပိုမိုစာပေဆန်/တရားဝင်နိုင်သည်။ တစ်ခုတည်းသော Burmese equivalent အဖြစ် မဖော်ပြဘဲ context/register ကွာခြားမှုကို ပြသရန်လိုသည်။ Fluent Myanmar review မပြီးသေးပါ။",
+    "current_example": "This bag is mine.",
+    "current_example_assessment": "Grammatical and natural. 'This' is a determiner because it precedes singular countable noun 'bag'; 'mine' is a possessive pronoun. The sentence does not explicitly show physical proximity unless the teaching context includes pointing or a nearby bag.",
+    "original_example_candidate": "This chair is near the window.",
+    "example_grammar": "Demonstrative determiner 'This' + singular count noun 'chair' + present simple copula 'is' + prepositional phrase 'near the window'. The sentence is grammatical and makes the noun-following determiner function explicit, although a picture/pointing context should establish proximity.",
+    "risks": [
+      "The Cambridge A1 label is sense- and POS-specific; pronoun uses are A2 in the retrieved learner entry.",
+      "The current English definition says 'point to' but omits that the selected POS is determiner and therefore precedes a noun.",
+      "Burmese 'ဒီ' and 'ဤ' differ in register; do not imply perfect interchangeability.",
+      "Do not infer CEFR A1 solely from British Council's beginner label or Oxford's unlabeled entry.",
+      "Named-entity and historical WordNet screening remain incomplete."
+    ]
+  },
+  "provenance": {
+    "historical_wordnet": "NOT_MAPPED; no synset or version claim.",
+    "named_entity_screening": "NOT_COMPLETED; ordinary demonstrative, but project-wide screening remains open.",
+    "cross_level_conflicts": "Cambridge labels determiner senses A1 and corresponding pronoun senses A2. Task must remain determiner-only.",
+    "unsubstantiated_cefr": "A1 is explicitly shown for selected determiner uses by Cambridge Learner's Dictionary; Oxford and grammar sources corroborate usage, not CEFR.",
+    "author_side_only": true,
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
