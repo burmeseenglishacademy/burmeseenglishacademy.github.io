@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-THE-2026-12-04",
+  "created_on": "2026-12-04",
+  "observation_date": "2026-12-04",
+  "purpose": "Author-side source evidence and editorial triage only; not independent review or approval.",
+  "source_snapshot": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "9cd64392e29d74fe5c6d7082943eb44fdf9d96ff",
+    "task_id": "CEFR1000-A1-0007",
+    "shortlist_entry": {
+      "word": "the",
+      "level": "A1",
+      "part_of_speech": "article",
+      "english_definition": "Used to refer to a particular person or thing.",
+      "burmese_meaning": "အတိအကျသတ်မှတ်ထားသော အရာကို ညွှန်းသည့်စကား",
+      "example_sentence": "The book is on the table."
+    }
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary — the",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/the",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "determiner used before nouns for particular people/things already mentioned or already known; also when only one exists",
+      "cefr_label": "A1",
+      "limitations": "A1 label is explicitly attached to the already-known and only-one senses; other uses on the same entry have separate CEFR treatment or no displayed label."
+    },
+    {
+      "source": "Cambridge Dictionary — the",
+      "url": "https://dictionary.cambridge.org/dictionary/english/the",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "particular/known referent and unique referent determiner senses",
+      "cefr_label": "A1",
+      "limitations": "Same Cambridge publisher family; corroboration, not independent CEFR authority. Other senses are separately labelled A2 or B1/B2."
+    },
+    {
+      "source": "Cambridge Grammar — A/an and the",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/articles",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "the marks a noun as specific/known to speaker and listener, contrasted with a/an for an unidentified referent",
+      "cefr_label": null,
+      "limitations": "Grammar explanation only; no exact CEFR label."
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary — the",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/the_1",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "refers to somebody/something already mentioned or easily understood; also the only, normal or obvious one of its kind",
+      "cefr_label": null,
+      "limitations": "Supports the sense distinction but retrieved extract does not provide an exact CEFR label."
+    },
+    {
+      "source": "British Council LearnEnglish — The definite article",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "beginner grammar for using the when the listener/reader can identify the referent, including prior mention, uniqueness and contextual uniqueness",
+      "cefr_label": "Beginner (page label)",
+      "limitations": "Beginner is not converted into an exact CEFR label for this headword."
+    }
+  ],
+  "editorial_analysis": {
+    "placement": "The selected already-known/particular and only-one determiner senses are explicitly A1 in Cambridge Learner's Dictionary. Cambridge separately labels superlative/ordinal use A2, body-part possessive use B1, and comparative-correlative/time-period uses B2. Retain A1 only for the selected core senses; do not imply all uses of 'the' are A1.",
+    "english_definition": "The current definition is broadly correct but underspecified: 'particular' should be linked to prior mention, shared knowledge or a context that makes the referent identifiable. Candidate: 'Used before a noun when the person or thing is already known or clear from the situation.'",
+    "myanmar_candidate": "ပြောသူနှင့် နားထောင်သူတို့ သိရှိထားသော သို့မဟုတ် အခြေအနေအရ ဘယ်သူ၊ ဘယ်အရာကို ဆိုလိုကြောင်း ရှင်းလင်းနေသော လူ သို့မဟုတ် အရာကို ညွှန်းရန် နာမ်ရှေ့တွင် သုံးသော article။",
+    "myanmar_note": "Avoid translating the as a fixed Burmese word. Burmese often expresses identifiability through context, demonstratives or other phrasing; the candidate is an explanatory grammar note, not a one-to-one lexical equivalent. Fluent Myanmar review remains required.",
+    "current_example": "The book is on the table.",
+    "current_example_assessment": "Grammatical, but without prior/shared context the example does not teach why both referents are definite. It may accidentally imply that the is simply required with book/table.",
+    "original_example_candidate": "Mya found a key. The key was under the chair.",
+    "example_grammar": "Both clauses are grammatical. 'a key' introduces a new, non-identified countable singular referent; 'the key' refers back to that same key. 'the chair' assumes a contextually identifiable chair. For a cleaner single definite-article target, a context prompt can establish the chair first.",
+    "risks": [
+      "Do not teach the as a general marker for every noun; English also uses zero article with many generic plural/uncountable nouns.",
+      "Do not conflate A1 already-known/unique senses with A2 superlative/ordinal use, B1 possessive body-part use, or B2 comparative-correlative/time-period uses.",
+      "Do not assume a definite noun must always have been mentioned earlier; shared or situational knowledge can identify it.",
+      "Do not assign the British Council Beginner label as a formal CEFR headword label."
+    ]
+  },
+  "provenance": {
+    "historical_wordnet": "NOT_MAPPED; no synset or version claim.",
+    "named_entity_screening": "NOT_COMPLETED; grammatical function word, but project-wide named-entity/homonym screening remains open.",
+    "cross_level_conflicts": "Cambridge distinguishes A1 core definite uses from A2 superlative/ordinal, B1 body-part possessive and B2 comparative-correlative/time-period uses. These are separate grammatical senses/constructions; do not merge them into the A1 target.",
+    "unsubstantiated_cefr": "Cambridge exact-sense A1 labels support selected A1 senses. Oxford provides semantic corroboration without retrieved CEFR label. British Council Beginner is not treated as CEFR equivalence.",
+    "author_side_only": true,
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
