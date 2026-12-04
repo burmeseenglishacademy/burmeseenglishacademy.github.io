@@ -38,3 +38,15 @@ All source URLs, retrieved observations, label scope and access limitations are 
 ## Decision boundary
 
 Do not promote the provisional C1 placement on this packet alone. Do not change the shortlist, review task, reviewer identity, review dimensions, editorial hold or approval fields. Independent review remains pending.
+
+
+## Retained publisher URLs
+
+- https://dictionary.cambridge.org/dictionary/learner-english/copyright
+- https://dictionary.cambridge.org/dictionary/english/copyright
+- https://www.oxfordlearnersdictionaries.com/definition/english/copyright
+- https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html
+
+## Provenance anchor
+
+Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
