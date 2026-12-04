@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-FAMILY-2026-12-04",
+  "created_on": "2026-12-04",
+  "observation_date": "2026-12-04",
+  "purpose": "Author-side source evidence and editorial triage only; not independent review or approval.",
+  "source_snapshot": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "84a01742d8ac8d45eb471e5c4d09e103df11831d",
+    "task_id": "CEFR1000-A1-0024",
+    "shortlist_entry": {
+      "word": "family",
+      "level": "A1",
+      "part_of_speech": "noun",
+      "english_definition": "Parents, children and other relatives.",
+      "burmese_meaning": "မိသားစု",
+      "example_sentence": "My family is very important to me."
+    }
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary — family",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/family",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "noun: a group of people related to each other, such as a mother, father and their children",
+      "cefr_label": "A1",
+      "limitations": "The same entry separately marks the children-in-a-family sense B1 and gives a biological taxonomy sense without an A1 label."
+    },
+    {
+      "source": "Cambridge English Dictionary — family (social group)",
+      "url": "https://dictionary.cambridge.org/dictionary/english/family?topic=family-relations-in-general",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "social group of related people, with examples including a new family moving next door and a speaker's large family",
+      "cefr_label": "A1",
+      "limitations": "Same Cambridge publisher family, not an independent CEFR authority; other topic senses are not evidence for the selected A1 sense."
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary — family",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/family_1",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "a group consisting of one or two parents and their children; also close relations and all related people",
+      "cefr_label": null,
+      "limitations": "Oxford topic marker Family and relationships A1 supports learner-level placement but is not a separately displayed CEFR label attached to each dictionary sense."
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary — family (US entry)",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/family_1",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "family as a related social group and close relations",
+      "cefr_label": null,
+      "limitations": "Semantic corroboration; no explicit CEFR label observed in the retrieved extract."
+    },
+    {
+      "source": "Oxford CEFR wordlist methodology",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-04",
+      "access_mode": "web search-index extract",
+      "exact_sense": "Oxford explains that CEFR grades language skills, not individual vocabulary items, and that Oxford 3000/5000 are aligned to levels as learner guidance",
+      "cefr_label": null,
+      "limitations": "Methodological caution: Oxford list inclusion is useful curriculum evidence, not proof that every sense or use of a word is at that level."
+    }
+  ],
+  "editorial_analysis": {
+    "placement": "The selected related-people/social-group noun sense is explicitly A1 in Cambridge Learner's Dictionary and Cambridge Dictionary. The children-only sense is separately B1; the biological classification sense is a specialist meaning without the same A1 evidence. Keep the A1 record restricted to related people/family members, not the act or prospect of having children.",
+    "english_definition": "Current definition 'Parents, children and other relatives.' is understandable but may exclude families without children or with one parent. Candidate: 'A group of people who are related to one another, such as parents, children and other relatives.'",
+    "myanmar_candidate": "တစ်ဦးနှင့်တစ်ဦး ဆွေမျိုးတော်စပ်သူများဖြင့် ဖွဲ့စည်းထားသော အုပ်စု၊ ဥပမာ မိဘများ၊ သားသမီးများနှင့် အခြားဆွေမျိုးများ ပါဝင်သည့် မိသားစု။",
+    "myanmar_note": "မိသားစုဆိုသည်မှာ မိဘနှစ်ဦးနှင့် သားသမီးများသာဟု ကန့်သတ်မထားရန်။ မိဘတစ်ဦးတည်းရှိသော မိသားစု၊ သားသမီးမရှိသော မိသားစုနှင့် ပိုမိုကျယ်ပြန့်သော ဆွေမျိုးစုများလည်း ပါဝင်နိုင်သည်။ Myanmar wording, naturalness and register require fluent human review.",
+    "current_example": "My family is very important to me.",
+    "current_example_assessment": "Grammatical and natural. Singular collective agreement 'My family is' is standard in this sentence; British English also permits plural agreement when the members are viewed individually, depending on context.",
+    "original_example_candidate": "My family lives near the river.",
+    "example_grammar": "Simple present, subject noun phrase 'My family' plus singular verb 'lives' and prepositional phrase 'near the river'. Original, short, and uses the target noun in the related-people sense. A British English variant with plural agreement may occur when emphasizing members individually, but do not mix variants in the core model sentence.",
+    "risks": [
+      "Do not define family only as parents plus children; family structures vary.",
+      "Do not confuse the A1 related-people sense with the B1 children-only sense in constructions such as 'start a family' or 'raise a family'.",
+      "Do not conflate the everyday social-group noun with biological taxonomic family or linguistic family.",
+      "Do not treat Oxford's topic marker A1 as an exact CEFR label for every sense."
+    ]
+  },
+  "provenance": {
+    "historical_wordnet": "NOT_MAPPED; no synset or version claim.",
+    "named_entity_screening": "NOT_COMPLETED; ordinary common noun, but homonym/proper-name and project-wide screening remain open.",
+    "cross_level_conflicts": "Cambridge separately marks the children-only sense B1 and includes a biological classification sense. Retain only the related-people A1 sense in this task.",
+    "unsubstantiated_cefr": "Cambridge explicitly labels the selected social-group sense A1. Oxford provides A1 topic corroboration and explains its list methodology; no unsupported claim that every family sense is A1.",
+    "author_side_only": true,
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
