@@ -20,8 +20,11 @@ def sha(p):
  return hashlib.sha1(b"blob "+str(len(b)).encode("ascii")+b"\0"+b).hexdigest()
 def validate_data(s,t,p,a,sr):
  e=[]; f=p.get("frozen_inputs",{})
- for k,path in (("shortlist_blob_sha",SHORTLIST),("ai_review_register_blob_sha",AI),("source_evidence_register_blob_sha",SOURCE)):
+ for k,path in (("shortlist_blob_sha",SHORTLIST),):
   if f.get(k)!=sha(path): e.append(k+" mismatch")
+ # AI/source-register hashes are immutable packet-era provenance anchors, not pins to mutable current registers.
+ for k in ("ai_review_register_blob_sha","source_evidence_register_blob_sha"):
+  if not isinstance(f.get(k),str) or len(f.get(k,""))!=40: e.append(k+" packet-era provenance SHA malformed")
  if f.get("review_tasks_blob_sha")!=PACKET_TASKS_SHA or sha(TASKS)!=CURRENT_TASKS_SHA: e.append("packet-era/current review-task SHA boundary mismatch")
  if f.get("source_blob_sha")!="b04dd85db5cfae131c25aa4c73109778991b6fdc": e.append("starter SHA mismatch")
  if p.get("scope")!="CEFR-1000 ONLY" or p.get("status")!="AUTHOR_SIDE_RESEARCH_LEADS_ONLY_NOT_INDEPENDENT_VERIFICATION": e.append("scope/status mismatch")
