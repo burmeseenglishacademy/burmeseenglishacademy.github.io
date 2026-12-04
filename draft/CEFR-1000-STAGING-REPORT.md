@@ -2793,3 +2793,14 @@ The review task received only the source URLs and observation date. Every review
 Research commits: JSON `e8a3669edaee6b2d5e6a9967f0b531f461c49314`; notes `77c89e93993ec314847fd1d275ad68fbcd25e808`; task source pointers `1320af6ba6108a4fcc4441451e2546297ee3f7e7`.
 
 Current inventory remains 200 written at each of A1–C1 (1,000 total), with 0 independently checked and 0 independently approved at every level. All 1,000 remain on editorial hold. No audio listening, physical iPhone Safari QA, final-manifest browser/mobile signoff, measured Pages capacity, production-preservation receipt or deployment is evidenced. Staging only; do not publish.
+
+
+## 5 December 2026 — A1 “that” determiner evidence update
+
+See `draft/CEFR-1000-STAGING-ADDENDUM-2026-12-05-A1-THAT.md` and the associated JSON/Markdown evidence packet for task `CEFR1000-A1-0009`. Cambridge Learner’s Dictionary directly labels the selected demonstrative determiner senses A1 and separately labels conjunction A2, relative-clause use B1, and adverbial degree use B2. British Council Beginner-level grammar is corroboration only, not a formal A1 label. The packet records an original example, Myanmar register caveats, source URLs and observation date 2026-12-05.
+
+Commits: research JSON `d32a371e216e57dbca5ef5e34b8b5262b3ceab31`; research notes `d96da8413e47a7448571ddf0512c127a62de1bc9`; task provenance `d4ace47c85c965bdfae467f212b833319d50e965`; addendum `5063bd8b24b081cb042b4b8846be3d19f26932b7`.
+
+The shortlist and task manifest each contain 1,000 records, exactly 200 per level. Independently checked/approved counts remain 0/0 at A1, A2, B1, B2 and C1. All review fields remain pending, reviewer identity/signature null, approval false and editorial hold unchanged. This is author-side research only. Historical WordNet and exhaustive named-entity screening remain unverified. A push workflow lookup for addendum commit `5063bd8b24b081cb042b4b8846be3d19f26932b7` returned no associated run; no CI pass is claimed for this packet.
+
+Audio generation and real George/Emma listening, final browser/mobile regression, physical iPhone Safari review, GitHub Pages hosting measurements, production preservation evidence and confirmed production deployment remain blockers. Staging only; no merge, publication, main-branch change or deployment.
