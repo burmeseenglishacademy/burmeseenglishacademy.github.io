@@ -2595,7 +2595,7 @@ The frozen shortlist still contains exactly 200 written entries per level (A1 20
 **Current staging branch head at this report update:** `c88c9dfe749662a6c856ca9e58d0964569935ef2`  
 **Frozen shortlist Git blob SHA:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Current review-task Git blob SHA:** `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`  
-**Current source-evidence register Git blob SHA:** `c88c9dfe749662a6c856ca9e58d0964569935ef2` (register content commit SHA; retrieve its blob SHA from GitHub before using as a frozen pin).
+**Current source-evidence register Git blob SHA:** `c1d7ee91734edae569ad0b4faa3ac1dd891f2098`.
 
 The latest full author-side run before these repairs, [47277746987](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277746987), had all five level structural checks successful, but multiple research-integrity jobs failed because the review-task manifest had advanced to blob SHA `65eba56ded2367065c69c0aaf7e7a07a5eff2d72` while audit scripts still pinned `b69eb17ce4bef363c774024439c2e2f928e68500`. The failures were provenance-pin drift, not permission to weaken source or approval checks. Four initial audit pins had been reconciled before the tool connection dropped; a further twelve current-task pins and two C1 task pins were then reconciled in separate commits. Historical packet-era SHA fields were retained where they represent the original research snapshot.
 
