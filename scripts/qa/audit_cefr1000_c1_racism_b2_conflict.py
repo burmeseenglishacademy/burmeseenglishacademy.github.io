@@ -6,7 +6,7 @@ P=ROOT/"draft/CEFR-1000-EVIDENCE-2026-12-04-C1-RACISM-B2-LEVEL-CONFLICT.json"
 S=ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
 T=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
 EXPECTED_SHORTLIST="475e68ae17ab97bd937e73e5ce4794e0dcd76551"
-EXPECTED_TASKS="8fb630b6f75fa96262c249baf0afb794ec472169"
+EXPECTED_TASKS="65eba56ded2367065c69c0aaf7e7a07a5eff2d72"
 def git_blob_sha(data):
     return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
 def main():
