@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-A1-0005",
+  "headword": "you",
+  "level": "A1",
+  "part_of_speech": "pronoun",
+  "selected_sense": "Second-person pronoun referring to the person or people being addressed; subject or object forms are identical.",
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/you",
+      "observed_on": "2026-12-04",
+      "evidence_type": "publisher search-index extract",
+      "finding": "A1 for PERSON SPOKEN TO sense; separate PEOPLE GENERALLY sense is A2.",
+      "access_limitation": "Search extract available; direct page interaction not independently recorded."
+    },
+    {
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/you?topic=personal-pronouns",
+      "observed_on": "2026-12-04",
+      "evidence_type": "publisher search-index extract",
+      "finding": "A1 for person/people addressed; separate generic-you sense A2."
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/you",
+      "observed_on": "2026-12-04",
+      "evidence_type": "publisher search-index extract",
+      "finding": "Person/people spoken or written to; also separate generic use. No CEFR label observed in extract."
+    },
+    {
+      "source": "Oxford CEFR methodology",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+      "observed_on": "2026-12-04",
+      "evidence_type": "publisher methodology page",
+      "finding": "CEFR grades language skills, not individual vocabulary items; Oxford aligns its lists as learner guidance."
+    }
+  ],
+  "editorial_findings": {
+    "current_definition": "The person or people someone is speaking to.",
+    "current_myanmar": "သင်၊ မင်း၊ ရှင်",
+    "current_example": "You are my friend.",
+    "sense_alignment": "Definition and example select A1 addressed-person sense, not A2 generic-you sense.",
+    "myanmar_risk": "သင်/မင်း/ရှင် are context- and register-sensitive; Burmese often omits an explicit second-person pronoun. A single fixed gloss can misrepresent politeness, intimacy and plural reference.",
+    "example_grammar": "You are my friend. is grammatical, but a more communicative alternative is Could you help me, please? (subject you + modal inversion in a question).",
+    "proposed_example": "Could you help me, please?",
+    "proposed_myanmar_note": "စကားပြောနေသူက မိမိပြောနေသော တစ်ဦး သို့မဟုတ် တစ်စုကို ရည်ညွှန်းရာတွင် သုံးသည်။ အခြေအနေအလိုက် သင်၊ ရှင်၊ မင်း၊ ခင်ဗျား စသည်ဖြင့် ပြန်ဆိုနိုင်ပြီး မြန်မာစကားတွင် နာမ်စားကို ချန်လှပ်သုံးနိုင်သည်။",
+    "cross_level_conflict": "Generic you meaning people in general is separately marked A2 by Cambridge Learner's Dictionary; do not silently merge with A1 addressed-person sense.",
+    "limitations": "Oxford entry extract corroborates use but does not provide an observed CEFR label. No claim of exhaustive named-entity or WordNet screening."
+  },
+  "reviewer_identity": null,
+  "reviewer_signed_at": null,
+  "independent_review": false,
+  "approval": false,
+  "editorial_hold": true
+}
