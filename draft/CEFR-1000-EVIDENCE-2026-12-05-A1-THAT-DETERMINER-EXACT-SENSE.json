@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "project": "BEA user-approved CEFR 1000",
+  "task_id": "CEFR1000-A1-0009",
+  "headword": "that",
+  "part_of_speech": "determiner",
+  "level_claim": "A1 candidate; exact sense only",
+  "observed_on": "2026-12-05",
+  "researcher_role": "author-side source triage; not independent review",
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/that",
+      "publisher": "Cambridge University Press & Assessment",
+      "evidence": "Learner dictionary labels the already-discussed/seen determiner sense A1 and the not-near determiner sense A1. It separately labels the that-clause conjunction A2 and relative-clause use B1.",
+      "access": "search-index result",
+      "observed_on": "2026-12-05"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/that",
+      "publisher": "Cambridge University Press & Assessment",
+      "evidence": "English dictionary labels demonstrative determiner uses A1; distinguishes pronoun, conjunction, relative-pronoun and adverb uses with separate CEFR labels.",
+      "access": "search-index result",
+      "observed_on": "2026-12-05"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/that",
+      "publisher": "Cambridge University Press & Assessment",
+      "evidence": "Grammar reference explains determiner use before singular nouns, reference to a person/thing, and anaphoric reference to previously mentioned content; separately explains relative clauses and that-clauses.",
+      "access": "search-index result",
+      "observed_on": "2026-12-05"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/specific-general-determiners",
+      "publisher": "British Council LearnEnglish",
+      "evidence": "Lists demonstratives including that among specific determiners and explains use when the listener/reader can identify the referent. Page says Beginner; this is grammar corroboration, not a formal A1 headword/sense label.",
+      "access": "search-index result",
+      "observed_on": "2026-12-05"
+    }
+  ],
+  "sense_boundary": {
+    "included": "Demonstrative determiner before a noun: refers to a person/thing already discussed or seen, or not near the speaker.",
+    "excluded": [
+      {
+        "use": "that as a conjunction introducing a content clause",
+        "evidence_level": "A2 in Cambridge Learner's Dictionary"
+      },
+      {
+        "use": "that as a relative pronoun in a relative clause",
+        "evidence_level": "B1 in Cambridge Learner's Dictionary"
+      },
+      {
+        "use": "that as an adverb meaning to the stated degree",
+        "evidence_level": "B2 in Cambridge Learner's Dictionary"
+      },
+      {
+        "use": "that as a standalone demonstrative pronoun",
+        "evidence_level": "separate POS/task; do not silently merge into this determiner entry"
+      }
+    ],
+    "risk": "A1 evidence supports this determiner sense, not every grammatical function of the string 'that'."
+  },
+  "editorial_candidates": {
+    "english_definition": "Used before a noun to point to a person or thing that is already known about, has been mentioned or seen, or is farther from the speaker.",
+    "myanmar_explanation": "ပြောသူနှင့် မနီးသော သို့မဟုတ် ယခင်က ပြောထား၊ မြင်ထားပြီးဖြစ်သော လူ သို့မဟုတ် အရာကို ညွှန်းရန် နာမ်ရှေ့တွင် သုံးသော စကားလုံး။",
+    "myanmar_register_note": "နေ့စဉ်စကားတွင် 'အဲဒီ' သို့မဟုတ် အကွာအဝေးကို အလေးပေးရာတွင် 'ဟို' သဘာဝကျနိုင်သည်။ 'ထို' သည် ပိုမိုစာပေဆန်နိုင်ပြီး အခြေအနေမရွေး တစ်မျိုးတည်းအဖြစ် မသတ်မှတ်သင့်။ Fluent Myanmar reviewer မဖြစ်မနေ စစ်ဆေးရန်။",
+    "original_example": "Can you see that bird in the tree?",
+    "grammar": "Present simple question with modal 'can'; determiner 'that' precedes singular count noun 'bird'; prepositional phrase 'in the tree' identifies location. The sentence is original to this packet and does not reuse the dictionary's cited examples.",
+    "existing_example_assessment": "That house is big. is grammatical, but context should establish distance or prior identification for the learner."
+  },
+  "unresolved_checks": [
+    "Independent English review",
+    "Fluent Myanmar review",
+    "Independent example review",
+    "Independent exact-sense/CEFR review",
+    "Pronunciation review",
+    "Named-entity screening",
+    "Historical WordNet lineage/provenance",
+    "Cross-level duplicate/conflict audit",
+    "Unsubstantiated CEFR risk review"
+  ],
+  "provenance_limits": [
+    "Cambridge is direct explicit A1 evidence for this determiner sense.",
+    "British Council Beginner label is not converted into an A1 label.",
+    "No Oxford sense-level CEFR evidence is claimed.",
+    "No WordNet synset or historical lineage is asserted.",
+    "No exhaustive named-entity scan is asserted.",
+    "This is not independent review and does not approve the entry."
+  ]
+}
