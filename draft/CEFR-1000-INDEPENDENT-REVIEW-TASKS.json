@@ -5320,8 +5320,13 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/world",
+        "https://dictionary.cambridge.org/dictionary/english/world",
+        "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html"
+      ],
+      "source_observed_on": "2026-12-04",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
@@ -26562,6 +26567,13 @@
         "CEFR1000-C1-0999"
       ],
       "note": "Author-side Cambridge exact-sense extracts and Oxford C2 topic-marker conflict lead; no independent review, reviewer assignment, decision, approval or editorial-hold change."
+    },
+    {
+      "task_id": "CEFR1000-A2-0201",
+      "headword": "world",
+      "observed_on": "2026-12-04",
+      "packet": "draft/CEFR-1000-EVIDENCE-2026-12-04-A2-WORLD-A1-SENSE-CONFLICT.json",
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
     }
   ]
 }
