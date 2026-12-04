@@ -2835,3 +2835,19 @@ The current example `It is a small cat.` is grammatical but does not supply an a
 The task now records six publisher/teaching-source URLs and observation date 2026-12-05. **All review dimensions remain PENDING; reviewer identity/signature remain null; approval remains false; editorial hold remains true.** No WordNet lineage recovery or exhaustive named-entity screening is claimed.
 
 The latest shortlist snapshot remains 1,000 written entries (200 each A1–C1), with 0 independently checked and 0 approved. This research does not alter the shortlist or promote any entry.
+
+
+## Additional substantive A1 research — `have` ownership sense (2026-12-05)
+
+Added dated author-side evidence for review task `CEFR1000-A1-0034`:
+
+- Cambridge Learner's Dictionary explicitly labels the ownership sense “to own something” A1; its same entry separates illness and eat/drink A1 senses from A2 activity/experience/obligation/perfect-auxiliary constructions and B1 holding/causative constructions.
+- Cambridge Grammar distinguishes possession `have` and the more informal `have got`; British Council and Cambridge English beginner materials corroborate possession patterns but are not standalone exact-sense CEFR certifications.
+- The current definition “To own or possess something” fits the selected ownership sense. Current example “I have a book.” is grammatical and sense-aligned. Myanmar candidate gloss: `ပိုင်ဆိုင်ထားသည်၊ မိမိတွင် ရှိသည်။`; fluent Myanmar review remains necessary.
+- This is a high-priority polysemy/cross-level risk: the A1 ownership label must not be generalised to all `have` constructions.
+
+Research files:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-HAVE-OWNERSHIP-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-HAVE-OWNERSHIP-EXACT-SENSE.md`
+
+The review task now carries five dated source URLs. All independent review dimensions remain PENDING; reviewer identity/signature remain null; approval remains false; editorial hold is unchanged. Cambridge Learner's Dictionary evidence was obtained from a search-index extract, not a claimed direct page inspection. No WordNet mapping or named-entity screening is claimed.
