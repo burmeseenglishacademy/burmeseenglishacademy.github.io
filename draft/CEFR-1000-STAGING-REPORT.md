@@ -2436,3 +2436,17 @@ The assertion fix was committed as `5e13f50ebde3a5c37ce62da519ec8782d207d56b`. T
 The two SHA failures point to stale provenance pins after the review-task manifest evolved to blob `8fb630b6f75fa96262c249baf0afb794ec472169`. The task manifest itself still contains 1,000 pending tasks and zero approvals. The safe repair is to reconcile each validator's intended frozen baseline and its downstream packet bindings explicitly—not to weaken checks or alter reviewer/approval state. This reconciliation remains outstanding.
 
 The affable isolated test fix commit `5e13f50ebde3a5c37ce62da519ec8782d207d56b` has therefore not yet been proven green: the parallel staging run surfaced independent SHA-integrity blockers, and its all-suite adversarial jobs were not yet complete at inspection time.
+
+
+## Affable provenance-audit repair — 4 December 2026
+
+A follow-up inspection found a defect not covered by the earlier wording-only unit assertion: the affable evidence packet states that its C1 placement is **“unsubstantiated by the collected evidence”**, while the provenance audit required the literal phrase **“not substantiated”**. The research finding was correct; the audit's string predicate was inconsistent with it and would reject the packet.
+
+- Corrected `scripts/qa/audit_cefr1000_c1_affable_cefr_risk.py` to require the packet's canonical `unsubstantiated` wording.
+- Added an adversarial test that actually executes the provenance audit as a subprocess, so future changes cannot leave the test suite green while the audit fails.
+- The isolated workflow already path-filters both the audit script and test file; no production workflow or release gate was weakened.
+- Audit repair commit: `6571b8b9e66e3e809a64642be61da74e1b3b32d1`.
+- Test coverage commit: `a2003d2f47bb3bcb8d2b8b451d22c2dc0e382393`.
+- [Affable evidence workflow](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/workflows/cefr-1000-affable-evidence.yml).
+
+A push-event workflow run was queried for the test commit and had not yet appeared at observation time; therefore this repair is **not yet CI-verified**. No test pass is claimed from source inspection alone. The shortlist and review-task frozen blob SHAs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `8fb630b6f75fa96262c249baf0afb794ec472169`. All review dimensions remain pending; no reviewer or approval fields were changed.
