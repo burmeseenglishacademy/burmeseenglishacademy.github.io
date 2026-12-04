@@ -1,5 +1,7 @@
 # A2 `world`: exact-sense CEFR conflict (2026-12-04)
 
+**Observed:** 2026-12-04.
+
 **Task:** `CEFR1000-A2-0201`  
 **Frozen shortlist SHA:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
 **Review-task SHA before source intake:** `8fb630b6f75fa96262c249baf0afb794ec472169`  
@@ -34,3 +36,8 @@ The definition, Myanmar gloss and example all select the Earth sense.
 ## Decision boundary
 
 Do not silently change the frozen shortlist or move the entry to A1. Record this as an A2 editorial challenge requiring adjudication. All review dimensions remain pending, reviewer identity/signature remain empty, approval remains false, and editorial hold remains true.
+
+
+## Provenance anchor
+
+Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
