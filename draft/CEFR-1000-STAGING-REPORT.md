@@ -2851,3 +2851,21 @@ Research files:
 - `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-HAVE-OWNERSHIP-EXACT-SENSE.md`
 
 The review task now carries five dated source URLs. All independent review dimensions remain PENDING; reviewer identity/signature remain null; approval remains false; editorial hold is unchanged. Cambridge Learner's Dictionary evidence was obtained from a search-index extract, not a claimed direct page inspection. No WordNet mapping or named-entity screening is claimed.
+
+
+## 5 December 2026 — A1 `a` exact-sense research
+
+Added an author-side evidence packet for `CEFR1000-A1-0001`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-A-ARTICLE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-A-ARTICLE-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-index result explicitly labels the selected before-noun indefinite determiner sense A1. Cambridge English Dictionary also labels not-particular and type/classification determiner senses A1 and separates action-noun, paired-noun and amount constructions at A2. Cambridge grammar confirms that a/an is used with singular countable nouns; British Council's “beginner” designation is grammar corroboration only, not a formal CEFR label. Observation date: 2026-12-05.
+
+Editorial risks recorded: distinguish article `a` from the letter-name noun, musical note, grade, per-unit preposition and prefix; do not generalise the A1 label to all constructions; explain that Burmese does not use a fixed one-word equivalent for the English article; and teach a/an by following sound rather than spelling. Current example `I have a book.` is grammatical. Original first-mention candidate: `Mya bought a notebook yesterday.` A fluent Myanmar reviewer is still required.
+
+The review task received source URLs and observation date only. English, Myanmar, example, CEFR, pronunciation, named-entity, historical WordNet, cross-level and unsubstantiated-CEFR reviews remain pending; reviewer identity/signature remain null; approval remains false. No shortlist entry or editorial hold was changed. This is author-side research, not independent review.
+
+Commits: evidence JSON `e6bbaee069dc461aacff05b9d66109a3f4314013`; notes `172f77d864cff77c118cc584016c1ae50c474fe6`; review-task provenance update `be1af1749ccc50303e4e32c5b7e7b9819a342d33`.
+
+No CI pass is claimed for these new commits until a run tied to them completes and its actual jobs and logs are inspected. Historical WordNet lineage, exhaustive named-entity screening, real audio listening, physical iPhone Safari QA, final browser/mobile regression, hosting measurements, production preservation and deployment remain unverified. Staging only; no merge, publication, main-branch change or deployment.
