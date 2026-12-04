@@ -28,7 +28,7 @@ def main():
  if p.get("status")!="AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW": e.append("packet must remain author-side only")
  labels={z.get("cefr_label") for z in p.get("evidence",[])}
  if not {"NOT_STATED","C2_TOPIC_MARKER_NOT_WORD_LEVEL","FRAMEWORK_SCOPE"}.issubset(labels): e.append("missing CEFR scope distinction")
- if "not substantiated" not in p["editorial_findings"]["cefr"].lower(): e.append("C1 evidence risk not documented")
+ if "unsubstantiated" not in p["editorial_findings"]["cefr"].lower(): e.append("C1 evidence risk not documented")
  if not any("Cambridge" in z.get("publisher","") for z in p["evidence"]): e.append("Cambridge evidence missing")
  if not any("Oxford" in z.get("publisher","") for z in p["evidence"]): e.append("Oxford evidence missing")
  if "No historical WordNet" not in p["editorial_findings"]["wordnet"]: e.append("WordNet limitation missing")
