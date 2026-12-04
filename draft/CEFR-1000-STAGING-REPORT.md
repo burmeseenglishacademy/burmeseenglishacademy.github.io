@@ -2732,3 +2732,26 @@ Commits on this branch:
 - Review-task source pointer: `9ee1f57e92c1fe40430017f6483f4627253adaa9`
 
 This packet is author-side evidence only, not independent verification or approval. No CI pass is claimed for this new packet until a run tied to its commits completes and its job conclusions/logs are inspected.
+
+
+## Additional A1 exact-sense research — family (4 December 2026)
+
+Added author-side source triage for **A1 `family`**, review task `CEFR1000-A1-0024`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-FAMILY-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-FAMILY-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary and Cambridge Dictionary explicitly label the related-people/social-group noun sense A1. Cambridge separately marks the children-only sense B1 and presents a biological classification sense; these meanings must not be collapsed into the A1 definition. Oxford corroborates everyday family meanings and an A1 Family and relationships topic marker, but the retrieved entry does not label each sense with a CEFR level. Oxford's CEFR methodology says CEFR grades language ability, not individual vocabulary items; its lists are aligned as learner guidance. All source URLs and 2026-12-04 observation dates are retained.
+
+The current English gloss (“Parents, children and other relatives”) may be too narrow because it suggests that all families must contain parents and children. A broader candidate and Myanmar explanatory candidate are recorded for human review. The current example is grammatical; an original simple-present alternative is included with a collective-noun agreement note. Fluent Myanmar review remains required.
+
+Task source pointers were added to `CEFR1000-A1-0024` only. Its English, Myanmar, example, exact-sense/CEFR and pronunciation reviews remain PENDING; reviewer assignment/identity/signature remain empty; approval remains false; editorial hold remains true. Historical WordNet mapping and named-entity screening are not claimed.
+
+Commits: research JSON `65c95341f007f7f53c29082ee28e94625421d948`; notes `f1662eefcc702d147216d0431034cba6f7e5d338`; task provenance update `7c3cf8df248f9fae74ce21c1319918be7689a188`.
+
+### Current staging inventory and release boundary
+
+The provisional shortlist still has 1,000 written entries, 200 per level. Independently checked and approved counts remain zero at every level. This research is not a review decision. No source shortlist, level assignment, editorial hold, review flag or approval flag was changed.
+
+Latest observed Actions runs on the staging branch include [47345595288](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345595288) (fail-closed QA, failure), [47345561051](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345561051) (five-level structural QA, failure), [47345557009](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345557009) (go-live evidence QC, failure), and [47345556900](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345556900) (adversarial regression, success). A successful adversarial denial test confirms blocking behaviour, not release readiness. These runs predate the family evidence packet and do not validate it.
+
+George/Emma audio generation and real listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages hosting headroom, production-asset preservation receipts and confirmed production deployment remain blockers. Staging only; no merge, publication, main-branch change or deployment.
