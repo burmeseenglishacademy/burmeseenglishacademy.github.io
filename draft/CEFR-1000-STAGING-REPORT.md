@@ -2874,3 +2874,23 @@ No CI pass is claimed for these new commits until a run tied to them completes a
 ### Actions snapshot after the A1 `a` evidence commit (5 December 2026)
 
 The report commit `0ad46de2a1e17c3cfc43170370aebd9ef21c374e` has an associated `CEFR-1000 fail-closed QA` run [47416535036](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47416535036), currently pending with no job records returned yet. Related workflows for task-update commit `be1af1749ccc50303e4e32c5b7e7b9819a342d33` are also not complete: five-level structural QA [47416528995](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47416528995) has 16 jobs queued (including separate A1–C1 structural checks, desktop Chromium/WebKit and mobile Chromium/WebKit); five-level evidence/structural QA [47416528956](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47416528956) has 16 jobs queued; go-live documentary gate [47416528976](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47416528976) is queued; and adversarial fail-closed regression [47416529075](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47416529075) has its C1 job in progress and four level jobs queued. No overall PASS is claimed. The newer A1 `a` evidence files and report commit are not covered by the earlier task-update-triggered runs; the report commit's own run is pending.
+
+
+## 5 December 2026 — A1 `be` exact-sense research
+
+Added author-side evidence for review task `CEFR1000-A1-0003`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-BE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-BE-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-result evidence labels the main-verb description sense A1, and separately labels existential `there is/there are` and position uses A1. It places auxiliary `be` + present participle for continuing actions at A2. Direct opening of the learner-dictionary page was unavailable; this limitation is explicit. Cambridge English Dictionary search evidence labels the description sense A1 [L]. Oxford 3000 places `be` as verb and auxiliary verb in its A1 list, but this is headword/POS corroboration only. Cambridge Grammar and British Council explain main/linking versus auxiliary uses; “beginner” is not treated as formal A1 certification.
+
+The shortlist definition “To exist or to have a particular quality or identity” combines two A1 main-verb functions; it should not be read as covering all constructions. Current example `I want to be a teacher.` is grammatical but introduces an infinitive construction. Original candidate `Mya is a teacher.` isolates a simple present identity/occupation use. Myanmar candidate explains the grammatical function and warns that Burmese often omits an overt copula; `ဖြစ်သည်` and `ရှိသည်` are not universal one-to-one equivalents. Fluent Myanmar review remains required.
+
+The review task received five source URLs and observation date 2026-12-05 only. English, Myanmar, example, exact-sense/CEFR and pronunciation reviews remain PENDING; reviewer assignment/identity/signature remain empty; approval remains false; editorial hold remains true. No shortlist entry was changed. No historical WordNet lineage audit, exhaustive named-entity screen or complete cross-level review is claimed.
+
+### Actual Actions reconciliation for previous branch head
+
+Branch head before this packet: `c1dbe4b6b4d7b90dfbcecf5ace0fdff9eb6e3d89`. Push-triggered [run 47416592382](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47416592382), run #502, concluded **failure**. GitHub returned 29 jobs: 11 success and 18 failure. All five level-specific structural jobs (A1, A2, B1, B2, C1) concluded success. Multiple author-side research-integrity jobs failed on frozen review-task blob SHA mismatches; the shared source-register job also reported evidence-note SHA/provenance/date mismatches; the A1 articles/copula/first-person audit reported current task-inventory SHA and frozen input SHA map mismatch. These are real CI failures, not grounds to weaken frozen provenance pins or infer independent approval. The current `be` packet was committed after this run and is not covered by it.
+
+The new research JSON commit is `4eff46dd1398618f1dedcd120bdc5f6353089531`; notes commit is `2d55ad769ec4ea04c9203f8e93917c3f5305a7e4`; review-task source-pointer commit is `3ae93a26d697a37bc57962702f76d1ee1facfca6`. CI for these new commits remains unverified until associated runs complete and their jobs/logs are inspected.
