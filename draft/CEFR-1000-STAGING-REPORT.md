@@ -2570,3 +2570,21 @@ The corrected workflow [run 47277367230](https://github.com/burmeseenglishacadem
 Follow-up full workflow [run 47277447089](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277447089) is pending at report time. Four separate structural workflows for commit `706f4a916b83c603629f656689bcfe2f77e054b9` are queued: [47277433820](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433820), [47277433826](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433826), [47277433841](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433841), and [47277433851](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433851). Their conclusions have not yet been observed. The A2 `change` focused workflow [47277205024](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277205024) passed all three tests and its source-bound read-only audit on commit `effc4d73a609fcf80e9e8a542de76c4606defcdf`.
 
 This workflow repair and focused CI pass are staging safeguards only. They do not certify the full manifest, approve vocabulary or establish any audio, device, hosting or production gate.
+
+
+## Follow-up provenance-pin repairs — 4 December 2026
+
+The first full post-YAML-repair matrix [run 47277367230](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277367230) executed 30 jobs. All five CEFR structural jobs passed in that run; fail-closed adversarial and release-preflight checks also passed. Several author-side research jobs failed because older audit scripts still pinned the superseded review-task blob `b69eb17ce4bef363c774024439c2e2f928e68500` rather than the current unchanged review-task blob `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. Six stale pins were reconciled without changing reviewer assignments, review states or approval fields:
+
+- A1 family audit: `8d6a8befb4bbe6a845ca98a963e881b7eb73edd3`
+- C1 fourth-tranche audit: `5d9dc1db4ff94c7488ffc632f0b8b0c247cacc56`
+- C1 misconstrue audit: `c3f3fa4dc4293ccfe2983ea3a96597fd375c26b1`
+- A1 pronoun/determiner audit: `ad3cf56516314d8ffaddb399e238a8d1b433fe79`
+- C1 obfuscate audit: `27d3788c55e3a02eee8ea15adba8b6af264f7c87`
+- C1 racism/spy/treasury audit: `0a8925bc3b2febc2c89a8faed77694a8b2501ab4`
+
+The same full run's independent source-register validator still found 10 documentation/provenance issues in C1 affable/copyright/implement/signature packets (missing 40-character source SHA, missing source URL, missing explicit non-independent-signoff statement, and task/date mismatch for `CEFR1000-C1-0999`). Those are not waived. C1 fourth-tranche, misconstrue, obfuscate, racism and several A1 family/pronoun research checks also failed on stale pins in that pre-repair run. Follow-up workflows were queued for the repaired commits `706f4a916b83c603629f656689bcfe2f77e054b9`, `e1a55eef85fda201da7dbae67c13df49a7ba20d7`, and the six audit commits above; their final conclusions are not yet verified at this report update. No stale-run failure is retroactively marked successful.
+
+## Current inventory and release boundary
+
+The frozen shortlist still contains exactly 200 written entries per level (A1 200, A2 200, B1 200, B2 200, C1 200). All 1,000 remain on editorial hold; independent checks completed 0/1,000; independently approved 0/1,000. AI assessment remains 105 HOLD, 0 PASS and 895 pending according to the current register snapshot. The A2 `change` focused evidence workflow passed (run 47277205024); this is author-side packet integrity only. Full workflow and structural follow-up runs are still pending/queued, and the prior run 47277367230 remains failed due to the listed provenance blockers.
