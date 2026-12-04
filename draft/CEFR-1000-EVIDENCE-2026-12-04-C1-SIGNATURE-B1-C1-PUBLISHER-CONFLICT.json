@@ -1,0 +1,71 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "8fb630b6f75fa96262c249baf0afb794ec472169",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-C1-0804",
+  "headword": "signature",
+  "part_of_speech": "noun",
+  "shortlist_snapshot": {
+    "level": "C1",
+    "definition": "A person's name written in their own handwriting.",
+    "burmese": "လက်မှတ်ရေးထိုးချက်",
+    "example": "Please add your signature at the bottom of the form.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/signature",
+      "observation": "The selected noun sense is defined as a person's name written in their own way, difficult for another person to copy; the entry explicitly labels this noun B1.",
+      "cefr_label": "B1",
+      "access": "Publisher search extract observed 2026-12-04; direct page inspection not claimed."
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/signature",
+      "observation": "The selected countable NAME noun sense is labelled B1 and defined as one's own written name, commonly used to show authorship or agreement.",
+      "cefr_label": "B1",
+      "access": "Publisher search extract observed 2026-12-04; direct page inspection not claimed."
+    },
+    {
+      "publisher": "Oxford 5000 by CEFR level",
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/us/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf#page=3",
+      "observation": "The official Oxford 5000 C1 section includes signature as a noun. This is headword/POS-level list evidence; it does not independently prove every dictionary sense is C1.",
+      "cefr_label": "C1_LIST_HEADWORD_POS",
+      "access": "Publisher PDF search extract observed 2026-12-04; page 3/8."
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/signature",
+      "observation": "The selected countable noun sense is a person's name as usually written, for example at the end of a letter; usage examples include a forged signature and signatures on a petition.",
+      "cefr_label": "NOT_STATED_ON_RETRIEVED_EXTRACT",
+      "access": "Publisher search extract observed 2026-12-04; direct page inspection not claimed."
+    }
+  ],
+  "editorial_findings": {
+    "english": "The provisional definition accurately identifies the handwritten-name sense. Cambridge's B1 entry includes the useful conventional purpose of showing that something was written or agreed by the signer; Oxford's C1 wordlist lists the headword/POS without resolving this cross-publisher level difference.",
+    "proposed_english_definition": "Your name written by yourself, usually to show that you have written or agreed to something.",
+    "burmese": "The current လက်မှတ်ရေးထိုးချက် is understandable but somewhat formal/nominalised. လက်မှတ် is the concise everyday equivalent for this selected document/name sense. A fluent Myanmar reviewer must confirm register and distinguish signature from the act of signing (လက်မှတ်ရေးထိုးခြင်း).",
+    "grammar": "Current example 'Please add your signature at the bottom of the form.' is grammatical: imperative verb add + possessive determiner + countable singular noun phrase + prepositional location adjunct. It is a generic example, but independent originality and pedagogical suitability review remain outstanding.",
+    "proposed_original_example": "The bank asked each applicant to provide a signature on the final page.",
+    "cefr": "Material conflict: Cambridge explicitly labels the selected handwritten-name noun sense B1, while Oxford 5000 places signature n. in its C1 list. Oxford list inclusion is not a precise sense-level CEFR label; do not resolve the discrepancy by averaging publishers or silently moving the frozen entry. Keep C1 editorial hold and request adjudication against the exact intended sense and the project's chosen CEFR policy.",
+    "historical_wordnet": "No WordNet synset or historical version mapping was verified. Do not infer provenance from the spelling alone.",
+    "named_entity": "No exhaustive named-entity/canonical-form screening was performed; the common-noun use appears ordinary in this selected example but this is not a completed screen."
+  },
+  "review_boundary": {
+    "reviewed_english": false,
+    "reviewed_burmese": false,
+    "reviewed_example": false,
+    "reviewed_level": false,
+    "independent_source_review": false,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
