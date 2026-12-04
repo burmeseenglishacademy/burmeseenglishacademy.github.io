@@ -140,8 +140,13 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/you",
+        "https://dictionary.cambridge.org/dictionary/english/you?topic=personal-pronouns",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/you",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr"
+      ],
+      "source_observed_on": "2026-12-04",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
@@ -26573,6 +26578,13 @@
       "headword": "world",
       "observed_on": "2026-12-04",
       "packet": "draft/CEFR-1000-EVIDENCE-2026-12-04-A2-WORLD-A1-SENSE-CONFLICT.json",
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
+    },
+    {
+      "task_id": "CEFR1000-A1-0005",
+      "headword": "you",
+      "observed_on": "2026-12-04",
+      "packet": "draft/CEFR-1000-EVIDENCE-2026-12-04-A1-YOU-ADDRESSED-PRONOUN.json",
       "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
     }
   ]
