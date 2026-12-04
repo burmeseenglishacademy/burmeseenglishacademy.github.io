@@ -1,0 +1,29 @@
+name: CEFR-1000 A2 world exact-sense evidence integrity
+on:
+  push:
+    branches: [cefr-5000-bilingual-qa-staging]
+    paths:
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-A2-WORLD-A1-SENSE-CONFLICT.json"
+      - "draft/CEFR-1000-EVIDENCE-2026-12-04-A2-WORLD-A1-SENSE-CONFLICT.md"
+      - "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"
+      - "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"
+      - "scripts/qa/audit_cefr1000_a2_world_a1_sense_conflict.py"
+      - "tests/test_cefr1000_a2_world_a1_sense_conflict.py"
+      - ".github/workflows/cefr-1000-a2-world-evidence.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  a2-world-evidence-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cefr-5000-bilingual-qa-staging
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run focused adversarial regression tests
+        run: python -m unittest tests/test_cefr1000_a2_world_a1_sense_conflict.py
+      - name: Run source-bound, fail-closed audit
+        run: python scripts/qa/audit_cefr1000_a2_world_a1_sense_conflict.py
