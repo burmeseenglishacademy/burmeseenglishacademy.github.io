@@ -2697,3 +2697,18 @@ The previously referenced push runs have now completed; their actual latest-atte
 - [Run 47314747686](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314747686): documentary launch-gate job failed. Its log shows the individual evidence-note validation tests passed, but a subsequent C1 source-register audit failed on the same stale review-task blob SHA. Launch remains denied.
 
 The A1 “you” packet was committed after these runs, so it is not covered by them. A push-run lookup for report commit `bb4ecda29b1eac625781100dbd5af0b761321a63` returned no associated runs; no CI pass is claimed for the new packet or the report commit. The next repair must refresh only the affected C1 audit's frozen review-task blob pin to the exact canonical task-file blob, then rerun the affected audit and full matrix; approval flags must remain untouched.
+
+
+## Additional substantive A1 research — `the` exact-sense distinction (2026-12-04)
+
+Added a dated author-side evidence packet for `CEFR1000-A1-0007`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-THE-ARTICLE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-THE-ARTICLE-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary explicitly labels the already-known/particular and only-one determiner senses A1. It separately labels comparative-correlative use B2 and body-part possessive use B1; Cambridge Dictionary also places superlative/ordinal use at A2. Oxford supports the semantic distinction but the observed extract has no CEFR label. British Council's “Beginner” page label is not treated as a formal CEFR headword label. All observations are dated 2026-12-04 and access mode is recorded as search-index extract.
+
+The current definition is broadly accurate but underspecified. A Myanmar explanatory candidate and original two-sentence example were recorded; both remain unreviewed. Current example “The book is on the table.” is grammatical but lacks context to show why both nouns are definite. Candidate: “Mya found a key. The key was under the chair.” The second sentence demonstrates anaphoric reference.
+
+The review task now carries source URLs and observation date only. Review dimensions remain PENDING; reviewer identity/signature remain empty; approval remains false; editorial hold remains true. Historical WordNet mapping and named-entity screening are not claimed.
+
+This packet is author-side evidence, not independent verification or approval.
