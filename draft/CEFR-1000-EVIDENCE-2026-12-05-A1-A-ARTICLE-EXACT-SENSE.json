@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "task_id": "CEFR1000-A1-0001",
+  "headword": "a",
+  "level": "A1",
+  "part_of_speech": "determiner/article",
+  "observed_on": "2026-12-05",
+  "evidence_provenance": "Author-side source research; Cambridge Learner's Dictionary search-index result observed 2026-12-05; Cambridge grammar pages and British Council page retrieved as web results. Not independent review.",
+  "selected_sense": "Indefinite article before a singular countable noun to introduce one person or thing that is not identified as a particular known referent, commonly at first mention.",
+  "ceFR_evidence": [
+    {
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/a",
+      "observation": "Cambridge Learner's Dictionary explicitly labels the selected before-noun determiner sense A1. It separately labels action-noun, paired-noun and amount constructions A2; name use is separately listed without an A1 label.",
+      "access": "search-index result"
+    },
+    {
+      "source": "https://dictionary.cambridge.org/dictionary/english/a?topic=marks-and-results",
+      "observation": "Cambridge English Dictionary independently presents A1 not-particular and type/classification senses; it separately labels several action, container, paired-noun and amount uses A2.",
+      "access": "search-index result"
+    },
+    {
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+      "observation": "Cambridge grammar explains a/an distribution with singular countable nouns and contrasts countable/uncountable use; grammar corroboration, not a separate CEFR label.",
+      "access": "retrieved search result"
+    },
+    {
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article",
+      "observation": "British Council marks the article page beginner and explains indefinite reference with singular nouns; beginner is not treated as a formal A1 certification.",
+      "access": "retrieved search result"
+    },
+    {
+      "source": "https://dictionaryblog.cambridge.org/2015/08/19/a-an-and-the-how-to-use-articles-in-english/",
+      "observation": "Cambridge linguist-authored teaching article discusses article use and common learner errors; corroborative only, no CEFR label.",
+      "access": "retrieved search result"
+    }
+  ],
+  "cross_level_risks": [
+    "Do not transfer A1 status to every use of the letter/string 'a': noun A (letter, musical note, grade), preposition a meaning per, and prefix a- are distinct lexical entries.",
+    "Do not overgeneralise the A1 indefinite-article sense to A2 action nouns, paired nouns or amount expressions.",
+    "The article is not a Burmese one-to-one lexical equivalent; Myanmar commonly conveys indefiniteness through context, classifiers or expressions such as တစ်...တစ်ခု/တစ်ယောက်, and may omit an explicit marker.",
+    "A/an selection depends on the following sound, not the initial written letter; that contrast belongs in a/an combined teaching note rather than in the definition of a alone."
+  ],
+  "english_definition_assessment": "Current shortlist definition 'Used before one person or thing when it is not specified.' is broadly aligned but should explicitly constrain the target to a singular countable noun and avoid implying that all uses of 'a' share this sense.",
+  "myanmar_candidate": "မသတ်မှတ်ရသေးသော လူတစ်ဦး သို့မဟုတ် အရာဝတ္ထုတစ်ခုကို ပထမဆုံး မိတ်ဆက်ညွှန်းဆိုရာတွင် တစ်ခုတည်းဖြစ်သော ရေတွက်နိုင်သည့် နာမ်ရှေ့၌ သုံးသော article။",
+  "myanmar_caveat": "Candidate explanation only. Avoid presenting တစ်ခု/တစ်ယောက် as a fixed translation of the English article. Fluent Myanmar editor must decide whether to retain the English grammar term article and how to explain singular countability naturally.",
+  "current_example": "I have a book.",
+  "current_example_assessment": "Grammatical and appropriate for indefinite reference, but the example can be clearer as a first-mention contrast.",
+  "original_example_candidates": [
+    {
+      "sentence": "Mya bought a notebook yesterday.",
+      "grammar": "Past simple; proper name subject + transitive verb + singular count noun phrase with indefinite article.",
+      "teaching_value": "Introduces a previously unidentified notebook."
+    },
+    {
+      "sentence": "A boy is waiting outside.",
+      "grammar": "Present continuous; singular count noun subject with indefinite article.",
+      "teaching_value": "Introduces an unspecified person."
+    }
+  ],
+  "editorial_decision": "Research lead only. No shortlist wording or example changed.",
+  "limitations": [
+    "No independent human review.",
+    "No exhaustive historical WordNet lineage audit.",
+    "No exhaustive named-entity/canonical-form screen.",
+    "No cross-level review across all 1,000 tasks.",
+    "Myanmar candidate requires fluent human review.",
+    "CEFR labels reflect cited dictionary sense labels, not a universal CEFR word-level standard."
+  ]
+}
