@@ -2482,3 +2482,15 @@ The latest release-readiness push run [47243141106](https://github.com/burmeseen
 The separate staging structural run [47242967573](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47242967573) did create jobs. A1, A2, B1, B2 and C1 structural jobs, adversarial fail-closed tests and release preflight were successful. However, the `Fail-closed provisional review provenance` job failed at `Validate dated author-side source notes and C1 exact-sense packet`. Its log reported seven provenance errors: missing 40-character source/provenance SHAs in two affable notes and the implement note; missing explicit non-independent-signoff wording in one affable note; a missing retained source URL in the copyright note; and invalid/mismatched observation date and source-lead/date for task `CEFR1000-C1-0999`. This is a genuine blocking audit result. No provenance validator was weakened and no reviewer/approval state was changed.
 
 Current inventory remains 200 written per level; AI assessments 105 (A1 20, A2 15, B1 20, B2 10, C1 40), all HOLD; 895 AI assessments pending; independently checked 0; independently approved 0. Browser simulation results from this structural run do not establish physical iPhone Safari QA. Audio/listening, hosting, asset-preservation and deployment gates remain open.
+
+
+## Substantive A2 exact-sense research added — 4 December 2026
+
+A dated evidence packet was added for **change** (verb), task `CEFR1000-A2-0217`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A2-CHANGE-VERB-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A2-CHANGE-VERB-EXACT-SENSE.md`
+
+Cambridge Dictionary and Cambridge Learner's Dictionary retrieved publisher extracts both explicitly label the selected “make or become different” verb sense **A2**. Cambridge separately labels an exchange/replacement sense **A1**; this is a polysemy distinction and must not be used to relevel the selected A2 sense. Oxford Advanced Learner's Dictionary distinguishes the relevant verb senses and supplies topic labels, but the retrieved extract does not give an explicit CEFR grade for this exact sense. Source URLs and 4 December 2026 observation dates are retained in the packet.
+
+Editorial notes: the English definition is a good concise match. Myanmar `ပြောင်းလဲသည်` is a natural general gloss, but context-specific wording may be more idiomatic in the example; fluent Myanmar review remains outstanding. “We need to change the meeting time.” is grammatical (`need + to-infinitive`; `change + direct object`) and selects the make-different sense. Historical WordNet lineage and exhaustive named-entity screening remain unverified. These are author-side research leads, not independent review. The frozen shortlist, editorial hold, pending review fields and false approval flags were not changed.
