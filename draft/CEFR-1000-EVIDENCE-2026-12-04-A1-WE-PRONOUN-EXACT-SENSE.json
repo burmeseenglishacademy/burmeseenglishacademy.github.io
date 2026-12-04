@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-WE-2026-12-04",
+  "created_on": "2026-12-04",
+  "observation_date": "2026-12-04",
+  "purpose": "Author-side source evidence and editorial triage only; not independent review or approval.",
+  "source_snapshot": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "37cb16918e345c0583f6caed3559125e97cffd75",
+    "task_id": "CEFR1000-A1-0006",
+    "shortlist_entry": {
+      "word": "we",
+      "level": "A1",
+      "part_of_speech": "pronoun",
+      "english_definition": "The speaker and one or more other people.",
+      "burmese_meaning": "ကျွန်ုပ်တို့၊ ကျွန်တော်တို့",
+      "example_sentence": "We go to school."
+    }
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary — we",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/we",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "subject pronoun referring to the speaker/writer and one or more other people",
+      "cefr_label": "A1",
+      "limitations": "The same entry separately labels the generic people-in-general use B1. Cambridge publisher family evidence."
+    },
+    {
+      "source": "Cambridge Dictionary — we (group)",
+      "url": "https://dictionary.cambridge.org/dictionary/english/we?topic=personal-pronouns",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "subject pronoun for a group including the speaker and at least one other person; may include the listener or reader",
+      "cefr_label": "A1",
+      "limitations": "The same entry separately labels all-people generic use B1; informal we-for-you and formal royal we are not selected."
+    },
+    {
+      "source": "Oxford 3000 by CEFR level",
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index PDF extract",
+      "exact_sense": "we, pronoun",
+      "cefr_label": "A1",
+      "limitations": "Headword/POS-level corroboration only; does not establish every sense as A1."
+    },
+    {
+      "source": "Cambridge Grammar — Pronouns: personal",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/pronouns-personal-i-me-you-him-it-they-etc",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "we/us refer to groups that always include the speaker; may include the listener or other people but not necessarily both",
+      "cefr_label": null,
+      "limitations": "Grammar semantics only; no CEFR label."
+    }
+  ],
+  "editorial_analysis": {
+    "placement": "The selected first-person plural subject sense is explicitly A1 in Cambridge Learner's Dictionary and Cambridge Dictionary. The generic people-in-general sense is separately B1; informal we-for-you and formal royal-we uses are not selected.",
+    "english_definition": "Current definition is broadly accurate but speaker alone can obscure that the listener may or may not be included. Candidate: Used as the subject of a verb for the person speaking or writing and at least one other person.",
+    "myanmar_candidate": "ပြောသူကိုယ်တိုင်နှင့် အခြားလူတစ်ဦး သို့မဟုတ် တစ်ဦးထက်ပိုသူတို့ကို အတူရည်ညွှန်းရာတွင် ဝါကျ၏ ကြိယာရှေ့၌ သုံးသော ပထမပုဂ္ဂိုလ် အများကိန်းနာမ်စား။",
+    "myanmar_note": "ကျွန်ုပ်တို့၊ ကျွန်တော်တို့ သည် သင့်လျော်သော gloss များဖြစ်သော်လည်း register နှင့် gendered choice ကွာခြားမှုရှိသည်။ English we သည် ပြောသူအပြင် နားထောင်သူပါဝင်နိုင်သလို မပါဝင်လည်းနိုင်သည်။ Fluent Myanmar review remains required.",
+    "current_example": "We go to school.",
+    "current_example_assessment": "Grammatical and suitable as a basic example, but the group represented by we is not identified in context.",
+    "original_example_candidate": "My sister and I live here. We go to the same school.",
+    "example_grammar": "Both sentences are grammatical. The first identifies the group (my sister + I); the second uses we to refer back to that group. The listener is not necessarily included.",
+    "risks": [
+      "Keep the A1 speaker-plus-others sense separate from the B1 generic-people sense.",
+      "Do not teach we as always including the listener; it can refer to the speaker and other people while excluding the listener.",
+      "Do not treat informal we-for-you or formal royal we as the ordinary A1 target sense.",
+      "Myanmar pronoun choice is register-sensitive; a single Burmese equivalent cannot encode every English we context."
+    ]
+  },
+  "provenance": {
+    "historical_wordnet": "NOT_MAPPED; no synset or version claim.",
+    "named_entity_screening": "NOT_COMPLETED; project-wide screening remains open.",
+    "cross_level_conflicts": "Cambridge labels ordinary group-including-speaker subject use A1 and people-generally use B1. Informal we-for-you and formal royal we are distinct uses not selected.",
+    "unsubstantiated_cefr": "Cambridge exact-sense A1 labels support the selected group sense. Oxford A1 is headword/POS corroboration only. Cambridge Grammar supplies semantics without a CEFR label.",
+    "author_side_only": true,
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
