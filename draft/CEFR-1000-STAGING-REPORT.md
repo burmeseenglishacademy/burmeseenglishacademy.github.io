@@ -2913,3 +2913,25 @@ Current inventory remains 200 written shortlist entries per level (1,000 total),
 ### Log-level result for A1 `be` research JSON run
 
 [Run 47426547266](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47426547266) completed with overall **failure**. Its A1, A2, B1, B2 and C1 structural jobs all passed; the adversarial fail-closed tests and release-preflight default-deny checks also passed. The sole failed job, “Fail-closed provisional review provenance”, reported 13 evidence-note provenance failures: earlier A1 notes lacked a required explicit “not independent signoff” statement and/or a 40-character source/provenance SHA, and the A1 family task source-register date/source-lead did not match. No approval was inferred. The `be` evidence JSON commit was covered by this run, but the notes, task update and later report commits were not. The current report commit has no associated push run returned at lookup time.
+
+
+## Additional A1 research — first-person singular subject pronoun I (2026-12-05)
+
+Added author-side exact-sense source triage for review task `CEFR1000-A1-0004`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-I-FIRST-PERSON-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-I-FIRST-PERSON-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary and Cambridge Essential search-index extracts explicitly label the speaker/writer first-person singular subject-pronoun sense A1. British Council beginner grammar corroborates subject-pronoun function. Oxford corroborates the sense and I/me distinction, but no Oxford CEFR label is claimed. These observations were search-result extracts; direct publisher-page inspection is not recorded.
+
+Editorial risks recorded: capitalise the pronoun I in all positions; keep it distinct from object me, possessive my/mine and the letter-name noun; do not assume Burmese `ကျွန်တော်` or `ကျွန်မ` is a universal one-to-one equivalent, and note that Burmese may omit an explicit pronoun when context is clear. Existing example `I am a student.` is grammatical; `I work in Singapore.` is an alternative author-side example candidate only.
+
+The review task now carries six source URLs and observation date 2026-12-05. All independent review dimensions remain PENDING, reviewer identity/signature absent, approval false and editorial hold unchanged. No WordNet mapping or exhaustive named-entity screening is claimed.
+
+Research file commits: `d5921ea240caa3912b24828ff7c4c5b38cb3c83d` (JSON) and `6e670bb36cf391f8ff46a9a3a97b33646ed8b905` (Markdown). Review-task commit: `80ac35d50ecec50c0883f8365f67094a1aac073a`.
+
+### Actual CI failure snapshot reviewed
+
+Run [47426735766](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47426735766), push run #506 on base commit `ec7e06b09220a85a6f00d1e84039f9ba574061d7`, concluded **failure**. A1–C1 structural jobs reported success where completed; multiple author-side research-integrity jobs failed, including A1 food/animal, A1 article/copula/first-person, A1 home/room, A1 locomotion and multiple A2/B1 provenance audits. One B1 structural job was still in progress in the job snapshot. This is not a green workflow. Job-log retrieval returned GitHub 404, so failure causes were not inferred or repaired from unavailable logs.
+
+**Inventory unchanged:** A1–C1 written 200 each; independently checked 0 each; independently approved 0 each; editorial hold 1,000/1,000. This source packet does not change the shortlist or any approval flag.
