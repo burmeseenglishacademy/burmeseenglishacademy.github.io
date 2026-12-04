@@ -2755,3 +2755,19 @@ The provisional shortlist still has 1,000 written entries, 200 per level. Indepe
 Latest observed Actions runs on the staging branch include [47345595288](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345595288) (fail-closed QA, failure), [47345561051](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345561051) (five-level structural QA, failure), [47345557009](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345557009) (go-live evidence QC, failure), and [47345556900](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47345556900) (adversarial regression, success). A successful adversarial denial test confirms blocking behaviour, not release readiness. These runs predate the family evidence packet and do not validate it.
 
 George/Emma audio generation and real listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages hosting headroom, production-asset preservation receipts and confirmed production deployment remain blockers. Staging only; no merge, publication, main-branch change or deployment.
+
+
+## Additional substantive A1 research — `this` determiner (4 December 2026)
+
+A dated exact-sense packet was added at `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-THIS-EXACT-SENSE.json` for task `CEFR1000-A1-0008`.
+
+- Cambridge Learner's Dictionary search-index extract explicitly labels the already-discussed, near/pointing and present/coming-time **determiner** uses A1. It separately labels the corresponding **pronoun** uses A2. Do not transfer the A1 determiner label to pronoun use.
+- Cambridge Grammar explains demonstratives as determiners/pronouns, number agreement and spatial/time reference. Oxford corroborates the meanings but the retrieved extract has no CEFR label. British Council describes demonstratives as specific determiners on a beginner page; “beginner” is not treated as an explicit A1 label.
+- Current definition (“Used to point to a person or thing near the speaker.”) captures proximity but should explicitly say “before a noun” for this determiner task. Myanmar candidate distinguishes conversational “ဒီ” from more formal/literary “ဤ”; fluent Myanmar review remains required.
+- Current example “This bag is mine.” is grammatical, but context should establish proximity. Original candidate: “This chair is near the window.” It clearly models determiner + singular count noun.
+- Historical WordNet mapping and named-entity screening remain incomplete. No synset or exhaustive-screening claim is made.
+
+The review task received source URLs and observation date only. All review dimensions remain PENDING; reviewer identity/signature remain empty, approval remains false and editorial hold remains true. This is author-side research, not independent review.
+
+Research packet commit: `d3fcf6a764c40327691c112fb3b9d84a0a2505f7`. Review-task pointer commit: `7da51609fca61a47dbcf212b7aad598e161a68a7`.
+
