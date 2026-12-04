@@ -2642,3 +2642,28 @@ GitHub Actions is heavily queued. Runs 47287702770, 47287702906, 47287971190, 47
 ## A1 `a` indefinite-article exact-sense research — 4 December 2026
 
 A source-backed author-side evidence packet was added for `CEFR1000-A1-0001`. Cambridge Learner's Dictionary explicitly marks the BEFORE NOUN determiner sense A1, while separately marking some action, paired-noun and quantity constructions A2. Oxford confirms the indefinite-article sense but the retrieved entry carries no CEFR label. The Myanmar candidate is explanatory rather than a direct lexical equivalent; the entry must not teach `a` as invariably meaning `တစ်ခု/တစ်ယောက်`. The existing example is grammatical; an original alternative and grammar analysis are recorded. This is not independent review. Historical WordNet and full named-entity screening remain open. Evidence files: `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-A-INDEFINITE-ARTICLE.json` and `.md`. Source observations: 2026-12-04.
+
+
+## Additional substantive A1 article research — 4 December 2026
+
+A dated exact-sense evidence packet was added for **A1 `an`** (task `CEFR1000-A1-0002`):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-AN-ARTICLE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-AN-ARTICLE-EXACT-SENSE.md`
+
+The Cambridge Learner's Dictionary extract explicitly labels the selected determiner/article sense A1 and defines it as the form used instead of `a` before a word beginning with a vowel sound. Cambridge Grammar and British Council LearnEnglish corroborate that the choice depends on sound rather than spelling. The British Council page is labelled Beginner; that label is not converted into a CEFR label for the headword. All observations are dated 2026-12-04 and source URLs are retained in the packet.
+
+Editorial finding: the current Myanmar gloss risks teaching `an` as a direct equivalent of the Burmese numeral “one”. A more useful explanatory candidate says it is the article used before a noun when the following word begins with a vowel sound. Fluent Myanmar review remains pending. The current example “She has an apple.” is grammatical; “He waited for an hour.” is proposed as an original alternative that exposes the silent-h exception. “She studies at a university.” is a useful contrast because the written vowel begins with a /j/ consonant sound.
+
+No shortlist or review-task fields were changed. Historical WordNet mapping was not performed; named-entity screening is not claimed. No reviewer identity, signature or approval was added. The task remains pending and on editorial hold.
+
+Research commits:
+- JSON: `16b9f8820e0e46da2e708df2ca0e5eb53f5cb7d8`
+- Notes: `93e8455acfcf836e2c75b36797541428d0c5257d`
+
+### Current full-workflow execution evidence
+
+The latest available full QA run before this report update is [47298251244](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47298251244), on staging commit `aa80b4bf2ca654343d0e76bafd6db84057dd5107`. GitHub reports the run conclusion **failure**. Its jobs endpoint returned 44 jobs. The following author-side research-integrity jobs completed successfully: B2 core, B2 second tranche, A1 food/animal, A1 common verbs, C1 common-word, C1 second-pass and A1 school/study. Eight jobs failed: shared source-register/C1 provenance, A1 locomotion/daily verbs, A2 foundational level/sense, A1 articles/copula/first person, A2 comparative lexical conflicts, A2 noun/function words, A1 education/reading/social nouns, and A2 lexical-conflict tranche. These failures are not treated as release approval; each affected job's failing step is recorded by GitHub, and further log-level diagnosis remains required. The run predates the new `an` packet and does not test it.
+
+The staging report update itself is not a test pass. New packet-specific CI integration has not yet been added or verified.
+
