@@ -32,7 +32,7 @@ def main():
     assert task["reviewer_identity"] is None and task["reviewer_signed_at"] is None and task["approval"] is False
     for field in ("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review"):
         assert task[field] == "PENDING", field
-    assert task["source_evidence_urls"] == URLS[:1] + [URLS[2]] and task["source_observed_on"] == "2026-12-02"
+    assert task["source_evidence_urls"] == ["https://dictionary.cambridge.org/dictionary/learner-english/change", "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf"] and task["source_observed_on"] == "2026-12-02"
     assert len(p["evidence"]) == 4 and {x["url"] for x in p["evidence"]} == set(URLS)
     assert p["status"] == "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
     assert "A2_FOR_DIFFERENT_SENSE" in p["evidence"][0]["cefr_label"]
