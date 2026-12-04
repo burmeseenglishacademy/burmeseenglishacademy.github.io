@@ -1,0 +1,68 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "8fb630b6f75fa96262c249baf0afb794ec472169",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-A2-0201",
+  "headword": "world",
+  "part_of_speech": "noun",
+  "shortlist_snapshot": {
+    "level": "A2",
+    "english_definition": "The Earth and all the people and places on it.",
+    "burmese_meaning": "ကမ္ဘာကြီး",
+    "example_sentence": "People around the world speak different languages.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/world",
+      "observation": "The Earth sense is explicitly labelled A1. A separate noun sense meaning a person's life and experiences is labelled A2; another activity/subject-domain sense is B1.",
+      "cefr_label": "A1_FOR_EARTH_SENSE; A2_FOR_LIFE_AND_EXPERIENCES_SENSE; B1_FOR_ACTIVITY_DOMAIN_SENSE",
+      "access": "Search result with extracted dictionary entry; observed 2026-12-04"
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/world",
+      "observation": "The Earth noun sense is labelled A1 [S]; the group/area of activity noun sense is B1 [C].",
+      "cefr_label": "A1_FOR_EARTH_SENSE; B1_FOR_GROUP_OR_ACTIVITY_SENSE",
+      "access": "Search result with extracted dictionary entry; observed 2026-12-04"
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries Oxford 3000/5000",
+      "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+      "observation": "The searchable Oxford list extract places world noun at A1.",
+      "cefr_label": "A1_HEADWORD_POS_LIST_PLACEMENT",
+      "access": "Search result extract; headword/POS placement, not independent sense adjudication; observed 2026-12-04"
+    },
+    {
+      "publisher": "Oxford CEFR explanation",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+      "observation": "Oxford explains that CEFR describes language ability rather than grading individual vocabulary items; its wordlists are aligned as learner guidance.",
+      "cefr_label": "METHODOLOGY_LIMITATION",
+      "access": "Search result extract; observed 2026-12-04"
+    }
+  ],
+  "editorial_findings": {
+    "english": "The shortlist definition and example both select the Earth/planetary-world sense, not the A2 'a person's life and experiences' sense.",
+    "proposed_english_definition": "The Earth and all the people, places and things on it.",
+    "burmese": "ကမ္ဘာကြီး is natural for the Earth/world sense and does not express the separate A2 life-and-experiences sense. Myanmar lexical and register review remains required.",
+    "grammar": "'People around the world speak different languages.' is grammatical and idiomatic. 'Around the world' is a natural prepositional phrase; the plural subject 'People' agrees with 'speak'.",
+    "proposed_example": "Children around the world learn in different ways.",
+    "cefr": "The provisional A2 level conflicts with the selected exact sense. Cambridge labels the Earth sense A1 in both learner and main dictionary extracts; its A2 label applies to a different sense meaning a person's life and experiences. Oxford's searchable list also places world noun at A1, but that is headword/POS evidence rather than proof for each sense. Do not treat the A2 label as substantiated for this current entry.",
+    "wordnet": "No historical WordNet version, synset ID, gloss lineage or mapping was collected. Historical provenance remains unresolved.",
+    "named_entities": "No exhaustive named-entity, proper-name, acronym, brand or homonym screen performed.",
+    "cross_level": "The same headword has distinct Cambridge senses at A1, A2 and B1. The current A2 shortlist entry selects A1 Earth sense; do not conflate it with A2 life-and-experiences or B1 activity-domain senses."
+  },
+  "limitations": [
+    "Author-side source research only; not independent verification.",
+    "Cambridge and Oxford records were retrieved as search extracts; no claim of physical/manual dictionary-page inspection.",
+    "Oxford A1 is headword/POS list evidence, not a complete exact-sense CEFR certification.",
+    "No reviewer identity, signature, approval or editorial-hold change.",
+    "Historical WordNet provenance and exhaustive named-entity screening remain incomplete."
+  ]
+}
