@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parents[2]
 S=ROOT/"draft/CEFR-1000-PROVISIONAL-SHORTLIST.json"; T=ROOT/"draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json"; R=ROOT/"draft/CEFR-1000-AI-REVIEW-REGISTER.json"; P=ROOT/"draft/CEFR-1000-EVIDENCE-2026-12-02-B1-EARLY-TRANCHE-EXACT-SENSE-TRIAGE.json"
 PACKET_TASKS_SHA="2a4a098a23910ebdf56d1507fe69e5d822848477"
-CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
+CURRENT_TASKS_SHA="65eba56ded2367065c69c0aaf7e7a07a5eff2d72"
 EXPECTED={"independent":("CEFR1000-B1-0402","B2"),"wonder":("CEFR1000-B1-0404","B1"),"clearly":("CEFR1000-B1-0406","A2"),"imagine":("CEFR1000-B1-0408","B1"),"cancer":("CEFR1000-B1-0410","B1"),"protect":("CEFR1000-B1-0421","B1"),"secret":("CEFR1000-B1-0422","B1"),"address":("CEFR1000-B1-0423","A1"),"learning":("CEFR1000-B1-0425","B2"),"anyway":("CEFR1000-B1-0426","A2")}
 FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
 def read(p): return json.loads(p.read_text(encoding="utf-8"))
