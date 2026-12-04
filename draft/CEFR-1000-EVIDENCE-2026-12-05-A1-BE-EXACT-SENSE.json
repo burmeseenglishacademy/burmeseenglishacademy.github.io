@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "task_id": "CEFR1000-A1-0003",
+  "headword": "be",
+  "level": "A1",
+  "part_of_speech": "verb",
+  "observed_on": "2026-12-05",
+  "evidence_provenance": "Author-side source research using Cambridge Learner's Dictionary search result and retrieved grammar/word-list results observed 2026-12-05. Not independent review; one dictionary page could not be opened directly.",
+  "selected_sense": "Main verb used to describe or identify a person or thing, including qualities, states, identity or occupation; a distinct A1 existential there-be construction is also documented by Cambridge Learner's Dictionary.",
+  "cefr_evidence": [
+    {
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/be?q=be_1",
+      "observation": "Cambridge Learner's Dictionary search result explicitly labels the main-verb description sense A1; separately labels there is/there are existence A1 and position A1. It labels auxiliary be with a present participle for continuing actions A2. The page could not be opened directly in this run; evidence is the returned search extract.",
+      "access": "search result; direct open unavailable"
+    },
+    {
+      "source": "https://dictionary.cambridge.org/us/dictionary/english/be?q=be_1",
+      "observation": "Cambridge English Dictionary search result labels the description sense A1 [L], with examples for quality, state, identity and occupation. This is a dictionary CEFR label for the selected sense, not a claim that every construction with be is A1.",
+      "access": "search result"
+    },
+    {
+      "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+      "observation": "Oxford 3000 places be as verb and auxiliary verb in its A1 list. This corroborates headword/POS inclusion only; it does not assign every sense or construction to A1.",
+      "access": "retrieved search result"
+    },
+    {
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/be-",
+      "observation": "Cambridge Grammar distinguishes be as a main verb (qualities, identity, jobs, age, relationships, place, time) from auxiliary be used for continuous forms and passive voice. Grammar evidence, not an independent CEFR label.",
+      "access": "retrieved search result"
+    },
+    {
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-be",
+      "observation": "British Council labels the introductory be page beginner and shows present-simple forms, questions, negatives and linking-verb complements. Beginner is not treated as a formal A1 CEFR certification; its page also separates intermediate continuous/passive material.",
+      "access": "retrieved search result"
+    }
+  ],
+  "cross_level_risks": [
+    "Do not transfer the A1 main-verb description/existence/position labels to all uses of be: Cambridge Learner's Dictionary labels auxiliary be + present participle for continuing actions A2.",
+    "Keep main verb be distinct from auxiliary be in continuous and passive constructions; the same spelling has different grammatical functions.",
+    "Do not treat the Oxford 3000 headword-level A1 placement as proof that every sense or multiword construction is A1.",
+    "Myanmar often omits an overt copula in present-tense nominal/adjectival clauses; ဖြစ်သည် or ရှိသည် is not a fixed one-to-one translation in every example. Distinguish identity/quality from location/existence in explanations."
+  ],
+  "english_definition_assessment": "The shortlist definition 'To exist or to have a particular quality or identity.' combines two useful A1 main-verb functions but should not imply that be has only these meanings. Cambridge directly supports description/identity and separately documents existence and position. Auxiliary uses require separate level/sense treatment.",
+  "myanmar_candidate": "လူ သို့မဟုတ် အရာဝတ္ထုတစ်ခု၏ အမည်၊ အမျိုးအစား၊ အရည်အသွေး သို့မဟုတ် အခြေအနေကို ဖော်ပြရာတွင် သုံးသော ကြိယာ။ အချို့ဝါကျများတွင် မြန်မာဘာသာ၌ သီးခြားကြိယာတစ်လုံး မလိုအပ်နိုင်ပါ။",
+  "myanmar_caveat": "Unreviewed explanatory candidate. Fluent Myanmar reviewer should check whether the grammar explanation is natural and whether separate examples are needed for identity, quality, location and existence. Avoid translating every be as ဖြစ်သည် or ရှိသည်.",
+  "current_example": "I want to be a teacher.",
+  "current_example_assessment": "Grammatical and relevant to identity/occupation, but the infinitive follows want and may introduce an additional construction. A simpler present-simple example would isolate basic copular be more directly.",
+  "original_example_candidates": [
+    {
+      "sentence": "Mya is a teacher.",
+      "grammar": "Present simple; singular proper-name subject + third-person singular be + singular occupational noun phrase.",
+      "teaching_value": "Shows identity/occupation with the article required before a singular job noun."
+    },
+    {
+      "sentence": "The keys are on the table.",
+      "grammar": "Present simple; plural subject + are + prepositional phrase.",
+      "teaching_value": "Shows location and plural agreement; should be treated as a distinct A1 position use."
+    }
+  ],
+  "editorial_decision": "Research lead only. No shortlist wording, example, CEFR level or review flag changed.",
+  "limitations": [
+    "No independent human review; no reviewer identity or signoff.",
+    "Cambridge Learner's Dictionary page was not directly accessible; its A1 labels are recorded from the returned search extract.",
+    "No exhaustive historical WordNet lineage audit.",
+    "No exhaustive named-entity/canonical-form screen.",
+    "No complete cross-level audit across all 1,000 tasks.",
+    "Myanmar candidate requires fluent human review.",
+    "CEFR labels are publisher dictionary sense labels, not a universal standard assigning one level to every use of a headword."
+  ]
+}
