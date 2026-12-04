@@ -1135,18 +1135,18 @@
       "shortlist_example": "Despite his senior position, the director remained affable with new staff.",
       "source_name": "Cambridge Dictionary",
       "source_url": "https://dictionary.cambridge.org/dictionary/english/affable",
-      "source_observed_on": "2026-11-30",
+      "source_observed_on": "2026-12-04",
       "exact_sense_summary": "An adjective meaning friendly and easy to talk to.",
       "source_cefr_label": null,
       "alternate_senses": [],
-      "evidence_status": "C1_CHALLENGED_BY_OXFORD_PERSONAL_QUALITIES_C2_TOPIC_TAG",
+      "evidence_status": "UNLABELLED_CAMBRIDGE_SENSE_WITH_OXFORD_C2_TOPIC_LIST_CHALLENGE",
       "editorial_observations": [
         "The cited page supports the adjective meaning but does not display an explicit CEFR band in the consulted entry.",
         "C1 is not substantiated by this page; formal/advanced impression must not substitute for a CEFR source.",
         "The Burmese meaning ဖော်ရွေပြီး စကားပြောဆက်ဆံရလွယ်ကူသော is semantically plausible; native review remains pending.",
         "The example is understandable; affable towards new staff may be more idiomatic than affable with new staff, subject to human review."
       ],
-      "provenance": "Cambridge publisher-owned search-indexed extract retrieved on 2026-11-30. Direct page inspection was not achieved; two representative Cambridge English-page opens returned HTTP 403. This is an author-side research lead only, not a direct publisher receipt or independent review.",
+      "provenance": "Cambridge Learner's and Cambridge Dictionary search-indexed publisher extracts retrieved 2026-12-04; no CEFR label visible in those extracts. Oxford Learner's Dictionaries Personal qualities topic-list extract identifies affable adjective with C2, observed 2026-12-04; treat as a publisher challenge, not proof of universal lexical level. Direct page inspection not claimed. Author-side research only, not independent review.",
       "independent_review_status": "NOT_REVIEWED",
       "independent_approval": false,
       "source_observation_type": "SEARCH_INDEXED_PUBLISHER_EXTRACT",
@@ -1154,26 +1154,53 @@
       "secondary_source_context": {
         "source": "Oxford Learner's Dictionaries Personal qualities topic dictionary",
         "level": "C2",
-        "type": "PUBLISHER_TOPIC_DICTIONARY_HEADWORD_POS_CEFR_TAG_REQUIRES_HUMAN_ADJUDICATION",
-        "observed_on": "2026-12-01",
+        "type": "TOPIC_DICTIONARY_HEADWORD_POS_CEFR_TAG_REQUIRES_ADJUDICATION",
+        "observed_on": "2026-12-04",
         "url": "https://www.oxfordlearnersdictionaries.com/topic/personal-qualities",
-        "note": "The topic page displays affable adjective with a C2 marker. This is a publisher CEFR-tagged topic-list lead for the exact headword/POS and directly challenges C1. The prior interpretation that this was only a non-headword topic label is withdrawn; a human reviewer must adjudicate the topic-list label's relation to the core Oxford 3000/5000 lists."
+        "note": "Exact headword/POS C2 tag challenges provisional C1; must be adjudicated against core list and exact sense."
       },
       "additional_source_observations": [
+        {
+          "publisher": "Cambridge University Press",
+          "source_name": "Cambridge Learner's Dictionary — affable",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/affable",
+          "observed_on": "2026-12-04",
+          "headword": "affable",
+          "part_of_speech": "adjective",
+          "cefr_label": null,
+          "evidence_scope": "EXACT_SENSE_MEANING_NO_VISIBLE_CEFR_LABEL",
+          "access": "SEARCH_INDEXED_EXTRACT_DIRECT_PAGE_NOT_INSPECTED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "Meaning: pleasant and friendly; no CEFR label visible in retrieved extract."
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "source_name": "Cambridge Dictionary — affable",
+          "url": "https://dictionary.cambridge.org/dictionary/english/affable",
+          "observed_on": "2026-12-04",
+          "headword": "affable",
+          "part_of_speech": "adjective",
+          "cefr_label": null,
+          "evidence_scope": "EXACT_SENSE_MEANING_NO_VISIBLE_CEFR_LABEL",
+          "access": "SEARCH_INDEXED_EXTRACT_DIRECT_PAGE_NOT_INSPECTED",
+          "direct_page_inspection": false,
+          "independent_review": false,
+          "note": "Meaning: friendly and easy to talk to; no CEFR label visible in retrieved extract."
+        },
         {
           "publisher": "Oxford University Press",
           "source_name": "Oxford Learner's Dictionaries Personal qualities topic dictionary",
           "url": "https://www.oxfordlearnersdictionaries.com/topic/personal-qualities",
-          "observed_on": "2026-12-01",
+          "observed_on": "2026-12-04",
           "headword": "affable",
           "part_of_speech": "adjective",
           "cefr_label": "C2",
-          "source_excerpt": "affable adjective — C2",
-          "evidence_scope": "TOPIC_DICTIONARY_HEADWORD_POS_CEFR_TAG_NOT_OXFORD_3000_5000_CORE_LIST",
-          "access": "SEARCH_RESULT_VISIBLE_DIRECT_PAGE_NOT_OPENED",
+          "evidence_scope": "TOPIC_DICTIONARY_HEADWORD_POS_CEFR_TAG_NOT_EXACT_SENSE_CEFR",
+          "access": "SEARCH_INDEXED_EXTRACT_DIRECT_PAGE_NOT_INSPECTED",
           "direct_page_inspection": false,
           "independent_review": false,
-          "note": "The Oxford topic page shows the exact headword/POS with C2. Cambridge supports the meaning but shows no CEFR label in the consulted entry. Treat C2 as a strong publisher challenge to provisional C1, not as independent approval."
+          "note": "C2 topic-list headword/POS tag; significant challenge to C1 but requires human adjudication."
         }
       ]
     },
