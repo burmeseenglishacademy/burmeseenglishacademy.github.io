@@ -41,3 +41,15 @@ Do not silently change the frozen shortlist or move the entry to A1. Record this
 ## Provenance anchor
 
 Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
+
+
+
+## Fresh publisher extract re-check — 2026-12-04
+
+A fresh Cambridge Learner's Dictionary publisher extract now exposes the exact level split in one entry:
+
+- https://dictionary.cambridge.org/dictionary/learner-english/world — **A1** “the Earth and all the people, places, and things on it”; **A2** “your life and experiences”; **B1** the people/things involved in an activity or subject.
+- https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr — Oxford states that CEFR grades language skills rather than individual vocabulary items; its Oxford 3000/5000 lists are aligned to CEFR as learner guidance.
+- https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000 — explains the Oxford 3000 and Oxford 5000 list scope and selection.
+
+This strengthens the cross-level sense distinction: the frozen A2 entry's Earth definition/example is Cambridge A1; A2 belongs to the separate “your life and experiences” sense. The A2 placement remains challenged, not silently corrected. Search-result publisher extracts are recorded as such; this is not independent verification.
