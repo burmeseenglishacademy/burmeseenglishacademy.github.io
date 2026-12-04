@@ -197,8 +197,14 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/the",
+        "https://dictionary.cambridge.org/dictionary/english/the",
+        "https://dictionary.cambridge.org/grammar/british-grammar/articles",
+        "https://www.oxfordlearnersdictionaries.co.uk/definition/english/the_1",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article"
+      ],
+      "source_observed_on": "2026-12-04",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
@@ -26586,6 +26592,14 @@
       "observed_on": "2026-12-04",
       "packet": "draft/CEFR-1000-EVIDENCE-2026-12-04-A1-YOU-ADDRESSED-PRONOUN.json",
       "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
+    },
+    {
+      "task_id": "CEFR1000-A1-0007",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-04-A1-THE-ARTICLE-EXACT-SENSE.json",
+      "packet_commit": "b45750d0d94a23976539b08b1f27caffb630e11e",
+      "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-04-A1-THE-ARTICLE-EXACT-SENSE.md",
+      "observed_on": "2026-12-04",
+      "author_side_only": true
     }
   ]
 }
