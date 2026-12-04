@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 ONLY",
+  "packet_id": "A1-AN-ARTICLE-EXACT-SENSE-2026-12-05",
+  "observed_on": "2026-12-05",
+  "evidence_type": "AUTHOR_SIDE_SOURCE_RESEARCH_NOT_INDEPENDENT_REVIEW",
+  "target": {
+    "task_id": "CEFR1000-A1-0002",
+    "headword": "an",
+    "level": "A1",
+    "part_of_speech": "article"
+  },
+  "source_observations": [
+    {
+      "publisher": "Cambridge University Press",
+      "resource": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/an",
+      "observation": "Search-index extract returned 2026-12-05; entry labels determiner sense A1 and defines it as used instead of 'a' before a following vowel sound; examples include an apple and an hour.",
+      "scope": "Exact selected learner-dictionary sense; search extract, not independent human review."
+    },
+    {
+      "publisher": "Cambridge University Press",
+      "resource": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/an",
+      "observation": "Search-index extract returned 2026-12-05; determiner use is labelled A1; separate suffix -an is a distinct lexical item and must not be conflated.",
+      "scope": "Exact determiner sense and POS distinction."
+    },
+    {
+      "publisher": "Cambridge University Press",
+      "resource": "English Grammar Today — A/an and the",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-and-the",
+      "observation": "Page content retrieved 2026-12-05; a/an are determiners before nouns; an is selected before vowel sounds, not vowel letters; examples include an apple and an hour, while a university begins with /j/.",
+      "scope": "Grammar corroboration; no CEFR label claimed."
+    },
+    {
+      "publisher": "British Council",
+      "resource": "The indefinite article: a and an",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article",
+      "observation": "Search-index extract returned 2026-12-05; resource labels itself beginner, explains singular count noun usage and sound-based a/an choice.",
+      "scope": "Pedagogical corroboration only; beginner is not asserted to equal CEFR A1."
+    },
+    {
+      "publisher": "Purdue OWL",
+      "resource": "Articles: A versus An",
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/articles_a_versus_an.html",
+      "observation": "Search-index extract returned 2026-12-05; explains phonetic rather than spelling-based choice, including silent h and /j/ examples.",
+      "scope": "Independent grammar corroboration; not CEFR evidence."
+    }
+  ],
+  "findings": {
+    "cefr": "Cambridge learner entry explicitly labels this determiner sense A1. The suffix homograph -an is not part of this task.",
+    "english_definition_risk": "Current shortlist wording 'when the next word starts with a vowel sound' is broadly serviceable but can be read as a spelling rule or a rule about the next orthographic token. The intended rule is phonological: use an rather than a before a vowel sound at the beginning of the following word in the noun phrase.",
+    "myanmar_candidate": "နောက်မှလာသော စကားလုံး၏ အစအသံသည် သရသံဖြစ်သည့်အခါ “a” အစား နာမ်စကားစုရှေ့တွင် သုံးသော article။",
+    "myanmar_risk": "“တစ်ခု၊ တစ်ယောက်” ဟု တိုက်ရိုက်ပြန်ဆိုခြင်းသည် မြန်မာရေတွက်စကားလုံးနှင့် အင်္ဂလိပ် article ကို တစ်ထပ်တည်းဟု ထင်မှတ်စေနိုင်သည်။ အဓိပ္ပါယ်ရှင်းပြရာတွင် article ၏ သဒ္ဒါလုပ်ဆောင်ချက်ကို ဦးစားပေးရန် fluent Myanmar reviewer လိုအပ်သည်။",
+    "examples": [
+      {
+        "sentence": "Nilar ate an orange.",
+        "analysis": "Original candidate; singular count noun phrase with an before initial vowel sound /ɒ/ or /ɔː/ depending on accent; simple past form is grammatical."
+      },
+      {
+        "sentence": "He waited for an hour.",
+        "analysis": "Original candidate illustrating silent h and vowel-initial /aʊə/; grammar is sound-based rather than letter-based."
+      },
+      {
+        "sentence": "She studies at a university.",
+        "analysis": "Contrast candidate: university begins with /j/ consonant sound, so a is required despite initial vowel letter."
+      }
+    ],
+    "cross_level": "No separate CEFR level is assigned to spelling-based heuristics. Preserve determiner POS and do not merge with suffix -an or nationality/derivational forms.",
+    "wordnet": "No WordNet synset, version or historical lineage inspected; provenance remains unresolved.",
+    "named_entities": "No exhaustive named-entity/canonical-form screening performed.",
+    "limitations": "Search-index extracts are recorded as such; Cambridge grammar page content was retrieved. These observations are author-side research leads, not independent review or approval."
+  },
+  "review_state": {
+    "english_definition": "PENDING",
+    "myanmar_meaning": "PENDING",
+    "original_example": "PENDING",
+    "exact_sense_cefr": "PENDING",
+    "pronunciation": "PENDING",
+    "named_entity": "PENDING",
+    "legacy_wordnet_provenance": "PENDING",
+    "cross_level_conflict": "PENDING",
+    "unsubstantiated_cefr_risk": "PENDING",
+    "reviewer_identity": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
