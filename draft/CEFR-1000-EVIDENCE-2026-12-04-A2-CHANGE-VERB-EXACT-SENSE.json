@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "project_scope": "USER-APPROVED CEFR-1000 ONLY; provisional research, not independent review or approval",
+  "observed_on": "2026-12-04",
+  "task_id": "CEFR1000-A2-0217",
+  "headword": "change",
+  "part_of_speech": "verb",
+  "selected_sense": "to make or become different",
+  "provisional_level": "A2",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "8fb630b6f75fa96262c249baf0afb794ec472169",
+  "shortlist_entry_snapshot": {
+    "english_definition": "To make or become different.",
+    "burmese_meaning": "ပြောင်းလဲသည်",
+    "example_sentence": "We need to change the meeting time.",
+    "editorial_hold": true,
+    "reviewed_english": false,
+    "reviewed_burmese": false,
+    "reviewed_example": false,
+    "reviewed_level": false,
+    "reviewed_pronunciation": false,
+    "release_approved": false
+  },
+  "publisher_evidence": [
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/change",
+      "observation_date": "2026-12-04",
+      "evidence_type": "retrieved publisher search-index extract",
+      "sense": "change verb (BECOME DIFFERENT), A2 [I or T]",
+      "extract": "to make or become different",
+      "scope": "Directly matches the selected provisional definition and verb sense; Cambridge separately labels a different exchange/replacement sense A1. Do not transfer A1 to the selected A2 sense."
+    },
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/change",
+      "observation_date": "2026-12-04",
+      "evidence_type": "retrieved publisher search-index extract",
+      "sense": "change verb (DIFFERENT), A2",
+      "extract": "to become different, or to make someone or something become different",
+      "scope": "Exact-sense corroboration for A2; same page separately labels the FROM ONE THING TO ANOTHER sense A1 and clothes/journey senses A2."
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/change_1",
+      "observation_date": "2026-12-04",
+      "evidence_type": "retrieved publisher search-index extract",
+      "sense": "become/make different; verb senses 1–4",
+      "extract": "to become different; to make somebody/something different; to pass from one state or form into another",
+      "scope": "Supports sense distinctions and natural usage; retrieved extract shows topic labels, not an explicit CEFR level for this exact sense. Topic label must not be misreported as a lexical CEFR grade."
+    }
+  ],
+  "editorial_assessment": {
+    "level": "Two Cambridge publisher resources independently display A2 for the selected become/make-different verb sense. This is useful source-backed support for the existing A2 placement, not an independent review or final CEFR certification.",
+    "english": "The provisional definition accurately captures the Cambridge A2 sense. It should not be broadened to include the separate A1 exchange sense without an explicit sense split.",
+    "myanmar": "ပြောင်းလဲသည် is a concise, natural general verb gloss. Context may require ပြောင်းသွားသည် (become different) versus ပြောင်းလဲစေသည် (cause something to change); the current example is causative/transitive in meaning, so ပြောင်းလဲရန်လိုသည် or အချိန်ကို ပြောင်းရန်လိုသည် may be more context-specific. Fluent Myanmar editorial review remains outstanding.",
+    "example": "We need to change the meeting time. is grammatical: need + to-infinitive; change + direct object. It selects the make-different sense and is a clear original-context sentence. It is acceptable as a provisional example, not independently approved.",
+    "cross_level": "Same headword has distinct Cambridge senses: A1 exchange/replace one thing with another; A2 make or become different; A2 clothes/journey senses. This is a polysemy distinction, not evidence that the A2 entry should be moved to A1.",
+    "named_entity": "No named-entity issue apparent for this common verb sense; exhaustive corpus/manifest screening not performed.",
+    "wordnet": "No historical WordNet synset or version lineage established; do not infer provenance from the modern headword alone."
+  },
+  "limitations": [
+    "Cambridge extracts were retrieved through search indexing; direct live page rendering was not independently confirmed in this run.",
+    "Oxford extract supplies sense and topic information but no explicit CEFR grade for this exact sense.",
+    "Evidence collection is author-side research, not independent human review.",
+    "No reviewer identity, signature, review flag or approval was added."
+  ],
+  "release_effect": "NONE; editorial_hold remains true; all review dimensions remain pending; release_approved remains false."
+}
