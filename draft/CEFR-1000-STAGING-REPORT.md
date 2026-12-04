@@ -2908,3 +2908,8 @@ Push-triggered runs associated with the research commits were checked:
 Inspected the documentary gate log for run 47426557470: it reports 14 evidence-note provenance failures, including missing 40-character source/provenance SHA fields and source-register observation-date/task-source mismatches. The frozen pins were not weakened and no approvals were inferred. The structural matrix for run 47426557414 was queued at inspection; no pass is claimed from queued jobs.
 
 Current inventory remains 200 written shortlist entries per level (1,000 total), 0 independently checked and 0 approved per level. All 1,000 remain on editorial hold. The `be` research is author-side only. The report and all new research remain on the staging branch; no main, production assets, lessons or IELTS bank were changed.
+
+
+### Log-level result for A1 `be` research JSON run
+
+[Run 47426547266](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47426547266) completed with overall **failure**. Its A1, A2, B1, B2 and C1 structural jobs all passed; the adversarial fail-closed tests and release-preflight default-deny checks also passed. The sole failed job, “Fail-closed provisional review provenance”, reported 13 evidence-note provenance failures: earlier A1 notes lacked a required explicit “not independent signoff” statement and/or a 40-character source/provenance SHA, and the A1 family task source-register date/source-lead did not match. No approval was inferred. The `be` evidence JSON commit was covered by this run, but the notes, task update and later report commits were not. The current report commit has no associated push run returned at lookup time.
