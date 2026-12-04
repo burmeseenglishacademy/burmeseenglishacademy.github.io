@@ -2450,3 +2450,20 @@ A follow-up inspection found a defect not covered by the earlier wording-only un
 - [Affable evidence workflow](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/workflows/cefr-1000-affable-evidence.yml).
 
 A push-event workflow run was queried for the test commit and had not yet appeared at observation time; therefore this repair is **not yet CI-verified**. No test pass is claimed from source inspection alone. The shortlist and review-task frozen blob SHAs remain `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and `8fb630b6f75fa96262c249baf0afb794ec472169`. All review dimensions remain pending; no reviewer or approval fields were changed.
+
+
+## Additional C1 exact-sense research — signature (2026-12-04)
+
+Research packet added for `CEFR1000-C1-0804` (signature, handwritten-name noun):
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-SIGNATURE-B1-C1-PUBLISHER-CONFLICT.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-C1-SIGNATURE-B1-C1-PUBLISHER-CONFLICT.md`
+
+Cambridge Learner's Dictionary and Cambridge Dictionary search extracts explicitly label the selected noun sense B1. The Oxford 5000 by CEFR level PDF includes `signature n.` in its C1 list. Oxford's headword/POS list does not settle the exact sense-level difference. This is recorded as a material B1/C1 publisher conflict; the frozen C1 placement remains on editorial hold and has not been automatically changed. Observation date: 2026-12-04. Direct page inspection is not claimed for the search extracts.
+
+Bilingual/editorial notes: the current English definition is accurate but could state the communicative purpose of the handwritten name. The Myanmar `လက်မှတ်ရေးထိုးချက်` is understandable but formal; `လက်မှတ်` is a concise candidate for the selected sense and must be distinguished from the act `လက်မှတ်ရေးထိုးခြင်း`. The current imperative example is grammatical; an original alternative and grammar analysis are recorded in the packet. Fluent Myanmar and independent example review remain pending. No historical WordNet mapping or exhaustive named-entity screening is claimed.
+
+The two research files are included in the release-readiness workflow path filters (workflow update commit `1fcd2301f55a790f8dae3175824543d8e2fef71e`). No independent review or approval field was changed.
+
+### Latest observed CI limitation for prior affable evidence
+
+The affable evidence push commit `4bc5aa26f8f8d6e9c9df877086bc00d0baf2523f` has workflow run [47218280575](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47218280575), conclusion **failure**. The Jobs API returned an empty job list (zero jobs), so no test-level failure can be diagnosed from job logs. The new signature research workflow integration has not yet produced a verified run; its CI status is pending/not verified. Do not interpret zero jobs or historical successful structural runs as a pass for this change.
