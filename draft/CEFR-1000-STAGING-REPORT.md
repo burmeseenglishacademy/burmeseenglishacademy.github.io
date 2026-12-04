@@ -2935,3 +2935,21 @@ Research file commits: `d5921ea240caa3912b24828ff7c4c5b38cb3c83d` (JSON) and `6e
 Run [47426735766](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47426735766), push run #506 on base commit `ec7e06b09220a85a6f00d1e84039f9ba574061d7`, concluded **failure**. A1–C1 structural jobs reported success where completed; multiple author-side research-integrity jobs failed, including A1 food/animal, A1 article/copula/first-person, A1 home/room, A1 locomotion and multiple A2/B1 provenance audits. One B1 structural job was still in progress in the job snapshot. This is not a green workflow. Job-log retrieval returned GitHub 404, so failure causes were not inferred or repaired from unavailable logs.
 
 **Inventory unchanged:** A1–C1 written 200 each; independently checked 0 each; independently approved 0 each; editorial hold 1,000/1,000. This source packet does not change the shortlist or any approval flag.
+
+
+## 5 December 2026 — A1 home, food and family exact-sense triage
+
+Added an author-side nine-record research packet for existing A1 tasks **goodbye, water, food, home, mother, father, school, student, thank**:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-HOME-FOOD-FAMILY-EXACT-SENSE-TRIAGE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-HOME-FOOD-FAMILY-EXACT-SENSE-TRIAGE.md`
+
+Official Cambridge Learner's Dictionary search results label the selected senses of goodbye, water (liquid), food, home (living/belonging place), mother (female parent), father (male parent), school (educational place) and student (learner) A1. The same results distinguish A2 senses for water (sea/river area) and school (time spent at school). Cambridge Dictionary results corroborate selected food, parent and water noun senses. **thank** is a material conflict: Cambridge Learner's Dictionary labels the transitive gratitude verb A2, while the provisional shortlist places it at A1. No automatic level change was made; the task remains on hold for independent adjudication.
+
+Bilingual/editorial observations include water countability and plural waters, food C/U variation, home versus house, school place versus school-time meaning, mother/father parent nouns versus capitalised title/other POS uses, and UK student versus pupil usage. Original example candidates were recorded for reviewer consideration; no shortlist content was changed.
+
+The nine corresponding review tasks received publisher URLs and observation date 2026-12-05. All English, Myanmar, example, exact-sense/CEFR, pronunciation, named-entity, WordNet, cross-level and unsubstantiated-CEFR reviews remain pending; reviewer identities/signatures remain empty; approvals remain false. This is author-side research, not independent verification. No WordNet mapping or exhaustive named-entity screening is claimed.
+
+Commits: evidence JSON `e300018b0d50316b0c1569b08cc77a75333f588d`; notes `9e913cdfd57bda33386396d98f4f2d625b0c6ce5`; review-task evidence update `0ce466892104b64b519a51766eef3c2fdb427148`.
+
+The frozen shortlist and task manifests were verified before the update: exactly 1,000 entries/tasks, 200 per level, unique headwords 1,000, all 1,000 editorial holds, zero review flags set and zero approvals. This research does not change those counts. CI for the new commits must be inspected separately; no pass is inferred from a push or from older runs.
