@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-04 (A2 `world` Earth-sense/A1 conflict research added; CI pending)
+**Latest update:** 2026-12-04 (A2 `change` exact-sense packet added; focused audit/tests passed; release workflow still fails before creating jobs)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -2541,3 +2541,21 @@ At the latest check, no push workflow run or commit status was returned for that
 - Corrected test root to `parents[1]` in commit `760651d46e2fb6c29b8078be6d7c47115721cf47` (test file only; no shortlist, review-task, hold, or approval changes).
 - Follow-up release-readiness run [47273493933](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47273493933) completed with failure and zero jobs. It does not verify the repair. The isolated A2 workflow has not yet produced a verifiable successful run for the repaired commit.
 - Structural status and all release blockers remain unchanged. All 1,000 shortlist entries remain on editorial hold; independent checks 0/1,000; independent approvals 0/1,000. Do not treat the repair commit as a passing test.
+
+
+## A2 `change` exact-sense research — 4 December 2026
+
+Task `CEFR1000-A2-0217` was checked against current Cambridge Learner's Dictionary and Cambridge Dictionary extracts, Oxford's CEFR wordlist extract and Oxford's CEFR methodology page. The selected provisional sense (“to make or become different”) is explicitly A2 in both Cambridge sources. Oxford's searchable list places `change v.` at A1 but the extract is headword/POS-level, not sense-specific. Cambridge separately labels the exchange/replace verb sense A1, and other senses at A2/B1. Preserve the distinction; do not conflate the A1 exchange sense with the selected A2 different/make-different sense. The current example “We need to change the meeting time.” is grammatical and selects the transitive A2 sense. Myanmar `ပြောင်းလဲသည်` is a concise gloss; fluent Myanmar register review remains pending.
+
+Evidence packet: `draft/CEFR-1000-EVIDENCE-2026-12-04-A2-CHANGE-EXACT-SENSE.json` and companion Markdown. Sources observed 2026-12-04: [Cambridge Learner's](https://dictionary.cambridge.org/dictionary/learner-english/change), [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/change), [Oxford 3000/5000](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000), [Oxford CEFR methodology](https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html). Cambridge/Oxford dictionary observations are search extracts; no manual page inspection is claimed. No shortlist, review-task or approval fields were changed.
+
+- Research JSON commit: `177bc853b01c9f83c928f5af4b8e067c2bcdd573`
+- Research notes commit: `cd04140e1a7a563578234e0d98c0c9ee03ff3282`
+- Read-only audit commit: `effc4d73a609fcf80e9e8a542de76c4606defcdf` (includes corrected exact pin to the pre-existing review-task URLs)
+- Regression tests commit: `7c5b3ef50622a1985377bf936653a78122e73f45`
+- Focused workflow commit: `c75bd46d7e0c8c57f1f9865e209af99908c38932`
+- Focused audit/test run [47277205024](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277205024): **success**; job `a2-change-evidence-integrity` completed successfully.
+- Earlier focused run [47277170694](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277170694) failed because the audit initially assumed the task already contained four source URLs. Its log identified the incorrect assertion; the audit was corrected to assert the two actual pre-existing task URLs without mutating the review register. The corrected run passed.
+- Main release-readiness run [47277203199](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277203199) still failed with zero jobs created. This is not a pass and requires separate workflow-level diagnosis.
+
+The focused success verifies only this packet's source/task pins, read-only audit, regression tests and hold state. It is not a release gate or independent review.
