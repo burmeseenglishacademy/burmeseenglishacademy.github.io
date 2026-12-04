@@ -25,3 +25,7 @@ The selected transitive plan/system sense is supported by Cambridge and Oxford a
 - **Named entities:** exhaustive screening not performed.
 
 No shortlist text, task review dimensions, reviewer identity, signature, approval or editorial-hold field was changed.
+
+## Provenance anchor
+
+Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
