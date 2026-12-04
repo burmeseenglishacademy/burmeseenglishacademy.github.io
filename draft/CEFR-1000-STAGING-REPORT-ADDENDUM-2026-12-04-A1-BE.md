@@ -64,3 +64,16 @@ The canonical review-task file remains 1,000 tasks, 200 per level, with 0 approv
 - Confirmed production deployment: **not performed**.
 
 No main-branch write, merge, publication, deployment, production-asset edit, or approval-field change was performed. This addendum is a staging research/status record only.
+
+
+## Follow-up provenance repairs (2026-12-04)
+
+The fresh push run for the report addendum was [47314375791](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314375791). Its documentary job failed because the shared evidence-note test still hard-coded the prior date set and rejected the newly valid 2026-12-04 observation. The five-level structural run [47314375812](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314375812) was queued at inspection; the separate staging structural run [47314375909](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314375909) had A1/A2 structural jobs pass, while its provisional provenance job failed on the same date assertion. The independent evidence gate [47314375831](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47314375831) successfully asserted that authenticated evidence is missing; this is a deny-by-default check, not release approval.
+
+Applied narrow staging-only repairs:
+- `tests/test_cefr1000_evidence_notes.py`: permit the legitimate 2026-12-04 observation date while retaining the per-task source/date matching assertions — commit `3916880cc08bac7048a442d725eb87bc92a6425f`.
+- A1 locomotion current task blob pin updated to the actual canonical task blob SHA — `5072f7e6f3c0b329aeaa6189d0291361a3235cc3`.
+- A1 education/social current task blob pin updated to the actual canonical task blob SHA — `4b70e31beaf86e0d3ece103fc2bdd12d222e7220`.
+- A2 lexical-conflict current task blob pin updated to the actual canonical task blob SHA — `3241481dbad13e3756a3cc9ffcc86971126d5221`.
+
+These changes update only author-side test/audit provenance. They do not rewrite the frozen task file, relax reviewer/signoff requirements, or change any approval. The A1 foundational and article/copula failures and remaining stale task-SHA checks still require diagnosis. No follow-up run for these four repair commits has yet been verified; do not infer a CI pass.
