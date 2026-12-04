@@ -2712,3 +2712,23 @@ The current definition is broadly accurate but underspecified. A Myanmar explana
 The review task now carries source URLs and observation date only. Review dimensions remain PENDING; reviewer identity/signature remain empty; approval remains false; editorial hold remains true. Historical WordNet mapping and named-entity screening are not claimed.
 
 This packet is author-side evidence, not independent verification or approval.
+
+
+## Additional substantive A1 research — 'we' exact-sense distinction (2026-12-04)
+
+Added author-side evidence for `CEFR1000-A1-0006`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-WE-PRONOUN-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-WE-PRONOUN-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary and Cambridge Dictionary explicitly label the ordinary first-person plural subject sense (speaker plus at least one other person) A1, while the generic people-in-general sense is separately B1. The entries also distinguish informal `we` used for `you` and formal royal `we`; neither is the selected A1 sense. Oxford 3000 lists `we` as an A1 pronoun, used only as headword/POS corroboration. Cambridge Grammar clarifies that `we` always includes the speaker but does not necessarily include the listener. All observations are dated 2026-12-04 and recorded as search-index extracts.
+
+The current English definition is broadly accurate but may imply a fixed speaker-plus-group relation without clarifying listener inclusion. A Myanmar explanatory candidate was recorded; register and gendered pronoun choices need fluent review. The current example is grammatical. An original two-sentence candidate explicitly establishes the group before using `we` anaphorically. The shortlist was not altered.
+
+The review task now has four source URLs and observation date 2026-12-04. Its English, Myanmar, example, exact-sense/CEFR and pronunciation reviews remain pending; reviewer identity/signature remain null; approval remains false; editorial hold remains true. Historical WordNet is not mapped and named-entity screening is not completed.
+
+Commits on this branch:
+- Research JSON: `6fffead09e06b3709ffca20c975b45dd8709f86e`
+- Editorial notes: `2334c0a892dcb2542bc800c73cfae3dec0447fc7`
+- Review-task source pointer: `9ee1f57e92c1fe40430017f6483f4627253adaa9`
+
+This packet is author-side evidence only, not independent verification or approval. No CI pass is claimed for this new packet until a run tied to its commits completes and its job conclusions/logs are inspected.
