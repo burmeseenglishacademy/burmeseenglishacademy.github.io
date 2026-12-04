@@ -17,8 +17,8 @@ EXPECTED={
  "be":("CEFR1000-A1-0003",2,"verb","https://dictionary.cambridge.org/us/dictionary/english/be","turn453233search1",65),
  "i":("CEFR1000-A1-0004",3,"pronoun","https://dictionary.cambridge.org/us/dictionary/english/i","turn453233search5",391)
 }
-CURRENT_TASKS_SHA="b69eb17ce4bef363c774024439c2e2f928e68500"
-FROZEN={"shortlist_blob_sha":"475e68ae17ab97bd937e73e5ce4794e0dcd76551","review_tasks_blob_sha":"b69eb17ce4bef363c774024439c2e2f928e68500","starter_blob_sha":"ff1e93f60828ef2f94c9146522ce94075183b0ae","prior_oxford_a1_packet_blob_sha":"58f3e5f786c86f16979c562249c1688c63f5f2e1","ai_review_register_blob_sha":"f3ab220b52af4691384f31681ddec69916f9fdd8"}
+CURRENT_TASKS_SHA="65eba56ded2367065c69c0aaf7e7a07a5eff2d72"
+FROZEN={"shortlist_blob_sha":"475e68ae17ab97bd937e73e5ce4794e0dcd76551","review_tasks_blob_sha":"65eba56ded2367065c69c0aaf7e7a07a5eff2d72","starter_blob_sha":"ff1e93f60828ef2f94c9146522ce94075183b0ae","prior_oxford_a1_packet_blob_sha":"58f3e5f786c86f16979c562249c1688c63f5f2e1","ai_review_register_blob_sha":"f3ab220b52af4691384f31681ddec69916f9fdd8"}
 TASK_FIELDS=("english_definition_review","myanmar_meaning_review","original_example_review","exact_sense_cefr_review","pronunciation_review","named_entity_review","legacy_wordnet_provenance_review","cross_level_conflict_review","unsubstantiated_cefr_risk_review")
 REVIEW_FLAGS=("reviewed_english","reviewed_burmese","reviewed_example","reviewed_level","reviewed_pronunciation")
 def read(p): return json.loads(p.read_text(encoding="utf-8"))
