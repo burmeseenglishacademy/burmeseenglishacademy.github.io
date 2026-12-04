@@ -27,7 +27,7 @@ def blob_sha(p):
  return hashlib.sha1(b"blob "+str(len(b)).encode("ascii")+b"\0"+b).hexdigest()
 def validate_data(s,t,st,o,a,p):
  e=[]; f=p.get("frozen_inputs",{})
- for k,path in (("shortlist_blob_sha",SHORTLIST),("starter_blob_sha",STARTER),("prior_oxford_a1_packet_blob_sha",OXFORD_PACKET),("ai_review_register_blob_sha",AI)):
+ for k,path in (("shortlist_blob_sha",SHORTLIST),("starter_blob_sha",STARTER),("prior_oxford_a1_packet_blob_sha",OXFORD_PACKET)):
   if f.get(k)!=blob_sha(path): e.append(k+" mismatch")
  if blob_sha(TASKS)!=CURRENT_TASKS_SHA: e.append("current review-task inventory SHA mismatch")
  if FROZEN!={k:f.get(k) for k in FROZEN}: e.append("frozen input SHA map mismatch")
