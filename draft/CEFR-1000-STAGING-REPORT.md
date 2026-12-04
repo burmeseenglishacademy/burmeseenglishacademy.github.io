@@ -2667,3 +2667,21 @@ The latest available full QA run before this report update is [47298251244](http
 
 The staging report update itself is not a test pass. New packet-specific CI integration has not yet been added or verified.
 
+
+
+## Additional A1 exact-sense research — “you” (4 December 2026)
+
+A dated author-side packet was added for review task `CEFR1000-A1-0005`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-YOU-ADDRESSED-PRONOUN.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-04-A1-YOU-ADDRESSED-PRONOUN.md`
+
+Cambridge Learner's Dictionary search-index evidence distinguishes the A1 addressed-person/persons sense from a separate A2 “people generally” sense. Oxford's entry corroborates the addressed and generic uses but no CEFR label was observed there. Oxford's CEFR methodology cautions that CEFR grades language skills, not individual vocabulary items; its lists are learner guidance. The evidence URLs and observation date were attached to the review task. The current A1 example “You are my friend.” is grammatical; “Could you help me, please?” is recorded as an original alternative for reviewer consideration. The Myanmar note flags register, politeness, number and pronoun omission rather than claiming a single fixed equivalent.
+
+Commits: packet `1a5e57f6c052b8b742fca14162d4c73a50be5a8b`; notes `d22a6801cc09acb4e30352d610fa47ef05063cb7`; review-task evidence pointer `00892d278a34fb4d80a80a18bfb92b811e6483ab`.
+
+This is author-side source triage only. The task remains `PENDING_INDEPENDENT_REVIEW`; English, Myanmar, example, exact-sense/CEFR and pronunciation reviews remain pending; reviewer identity/signature are null; approval is false; editorial hold is unchanged. No WordNet lineage or exhaustive named-entity screening is claimed.
+
+## Current evidence boundary
+
+The shortlist snapshot remains 1,000 written entries, 200 per level, and 0 independently approved. No new CI run has been counted as passing merely because files were committed. Final George/Emma generation and real listening, final-manifest browser/mobile regression, physical iPhone Safari evidence, measured Pages hosting headroom, production-preservation receipts and confirmed production deployment remain release blockers. Staging only; no merge, publication, main-branch change or deployment.
