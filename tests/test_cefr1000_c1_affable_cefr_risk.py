@@ -16,4 +16,8 @@ class AffableRiskTests(unittest.TestCase):
  def test_named_entities_not_claimed(self): self.assertIn("No exhaustive",self.p["editorial_findings"]["named_entities"])
  def test_not_independent(self): self.assertEqual(self.p["status"],"AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW")
  def test_observation_date(self): self.assertEqual(self.p["observed_on"],"2026-12-04")
+ def test_provenance_audit_accepts_packet_cefr_wording(self):
+  import subprocess, sys
+  result=subprocess.run([sys.executable,str(R/"scripts/qa/audit_cefr1000_c1_affable_cefr_risk.py")],capture_output=True,text=True)
+  self.assertEqual(result.returncode,0,result.stdout+result.stderr)
 if __name__=="__main__": unittest.main()
