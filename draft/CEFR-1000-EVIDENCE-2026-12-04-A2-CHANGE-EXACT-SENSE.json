@@ -1,0 +1,69 @@
+{
+  "schema": "bea.cefr1000.exact-sense-research.v1",
+  "project": "USER-APPROVED CEFR-1000 A1-C1",
+  "observed_on": "2026-12-04",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "65eba56ded2367065c69c0aaf7e7a07a5eff2d72",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "task_id": "CEFR1000-A2-0217",
+  "headword": "change",
+  "part_of_speech": "verb",
+  "shortlist_snapshot": {
+    "level": "A2",
+    "english_definition": "To make or become different.",
+    "burmese_meaning": "ပြောင်းလဲသည်",
+    "example_sentence": "We need to change the meeting time.",
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/change",
+      "observation": "The verb sense labelled DIFFERENT is explicitly A2: to become different, or to make someone or something become different. This is the selected shortlist sense.",
+      "cefr_label": "A2_FOR_DIFFERENT_SENSE",
+      "access": "Search-index extracted dictionary entry; observed 2026-12-04; direct page inspection not claimed."
+    },
+    {
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/change",
+      "observation": "The UK verb sense BECOME DIFFERENT is labelled A2 [I or T] and includes both intransitive change and transitive make-different uses.",
+      "cefr_label": "A2_FOR_BECOME_DIFFERENT_SENSE",
+      "access": "Search-index extracted dictionary entry; observed 2026-12-04; direct page inspection not claimed."
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries Oxford 3000/5000",
+      "url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+      "observation": "Searchable Oxford list extract places change verb at A1; this is headword/POS list placement and does not identify the selected DIFFERENT sense separately.",
+      "cefr_label": "A1_HEADWORD_POS_LIST_PLACEMENT",
+      "access": "Search result extract; observed 2026-12-04; sense-specific direct page inspection not claimed."
+    },
+    {
+      "publisher": "Oxford CEFR explanation",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+      "observation": "Oxford says CEFR describes learner language ability and its core vocabulary lists are aligned to CEFR as guidance; it cautions against treating a list level as a universal lexical-property label.",
+      "cefr_label": "METHODOLOGY_LIMITATION",
+      "access": "Search result extract; observed 2026-12-04."
+    }
+  ],
+  "editorial_findings": {
+    "english": "The existing definition selects the Cambridge A2 DIFFERENT verb sense. The example uses the transitive causative meaning: make the meeting time different.",
+    "proposed_english_definition": "To make something different, or to become different.",
+    "burmese": "ပြောင်းလဲသည် is a concise, natural general gloss. In this example, the object 'the meeting time' makes the transitive meaning clear; Myanmar wording should be reviewed for whether 'ပြောင်းလဲရန်' or 'အချိန်ကို ပြောင်းရန်' best matches the intended register.",
+    "grammar": "'We need to change the meeting time.' is grammatical: need + to-infinitive, with change as a transitive verb taking the object 'the meeting time'. The example selects the A2 make-something-different sense, not the A1 exchange-one-thing-for-another sense.",
+    "proposed_example": "The company plans to change its opening hours next month.",
+    "cefr": "Cambridge Learner's Dictionary and Cambridge Dictionary both explicitly label the selected DIFFERENT/BECOME DIFFERENT verb sense A2. Oxford's searchable list labels the headword/POS 'change v.' A1, but does not disambiguate the sense in that extract. Preserve the distinction: Oxford's A1 list entry is relevant conflicting headword/POS evidence, not sufficient to override the two Cambridge exact-sense A2 labels. A2 is provisionally better supported for this selected sense, subject to independent adjudication.",
+    "wordnet": "No historical WordNet version, synset ID, gloss lineage or mapping was collected. Historical provenance remains unresolved.",
+    "named_entities": "No exhaustive named-entity, proper-name, acronym, brand or homonym screen performed.",
+    "cross_level": "The headword has multiple CEFR-labelled senses: Cambridge Learner's labels the exchange/replace sense A1 and the become/make-different sense A2; clothing, journey and money senses are also A2; shop-return/exchange sense is B1. This packet concerns only the A2 DIFFERENT sense. Do not merge the A1 exchange sense into this record.",
+    "risk": "Oxford A1 headword/POS list placement conflicts with Cambridge's exact-sense A2 label. Keep the entry on editorial hold; do not convert this author-side assessment into independent approval."
+  },
+  "limitations": [
+    "Author-side source research only; not independent verification.",
+    "Cambridge and Oxford observations were search-result extracts; no manual page inspection claimed.",
+    "Oxford A1 is headword/POS list evidence, not a sense-specific classification.",
+    "No reviewer identity, signature, approval or editorial-hold change.",
+    "Historical WordNet provenance and exhaustive named-entity screening remain incomplete."
+  ]
+}
