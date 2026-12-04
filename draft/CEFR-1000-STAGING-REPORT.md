@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-04 (A2 `change` exact-sense packet added; focused audit/tests passed; release workflow still fails before creating jobs)
+**Latest update:** 2026-12-04 (A2 `change` focused CI passed; malformed release-workflow path indentation repaired; temporal/quantifier task-SHA pin reconciled; full workflow re-run pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -2559,3 +2559,14 @@ Evidence packet: `draft/CEFR-1000-EVIDENCE-2026-12-04-A2-CHANGE-EXACT-SENSE.json
 - Main release-readiness run [47277203199](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277203199) still failed with zero jobs created. This is not a pass and requires separate workflow-level diagnosis.
 
 The focused success verifies only this packet's source/task pins, read-only audit, regression tests and hold state. It is not a release gate or independent review.
+
+
+## Release-readiness workflow execution repair — 4 December 2026
+
+The recent release-readiness runs `47277203199` and `47277309178` failed with zero jobs. Inspection of `.github/workflows/cefr-1000-release-readiness.yml` found four path-filter entries (C1 neutral/alacrity evidence paths) accidentally indented beneath the top-level `concurrency` mapping instead of inside `on.push.paths`. This malformed workflow structure prevented GitHub Actions from creating jobs. The four entries were moved into the path filter and the workflow YAML structure restored in commit `fff1668d371ef585843caa4b62eec60caa83625c`.
+
+The corrected workflow [run 47277367230](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277367230) created **30 jobs**, proving the prior zero-job workflow parsing blocker was repaired. Its initial attempt had 18 failed jobs. The A2 temporal/quantifier audit log identified a stale review-task blob SHA (`b69eb17ce4bef363c774024439c2e2f928e68500`) while the actual current review-task blob is `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. The packet frozen input and audit constant were reconciled to the actual blob in commits `706f4a916b83c603629f656689bcfe2f77e054b9` and `e1a55eef85fda201da7dbae67c13df49a7ba20d7`. The failed run predates this correction and remains a failure; no retroactive PASS is claimed.
+
+Follow-up full workflow [run 47277447089](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277447089) is pending at report time. Four separate structural workflows for commit `706f4a916b83c603629f656689bcfe2f77e054b9` are queued: [47277433820](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433820), [47277433826](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433826), [47277433841](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433841), and [47277433851](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277433851). Their conclusions have not yet been observed. The A2 `change` focused workflow [47277205024](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47277205024) passed all three tests and its source-bound read-only audit on commit `effc4d73a609fcf80e9e8a542de76c4606defcdf`.
+
+This workflow repair and focused CI pass are staging safeguards only. They do not certify the full manifest, approve vocabulary or establish any audio, device, hosting or production gate.
