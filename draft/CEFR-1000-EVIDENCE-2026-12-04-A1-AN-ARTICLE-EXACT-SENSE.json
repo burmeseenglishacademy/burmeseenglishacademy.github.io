@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-AN-2026-12-04",
+  "created_on": "2026-12-04",
+  "observation_date": "2026-12-04",
+  "purpose": "Author-side source evidence and editorial triage only; not independent review or approval.",
+  "source_snapshot": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "65eba56ded2367062c249baf0afb794ec472d72",
+    "task_id": "CEFR1000-A1-0002",
+    "shortlist_entry": {
+      "word": "an",
+      "level": "A1",
+      "part_of_speech": "article",
+      "english_definition": "Used before one person or thing when the next word starts with a vowel sound.",
+      "burmese_meaning": "တစ်ခု၊ တစ်ယောက် (သရသံဖြင့်စသော စကားလုံးရှေ့တွင်)",
+      "example_sentence": "She has an apple."
+    }
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/an",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "determiner/article used instead of 'a' when the next word starts with a vowel sound",
+      "cefr_label": "A1",
+      "limitations": "The A1 label applies to this listed article sense; it does not certify every construction or all article grammar."
+    },
+    {
+      "source": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/an",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "determiner used instead of 'a' when the following word begins with a vowel sound",
+      "cefr_label": "A1",
+      "limitations": "Publisher entry corroboration; same publisher family as Cambridge Learner's Dictionary, not an independent second CEFR authority."
+    },
+    {
+      "source": "Cambridge Grammar — A/an and the",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "an is used before vowel sounds; spelling is not the deciding criterion (e.g. an hour; a university)",
+      "cefr_label": null,
+      "limitations": "Grammar corroboration only; no CEFR label claimed."
+    },
+    {
+      "source": "British Council LearnEnglish — The indefinite article: a and an",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article",
+      "observed_on": "2026-12-04",
+      "access_mode": "search-index extract",
+      "exact_sense": "beginner grammar: a/an with singular count nouns; an before vowel sounds; choice depends on sound rather than spelling",
+      "cefr_label": "Beginner (page label)",
+      "limitations": "Beginner is the resource's stated level, not an exact CEFR label for this individual headword."
+    }
+  ],
+  "editorial_analysis": {
+    "placement": "Cambridge explicitly labels the selected article sense A1. Retain A1 as a well-supported provisional placement, not an approval.",
+    "english_definition": "The shortlist wording is broadly accurate but can be more precise: 'Used before a singular countable noun when the next word begins with a vowel sound; it is the form of a.' Avoid implying that the next word must begin with a vowel letter.",
+    "myanmar_candidate": "နောက်ကလိုက်လာသော စကားလုံး၏ အစသံသည် သရသံဖြစ်လျှင် “a” အစား နာမ်ရှေ့တွင် သုံးသော article။",
+    "myanmar_note": "Do not translate 'an' as a separate Burmese numeral meaning 'one'. Burmese has no direct equivalent article; explain its grammatical function. Fluent Myanmar reviewer still required.",
+    "current_example": "She has an apple.",
+    "current_example_assessment": "Grammatical and natural; apple begins with a vowel sound. It does not expose the important spelling-versus-sound distinction.",
+    "original_example_candidate": "He waited for an hour.",
+    "example_grammar": "Correct: hour begins with a vowel sound because initial h is silent in this pronunciation. Contrast candidate 'She studies at a university.' where initial written u has a /j/ consonant sound and therefore takes a.",
+    "risks": [
+      "Do not teach 'an before vowel letters' as the rule.",
+      "Do not define it as simply 'one'; distinguish article function from Burmese numeral classifiers.",
+      "Pronunciation examples are accent-sensitive in detail; keep the selected British pronunciation source-bound.",
+      "Do not conflate article use before singular count nouns with plural or uncountable noun contexts."
+    ]
+  },
+  "provenance": {
+    "historical_wordnet": "NOT_MAPPED; no synset or version claim.",
+    "named_entity_screening": "NOT_COMPLETED; not materially applicable to this grammatical function word, but project-wide screening remains open.",
+    "cross_level_conflicts": "No conflicting CEFR label found in the sources captured for this selected article sense. This is not an exhaustive publisher survey.",
+    "unsubstantiated_cefr": "Cambridge A1 exact-sense label present; British Council beginner label is not treated as a CEFR equivalence.",
+    "author_side_only": true,
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
