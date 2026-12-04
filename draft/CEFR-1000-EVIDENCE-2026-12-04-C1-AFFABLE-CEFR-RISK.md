@@ -20,3 +20,8 @@ These are publisher search extracts observed on 2026-12-04; direct page inspecti
 - Historical WordNet lineage and exhaustive named-entity/homonym screening remain unperformed.
 
 **Status:** author-side research only. No independent review, reviewer signoff, approval or release-state change.
+
+
+## Provenance anchor
+
+Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
