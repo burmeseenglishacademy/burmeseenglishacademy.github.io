@@ -25,3 +25,7 @@ The current example, “Please add your signature at the bottom of the form,” 
 No historical WordNet synset/version mapping was verified. No exhaustive named-entity/canonical-form screen was performed. These are explicit gaps, not negative findings.
 
 **Decision:** retain C1 editorial hold; require human editorial adjudication of the B1/C1 publisher conflict. No shortlist level, review flag, reviewer identity, signature or approval field is changed.
+
+## Provenance anchor
+
+Observed 2026-12-04. Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Current review-task manifest Git blob SHA at the research refresh: `65eba56ded2367065c69c0aaf7e7a07a5eff2d72`. This is author-side research only, not independent verification or signoff.
