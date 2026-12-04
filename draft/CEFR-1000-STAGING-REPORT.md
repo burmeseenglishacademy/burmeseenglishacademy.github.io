@@ -2771,3 +2771,25 @@ The review task received source URLs and observation date only. All review dimen
 
 Research packet commit: `d3fcf6a764c40327691c112fb3b9d84a0a2505f7`. Review-task pointer commit: `7da51609fca61a47dbcf212b7aad598e161a68a7`.
 
+
+
+## 5 December 2026 run update — A1 `an` exact-sense evidence
+
+A dated author-side evidence packet was added for `CEFR1000-A1-0002` (`an`):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-AN-ARTICLE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-AN-ARTICLE-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search extract labels the selected determiner sense A1 and states that `an` is used instead of `a` before a following vowel sound. Cambridge Grammar content corroborates that the choice is based on sound rather than spelling: `an hour` but `a university`. British Council and Purdue OWL provide grammar corroboration only; their beginner/teaching labels are not treated as independent CEFR certification. Observation date: 2026-12-05. Search-index extracts and page retrieval are distinguished in the packet.
+
+Editorial risks recorded: avoid teaching `an` as a spelling-letter rule; distinguish the determiner from the separate suffix `-an`; the current Burmese gloss `တစ်ခု၊ တစ်ယောက်` may misleadingly equate an article with a Burmese classifier. A fluent Myanmar reviewer is still required. Original example candidates are `Nilar ate an orange.`, `He waited for an hour.`, and contrast `She studies at a university.`. No WordNet lineage or exhaustive named-entity review is claimed.
+
+The review task received only the source URLs and observation date. Every review dimension remains PENDING; reviewer identity remains null; approval remains false; editorial hold remains true.
+
+### Actual workflow evidence for previous branch head
+
+[Run 47366724421](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47366724421), head `e9e4e68ccab69c441b1f48f21df21838280846bc`: 44 jobs total, 14 success, 30 failure. The five level-specific structural jobs (A1, A2, B1, B2, C1) and whole-manifest structural job all concluded success. The author-side research-integrity failures include stale/frozen source-pointer or provenance mismatches and failing adversarial tests across A1, A2, B1, B2 and C1. The human evidence/production release gate failed closed, as expected without genuine signoffs. This is not an overall passing run. The newly added `an` packet was committed after this run and is not covered by it.
+
+Research commits: JSON `e8a3669edaee6b2d5e6a9967f0b531f461c49314`; notes `77c89e93993ec314847fd1d275ad68fbcd25e808`; task source pointers `1320af6ba6108a4fcc4441451e2546297ee3f7e7`.
+
+Current inventory remains 200 written at each of A1–C1 (1,000 total), with 0 independently checked and 0 independently approved at every level. All 1,000 remain on editorial hold. No audio listening, physical iPhone Safari QA, final-manifest browser/mobile signoff, measured Pages capacity, production-preservation receipt or deployment is evidenced. Staging only; do not publish.
