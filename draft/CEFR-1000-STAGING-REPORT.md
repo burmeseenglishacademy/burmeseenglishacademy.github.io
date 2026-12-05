@@ -3451,3 +3451,12 @@ The current English definition “Of a high quality or pleasant.” is serviceab
 
 The task received four source URLs and observation date 2026-12-06 only. All independent review dimensions remain PENDING, reviewer identity/signature remain null, approval remains false and editorial hold remains true. The provisional shortlist was not changed.
 
+
+## CI follow-up and A1 `good` research verification — 6 December 2026
+
+The A1 `good` packet and task evidence update are present on this staging branch. Research files: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-GOOD-EXACT-SENSE.json` and matching `.md`; task `CEFR1000-A1-0044`. Research JSON commit: `67cde82e71047a0100ad29341504441509c4f22d`; notes commit: `8fd99987e7da5b39dbc278f8154edade5edb430a`; task update commit: `360b4bada8a9b8c9ce025740bc256e607409375f`. The report itself was updated in a later commit; confirm its branch blob before relying on a report SHA.
+
+The task now has four source URLs observed 2026-12-06. Current source-lead tasks: A1 66, A2 16, B1 15, B2 23, C1 59; total 179. Across the full task register there are 441 URL references and 332 unique URLs. These remain author-side leads, not independent review. The shortlist remains unchanged at exactly 200 written entries per level.
+
+Latest previously inspected workflow run `47553592327` (not the new A1 good commit) has completed structural jobs A1–C1 **5/5 SUCCESS**. Research-integrity jobs are mixed: A2 exact-sense and C1 second-pass and C1 common-word checks succeeded; multiple older packet validators failed. Actual logs show frozen review-task SHA pin mismatches (e.g. A2 noun/function-word expected `b69eb17ce4bef363c774024439c2e2f928e68500`, observed `6314b3245eedc610b591af0aa4b10f5bb75075b6`; A1 food/animal validator also rejects the current task inventory SHA). B2 publisher-conflict tests additionally fail on an obsolete fixture shape (`packet_path` KeyError) and stale task SHA pin. These are genuine unresolved research-integrity failures; do not weaken validators or describe the overall run as passing. Run `47553550941` returned zero jobs and is not evidence of a successful check. No push run was returned for the later A1 good report commit at inspection time.
+
