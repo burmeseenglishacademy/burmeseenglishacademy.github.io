@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "project": "BEA user-approved CEFR 1000 A1-C1; staging only",
+  "observed_on": "2026-12-05",
+  "scope": {
+    "level": "A1",
+    "headword": "a",
+    "part_of_speech": "determiner",
+    "task_id": "CEFR1000-A1-0001",
+    "selected_sense": "indefinite article before a singular count noun, introducing one non-specific or first-mentioned person/thing"
+  },
+  "provenance": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_tasks_blob_sha": "654eda4aa868f33133533d0b2ab03629137c63d8",
+    "observation_method": "Publisher dictionary search result exposed full Cambridge Learner's Dictionary entry; British Council grammar reference content returned in indexed page extract. No claim of human-independent verification."
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge University Press",
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/a",
+      "observed_on": "2026-12-05",
+      "observation": "The determiner sense before a noun is explicitly labelled A1: one non-specific or not-previously-mentioned person/thing. Separate A1 ONE/EVERY-EACH/TYPE senses are also listed; A2 action-noun and paired-noun uses are separately marked A2. This is sense-level evidence, not blanket approval of every use of the form."
+    },
+    {
+      "publisher": "British Council",
+      "source": "LearnEnglish — The indefinite article: a and an",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article?page=1",
+      "observed_on": "2026-12-05",
+      "observation": "Beginner grammar reference: a/an with singular nouns when referent is not exactly known; use a before consonant sounds and an before vowel sounds; not used with plural or uncount nouns in this construction. Corroborates grammar boundaries, not a standalone exact CEFR certification."
+    },
+    {
+      "publisher": "British Council",
+      "source": "LearnEnglish — Articles: a, an, the",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+      "observed_on": "2026-12-05",
+      "observation": "A1/A2 grammar resource explains indefinite reference, first mention, singular count nouns and sound-based a/an choice. Resource spans A1 and A2; use only as grammatical corroboration."
+    },
+    {
+      "publisher": "BBC Learning English",
+      "source": "Grammar Challenge — Articles introduction",
+      "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_23_articles_intro_explanation.pdf#page=2",
+      "observed_on": "2026-12-05",
+      "observation": "Educational grammar material distinguishes indefinite and definite articles and describes first-mention reference; supporting grammar context, not exact CEFR word-level evidence."
+    }
+  ],
+  "editorial_analysis": {
+    "existing_english_definition": "Used before one person or thing when it is not specified.",
+    "definition_assessment": "Broadly aligned with the Cambridge A1 selected sense, but 'not specified' should be made explicit as not particular/unknown to the listener, rather than merely unnamed. It should not imply that every occurrence of a is indefinite.",
+    "myanmar_candidate": "နားထောင်သူ သို့မဟုတ် စာဖတ်သူအတွက် ဘယ်သူ၊ ဘယ်အရာကို ဆိုလိုသည်ဟု အတိအကျ မသတ်မှတ်ရသေးသော တစ်ဦးတစ်ခုကို ဖော်ပြသည့်အခါ singular countable noun ရှေ့တွင် သုံးသော article။",
+    "myanmar_caution": "မြန်မာဘာသာတွင် English indefinite article အတွက် တစ်လုံးတည်း အမြဲတမ်းတူညီသော article မရှိပါ။ အခြေအနေအလိုက် 'တစ်ယောက်/တစ်ခု' ဖြင့် အဓိပ္ပာယ်ဖော်နိုင်သော်လည်း အမြဲထည့်ပြန်ပါက သဘာဝမကျနိုင်ပါ။ Countability နှင့် first-mention nuance ကို လူသားဘာသာပြန်သူက စစ်ဆေးရန်လိုသည်။",
+    "example_candidate": "I saw a dog near the gate.",
+    "example_grammar": "Grammatical and self-contained: a dog is introduced as a non-specific singular count noun; near the gate provides a natural setting. The definite article the gate assumes a contextually identifiable gate, which is normal but should be considered in beginner teaching.",
+    "pronunciation": "Strong form /eɪ/, weak form /ə/ in ordinary unstressed use; a/an selection depends on the following sound, not spelling. Cambridge learner entry displays both strong and weak forms.",
+    "boundaries": [
+      "Do not collapse the separate A1 numerical 'one', distributive 'each/every', and type/classification uses into this single selected first-mention sense.",
+      "Cambridge labels some action-noun uses (e.g. take a look / have a wash) A2; do not use them as proof that the selected A1 sense is A2 or vice versa.",
+      "A/an alternation is phonological: a university but an hour. Do not define a as simply preceding a consonant letter.",
+      "Do not use a with plural or uncount nouns in the ordinary indefinite construction."
+    ],
+    "historical_wordnet": "No WordNet synset or historical lineage asserted; not researched in this packet.",
+    "named_entities": "No exhaustive named-entity/homonym screening asserted."
+  },
+  "decision": "RESEARCH_LEAD_ONLY_NOT_AN_APPROVAL",
+  "independent_review": {
+    "english": "PENDING",
+    "myanmar": "PENDING",
+    "example": "PENDING",
+    "exact_sense_cefr": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
