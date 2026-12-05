@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "project": "USER-APPROVED CEFR-1000 ONLY",
+  "packet_id": "2026-12-05-A1-SCHOOL-PLACE-SENSE",
+  "observed_on": "2026-12-05",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+  "review_tasks_blob_sha_before_this_packet": "1cd04905938fc9760d914cef157716213d3d2e25",
+  "review_tasks_commit": "04c57cbc8c8feb282d30e7aad4155b55b30b3d3d",
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0027",
+      "headword": "school",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "exact_sense_scope": "PLACE: a place where children go to be educated",
+      "source_observations": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/school",
+          "publisher": "Cambridge Learner's Dictionary",
+          "finding": "PLACE noun sense A1; TIME sense A2",
+          "access": "search-index result; retrieved 2026-12-05"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/school",
+          "publisher": "Cambridge English Dictionary",
+          "finding": "EDUCATION noun sense A1 [C or U]",
+          "access": "search-index result; retrieved 2026-12-05"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/school",
+          "publisher": "Cambridge Essential British English",
+          "finding": "PLACE noun sense A1; school-time sense A2",
+          "access": "search-index result; retrieved 2026-12-05"
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/school_1",
+          "publisher": "Oxford Advanced Learner's Dictionary",
+          "finding": "separates place sense from uncountable school-as-learning-period/institution sense; topic marker Buildings A1",
+          "access": "search-index result; retrieved 2026-12-05"
+        },
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr",
+          "publisher": "Oxford Learner's Dictionaries CEFR methodology",
+          "finding": "CEFR grades language skills; Oxford aligns core vocabulary lists as learner guidance, not a grade for every vocabulary item",
+          "access": "search-index result; retrieved 2026-12-05"
+        }
+      ],
+      "english_candidate": "A place where children go to be educated.",
+      "myanmar_candidate": "ကျောင်း။",
+      "example_candidate": "Our school is near my home.",
+      "editorial_observations": [
+        "The current definition 'A place where children learn.' is understandable but broader than the publisher's school/education sense; the revised candidate is more precise.",
+        "ကျောင်း is concise and natural for the place sense; the Burmese reviewer should confirm register and whether the target curriculum expects school-building or educational-institution emphasis.",
+        "The existing example is grammatical and selects a physical-place reading. 'Our school is near my house.' is a possible conversational alternative, not an asserted correction."
+      ],
+      "risks_and_limits": [
+        "Cambridge differentiates the A1 place sense from the A2 time/period sense; do not merge these.",
+        "Oxford topic marker is not treated as exact-sense CEFR proof.",
+        "No historical WordNet synset/version provenance has been established.",
+        "Named-school/entity and homonym screening remains incomplete.",
+        "Search-index extracts are not direct publisher-page inspection."
+      ],
+      "independent_review_status": "PENDING",
+      "reviewer_identity": null,
+      "reviewer_signed_at": null,
+      "approval": false,
+      "editorial_hold": true
+    }
+  ]
+}
