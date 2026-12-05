@@ -3165,3 +3165,27 @@ This run predates the new `book` packet and task update; it does not verify them
 | **Total** | **1,000** | **0** | **0** |
 
 All 1,000 remain on editorial hold. George/Emma complete audio generation and actual listening signoff, browser/mobile regression, physical iPhone Safari evidence, GitHub Pages hosting measurements, production asset preservation receipt and confirmed production deployment remain unverified. No production branch/assets were changed; no merge or publication.
+
+
+## Additional A1 exact-sense research — teacher (5 December 2026)
+
+Added author-side evidence packet for existing task `CEFR1000-A1-0028`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-TEACHER-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-TEACHER-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary labels the occupational count-noun sense A1 (“someone whose job is to teach in a school, college, etc.”); Cambridge general and Essential British entries corroborate the A1 label. Oxford's occupational definition and A1 Education/Jobs topic tags provide semantic/topic corroboration only, not a standalone exact-sense CEFR label. The current shortlist definition (“A person who helps students learn.”) is broader than the occupational sense. An editorial candidate is “A person whose job is to teach, especially in a school.” Myanmar candidate `ဆရာ၊ ဆရာမ` needs fluent human review for register, naturalness, gender inclusivity and school/college scope. Existing example “The teacher is friendly.” is grammatical but assumes an identifiable teacher; original candidate “Our teacher speaks slowly.” has correct present-simple agreement and a clear possessive determiner. No shortlist content or CEFR allocation was changed.
+
+Observation date: 2026-12-05. Source URLs are recorded in the packet and task `CEFR1000-A1-0028`. Search-index publisher extracts were used; direct independent human page verification is not claimed. No WordNet mapping or exhaustive named-entity clearance is claimed. All review dimensions remain PENDING, reviewer identity/signature null, approval false and editorial hold true.
+
+## Current status after this research
+
+| Level | Written | Independently checked | Approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+This research is an author-side evidence lead, not independent review. All 1,000 entries remain on editorial hold. Audio/listening, final browser/mobile regression, physical iPhone Safari, hosting measurements, production preservation and deployment remain release blockers.
