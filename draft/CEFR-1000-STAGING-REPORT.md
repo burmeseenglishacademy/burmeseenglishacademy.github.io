@@ -3313,3 +3313,18 @@ A fresh parse of the current review-task register finds 200 tasks per level and 
 The current shortlist independently parses to exactly 200 entries and 200 unique (case-folded headword + POS) pairs in each of A1, A2, B1, B2 and C1. This is a structural snapshot only; it does not establish approved-manifest status or independent lexical review.
 
 **Current inventory remains:** A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. All 1,000 remain on editorial hold. No production deployment is authorised until all required independent, audio, browser/mobile, physical iPhone, hosting and preservation gates are genuinely evidenced.
+
+
+## Actual Actions inspection — run 47522825012 (5 December 2026)
+
+For report commit `4474015d2c732fb6aaa81698ecf758e79e982f00`, the fail-closed QA workflow `47522825012` was inspected at job and log level. At inspection it remained in progress with many jobs queued. Completed results included:
+- B1 foundational exact-sense research integrity: SUCCESS.
+- C1 publisher-level/exact-sense conflict integrity: FAILURE — tests report stale current review-task blob SHA and post-research task SHA assertions.
+- B1 early-tranche source/AI-HOLD integrity: FAILURE — packet-era/current shortlist-task SHA boundary assertion.
+- A2 foundational noun/polysemy integrity: FAILURE — pinned task blob SHA mismatch (24 tests passed before the audit step failed).
+- C1, B1 and A2 failures are frozen-input/provenance pin mismatches; do not relax the assertions or infer any lexical approval.
+- A1 common-verb audit and A1/A2/B1/B2/C1 structural jobs were still queued at inspection; B2 third-tranche audit was in progress. No overall workflow success is claimed.
+
+Earlier run `47522799856` for the new A1 `on` packet commit `986d548618c17c7ff344bbcd2fddc63704fd3682` had all five A1–C1 structural jobs SUCCESS and adversarial/default-deny jobs SUCCESS, but its evidence-note provenance job FAILED. Its log initially identified the new `on` note as missing a 40-character source/provenance SHA; that note was subsequently amended with the frozen shortlist SHA and explicit non-independent scope in commit `7484c39238beeccac29639eaf30a49de8d27205c`. No rerun confirming that note-level repair has yet been observed. The same failed validator identified historical missing SHA/date/non-independent-scope metadata and source-register date mismatches for A1-0021 and A1-0024; these remain open.
+
+Run `47522802855` documentary-launch-gate FAILED with 21 provenance failures, including the above historical issues and the original A1 `on` note's missing SHA. Run `47522802906` SUCCESS only for the negative assertion that authenticated independent evidence is absent; this is fail-closed behaviour, not approval. Run `47522825012` was still in progress when this report snapshot was prepared.
