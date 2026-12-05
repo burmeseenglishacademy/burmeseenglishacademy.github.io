@@ -45,7 +45,7 @@ The AI-reviewed first-release choice removes independent human vocabulary review
 [AI-reviewed release-readiness run 46838827400](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838827400) passed the updated source-binding/no-approval checks, all five level-structure jobs and the staging-only fail-closed assertion. Its AI release test suite passed 17 tests, including synthetic full-evidence acceptance, missing signoff/device negatives, incomplete 3,992-file/4,000-use listening coverage, and incomplete iPhone route coverage. The final release evidence gate was skipped, as expected for a staging push. No real listening or physical iPhone signoff is present yet. The preceding run [46838548549](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838548549) exposed two synthetic-test-fixture omissions after the stricter listening-coverage gate was added; the fixture was corrected in commit `0c7fd4a7acb2fc134be319d82c427d175f1bc026`, and run 46838827400 passed.
 
 
-The review-task file contains 1,000 tasks, 288 source-URL references (201 unique URLs) across 144 tasks. Per-level source-lead task counts and URL references are A1 32/52, A2 15/32, B1 15/17, B2 23/54 and C1 59/133. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 424 source-URL references (318 unique URLs) across 176 tasks. Per-level source-lead task counts are A1 63, A2 16, B1 15, B2 23 and C1 59. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
