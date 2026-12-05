@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-05 (A1 `in` POSITION preposition exact-sense research added; independent review remains pending)
+**Latest update:** 2026-12-06 (A1 `not` negative-adverb exact-sense source research added; independent review remains pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -3363,3 +3363,16 @@ The current review-task register was parsed directly at this branch head: 1000 t
 Job-level inspection of run 47530289476 found all five level structural jobs successful (A1, A2, B1, B2, C1). However, multiple author-side research-integrity jobs failed because pinned review-task snapshots / blob SHA values or task snapshot expectations no longer match the current review-task register. Examples confirmed in decoded logs: B1 next-tranche frozen review-task SHA mismatch; A1 article/copula/first-person current inventory and frozen-input SHA mismatch; A1 family/mother/father pre-existing source URL/date/provenance snapshot changed; C1 publisher-level conflict audit expects a different task snapshot and a missing `packet_path` field. These are not lexical approvals and must be repaired by deliberately refreshing packet snapshots and their tests, not by relaxing assertions.
 
 No overall release-readiness pass is claimed. This run does not establish independent review, complete George/Emma audio/listening, browser/mobile final regression, physical iPhone Safari review, Pages hosting headroom, preserved-production-asset receipt, or production deployment. Staging only.
+
+## Substantive A1 research added — 6 December 2026
+
+A dated exact-sense packet for **not** (task `CEFR1000-A1-0035`) was added:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-NOT-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-NOT-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-index evidence explicitly labels two selected adverb senses A1: forming negative phrases after verbs such as *be/can/have/will/must*, and giving the following word/group a negative meaning. Cambridge's general entry separates A2 short negative replies, A2 `if not/or not`, and B1 polite `Not at all`; these are cross-level sense boundaries, not part of the selected A1 sense. British Council beginner grammar supports placement after the first auxiliary and do/does/did support for ordinary present/past simple lexical verbs. Candidate example: **“I do not eat meat.”** The existing Myanmar gloss `မ၊ မဟုတ်` is flagged as an oversimplification: Burmese negation is construction-dependent, not a single free-standing lexical equivalent.
+
+Cambridge evidence was obtained from publisher search-index extracts; direct page inspection is not confirmed. British Council grammar content was inspected from returned page extracts. This is author-side evidence only; no WordNet lineage or exhaustive named-entity clearance is claimed. All review fields remain PENDING, reviewer identity/signature null, approval false, editorial hold true.
+
+Current author-side source-lead task counts recalculated from the review-task JSON after this update: A1 64, A2 16, B1 15, B2 23, C1 59; total 177. These counts do not indicate independent verification.
