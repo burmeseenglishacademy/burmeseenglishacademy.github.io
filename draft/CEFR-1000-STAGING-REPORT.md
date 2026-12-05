@@ -3047,3 +3047,10 @@ Editorial risks recorded: Myanmar has no single obligatory equivalent article, s
 The review task gained four source URLs and the addendum pointer. Its English, Myanmar, example, exact-sense CEFR and pronunciation reviews remain PENDING; reviewer identity/signature remain null; approval remains false; editorial hold remains true. No historical WordNet lineage or exhaustive named-entity screening is claimed.
 
 The addendum pins the shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and review-task blob `654eda4aa868f33133533d0b2ab03629137c63d8` observed before this update. This is author-side research only, not independent verification.
+
+
+## CI execution for 5 December A1 `a` addendum
+
+The research JSON commit `b5d3dd6ac063adb049ff4159d3bd9de97bf8d18f` triggered runs `47476877838`, `47476877743`, `47476877669` and `47476877675`; all were **queued** when checked. The research-notes commit `f8a10bee56e567be79d02bf7a59a1e698bdb8594` triggered `47476879365`, `47476879275`, `47476879273`, `47476879346`, `47476879271` (queued) and `47476879293` (in progress). The latter had one in-progress `documentary-launch-gate` job (`145538330297`); no conclusion/log completion was available.
+
+The review-task commit `70ff357804f18e45ff6deba0ec4ea14feeef5ddb` triggered 15 workflows: `47476897936`, `47476897991`, `47476898204`, `47476898150`, `47476897940`, `47476898001`, `47476897995`, `47476897956`, `47476898028`, `47476898007`, `47476898019`, `47476897898`, `47476898089`, `47476898106`, and `47476897962`. Fourteen were queued; `47476897936` was in progress with one in-progress AI review-register integrity job (`145538389069`). No final job conclusions were available. The staging-report commit `cd5305076f55980c320de834639419cc70731a54` had no associated push runs returned by the connector at check time. **No new CI PASS is claimed for this addendum.**
