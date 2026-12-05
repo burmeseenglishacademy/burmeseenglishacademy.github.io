@@ -3054,3 +3054,19 @@ The addendum pins the shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` 
 The research JSON commit `b5d3dd6ac063adb049ff4159d3bd9de97bf8d18f` triggered runs `47476877838`, `47476877743`, `47476877669` and `47476877675`; all were **queued** when checked. The research-notes commit `f8a10bee56e567be79d02bf7a59a1e698bdb8594` triggered `47476879365`, `47476879275`, `47476879273`, `47476879346`, `47476879271` (queued) and `47476879293` (in progress). The latter had one in-progress `documentary-launch-gate` job (`145538330297`); no conclusion/log completion was available.
 
 The review-task commit `70ff357804f18e45ff6deba0ec4ea14feeef5ddb` triggered 15 workflows: `47476897936`, `47476897991`, `47476898204`, `47476898150`, `47476897940`, `47476898001`, `47476897995`, `47476897956`, `47476898028`, `47476898007`, `47476898019`, `47476897898`, `47476898089`, `47476898106`, and `47476897962`. Fourteen were queued; `47476897936` was in progress with one in-progress AI review-register integrity job (`145538389069`). No final job conclusions were available. The staging-report commit `cd5305076f55980c320de834639419cc70731a54` had no associated push runs returned by the connector at check time. **No new CI PASS is claimed for this addendum.**
+
+
+## Fresh CI verification — 5 December 2026, 13:15 SGT
+
+The current branch head at inspection was `ecd2915b19c418f36233e10d5c0f9739bc731adb`. Its push workflow [47476925931](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47476925931) completed with **failure**. The five level-structure jobs all passed (A1, A2, B1, B2, C1); this does not make the overall workflow successful.
+
+Job-log inspection found repeated frozen-provenance boundary failures after the review-task JSON blob changed. Examples:
+- A2 cross-publisher job 145539406144: 47 adversarial tests passed, then audit failed with `actual task blob SHA mismatch`.
+- B1 foundational level/sense job 145539406168: 16/17 tests passed; baseline failed with `packet-era/current review-task SHA boundary mismatch`.
+- B1 cross-publisher job 145539406482: 2 tests failed because its pinned review-task blob SHA no longer matches.
+- C1 racism/B2 conflict job 145539406503: tests passed, audit failed with `frozen review-task blob SHA mismatch`.
+- Other source-packet audits in this run also failed for the same stale task-blob pin pattern. These are provenance-integrity failures, not grounds to weaken frozen-source checks.
+
+**Repair decision:** no frozen SHA pins were rewritten or relaxed in this run. Each packet needs an explicit, reviewed migration strategy that distinguishes its original task snapshot from the current task manifest, preserving both hashes and proving the exact task identity; until then the fail-closed failures remain valid blockers. This report update itself does not imply a passing run.
+
+Inventory remains unchanged: A1–C1 each 200 written, 0 independently checked, 0 independently approved; total 1,000 written, 0 checked, 0 approved. All shortlist entries remain on editorial hold. No review/approval flags were promoted. George/Emma complete audio and real listening signoff, physical iPhone Safari evidence, final browser/mobile regression, hosting measurements, preservation receipt and production deployment remain unverified. Staging only; no merge or publication.
