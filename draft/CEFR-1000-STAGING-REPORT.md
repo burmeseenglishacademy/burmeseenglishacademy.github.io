@@ -3282,3 +3282,19 @@ Commit `5af31ad54b3dee84b5608c2bbe82ff86d18e5e97` triggered six workflows, all *
 - [Staging structural checks — 47520104278](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104278)
 
 No result is claimed until actual job conclusions and logs are inspected. Inventory remains 200 written per level, 0 independently checked and 0 approved. Release remains staging hold.
+
+
+## Actions log inspection — 5 December 2026 (run 475201)
+
+The queued runs for review-task commit `5af31ad54b3dee84b5608c2bbe82ff86d18e5e97` were inspected after execution began:
+
+- [AI review-register integrity 47520104300](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104300): **FAILURE**. Log: frozen `review_tasks_blob_sha` and `source_register_blob_sha` mismatch. The validator's expected hashes are stale relative to the changed source files; do not weaken or bypass the frozen-input guard.
+- [AI-reviewed release readiness 47520104234](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104234): AI source-binding/no-approval job **FAILURE** for the same frozen review-task/source-register SHA mismatch. A1, B1, B2 and C1 structural jobs **SUCCESS**; A2 was still in progress when inspected. Final release gate has not passed.
+- [Five-level structural QA 47520104256](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104256): A1 pronoun/determiner research-integrity job **FAILURE** because the current review-task blob SHA differs from the audit's pinned `CURRENT_TASKS_SHA`. C1 fourth-tranche audit also **FAILURE** because its pinned shortlist/review-task blob SHA no longer matches. Several parallel structural and audit jobs were still queued.
+- [Review-selection structural QA 47520104251](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104251): A2 job in progress; other level jobs queued at inspection. No overall result claimed.
+- [Independent evidence gate 47520104285](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104285): **SUCCESS** for its negative assertion that authenticated independent evidence is missing. This confirms fail-closed behaviour, not approval.
+- [Staging structural checks 47520104278](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104278): provisional provenance job **FAILURE**; adversarial and default-deny tests **SUCCESS**; A2 structural **SUCCESS**; other structural jobs were in progress/queued. Its C1 historical audit log reports 22 provenance failures, including missing dates, missing 40-character source/provenance SHAs, missing explicit non-independent-signoff wording, and source-register/task mismatches for A1-0021 and A1-0024.
+
+The failures are integrity/provenance maintenance work, not evidence that entries are approved. Historical pin updates must be made deliberately with corresponding tests and exact source snapshots; no pin or gate was relaxed in this run. The new `that` note now has an explicit date, frozen shortlist SHA, task-register SHA, author-side-only declaration and non-approval statement, but the broader historical audit still needs repair.
+
+**Current release inventory remains:** A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. All 1,000 remain on editorial hold.
