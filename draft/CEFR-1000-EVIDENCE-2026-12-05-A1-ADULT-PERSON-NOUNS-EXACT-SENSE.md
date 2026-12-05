@@ -27,3 +27,13 @@ Cambridge Learner's Dictionary search-index result labels the count noun “an a
 ## Review limitations
 
 Cambridge entries were obtained from search-index extracts; direct page inspection did not succeed in this run. Oxford is headword/POS corroboration, not proof that every sense is A1. Myanmar phrasing and examples are candidates for fluent independent review. Historical WordNet provenance is not mapped, and exhaustive named-entity screening has not been performed. No review flags or approvals were changed; both entries remain on editorial hold.
+
+
+## Provenance and status
+
+- Observation date: 2026-12-05.
+- Frozen shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
+- Original A1 starter source blob SHA: `ff1e93f60828ef2f94c9146522ce94075183b0ae`.
+- Task IDs: `CEFR1000-A1-0056`, `CEFR1000-A1-0086`.
+
+This document is **not independent signoff**. It is an author-side research note only; no independent review, reviewer assignment, signature or approval is claimed. Both shortlist entries remain on editorial hold.
