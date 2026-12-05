@@ -867,15 +867,22 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/teacher",
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/teacher",
+        "https://dictionary.cambridge.org/dictionary/english/teacher",
+        "https://dictionary.cambridge.org/dictionary/essential-british-english/teacher",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/teacher"
+      ],
+      "source_observed_on": "2026-12-05",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "source_evidence_note": "Author-side source research only, observed 2026-12-05. Cambridge Learner's Dictionary explicitly labels the occupational noun sense A1 and defines it as someone whose job is to teach in a school, college, etc.; Cambridge general and Essential British entries corroborate A1. Oxford entry corroborates the occupational sense and tags Education/Jobs topics A1, but topic tags are not treated as a standalone exact-sense CEFR label. The shortlist wording 'helps students learn' is broader than the occupational sense; candidate editorial refinement: 'A person whose job is to teach, especially in a school.' Myanmar candidate 'ဆရာ၊ ဆရာမ' needs fluent human review for register, gender inclusivity and institutional scope. Existing example 'The teacher is friendly.' is grammatical but discourse-definite; candidate original example 'Our teacher speaks slowly.' is grammatical present simple and avoids requiring a previously mentioned referent. These are author-side proposals, not corrections to the shortlist or approvals. No WordNet mapping or exhaustive named-entity clearance claimed. All review dimensions remain PENDING; reviewer identity/signature null; approval false; editorial hold retained."
     },
     {
       "task_id": "CEFR1000-A1-0029",
