@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "level": "A1",
+  "task_id": "CEFR1000-A1-0002",
+  "headword": "an",
+  "part_of_speech": "determiner",
+  "observed_on": "2026-12-05",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_tasks_blob_sha": "4f0acd4f79ae10e8eaaf1feb0f64040545240193",
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/an",
+      "observation": "Search-index extract labels determiner sense A1; used instead of a before a vowel sound; examples include an apple and an hour.",
+      "access": "publisher search-index extract; direct page inspection not claimed",
+      "supports": "exact headword/POS/selected sense and A1 label"
+    },
+    {
+      "source": "Cambridge US Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/an",
+      "observation": "Search-index extract independently exposes same A1 determiner label and sound-based rule.",
+      "access": "publisher search-index extract; direct page inspection not claimed",
+      "supports": "corroborating exact-sense A1 label"
+    },
+    {
+      "source": "Cambridge US English Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/an",
+      "observation": "Search-index extract labels determiner A1 and states following word begins with a vowel sound.",
+      "access": "publisher search-index extract; direct page inspection not claimed",
+      "supports": "general-dictionary corroboration"
+    },
+    {
+      "source": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article",
+      "observation": "Directly inspected; beginner-level reference explains indefinite article with singular count nouns, first mention/unspecified referent, and selection by sound rather than spelling; contrasts a university with an hour.",
+      "access": "page text directly inspected",
+      "supports": "grammar and exact construction; not independent CEFR certification of headword"
+    },
+    {
+      "source": "British Council A1-A2 Articles",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+      "observation": "Directly inspected; A1-A2 grammar page uses 'I need an umbrella' and explains an before vowel sounds.",
+      "access": "page text directly inspected",
+      "supports": "beginner construction and example pattern"
+    },
+    {
+      "source": "BBC Learning English Grammar Challenge",
+      "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_23_articles_intro_explanation.pdf#page=2",
+      "observation": "PDF extract states an is used before a vowel sound and discusses first mention.",
+      "access": "search-indexed PDF extract",
+      "supports": "additional grammar corroboration"
+    }
+  ],
+  "editorial_findings": [
+    "The provisional wording 'when the next word starts with a vowel sound' can be misread as orthographic spelling; vowel sound, not first letter, controls the choice.",
+    "The 'an' entry must remain a determiner/article, not be conflated with any prefix or other morphology.",
+    "Myanmar does not have a direct one-word equivalent of English indefinite articles; explain grammatical function rather than assert literal equivalence.",
+    "Original example candidate: 'She has an umbrella.' This is grammatical, short, and demonstrates a following vowel sound.",
+    "Myanmar candidate requires fluent review and should not be represented as approved."
+  ],
+  "proposed_english": "Used instead of a before a word that begins with a vowel sound.",
+  "proposed_myanmar": "သရသံဖြင့် စသော စကားလုံးရှေ့တွင် a အစား သုံးသော article။",
+  "proposed_example": "She has an umbrella.",
+  "limitations": [
+    "Cambridge evidence is publisher search-index content, not verified direct-page inspection.",
+    "British Council A1-A2 grammar level is a lesson level, not an independent CEFR certification of the lexical entry.",
+    "No historical WordNet lineage recovered or asserted.",
+    "No exhaustive named-entity screening performed.",
+    "No independent human review or approval performed."
+  ],
+  "approval_state": {
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "english_definition_review": "PENDING",
+    "myanmar_meaning_review": "PENDING",
+    "original_example_review": "PENDING",
+    "exact_sense_cefr_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
