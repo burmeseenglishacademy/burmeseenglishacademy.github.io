@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "tranche": "A1 adult-person nouns exact-sense research",
+  "observed_on": "2026-12-05",
+  "status": "AUTHOR_SIDE_EVIDENCE_LEADS_ONLY_NOT_INDEPENDENTLY_VERIFIED",
+  "scope_note": "These records concern only the ordinary countable adult-person noun senses. They do not validate every sense, the provisional level as a whole, or the bilingual entry. No reviewer signoff or approval is claimed.",
+  "records": [
+    {
+      "task_id": "CEFR1000-A1-0060",
+      "headword": "man",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "selected_sense": "an adult male human",
+      "publisher_evidence": [
+        {
+          "publisher": "Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/man",
+          "label": "A1",
+          "observation": "Search result displayed noun (MALE), A1, and definition 'an adult male human'; page not independently opened in this run."
+        },
+        {
+          "publisher": "Oxford Learners Dictionaries",
+          "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "label": "A1 headword/POS corroboration",
+          "observation": "Oxford 3000 A1 list includes man as noun; headword-level corroboration only, not exact-sense proof."
+        }
+      ],
+      "other_sense_risks": [
+        "Cambridge labels a collective/humanity use of man B2; do not merge it into the A1 adult-male sense.",
+        "The verb man and compounds/job titles are outside this shortlist sense.",
+        "Avoid presenting man as a universal term for all people."
+      ],
+      "english_definition_candidate": "An adult male person.",
+      "myanmar_candidate": "အရွယ်ရောက်ပြီးသော အမျိုးသားတစ်ဦး။",
+      "myanmar_note": "Use အမျိုးသား for the adult male sense; avoid treating ယောက်ျား as a neutral label for all people. Context may require a more specific or respectful form.",
+      "example_candidate": "A man is waiting outside.",
+      "grammar_note": "Singular count noun requires an article; present progressive is natural for an action happening now. The sentence is self-contained and does not assume a previously mentioned man.",
+      "wordnet_status": "NOT_MAPPED; historical WordNet lineage not verified.",
+      "named_entity_status": "NOT_SCREENED_EXHAUSTIVELY; ordinary lowercase common-noun candidate only.",
+      "independent_review": "PENDING"
+    },
+    {
+      "task_id": "CEFR1000-A1-0088",
+      "headword": "woman",
+      "part_of_speech": "noun",
+      "shortlist_level": "A1",
+      "selected_sense": "an adult female person",
+      "publisher_evidence": [
+        {
+          "publisher": "Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/woman",
+          "label": "A1",
+          "observation": "Search result displayed noun [C], A1, and definition 'an adult female person'; page not independently opened in this run."
+        },
+        {
+          "publisher": "Cambridge Essential British English",
+          "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/woman",
+          "label": "A1",
+          "observation": "Search result displayed A1 and 'an adult female person'; corroborative Cambridge dictionary product, not independent publisher."
+        },
+        {
+          "publisher": "Oxford Learners Dictionaries",
+          "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+          "label": "A1 headword/POS corroboration",
+          "observation": "Oxford 3000 A1 list includes woman as noun; headword-level corroboration only, not exact-sense proof."
+        }
+      ],
+      "other_sense_risks": [
+        "Cambridge also records informal partner/wife use and an uncountable generic use; neither should be merged into this A1 count noun sense.",
+        "Plural women has an irregular pronunciation/spelling pattern and must not be treated as a separate headword."
+      ],
+      "english_definition_candidate": "An adult female person.",
+      "myanmar_candidate": "အရွယ်ရောက်ပြီးသော အမျိုးသမီးတစ်ဦး။",
+      "myanmar_note": "အမျိုးသမီး is a clear adult-female noun; avoid using မိန်းကလေး because it normally refers to a girl/young female.",
+      "example_candidate": "A woman is waiting outside.",
+      "grammar_note": "Singular count noun requires an article; the present progressive is natural and the example is self-contained.",
+      "wordnet_status": "NOT_MAPPED; historical WordNet lineage not verified.",
+      "named_entity_status": "NOT_SCREENED_EXHAUSTIVELY; ordinary lowercase common-noun candidate only.",
+      "independent_review": "PENDING"
+    }
+  ],
+  "limitations": [
+    "Cambridge page text was obtained from search-index extracts, not a successful direct page inspection.",
+    "Oxford list is headword/POS corroboration, not a sense-level CEFR assignment.",
+    "No human-independent English, Myanmar, example, CEFR, named-entity or WordNet signoff was performed.",
+    "The provisional shortlist, CEFR level allocation and editorial holds were not changed."
+  ]
+}
