@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "packet_id": "CEFR1000-A1-STAND-EXACT-SENSE-CONFLICT-2026-12-05",
+  "observed_on": "2026-12-05",
+  "task_id": "CEFR1000-A1-0197",
+  "headword": "stand",
+  "part_of_speech": "verb",
+  "shortlist_level": "A1",
+  "shortlist_sense": "to be upright on one's feet",
+  "current_shortlist_example": "I stand near the door.",
+  "source_task_snapshot": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "7960ed7d16628deda149f3863bc7223a346bb2c3",
+    "source_path": "draft/A1-EDITORIAL-STARTER.json",
+    "source_index": 198,
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+  },
+  "evidence": [
+    {
+      "publisher": "Cambridge University Press & Assessment",
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/stand",
+      "observation": "Search-indexed learner-dictionary entry explicitly labels the ON FEET sense A2: 'to be in a vertical position on your feet'. The RISE sense is also A2; can't stand is B1; PLACE is B2.",
+      "scope": "Exact sense-level CEFR evidence lead for the current shortlist sense.",
+      "access_limit": "Publisher page not directly opened in this run; search-index extract only."
+    },
+    {
+      "publisher": "Oxford University Press",
+      "source": "The Oxford 3000 by CEFR level",
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+      "observation": "Oxford A1 list includes 'stand v. A1' at headword/POS level.",
+      "scope": "Headword/POS-level list evidence; does not independently resolve the specific ON FEET sense against Cambridge's A2 label.",
+      "access_limit": "Search result exposed the PDF text; no claim of full line-by-line PDF audit in this run."
+    },
+    {
+      "publisher": "Cambridge University Press & Assessment",
+      "source": "Cambridge English Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/stand",
+      "observation": "General dictionary distinguishes PLACE (B2) and ACCEPT (B1) from the vertical-position sense.",
+      "scope": "Sense-boundary corroboration; not used as an A1/A2 level source."
+    },
+    {
+      "publisher": "BBC Learning English",
+      "source": "The English We Speak / English in a Minute: 5 ways to use stand as a verb",
+      "url": "https://downloads.bbc.co.uk/learningenglish/eiam/unit-2/210412_5_ways_to_use_stand_as_a_verb.pdf",
+      "observation": "Explains the common vertical-position meaning and contrasts endure, offer and idiomatic uses.",
+      "scope": "Meaning and sense-disambiguation corroboration only; no CEFR label."
+    },
+    {
+      "publisher": "Oxford Learner's Dictionaries",
+      "source": "About the CEFR",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html",
+      "observation": "Oxford explains that CEFR describes learner language abilities, not individual grammar points or vocabulary items; its core word lists are aligned to CEFR to guide learners.",
+      "scope": "Methodological caution against treating a headword/POS list label as conclusive exact-sense CEFR proof."
+    }
+  ],
+  "editorial_analysis": {
+    "conflict": "Cambridge learner dictionary assigns A2 to the exact vertical-position sense represented by the shortlist definition/example, while Oxford 3000 lists the headword/POS 'stand v.' at A1.",
+    "disposition": "UNRESOLVED_CROSS_PUBLISHER_LEVEL_CONFLICT; keep provisional A1 placement unchanged and on editorial hold; do not promote either publisher label into an independent approval.",
+    "english_definition_candidate": "To be upright on your feet.",
+    "myanmar_meaning_candidate": "မတ်တတ်ရပ်နေသည်။",
+    "example_candidate": "I stand near the door.",
+    "grammar": "Present simple, first-person singular subject + base-form lexical verb + locative prepositional phrase. Grammatically well formed; the habitual/general context should be clear in surrounding lesson material.",
+    "myanmar_caution": "`ရပ်သည်` alone can mean stop/cease or stand depending on context; `မတ်တတ်ရပ်နေသည်` more clearly conveys the bodily posture. Human fluent-Myanmar review remains required.",
+    "other_senses_not_to_merge": [
+      "stand up (rise from sitting/lying; Cambridge A2)",
+      "can't stand (tolerate/dislike; Cambridge B1)",
+      "stand/place an object (Cambridge B2)",
+      "stand for election (separate sense)"
+    ],
+    "wordnet": "No WordNet synset mapping or historical WordNet lineage is claimed.",
+    "named_entity": "No exhaustive named-entity clearance is claimed."
+  },
+  "provenance": {
+    "observation_date": "2026-12-05",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "7960ed7d16628deda149f3863bc7223a346bb2c3",
+    "author_side_research_only": true,
+    "independent_review_performed": false,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "release_approved": false
+  }
+}
