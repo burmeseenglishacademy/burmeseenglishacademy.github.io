@@ -3298,3 +3298,18 @@ The queued runs for review-task commit `5af31ad54b3dee84b5608c2bbe82ff86d18e5e97
 The failures are integrity/provenance maintenance work, not evidence that entries are approved. Historical pin updates must be made deliberately with corresponding tests and exact source snapshots; no pin or gate was relaxed in this run. The new `that` note now has an explicit date, frozen shortlist SHA, task-register SHA, author-side-only declaration and non-approval statement, but the broader historical audit still needs repair.
 
 **Current release inventory remains:** A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. All 1,000 remain on editorial hold.
+
+
+## Additional substantive A1 research — `on` surface/contact preposition (5 December 2026)
+
+A dated author-side packet was added for `CEFR1000-A1-0033`: `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-ON-SURFACE-EXACT-SENSE.json` and its Markdown companion. Cambridge Learner's Dictionary's indexed publisher entry labels the SURFACE preposition sense A1 and separately labels PLACE, RECORDING/PERFORMANCE and MONEY/TIME senses A2; SUBJECT, NEXT TO and USING senses B1; and TOUCHING and FOOD/FUEL/DRUG senses B2. Cambridge English Dictionary's indexed entry corroborates A1 ABOVE/CONNECTED senses. The British Council A1-A2 grammar page was retrieved and read; it explains `on` for a surface and contrasts `in` (inside a larger space) and `at` (point/activity location). Cambridge English Young Learners 2025 list includes `on` among A1 Movers prepositions, but this is curriculum corroboration only.
+
+Editorial candidates: English “Touching the surface of something, or supported by it”; Myanmar explanatory candidate “မျက်နှာပြင်ပေါ်တွင် ထိလျက် သို့မဟုတ် တင်ထားလျက်ရှိသည်”; original example “The keys are on the table.” The Myanmar phrase may be too formal/long for a beginner gloss; fluent review remains required. Cambridge learner evidence is a search-index extract, not confirmed direct page inspection. The packet explicitly separates other CEFR-labelled senses and makes no WordNet or exhaustive named-entity claim. No shortlist or review/approval fields were changed.
+
+## Current source-lead inventory correction (5 December 2026)
+
+A fresh parse of the current review-task register finds 200 tasks per level and source-URL-bearing task counts A1 63, A2 16, B1 15, B2 23, C1 59 (**176 total**). The earlier table in this report showing A1 33 / total 146 is stale historical data; use this corrected count. These are author-side research leads, not independent checks. The current task register pins shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`, matching the current shortlist blob. Current review-task blob before this packet: `4f0acd4f79ae10e8eaaf1feb0f64040545240193`.
+
+The current shortlist independently parses to exactly 200 entries and 200 unique (case-folded headword + POS) pairs in each of A1, A2, B1, B2 and C1. This is a structural snapshot only; it does not establish approved-manifest status or independent lexical review.
+
+**Current inventory remains:** A1 200 written / 0 independently checked / 0 approved; A2 200 / 0 / 0; B1 200 / 0 / 0; B2 200 / 0 / 0; C1 200 / 0 / 0. All 1,000 remain on editorial hold. No production deployment is authorised until all required independent, audio, browser/mobile, physical iPhone, hosting and preservation gates are genuinely evidenced.
