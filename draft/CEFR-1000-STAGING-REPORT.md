@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-05 (A1 `it` exact-sense evidence added; all review states remain pending)
+**Latest update:** 2026-12-05 (A1 `school` place-sense research packet added; independent review remains pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -3205,3 +3205,23 @@ Actual push-triggered workflow checks for the current staging branch:
 - [Run 47498436145](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498436145): documentary launch gate queued; no result inferred.
 
 The 21 provenance failures are pre-existing packet/source-register defects in the checked-out commit; this teacher packet itself now carries its observation date, frozen shortlist SHA, task snapshot SHA and explicit non-independent-signoff statement. The task update and report commits trigger fresh checks; those checks must be read separately before any PASS is claimed.
+
+
+## Additional A1 research added — `school` (5 December 2026)
+
+A source-observed exact-sense packet was added for task `CEFR1000-A1-0027`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-SCHOOL-PLACE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-SCHOOL-PLACE-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary explicitly labels the PLACE noun sense A1 and distinguishes the TIME/period sense as A2. Cambridge English and Essential British corroborate the place sense as A1. Oxford's entry separates the place sense from the uncountable school-period sense and marks Buildings A1; Oxford's CEFR methodology explains that CEFR grades language skills and that Oxford aligns its vocabulary lists as learner guidance, rather than assigning a CEFR grade to every individual word. The Oxford topic marker is therefore contextual corroboration, not exact-sense proof.
+
+Editorial candidates (not approvals): English `A place where children go to be educated.`; Myanmar `ကျောင်း`; original example `Our school is near my home.`. The current definition `A place where children learn.` is understandable but broader than the selected education-place sense. The Myanmar gloss is concise and natural but still requires fluent Myanmar review. The example is grammatical and selects the place sense. The A2 school-time sense must remain separate. Named-school screening and historical WordNet lineage remain unverified.
+
+Observation date: 2026-12-05. Publisher results were observed through search-index extracts, not direct page inspection. Source URLs and this limitation are recorded in the packet and task `CEFR1000-A1-0027`. Review dimensions remain PENDING, reviewer identity/signature null, approval false and editorial hold true.
+
+Research/task commits: `04c57cbc8c8feb282d30e7aad4155b55b30b3d3d` (review-task source leads), `a9556be24216c2db43f0ee8e7fd1d627704a9b60` (JSON packet), `b867ae74f93101b1c138b9fbdbe38e21ffb7fb0c` (research notes).
+
+### Actions triggered by these changes
+
+For review-task commit `04c57cbc8c8feb282d30e7aad4155b55b30b3d3d`, push runs `47505250801`, `47505250784`, `47505250746`, `47505250729`, `47505250792`, `47505250803`, `47505250736`, `47505250738`, `47505250885`, `47505250875`, `47505250725`, `47505250732`, `47505250744`, `47505250722`, and `47505250848` were found. At observation, most were queued, `47505250725` was in progress, A2 evidence integrity runs `47505250744` and `47505250848` had succeeded, while source-scope guard `47505250732` and go-live evidence QC `47505250722` had failed. The new packet JSON commit triggered queued structural runs `47505282367` and `47505282370`; no run was returned for the Markdown-only commit. These are not final results for the latest branch head; no new all-green workflow is claimed.
