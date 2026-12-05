@@ -3013,3 +3013,16 @@ Research files:
 - Report commit push lookup returned no run at inspection. Do not treat the absence of a run as a successful check.
 
 The earlier evidence-note provenance failures remain open. They must be repaired against frozen source/task provenance rather than weakening validators or rewriting historical observations. The new packet does not claim CI success until its own associated jobs complete.
+
+
+## Additional A1 exact-sense research — adult-person nouns (5 December 2026)
+
+Added dated author-side evidence leads for **man** (task `CEFR1000-A1-0056`) and **woman** (task `CEFR1000-A1-0086`). Cambridge Learner's Dictionary search-index results label the selected count-noun senses A1: “an adult male human” and “an adult female person”. Oxford 3000 lists both as A1 nouns, but this is headword/POS corroboration only. Cambridge separately marks a collective/humanity use of `man` B2 and also records informal partner and generic uses of `woman`; these must not be conflated with the selected A1 senses.
+
+Research files:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-ADULT-PERSON-NOUNS-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-ADULT-PERSON-NOUNS-EXACT-SENSE.md`
+
+Candidate wording/examples for independent review: `An adult male person.` / `အရွယ်ရောက်ပြီးသော အမျိုးသားတစ်ဦး။` / `A man is waiting outside.`; and `An adult female person.` / `အရွယ်ရောက်ပြီးသော အမျိုးသမီးတစ်ဦး။` / `A woman is waiting outside.`. These are author-side candidates, not accepted translations or approved examples. Cambridge page content was obtained from search-index extracts, not direct page inspection in this run. Historical WordNet provenance remains unmapped; exhaustive named-entity screening remains incomplete.
+
+The two task records now carry their source URLs and observation date. All review dimensions remain `PENDING`; reviewer identity/signature remain null; approval remains false. The provisional shortlist and level allocations were not changed. All 1,000 remain on editorial hold.
