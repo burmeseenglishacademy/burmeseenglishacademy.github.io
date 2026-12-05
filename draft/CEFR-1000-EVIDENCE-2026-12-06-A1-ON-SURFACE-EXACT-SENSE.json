@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "task_id": "CEFR1000-A1-0033",
+  "headword": "on",
+  "part_of_speech": "preposition",
+  "provisional_level": "A1",
+  "observed_on": "2026-12-06",
+  "scope": "surface/contact/support sense only",
+  "findings": [
+    {
+      "source": "https://dictionary.cambridge.org/us/dictionary/learner-english/on",
+      "publisher": "Cambridge Learner's Dictionary",
+      "observation": "Search-indexed publisher entry explicitly labels 'on preposition (SURFACE)' A1; separately labels PLACE A2, SUBJECT B1, NEXT TO B1, USING B1, TOUCHING/result B2, and DATE/DAY A1.",
+      "access": "publisher search-index extract; direct page inspection not independently confirmed"
+    },
+    {
+      "source": "https://dictionary.cambridge.org/us/dictionary/english/on",
+      "publisher": "Cambridge English Dictionary",
+      "observation": "A1 ABOVE and CONNECTED senses explicitly include above-and-touching, surface covering, being held by or connected to something.",
+      "access": "publisher search-index extract"
+    },
+    {
+      "source": "https://www.oxfordlearnersdictionaries.com/us/definition/english/on_1",
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "observation": "Surface sense: covering, touching or forming part of a surface; separate supported-by, transport, date, means, place and subject senses. DATE topic marked A1; that tag is not used as surface-sense CEFR proof.",
+      "access": "indexed dictionary page content"
+    },
+    {
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place",
+      "publisher": "British Council LearnEnglish",
+      "observation": "A1-A2 grammar resource explains on for location on a surface, in for inside a larger space, and at for a point/activity location.",
+      "access": "indexed lesson content"
+    }
+  ],
+  "cross_level_risk": {
+    "A1": "surface/contact/support sense",
+    "A2": "place/recording/transport/money-time uses in Cambridge learner entry",
+    "B1": "subject/next-to/using uses",
+    "B2": "touching something with a result/cause"
+  },
+  "editorial_candidates": {
+    "english_definition": "Touching or supported by the surface of something.",
+    "myanmar_meaning": "တစ်စုံတစ်ရာရဲ့ မျက်နှာပြင်ပေါ်မှာ ထိလျက် သို့မဟုတ် တင်ထားလျက်ရှိသော။",
+    "example_sentence": "The cup is on the table.",
+    "grammar": "Simple present; singular count noun subject with copular 'is'; prepositional phrase expresses surface support."
+  },
+  "limitations": [
+    "Author-side evidence only; not independent verification.",
+    "Myanmar candidate requires fluent native-speaker review; shorter gloss may be preferable for beginner interface.",
+    "No WordNet synset/version/lineage audit performed.",
+    "No exhaustive named-entity/canonical-form screening performed.",
+    "Cambridge evidence is search-index content, not confirmed direct-page inspection.",
+    "CEFR level remains provisional until independent source-backed review."
+  ],
+  "frozen_shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "review_state": {
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "reviewer_assigned": null,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "english_definition_review": "PENDING",
+    "myanmar_meaning_review": "PENDING",
+    "original_example_review": "PENDING",
+    "exact_sense_cefr_review": "PENDING",
+    "pronunciation_review": "PENDING",
+    "named_entity_review": "PENDING",
+    "legacy_wordnet_provenance_review": "PENDING",
+    "cross_level_conflict_review": "PENDING",
+    "unsubstantiated_cefr_risk_review": "PENDING",
+    "approval": false,
+    "editorial_hold": true
+  }
+}
