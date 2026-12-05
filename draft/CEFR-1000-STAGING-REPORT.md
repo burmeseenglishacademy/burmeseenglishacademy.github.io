@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-06 (A1 `not` negative-adverb exact-sense source research added; independent review remains pending)
+**Latest update:** 2026-12-06 (A1 `but` coordinating-conjunction exact-sense research added; independent review remains pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
