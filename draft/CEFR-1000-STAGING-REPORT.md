@@ -3496,3 +3496,14 @@ Cambridge Learner's Dictionary search-index evidence labels the LITTLE size/amou
 ### Recount after adding the A1 source lead
 
 Current task-register source leads: {"A1":68,"A2":16,"B1":15,"B2":23,"C1":59}; total tasks with at least one URL: 181; URL references: 450; unique URLs: 341. These remain author-side leads, not independent checks. The 1,000-entry shortlist remains unchanged at 200 written per level, 0 independently checked and 0 approved. All entries remain on editorial hold.
+
+
+## 6 December 2026 — verified inventory and CI log audit
+
+The canonical shortlist and review-task JSON were fetched and parsed directly from the authorized staging branch. Each level has exactly 200 shortlist entries, 200 unique level+headword+POS keys and 200 review tasks. Across all levels: 1,000 written, 0 independently checked, 0 approved. All entries remain on editorial hold and all entry-level review flags remain false.
+
+Run [47570710036](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47570710036) completed 30 jobs: 11 success and 19 failure. All five A1–C1 structural jobs passed. Nineteen historical author-side research-integrity jobs failed on frozen review-task/source snapshot SHA mismatches or stale provenance expectations. Actual log examples include A1 `have` source-date/URL-list mismatch, A1 articles/copula frozen input SHA mismatch, A1 food/animal task inventory SHA mismatch, A2 expected task digest `b69eb17ce4bef363c774024439c2e2f928e68500` versus observed `1337baa722de9bf374e4f9a5c63cabd7492601`, and B1 packet-era/current task SHA boundary mismatch. These failures are not to be bypassed by weakening provenance checks; repair requires versioned historical snapshots or migration-aware fixtures.
+
+Detailed job-log evidence and per-level recount: [CEFR-1000-CI-INVENTORY-AUDIT-2026-12-06.md](CEFR-1000-CI-INVENTORY-AUDIT-2026-12-06.md), added in commit `08c3418b560453d189cc45218c0d8129b3228e34`.
+
+The 0/1,000 independent human checks, 0 approvals, incomplete George/Emma audio/listening, missing physical iPhone Safari evidence, incomplete final browser/mobile regression, unmeasured hosting limits and unconfirmed production deployment continue to block release. Staging only; no merge or publication.
