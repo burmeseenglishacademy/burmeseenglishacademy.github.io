@@ -11,12 +11,12 @@
 
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 66 |
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 67 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 16 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **179** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **180** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -45,7 +45,7 @@ The AI-reviewed first-release choice removes independent human vocabulary review
 [AI-reviewed release-readiness run 46838827400](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838827400) passed the updated source-binding/no-approval checks, all five level-structure jobs and the staging-only fail-closed assertion. Its AI release test suite passed 17 tests, including synthetic full-evidence acceptance, missing signoff/device negatives, incomplete 3,992-file/4,000-use listening coverage, and incomplete iPhone route coverage. The final release evidence gate was skipped, as expected for a staging push. No real listening or physical iPhone signoff is present yet. The preceding run [46838548549](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838548549) exposed two synthetic-test-fixture omissions after the stricter listening-coverage gate was added; the fixture was corrected in commit `0c7fd4a7acb2fc134be319d82c427d175f1bc026`, and run 46838827400 passed.
 
 
-The review-task file contains 1,000 tasks, 424 source-URL references (318 unique URLs) across 176 tasks. Per-level source-lead task counts are A1 66, A2 16, B1 15, B2 23 and C1 59; 441 URL references (332 unique URLs). These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The current review-task file contains 1,000 tasks. After the 6 December A1 `but` update, it contains 446 source-URL references (337 unique URLs) across 180 tasks. Per-level source-lead task counts are A1 67, A2 16, B1 15, B2 23 and C1 59; URL references are A1 202, A2 36, B1 17, B2 54 and C1 137. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -3460,3 +3460,21 @@ The task now has four source URLs observed 2026-12-06. Current source-lead tasks
 
 Latest previously inspected workflow run `47553592327` (not the new A1 good commit) has completed structural jobs A1–C1 **5/5 SUCCESS**. Research-integrity jobs are mixed: A2 exact-sense and C1 second-pass and C1 common-word checks succeeded; multiple older packet validators failed. Actual logs show frozen review-task SHA pin mismatches (e.g. A2 noun/function-word expected `b69eb17ce4bef363c774024439c2e2f928e68500`, observed `6314b3245eedc610b591af0aa4b10f5bb75075b6`; A1 food/animal validator also rejects the current task inventory SHA). B2 publisher-conflict tests additionally fail on an obsolete fixture shape (`packet_path` KeyError) and stale task SHA pin. These are genuine unresolved research-integrity failures; do not weaken validators or describe the overall run as passing. Run `47553550941` returned zero jobs and is not evidence of a successful check. No push run was returned for the later A1 good report commit at inspection time.
 
+
+
+## Additional substantive A1 research — `but` coordinating conjunction (6 December 2026)
+
+A dated evidence packet was added for task `CEFR1000-A1-0036`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-BUT-CONJUNCTION-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-BUT-CONJUNCTION-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary indexed publisher evidence explicitly labels the OPPOSITE INFORMATION conjunction sense A1, while the separate preposition meaning “except” is labelled B1. This is a concrete same-headword/POS conflict guard: do not transfer the conjunction's A1 level to the preposition. Cambridge Grammar pages directly retrieved in this run explain that coordinating `but` links contrasting items of the same grammatical type and can join words, phrases and clauses; these pages provide grammar evidence, not CEFR labels.
+
+Author-side English definition candidate: “Used to join two words, phrases or clauses that express contrasting ideas.” Myanmar candidate: `ဒါပေမဲ့၊ သို့သော်`; conversational/formal register choice needs fluent Myanmar review. Original example candidate: “I like tea, but my sister likes coffee.” The existing shortlist example “I am tired, but I am happy.” is already grammatical and demonstrates contrast; no correction is asserted.
+
+Cambridge dictionary observations were search-index extracts; direct dictionary-page retrieval was not confirmed. The packet records source URLs, observation date, frozen shortlist/task provenance and explicitly leaves WordNet, exhaustive named-entity and independent reviews unperformed. Task review dimensions remain PENDING, reviewer identity/signature null, approval false and editorial hold unchanged.
+
+## Recomputed shortlist and review-task inventory — 6 December 2026
+
+The canonical JSON files were parsed directly on the authorized staging branch. The shortlist has 1,000 entries: A1 200, A2 200, B1 200, B2 200, C1 200. The unique `level + headword + part_of_speech` key count is 1,000. Review tasks also total 1,000 with 200 per level. Explicit approvals and `REVIEWED` task statuses both remain zero in the canonical review-task file. The inventory check does not certify linguistic quality or independence.
