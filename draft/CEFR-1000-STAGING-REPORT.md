@@ -2964,3 +2964,25 @@ For notes commit `9e913cdfd57bda33386396d98f4f2d625b0c6ce5`, five-level structur
 For review-task update commit `0ce466892104b64b519a51766eef3c2fdb427148`, 15 associated workflows were found. All were queued at inspection except source-scope guard [47444695308](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47444695308), which was in progress, and documentary gate [47444695320](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47444695320), queued. The fail-closed QA [47444695459](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47444695459) had all 29 jobs queued, including separate A1–C1 structural checks and prior tranche evidence-integrity jobs. Structural selection QA [47444695377](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47444695377) had six jobs queued. No overall PASS is claimed; queued jobs are not test results.
 
 The staging report update itself has no associated push run returned at lookup: report commit `a6ca9ec5989bea0de9e63ea553b358ec7fce29d9`. This status snapshot is limited to actual API run/job states at inspection.
+
+
+## 5 December 2026 — A1 `hello` exact-sense evidence
+
+Added an author-side research packet for existing task **CEFR1000-A1-0018**:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-HELLO-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-HELLO-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-index evidence explicitly labels two exclamation uses A1: greeting someone and opening a telephone conversation. Cambridge's general dictionary and Oxford's entry also show attention-getting, noun, surprise and informal pragmatic uses. The A1 label is not extended to all those senses. Cambridge/Oxford pages were not directly inspected in this run; evidence access is recorded as search-index results.
+
+Myanmar editorial risk: shortlist `မင်္ဂလာပါ` is a natural greeting in many contexts but not a universal equivalent. Telephone use may be `ဟယ်လို`; register and relationship affect natural Burmese choices. Existing `Hello, how are you?` is grammatical. Candidate `Hello, May. How are you?` correctly punctuates direct address; it remains a reviewer candidate, not a shortlist edit.
+
+The task now has five source URLs and observation date 2026-12-05. All independent English, Myanmar, example, exact-sense/CEFR, pronunciation, named-entity, WordNet, cross-level and unsubstantiated-CEFR reviews remain pending; reviewer identity/signature absent; approval false; editorial hold unchanged. No WordNet mapping or exhaustive named-entity screening is claimed.
+
+Commits: evidence JSON `3270d6193f537dfa38ff96a9271f44aa722f9c1e`; notes `86859c1952cb943981fda7f67509aaec8fdb6fe4`; review-task update `783774de448c7cefd8013ba6103faa262be73aa3`.
+
+### Actions status for this evidence
+
+For JSON commit `3270d6193f537dfa38ff96a9271f44aa722f9c1e`, runs [47454026362](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454026362), [47454026329](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454026329), [47454026346](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454026346) and [47454026404](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454026404) were **queued** at inspection. For notes commit `86859c1952cb943981fda7f67509aaec8fdb6fe4`, runs [47454028661](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454028661), [47454028763](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454028763), [47454028664](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454028664), [47454028710](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454028710), [47454028674](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454028674) and [47454028720](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47454028720) were **queued**. Review-task commit `783774de448c7cefd8013ba6103faa262be73aa3` returned no associated push runs at lookup. Queued is not PASS; no green CI claim is made for this packet.
+
+The inventory remains unchanged: written 200 per level; independently checked 0 per level; independently approved 0 per level; editorial hold 1,000/1,000. The separate author-side AI register figures above remain distinct and do not count as independent verification.
