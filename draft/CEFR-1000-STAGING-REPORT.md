@@ -3328,3 +3328,27 @@ For report commit `4474015d2c732fb6aaa81698ecf758e79e982f00`, the fail-closed QA
 Earlier run `47522799856` for the new A1 `on` packet commit `986d548618c17c7ff344bbcd2fddc63704fd3682` had all five A1–C1 structural jobs SUCCESS and adversarial/default-deny jobs SUCCESS, but its evidence-note provenance job FAILED. Its log initially identified the new `on` note as missing a 40-character source/provenance SHA; that note was subsequently amended with the frozen shortlist SHA and explicit non-independent scope in commit `7484c39238beeccac29639eaf30a49de8d27205c`. No rerun confirming that note-level repair has yet been observed. The same failed validator identified historical missing SHA/date/non-independent-scope metadata and source-register date mismatches for A1-0021 and A1-0024; these remain open.
 
 Run `47522802855` documentary-launch-gate FAILED with 21 provenance failures, including the above historical issues and the original A1 `on` note's missing SHA. Run `47522802906` SUCCESS only for the negative assertion that authenticated independent evidence is absent; this is fail-closed behaviour, not approval. Run `47522825012` was still in progress when this report snapshot was prepared.
+
+
+## Substantive A1 research added — 5 December 2026: `an`
+
+Review task `CEFR1000-A1-0002` received a dated author-side evidence addendum. The frozen shortlist itself was not changed.
+
+- Cambridge Learner's Dictionary search-index evidence labels the selected determiner sense A1 and defines `an` as the form used instead of `a` before a vowel sound. Cambridge US learner/general entries corroborate. These are publisher search-index observations, **not direct-page inspections**.
+- British Council LearnEnglish beginner grammar was directly inspected. It explains indefinite articles with singular count nouns, first mention/unspecified reference, and the sound-based distinction (including `an hour` versus `a university`). Its A1–A2 article lesson directly uses `I need an umbrella`. These lesson labels support beginner grammar context, not independent CEFR certification of the headword.
+- BBC Learning English PDF extract corroborates vowel-sound selection and first-mention use.
+
+Editorial risk identified: the current definition says “when the next word starts with a vowel sound”, which may be misread as a spelling rule. Candidate wording is “Used instead of a before a word that begins with a vowel sound.” Candidate original example: “She has an umbrella.” Myanmar should explain the grammatical function; English articles have no direct one-word Myanmar equivalent. Proposed Myanmar wording remains an unapproved draft and requires fluent review.
+
+Evidence files:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-AN-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-AN-EXACT-SENSE.md`
+
+Research commits:
+- JSON: `2878716a1edf63ca137f6cfaea702ee747b3ae51`
+- Notes: `43ace8bee0b33bb2437af0133744c9052b3d81fe`
+- Review-task source-lead update: `ef0ef8c6a1c4127127bd833b59494f5fad7217bc`
+
+The review task remains `PENDING_INDEPENDENT_REVIEW`; all independent dimensions remain PENDING, reviewer identity/signature null, approval false. No WordNet lineage or exhaustive named-entity clearance is claimed.
+
+No GitHub Actions run was returned for the review-task update commit when queried. Therefore no new CI pass is claimed for this packet. Existing historical CI results elsewhere in this report must not be treated as verification of these latest commits.
