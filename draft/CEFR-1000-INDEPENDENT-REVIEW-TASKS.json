@@ -1093,15 +1093,22 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/not",
+        "https://dictionary.cambridge.org/dictionary/english/not?topic=yes-no-and-not",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple-be",
+        "https://dictionary.cambridge.org/grammar/british-grammar/imperatives"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "source_evidence_note": "Author-side source research observed 2026-12-06. Cambridge Learner's Dictionary search result explicitly labels two selected adverb uses A1: (1) forming a negative phrase after be/modal/auxiliary verbs, often contracted as n't; (2) giving the following word/group negative meaning. Cambridge general entry separates A2 short negative replies after verbs such as hope/be afraid, A2 if not/or not, and B1 polite reply Not at all. British Council beginner grammar explains not placement after the first auxiliary and do/does/did support for ordinary present/past simple lexical verbs; its A1-A2 be page gives not after am/is/are. This is exact-sense CEFR evidence from publisher-index extracts, not a claim that every construction using not is A1. Candidate example 'I do not eat meat.' illustrates ordinary present-simple negation with do-support; a shorter colloquial variant is 'I don't eat meat.' Myanmar is not a one-word equivalent: negation is expressed through clause grammar (e.g. မ...ဘူး), and placement varies by construction; the shortlist gloss 'မ၊ မဟုတ်' is only a rough grammatical cue. No direct publisher page inspection claimed for Cambridge indexed results; British Council pages were inspected in search extracts. WordNet lineage and exhaustive named-entity screening remain unverified. All review dimensions remain PENDING, reviewer identity/signature null, approval false, editorial hold unchanged."
     },
     {
       "task_id": "CEFR1000-A1-0036",
