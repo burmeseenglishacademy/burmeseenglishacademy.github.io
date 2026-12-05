@@ -3,7 +3,9 @@
 **Observed:** 2026-12-05  
 **Scope:** CEFR-1000 only; author-side source research leads, not independent review.  
 **Pinned shortlist blob:** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
-**Pinned review-task blob before this update:** `2886693a80bf9979a586df80f675e312e9044171`
+**Pinned review-task blob before this update:** `2886693a80bf9979a586df80f675e312e9044171`  
+**Pinned shortlist source blob (40-character Git SHA):** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
+**Independent signoff:** This document is not independent signoff.
 
 ## Findings
 
