@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-05 (A1 `family` related-people noun exact-sense packet added; independent review remains pending)
+**Latest update:** 2026-12-05 (A1 `in` POSITION preposition exact-sense research added; independent review remains pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -101,6 +101,15 @@ New safeguards:
 - Parallel `a1-food-animal-exact-sense-research-integrity` job in `.github/workflows/cefr-1000-release-readiness.yml`
 
 The audit pins shortlist/task blob SHAs, exact task IDs, Cambridge/Oxford source observations, Oxford PDF line locations, bilingual/example snapshots, WordNet/named-entity non-claims and pending review state. It rejects fabricated reviewer identities, signoffs or approvals. The test file and audit are repository additions; they are not claimed as executed tests until a real Actions run and logs are verified.
+
+
+## Additional substantive A1 research — `in` POSITION preposition (5 December 2026)
+
+A dated research packet was added for task `CEFR1000-A1-0032`. Cambridge Learner's Dictionary search-index evidence explicitly labels the POSITION/containment preposition sense A1; a separate DURING/time sense is also A1 and must remain distinct. Cambridge Grammar Today and the British Council A1–A2 lesson distinguish `in` (within a larger area), `on` (surface/line/floor contexts) and `at` (point/activity contexts).
+
+Editorial candidates: English `Inside a place or container.`; Myanmar `အတွင်း၊ ထဲတွင်`; original example `The keys are in my bag.` The example has correct plural agreement and expresses containment. Myanmar register and context still require fluent review. Cambridge evidence is from search-index extracts, not confirmed direct page inspection. Oxford 3000 is listed only as a broad resource, not exact-sense proof. No review/approval fields were promoted.
+
+Packet: `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-IN-PREPOSITION-EXACT-SENSE.json` and matching `.md`. Frozen shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; task register blob before update `80fa4948277cce00636b69c28c7eed1512967d00`. Task `CEFR1000-A1-0032` retains all review dimensions PENDING, reviewer null, approval false and editorial hold true.
 
 ## Existing research and review safeguards
 
