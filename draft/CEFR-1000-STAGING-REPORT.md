@@ -3122,3 +3122,46 @@ The A1 `stand` research files were added in commits `597a4cda03a40632e2d7270fc15
 Decoded provenance logs identify the same 20 blockers: missing observation date/source SHA/non-independent-signoff wording in older notes, and source URL/date mismatches for A1 tasks `CEFR1000-A1-0021` and `CEFR1000-A1-0024`. These must be reconciled against the actual historical source snapshots; frozen assertions have not been bypassed. The new `stand` packet includes an observation date, exact source URLs, both frozen input SHAs and an explicit non-independent status.
 
 The independent-evidence gate remains blocked by absent genuine signoffs. Structural success is not editorial verification.
+
+
+## Substantive research added — 5 December 2026: A1 `book` reading noun exact sense
+
+Research packet:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-BOOK-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-BOOK-EXACT-SENSE.md`
+
+Task `CEFR1000-A1-0030` received dated author-side source leads only. Cambridge Learner's Dictionary explicitly labels the TEXT noun sense A1 and defines it as pages fastened together in a cover for people to read. Cambridge English Dictionary independently displays the TEXT noun sense as A1 [C] and separates other meanings: the C2 IN COVER collection sense, plural accounting books and booking-related verb senses. Oxford 3000 lists `book n.` at A1, but this is headword/POS corroboration rather than exact-sense adjudication.
+
+Editorial candidates: “A set of pages fastened together inside a cover, for people to read”; Myanmar `စာအုပ်`; original example “I read a book before bed.” The example uses present simple with a singular count noun and indefinite article and selects the reading sense. Cambridge's separate FOR WRITING sense must not be silently merged into this entry. Myanmar gloss and whether the writing sense belongs in the eventual learner entry require fluent human review. No WordNet lineage or exhaustive named-entity clearance is claimed.
+
+Sources observed 2026-12-05:
+- Cambridge Learner's Dictionary: https://dictionary.cambridge.org/dictionary/learner-english/book
+- Cambridge English Dictionary: https://dictionary.cambridge.org/dictionary/english/book
+- Oxford 3000: https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf
+- Cambridge English Unlimited A1 Starter sample (curriculum context only): https://oxico.sk/lg/aj/assets/ukazky/english_unlimited_0.pdf
+
+The source observations came from indexed publisher results in this run; no independent human verification is claimed. Task review dimensions remain PENDING, reviewer identity/signature null, approval false, and editorial hold unchanged. The task source register now records the four URLs and observation date.
+
+## Actual Actions audit — run 47487746965
+
+[Run 47487746965](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47487746965) completed **failure** on head SHA `3c79e3162a6bd7ce66854ecc004e27ffa66d07ad`. Job conclusions were read from the run's jobs endpoint:
+- All five CEFR structural jobs: PASS.
+- Whole-manifest structural checks: PASS.
+- Human evidence and production release gates: FAIL (expected fail-closed because genuine signoffs and production evidence are absent).
+- Several historical source-integrity jobs failed, including A1 articles/copula, family, home/room, body-part, locomotion/daily verbs, school/study, food/animal and common verbs; plus A2, B1 and B2 historical provenance suites.
+- C1 second-pass, C1 common-word, B2 core and B2 second-tranche research integrity jobs passed.
+
+This run predates the new `book` packet and task update; it does not verify them. Historical provenance failures remain unresolved; frozen source pins have not been weakened. The whole-manifest structural pass does not constitute editorial approval or release readiness.
+
+## Inventory and release blockers
+
+| Level | Written | Independently checked | Approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+All 1,000 remain on editorial hold. George/Emma complete audio generation and actual listening signoff, browser/mobile regression, physical iPhone Safari evidence, GitHub Pages hosting measurements, production asset preservation receipt and confirmed production deployment remain unverified. No production branch/assets were changed; no merge or publication.
