@@ -996,15 +996,22 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/in",
+        "https://dictionary.cambridge.org/us/dictionary/english/in",
+        "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place",
+        "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf"
+      ],
+      "source_observed_on": "2026-12-05",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side research lead only (observed 2026-12-05). Cambridge Learner's Dictionary search-index extract labels the selected POSITION sense A1 (inside/towards the inside of a container, place or area) and separately labels DURING/time sense A1. Cambridge general dictionary search-index extract corroborates POSITION and DURING labels. Cambridge Grammar and British Council A1-A2 grammar explain location contrasts among in/on/at; these are usage evidence, not independent CEFR certification. Oxford 3000 PDF is headword/POS list evidence only and must not be treated as exact-sense proof; the observed extract did not verify this specific headword row. Search-index extracts only; direct publisher-page inspection not confirmed. Myanmar candidate must preserve spatial containment (အတွင်း/ထဲတွင်) and not collapse into point location (at) or surface contact (on). Original example candidate: 'The keys are in my bag.' This is a new author-side example, not reviewed. No independent reviewer, no WordNet mapping, no exhaustive named-entity screening, no approval."
     },
     {
       "task_id": "CEFR1000-A1-0033",
