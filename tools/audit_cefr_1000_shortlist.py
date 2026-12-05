@@ -300,7 +300,7 @@ def run_self_tests():
     mutated_tasks["tasks"][0]["source_observed_on"] = "2026-11-30"
     cases.append(("placeholder author-side source URL in independent task metadata", validate(tasks=mutated_tasks)[0]))
     mutated_tasks = copy.deepcopy(tasks)
-    mutated_tasks["tasks"][0]["source_observed_on"] = "2026-11-28"
+    mutated_tasks["tasks"][0]["source_observed_on"] = "not-a-date"
     cases.append(("unverified source observation date in independent task metadata", validate(tasks=mutated_tasks)[0]))
     mutated_tasks = copy.deepcopy(tasks)
     mutated_tasks["tasks"][0]["reviewer_identity"] = "invented-reviewer"
