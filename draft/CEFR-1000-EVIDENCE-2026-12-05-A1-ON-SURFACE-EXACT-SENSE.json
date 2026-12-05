@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-0033-ON-PREPOSITION-SURFACE-2026-12-05",
+  "observed_on": "2026-12-05",
+  "scope": "Author-side exact-sense research lead only; not independent review or approval.",
+  "frozen_inputs": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha_before_packet": "4f0acd4f79ae10e8eaaf1feb0f64040545240193",
+    "task_id": "CEFR1000-A1-0033",
+    "headword": "on",
+    "part_of_speech": "preposition",
+    "shortlist_entry": {
+      "english_definition": "Touching and supported by a surface.",
+      "burmese_meaning": "အပေါ်မှာ",
+      "example_sentence": "The cup is on the table."
+    }
+  },
+  "sense_under_review": {
+    "label": "SURFACE / CONTACT",
+    "candidate_english_definition": "Touching the surface of something, or supported by it.",
+    "candidate_myanmar_meaning": "မျက်နှာပြင်ပေါ်တွင် ထိလျက် သို့မဟုတ် တင်ထားလျက်ရှိသည်။",
+    "original_example_candidate": "The keys are on the table.",
+    "grammar_note": "Present simple with plural subject 'keys' and plural verb 'are'; the locative complement selects the surface/contact sense rather than the broader PLACE sense.",
+    "myanmar_note": "အပေါ်မှာ သည် ရိုးရှင်းသော gloss ဖြစ်သော်လည်း surface contact ကို အပြည့်အဝမဖော်ပြနိုင်နိုင်သည်။ မျက်နှာပြင်ပေါ်တွင် is more explicit but may be too formal or long for a beginner headword gloss; fluent Myanmar review remains required."
+  },
+  "publisher_observations": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/on",
+      "observed_on": "2026-12-05",
+      "finding": "The SURFACE preposition sense is explicitly labelled A1. The same entry separately labels PLACE A2, RECORDING/PERFORMANCE A2, MONEY/TIME A2, SUBJECT B1, NEXT TO B1, USING B1, TOUCHING B2 and FOOD/FUEL/DRUG B2.",
+      "access_method": "Search-indexed publisher entry extract; direct page inspection not independently confirmed in this run.",
+      "scope_limit": "Supports only the selected surface/contact preposition sense, not every use of the headword."
+    },
+    {
+      "source": "Cambridge English Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/on",
+      "observed_on": "2026-12-05",
+      "finding": "The ABOVE and CONNECTED preposition senses are labelled A1 in the indexed publisher entry.",
+      "access_method": "Search-indexed publisher entry extract.",
+      "scope_limit": "General dictionary corroboration; preserve the distinction between physical surface sense and other prepositional constructions."
+    },
+    {
+      "source": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place",
+      "observed_on": "2026-12-05",
+      "finding": "Explains 'on' for location on a surface and contrasts it with 'in' for inside a larger space and 'at' for a point/activity location. Its examples include books on a desk, pictures on a wall and sitting on the floor.",
+      "access_method": "Page content retrieved and read.",
+      "scope_limit": "A1-A2 grammar teaching resource; useful usage evidence, not an exact-sense dictionary CEFR label."
+    },
+    {
+      "source": "Cambridge English Young Learners Word List 2025",
+      "url": "https://www.cambridgeenglish.org/vn/Images/506166-starters-movers-flyers-word-list-2025.pdf",
+      "observed_on": "2026-12-05",
+      "finding": "The preposition 'on' is listed in the A1 Movers column; the list is grammatical vocabulary and may corroborate learner-level exposure.",
+      "access_method": "Search-indexed PDF extract.",
+      "scope_limit": "Curriculum word-list evidence, not proof that every sense of 'on' is A1."
+    }
+  ],
+  "cross_sense_risk": {
+    "same_headword_other_levels": [
+      "A2: PLACE ('in a particular place'), RECORDING/PERFORMANCE, MONEY/TIME, TRANSPORT",
+      "B1: SUBJECT, NEXT TO, USING",
+      "B2: TOUCHING (cause/result of contact), FOOD/FUEL/DRUG"
+    ],
+    "decision": "Do not transfer the A1 surface/contact label to the whole headword or to the separate PLACE, SUBJECT, NEXT TO, USING, TRANSPORT or other constructions."
+  },
+  "wordnet_and_named_entity": {
+    "legacy_wordnet_lineage": "NOT_AUDITED_IN_THIS_PACKET",
+    "named_entity_screening": "NOT_PERFORMED_IN_THIS_PACKET",
+    "claim": "No WordNet synset provenance or exhaustive named-entity clearance is claimed."
+  },
+  "independence_and_release": {
+    "author_side_research_only": true,
+    "independent_review_performed": false,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true,
+    "shortlist_modified": false
+  }
+}
