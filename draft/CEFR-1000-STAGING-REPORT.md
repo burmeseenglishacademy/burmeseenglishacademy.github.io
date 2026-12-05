@@ -3002,3 +3002,14 @@ Added a seven-record author-side exact-sense packet for **he, she, my, your, yes
 Research files:
 - `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-PRONOUN-POSSESSIVE-RESPONSE-EXACT-SENSE.json`
 - `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-PRONOUN-POSSESSIVE-RESPONSE-EXACT-SENSE.md`
+
+
+## CI findings for the 5 December A1 seven-record research integration
+
+- [Run 47457729774](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47457729774) — **failure**. Five CEFR structural jobs (A1, A2, B1, B2, C1) passed; fail-closed adversarial tests passed; release preflight passed. The provisional evidence-note provenance job failed on 19 pre-existing note/source-register issues: missing observation date or 40-character source/provenance SHA in older A1 notes, missing explicit non-independent-signoff language in two older notes, and source-register/task date mismatches for A1 tasks 0021 and 0024. No approval was inferred. The newly added seven-record packet was not identified as a failing target in this log; its Markdown note now explicitly pins the 40-character shortlist blob SHA and states it is not independent signoff.
+- [Run 47457733535](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47457733535) — documentary launch gate **failure**; detailed job conclusion is consistent with missing release evidence. 
+- [Run 47457733781](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47457733781) — authenticated-evidence-missing assertion was still in progress at inspection; no conclusion claimed.
+- Review-task commit `bb900ffb03a7524ac3fcd7e14a8f6fb5593112a1` has 15 workflow runs queued/in progress across independent-evidence, level structural, source-scope, fail-closed and AI-register checks at inspection. These are not PASS results.
+- Report commit push lookup returned no run at inspection. Do not treat the absence of a run as a successful check.
+
+The earlier evidence-note provenance failures remain open. They must be repaired against frozen source/task provenance rather than weakening validators or rewriting historical observations. The new packet does not claim CI success until its own associated jobs complete.
