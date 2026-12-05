@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "packet_id": "A1-HELLO-EXACT-SENSE-2026-12-05",
+  "observed_on": "2026-12-05",
+  "task_id": "CEFR1000-A1-0018",
+  "headword": "hello",
+  "scope": {
+    "level_claim": "A1",
+    "part_of_speech": "exclamation",
+    "shortlisted_entry_unchanged": true
+  },
+  "evidence": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/hello",
+      "publisher": "Cambridge University Press",
+      "observation": "Learner's Dictionary search result labels greeting exclamation A1; definition: used to greet someone. Example shown by source is addressed to a named person.",
+      "access": "search-index result; live page not directly inspected"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/hello",
+      "publisher": "Cambridge University Press",
+      "observation": "US Learner's Dictionary result separately labels greeting and telephone-opening uses A1.",
+      "access": "search-index result"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/hello",
+      "publisher": "Cambridge University Press",
+      "observation": "Essential British English result labels meeting/start-talking greeting and telephone-opening uses A1.",
+      "access": "search-index result"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/hello",
+      "publisher": "Cambridge University Press",
+      "observation": "General dictionary distinguishes greeting, telephone opening, attention-getting, noun use and informal pragmatic/ironic uses; its page does not assign CEFR to every listed use.",
+      "access": "search-index result"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hello",
+      "publisher": "Oxford University Press",
+      "observation": "Oxford entry identifies hello as exclamation and noun; includes greeting, telephone, attention-getting and separate British surprise/informal disapproval uses. No CEFR label observed.",
+      "access": "search-index result"
+    }
+  ],
+  "exact_sense_analysis": {
+    "supported_A1_senses": [
+      "greeting someone when meeting or addressing them",
+      "opening a telephone conversation"
+    ],
+    "not_claimed_A1": [
+      "noun use (a hello/hellos)",
+      "attention-getting use beyond the Learner's Dictionary's explicitly graded senses",
+      "surprise/disapproval pragmatic uses"
+    ],
+    "caution": "Cambridge's general dictionary includes broader pragmatic uses without assigning an A1 label to each. Do not transfer the A1 label indiscriminately to every sense or register."
+  },
+  "bilingual_editorial": {
+    "current_shortlist_burmese": "မင်္ဂလာပါ",
+    "observation": "Natural as a conventional greeting in many contexts, but not a universal word-for-word equivalent for every use of hello. On telephone calls, မြန်မာစကားပြောသူများက ဟယ်လို ကို သုံးလေ့ရှိသည်; politeness and relationship may instead call for a name, title, or context-specific greeting.",
+    "candidate_definition_en": "An exclamation used to greet someone when you meet them or begin speaking on the telephone.",
+    "candidate_meaning_my": "တွေ့ဆုံချိန်တွင် နှုတ်ဆက်ရန် သို့မဟုတ် ဖုန်းပြောဆိုမှု စတင်ရန် သုံးသော နှုတ်ဆက်စကား။",
+    "reviewer_warning": "Myanmar wording is an author-side candidate only; fluent Myanmar reviewer must assess naturalness, register and telephone usage."
+  },
+  "example_review": {
+    "existing": "Hello, how are you?",
+    "grammar": "Grammatical and natural as a greeting followed by a question; punctuation is correct.",
+    "candidate": "Hello, May. How are you?",
+    "grammar_note": "May is a direct address/vocative and is correctly separated by a comma. The follow-up is a basic present-simple question.",
+    "status": "candidate_only_not_shortlist_edit"
+  },
+  "cross_level_and_risk": {
+    "cross_level_conflict": "No A1–C1 conflict identified for the two explicitly A1-labelled Cambridge Learner's Dictionary uses in this observation. Broader senses remain ungraded here.",
+    "named_entity": "No named-entity claim; May in the candidate example is an illustrative personal name, not a vocabulary headword.",
+    "wordnet": "No WordNet mapping performed; historical lineage not established.",
+    "cefr_limit": "Dictionary level labels are publisher-specific learner guidance, not proof that every pragmatic or grammatical use belongs to A1."
+  },
+  "provenance": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_task_blob_before_update": "fb6e9951cd29b2dc404cb346234321117d3d31de",
+    "source_observation_date": "2026-12-05"
+  },
+  "review_state": {
+    "english": "PENDING",
+    "myanmar": "PENDING",
+    "example": "PENDING",
+    "exact_sense_cefr": "PENDING",
+    "pronunciation": "PENDING",
+    "named_entity": "PENDING",
+    "legacy_wordnet": "PENDING",
+    "cross_level_conflict": "PENDING",
+    "unsubstantiated_cefr_risk": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
