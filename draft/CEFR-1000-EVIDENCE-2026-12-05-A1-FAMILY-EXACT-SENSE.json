@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "level": "A1",
+  "headword": "family",
+  "part_of_speech": "noun",
+  "task_id": "CEFR1000-A1-0024",
+  "observed_on": "2026-12-05",
+  "provenance": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "source_path": "draft/A1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "review_task_blob_sha_before_update": "a0306a8bbd2ad5e1fec5e21ae884389030f72ccf"
+  },
+  "evidence": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/family",
+      "publisher": "Cambridge Learner's Dictionary",
+      "observation": "Search-index result explicitly labels the related-people noun sense A1; distinguishes the children-only sense at B1.",
+      "direct_page_verified": false
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/family?topic=family-relations-in-general",
+      "publisher": "Cambridge Dictionary",
+      "observation": "Search-index result labels the social-group noun sense A1 [C or U + singular/plural verb]; biological-group and similar-things senses are separate.",
+      "direct_page_verified": false
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/family_1",
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "observation": "Search result gives the parents-and-children group sense and tags Family and relationships A1; useful sense/topic corroboration, not a direct CEFR word-level certification.",
+      "direct_page_verified": false
+    },
+    {
+      "url": "https://www.cambridgeenglish.org/Images/357180-starters-movers-and-flyers-handbook-for-teachers-2021.pdf#page=76",
+      "publisher": "Cambridge English",
+      "observation": "Young Learners vocabulary grouping places family under Pre-A1 Starters; supportive curriculum context only, not a general CEFR exact-sense label.",
+      "direct_page_verified": false
+    }
+  ],
+  "editorial": {
+    "current_definition": "Parents, children and other relatives.",
+    "issue": "Understandable but does not explicitly express the defining relatedness; may be interpreted as any household group and may over-focus on a nuclear family.",
+    "english_candidate": "A group of people who are related to each other, especially parents and children.",
+    "myanmar_candidate": "မိသားစု",
+    "myanmar_note": "မိသားစု is a natural concise equivalent. The English definition's 'especially' matters: do not restrict the Myanmar gloss to parents and children only; it can include wider relatives and different family structures.",
+    "current_example": "My family lives here.",
+    "example_candidate": "I love my family.",
+    "grammar_note": "Present simple; 'my' is a possessive determiner; 'family' is the direct object. Short, natural, and does not introduce dialect-sensitive subject–verb agreement with collective nouns."
+  },
+  "risks": [
+    "Do not merge the A1 related-people sense with Cambridge's B1 children-only sense (start/raise a family).",
+    "Do not merge the A1 social group with biological taxonomy or family-of-things senses.",
+    "Collective-noun agreement varies: British English may use singular or plural agreement depending on whether the group or members are foregrounded; American English commonly favours singular agreement.",
+    "No historical WordNet lineage has been recovered or verified.",
+    "No exhaustive named-entity or homonym screening is claimed."
+  ],
+  "status": {
+    "evidence_type": "AUTHOR_SIDE_SOURCE_RESEARCH_LEADS",
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true,
+    "direct_publisher_page_verification": "NOT_CONFIRMED",
+    "no_self_approval": true
+  }
+}
