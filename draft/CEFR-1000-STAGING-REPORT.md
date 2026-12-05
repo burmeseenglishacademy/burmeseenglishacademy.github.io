@@ -3478,3 +3478,21 @@ Cambridge dictionary observations were search-index extracts; direct dictionary-
 ## Recomputed shortlist and review-task inventory — 6 December 2026
 
 The canonical JSON files were parsed directly on the authorized staging branch. The shortlist has 1,000 entries: A1 200, A2 200, B1 200, B2 200, C1 200. The unique `level + headword + part_of_speech` key count is 1,000. Review tasks also total 1,000 with 200 per level. Explicit approvals and `REVIEWED` task statuses both remain zero in the canonical review-task file. The inventory check does not certify linguistic quality or independence.
+
+
+## 6 December 2026 — A1 `small` exact-sense evidence and fresh CI audit
+
+A dated author-side evidence packet was added for task `CEFR1000-A1-0072`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-SMALL-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-SMALL-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-index evidence labels the LITTLE size/amount adjective sense A1, separately labels YOUNG A1 and NOT IMPORTANT A2. Oxford's dictionary entry supports meaning/collocations; an Oxford 3000 indexed extract lists the adjective as A1 but is headword/POS corroboration only. Cambridge direct-page retrieval was not confirmed. Candidate Myanmar gloss is `သေးသော၊ အရွယ်အစား သို့မဟုတ် ပမာဏ နည်းသော။`; original example candidate: `We live in a small house.` The task now has dated source leads. Reviewer fields remain null/PENDING, approval false and editorial hold true. Named-entity and historical WordNet screening are not performed.
+
+### Fresh run audit — run 47562120985
+
+[Run 47562120985](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47562120985), commit `6a08b2944d98a2ff117b915f2d1f3331766f5f4e`, completed **FAILURE**. Actual job conclusions: all five level structural jobs passed; whole-manifest structural checks passed; the human evidence/production release gate failed closed. Among author-side research integrity jobs, A2 exact-sense, B2 second-tranche, B2 core, C1 common-word, A1 small and B1 foundational jobs passed, while numerous historical tranche jobs failed on frozen-source/provenance assertions or adversarial tests. This run does not validate the newly added `small` packet; its evidence files/task update are later commits. No failed historical validator was weakened or represented as passed.
+
+### Recount after adding the A1 source lead
+
+Current task-register source leads: {"A1":68,"A2":16,"B1":15,"B2":23,"C1":59}; total tasks with at least one URL: 181; URL references: 450; unique URLs: 341. These remain author-side leads, not independent checks. The 1,000-entry shortlist remains unchanged at 200 written per level, 0 independently checked and 0 approved. All entries remain on editorial hold.
