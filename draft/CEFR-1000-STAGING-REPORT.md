@@ -11,12 +11,12 @@
 
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 33 |
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 63 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 16 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **146** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **176** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -3352,3 +3352,14 @@ Research commits:
 The review task remains `PENDING_INDEPENDENT_REVIEW`; all independent dimensions remain PENDING, reviewer identity/signature null, approval false. No WordNet lineage or exhaustive named-entity clearance is claimed.
 
 No GitHub Actions run was returned for the review-task update commit when queried. Therefore no new CI pass is claimed for this packet. Existing historical CI results elsewhere in this report must not be treated as verification of these latest commits.
+
+
+## Current branch verification — 5 December 2026 (latest inspected push)
+
+Latest inspected commit: `a6bab796441ccd18c42a5ea0a47929cce96b8a21` — [workflow run 47530289476](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47530289476) — conclusion: **FAILURE**.
+
+The current review-task register was parsed directly at this branch head: 1000 tasks, {"A1":63,"A2":16,"B1":15,"B2":23,"C1":59} source-URL-bearing task counts (176 total). These remain author-side leads only. The 1,000-entry shortlist remains 200 written per level and every entry remains on editorial hold; independent checks and approvals remain zero.
+
+Job-level inspection of run 47530289476 found all five level structural jobs successful (A1, A2, B1, B2, C1). However, multiple author-side research-integrity jobs failed because pinned review-task snapshots / blob SHA values or task snapshot expectations no longer match the current review-task register. Examples confirmed in decoded logs: B1 next-tranche frozen review-task SHA mismatch; A1 article/copula/first-person current inventory and frozen-input SHA mismatch; A1 family/mother/father pre-existing source URL/date/provenance snapshot changed; C1 publisher-level conflict audit expects a different task snapshot and a missing `packet_path` field. These are not lexical approvals and must be repaired by deliberately refreshing packet snapshots and their tests, not by relaxing assertions.
+
+No overall release-readiness pass is claimed. This run does not establish independent review, complete George/Emma audio/listening, browser/mobile final regression, physical iPhone Safari review, Pages hosting headroom, preserved-production-asset receipt, or production deployment. Staging only.
