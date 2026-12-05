@@ -18,7 +18,7 @@
     "B2": 0,
     "C1": 0
   },
-  "notice": "Administrative intake tasks only. source_evidence_urls and source_observed_on, when populated, are author-side research leads and observation dates only; they do not constitute direct publisher-page verification, independent source review, reviewer assignment, independent decisions or signoff. All review dimensions remain PENDING until genuine independent human review. Additional mandatory independent dimensions: named-entity/canonical-form screening, historical WordNet provenance screening, cross-level same-headword/sense conflict resolution, and unsubstantiated CEFR-risk review. These fields are administrative review tasks and remain PENDING; they are not evidence or approvals.",
+  "notice": "Administrative intake tasks only. source_evidence_urls and source_observed_on, when populated, are author-side research leads and observation dates only; they do not constitute direct publisher-page verification, independent source review, reviewer assignment, independent decisions or signoff. All review dimensions remain PENDING until genuine independent human review. Additional mandatory independent dimensions: named-entity/canonical-form screening, historical WordNet provenance screening, cross-level same-headword/sense conflict resolution, and unsubstantiated CEFR-risk review. These fields are administrative review tasks and remain PENDING; they are not evidence or approvals. Research URLs and dates are author-side leads only; source observations must be independently reviewed and do not alter any pending status.",
   "tasks": [
     {
       "task_id": "CEFR1000-A1-0001",
@@ -2105,8 +2105,13 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/small",
+        "https://dictionary.cambridge.org/dictionary/english/small",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/small_1",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000.pdf"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
