@@ -1132,15 +1132,22 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/but",
+        "https://dictionary.cambridge.org/us/dictionary/english/but",
+        "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-contrasting",
+        "https://dictionary.cambridge.org/grammar/british-grammar/coordinating-conjunctions",
+        "https://www.cambridge.org/elt/commonmistakes/downloads/9780521692465p16-17.pdf"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side source lead only; Cambridge Learner's Dictionary indexed publisher extract explicitly labels the OPPOSITE INFORMATION conjunction sense A1 and separately labels the preposition 'except' B1. Cambridge Grammar pages directly retrieved for coordinating syntax and contrast but provide no CEFR label. See draft/CEFR-1000-EVIDENCE-2026-12-06-A1-BUT-CONJUNCTION-EXACT-SENSE.json and .md. Existing example 'I am tired, but I am happy.' is grammatical; proposed alternative 'I like tea, but my sister likes coffee.' is an original candidate, not a required correction. Myanmar register requires fluent review. No direct dictionary-page verification, WordNet screening, exhaustive named-entity screening or independent review claimed. All review dimensions remain PENDING; reviewer identity/signature null; approval false; editorial hold unchanged."
     },
     {
       "task_id": "CEFR1000-A1-0037",
