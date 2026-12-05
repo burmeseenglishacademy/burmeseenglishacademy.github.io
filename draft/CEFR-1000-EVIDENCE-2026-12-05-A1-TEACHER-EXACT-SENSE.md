@@ -33,3 +33,8 @@ Do not collapse teacher with tutor, instructor, trainer, lecturer or teaching as
 - Publisher content was assessed from indexed search extracts in this run; no independent human verification is claimed.
 
 All review dimensions remain **PENDING**; reviewer identity and signature remain null; approval remains false; editorial hold remains true. No shortlist entry or level was changed.
+
+
+## Provenance and review boundary
+
+Observation date: 2026-12-05. Frozen shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`. Review-task source snapshot SHA before this task's source-lead update: `d28013ca975c00fd9894f210247353de5240568d`. This is author-side evidence research and is **not independent signoff**. No reviewer identity, signature, approval or release decision is asserted.
