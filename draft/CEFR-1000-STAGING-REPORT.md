@@ -3256,3 +3256,29 @@ Task `CEFR1000-A1-0024` now records dated author-side source leads. Cambridge Le
 Editorial review identifies that the existing definition “Parents, children and other relatives.” leaves relatedness implicit and may over-focus on a nuclear-family structure. Candidate definition: “A group of people who are related to each other, especially parents and children.” Myanmar candidate remains “မိသားစု”; the English qualifier “especially” should not be lost by narrowing the meaning. Candidate original example: “I love my family.” This avoids collective-noun agreement variation in “My family lives/live here”. British English may use singular or plural agreement according to whether the group or its members are foregrounded; American English generally favours singular agreement.
 
 Cambridge and Oxford dictionary observations were search-index results; direct publisher-page verification was not confirmed. No historical WordNet lineage or exhaustive named-entity clearance is claimed. The task's reviewer identity/signature remain null, every review dimension remains PENDING, approval remains false, and editorial hold remains in place. The provisional shortlist was not modified. The source-lead task count is now A1 33 / total 146; these remain research leads, not independent checks.
+
+
+## 5 December 2026 — A1 `that` exact-sense source addendum
+
+Task `CEFR1000-A1-0009` now has dated author-side source observations for the demonstrative determiner only. Cambridge Learner's Dictionary explicitly labels the already-discussed/seen and not-near determiner senses A1; it separately labels the that-clause conjunction A2 and relative-clause use B1. Cambridge English Dictionary separates demonstrative determiner A1, relative pronoun B1 and degree adverb B2. The packet retains these POS/sense boundaries and does not apply the A1 label to all uses of `that`.
+
+- Packet: `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-THAT-DETERMINER-EXACT-SENSE.json` and matching Markdown.
+- Review task update commit: `5af31ad54b3dee84b5608c2bbe82ff86d18e5e97`.
+- Review fields remain PENDING; reviewer identity/signature null; approval false; editorial hold true.
+- Sources are author-side publisher observations; not independent review. Myanmar register, pronunciation, WordNet lineage and exhaustive named-entity checks remain open.
+
+### Corrected author-side source-lead inventory
+
+Recounting the current 1,000-task JSON gives source-URL-bearing tasks A1 63, A2 16, B1 15, B2 23, C1 59 (**176 total**), with unique URLs by level A1 146, A2 22, B1 16, B2 45, C1 95 (**324 level-counted unique URLs; URLs shared across levels may be counted more than once**). These are author-side leads only, not independent checks. The earlier table's A1 33 / total 146 is stale and should not be used as the current inventory.
+
+### Actual Actions status for review-task commit
+
+Commit `5af31ad54b3dee84b5608c2bbe82ff86d18e5e97` triggered six workflows, all **queued** when checked: 
+- [AI review-register integrity — 47520104300](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104300)
+- [AI-reviewed release readiness — 47520104234](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104234)
+- [Five-level structural QA — 47520104256](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104256)
+- [Review-selection structural QA — 47520104251](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104251)
+- [Independent evidence gate — 47520104285](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104285)
+- [Staging structural checks — 47520104278](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47520104278)
+
+No result is claimed until actual job conclusions and logs are inspected. Inventory remains 200 written per level, 0 independently checked and 0 approved. Release remains staging hold.
