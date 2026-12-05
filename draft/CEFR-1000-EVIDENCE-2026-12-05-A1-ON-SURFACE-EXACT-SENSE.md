@@ -35,3 +35,12 @@ Original example candidate: **“The keys are on the table.”** It uses plural 
 ## Limitations and safeguards
 
 The Cambridge learner entry was observed through a search-indexed publisher extract; direct page inspection was not confirmed in this run. The British Council page content was retrieved and read. Do not use the A1 label for the distinct A2/B1/B2 senses listed above. No historical WordNet lineage audit or exhaustive named-entity screening was performed. No independent reviewer, signoff or approval is claimed. The shortlist itself was not modified; all release flags remain unchanged.
+
+
+## Frozen provenance
+
+- Observation date: 2026-12-05
+- Frozen shortlist source/provenance SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Review-task register SHA at packet creation: `4f0acd4f79ae10e8eaaf1feb0f64040545240193`
+- Scope: author-side source research only; this is **not independent signoff**.
+- Reviewer identity/signature: none; approval: false; editorial hold: true.
