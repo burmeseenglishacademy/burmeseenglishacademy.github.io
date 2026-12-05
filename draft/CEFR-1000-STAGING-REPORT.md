@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-05 (A1 `school` place-sense research packet added; independent review remains pending)
+**Latest update:** 2026-12-05 (A1 `family` related-people noun exact-sense packet added; independent review remains pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -11,12 +11,12 @@
 
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 32 |
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 33 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 16 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **145** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **146** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -3234,3 +3234,16 @@ Run `47505250732` exposed a real self-test defect in `tools/audit_cefr_1000_shor
 Run `47505250725` (release-gate adversarial regression) completed its five level-specific fail-closed jobs successfully: A1, A2, B1, B2 and C1. This verifies those structural/negative-test lanes only, not documentary provenance or release readiness.
 
 The source-scope guard failure `47505250732` was also inspected: its self-test failed at the “unverified source observation date” mutation above. The documentary go-live run `47505250722` failed its provenance validator with 20 issues: missing dates, missing 40-character source/provenance SHAs, missing explicit non-independent-signoff statements, and source-register/date mismatches for A1 tasks `0021` and `0024`. The provisional inventory integrity step passed and explicitly reported that independent review, audio listening, iPhone and deployment were not verified. Those historical provenance issues remain unresolved; the new `school` packet does not repair unrelated historical notes.
+
+
+## Additional substantive A1 research — `family` related-people noun (5 December 2026)
+
+New packet:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-FAMILY-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-FAMILY-EXACT-SENSE.md`
+
+Task `CEFR1000-A1-0024` now records dated author-side source leads. Cambridge Learner's Dictionary search-index evidence labels the related-people noun sense A1 and distinguishes the children-only sense at B1. Cambridge's general entry separates the A1 social-group sense from biological taxonomy and groups of similar things. Oxford corroborates the parents-and-children sense and gives an A1 Family and relationships topic tag; this is not treated as standalone exact-sense CEFR certification. Cambridge English's Young Learners handbook lists family in Pre-A1 Starters as curriculum context only.
+
+Editorial review identifies that the existing definition “Parents, children and other relatives.” leaves relatedness implicit and may over-focus on a nuclear-family structure. Candidate definition: “A group of people who are related to each other, especially parents and children.” Myanmar candidate remains “မိသားစု”; the English qualifier “especially” should not be lost by narrowing the meaning. Candidate original example: “I love my family.” This avoids collective-noun agreement variation in “My family lives/live here”. British English may use singular or plural agreement according to whether the group or its members are foregrounded; American English generally favours singular agreement.
+
+Cambridge and Oxford dictionary observations were search-index results; direct publisher-page verification was not confirmed. No historical WordNet lineage or exhaustive named-entity clearance is claimed. The task's reviewer identity/signature remain null, every review dimension remains PENDING, approval remains false, and editorial hold remains in place. The provisional shortlist was not modified. The source-lead task count is now A1 33 / total 146; these remain research leads, not independent checks.
