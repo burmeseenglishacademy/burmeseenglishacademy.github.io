@@ -3189,3 +3189,19 @@ Observation date: 2026-12-05. Source URLs are recorded in the packet and task `C
 | **Total** | **1,000** | **0** | **0** |
 
 This research is an author-side evidence lead, not independent review. All 1,000 entries remain on editorial hold. Audio/listening, final browser/mobile regression, physical iPhone Safari, hosting measurements, production preservation and deployment remain release blockers.
+
+
+## Actions audit after A1 teacher research — 5 December 2026
+
+Actual push-triggered workflow checks for the current staging branch:
+
+- [Run 47498435668](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435668): all five level structural jobs (A1–C1) **PASS**. The AI review source-binding integrity job **FAIL**; the AI staging assertion and final release gate were skipped. This is not a release pass.
+- [Run 47498435666](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435666): A2 world-evidence integrity **PASS**.
+- [Run 47498435624](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435624): authenticated independent evidence missing assertion **PASS** (correctly confirms no authenticated approval evidence).
+- [Run 47498435604](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435604): AI review-register integrity **FAIL** at the frozen-input/source-binding validator; dependent adversarial and tranche checks were skipped.
+- [Run 47498435851](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435851): approved-1000-scope-only guard **FAIL**. Do not bypass or weaken this frozen scope assertion.
+- [Run 47498403039](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498403039): documentary launch gate **FAIL**. Actual log records 21 provenance failures: 16 missing note metadata/signoff-boundary items plus four source-register mismatches for A1 tasks 0021 and 0024, and the associated note date/SHA defects. It still correctly reports release blocked.
+- [Run 47498435656](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435656), [47498435645](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435645), [47498435933](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435933) and [47498435926](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498435926): parallel structural, fail-closed and adversarial jobs were queued at inspection time; no result inferred.
+- [Run 47498436145](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47498436145): documentary launch gate queued; no result inferred.
+
+The 21 provenance failures are pre-existing packet/source-register defects in the checked-out commit; this teacher packet itself now carries its observation date, frozen shortlist SHA, task snapshot SHA and explicit non-independent-signoff statement. The task update and report commits trigger fresh checks; those checks must be read separately before any PASS is claimed.
