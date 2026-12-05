@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "observed_on": "2026-12-05",
+  "level": "A1",
+  "task_id": "CEFR1000-A1-0001",
+  "headword": "a",
+  "part_of_speech": "determiner",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "task_manifest_blob_sha": "9c85048e101610b499888ccca9557fe1ffc5e63b",
+  "evidence": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/a",
+      "publisher": "Cambridge University Press",
+      "observation": "Search-index result explicitly labels determiner sense 'before noun' A1: introduces a single, non-particular or previously unmentioned person/thing. It separately labels action-noun example sense A2.",
+      "access_mode": "search-index extract; direct page verification not established",
+      "scope": "exact learner-dictionary determiner senses"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/articles",
+      "publisher": "Cambridge University Press",
+      "observation": "A/an introduces a noun not already known/specific; the marks an identifiable/specific noun. A/an precedes singular countable nouns.",
+      "access_mode": "search result extract",
+      "scope": "grammar corroboration; no CEFR level claim"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+      "publisher": "Cambridge University Press",
+      "observation": "A before consonant sounds; an before vowel sounds. Letter is not sufficient: university begins with /j/ and hour begins with a vowel sound.",
+      "access_mode": "search result extract",
+      "scope": "pronunciation/selection distinction; no CEFR level claim"
+    }
+  ],
+  "editorial_assessment": {
+    "shortlist_definition": "Used before one person or thing when it is not specified.",
+    "assessment": "Broadly consistent with the Cambridge A1 'before noun' sense, but the wording should explicitly preserve singularity and non-specificity. It should not imply that the article is selected merely because the noun is new; shared knowledge and discourse context determine specificity.",
+    "myanmar_candidate": "အတိအကျ မသတ်မှတ်ထားသေးသော လူတစ်ဦး သို့မဟုတ် အရာဝတ္ထုတစ်ခုကို ဖော်ပြသည့်အခါ singular countable noun ရှေ့တွင် သုံးသော article။",
+    "myanmar_caution": "မြန်မာဘာသာတွင် English indefinite article 'a/an' နှင့် တိုက်ရိုက်ကိုက်ညီသည့် article မရှိပါ။ 'တစ်' သည် context အလိုက် number/emphasis အဓိပ္ပာယ် ထပ်ဖြည့်နိုင်သဖြင့် အမြဲတမ်းထည့်မပြန်သင့်ပါ။",
+    "example_candidate": "I saw a bird in the garden.",
+    "example_grammar": "Correct: singular count noun 'bird' takes 'a'; first mention is non-specific. 'the garden' is contextually identifiable. Original example candidate, not independent validation.",
+    "sense_risks": [
+      "A2 action-noun pattern such as 'have a look' must not be treated as evidence that all uses are A2 or A1.",
+      "'a' as alphabet letter, musical note or grade is a separate noun sense and not this determiner entry.",
+      "'a' meaning each/per can be A1 but is a distinct distributional sense; do not silently merge all uses."
+    ]
+  },
+  "limitations": [
+    "Cambridge learner entry was available as search-index evidence, not verified by direct page opening in this run.",
+    "No Oxford exact-sense evidence claimed.",
+    "No WordNet mapping or exhaustive named-entity screen performed.",
+    "No independent English, Myanmar, example or CEFR review performed."
+  ],
+  "provenance": {
+    "researcher_role": "author-side research lead",
+    "independent_review": false,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
