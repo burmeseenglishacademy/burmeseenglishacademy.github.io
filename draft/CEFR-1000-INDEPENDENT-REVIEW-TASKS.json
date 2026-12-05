@@ -922,15 +922,21 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/book",
+        "https://dictionary.cambridge.org/dictionary/english/book",
+        "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+        "https://oxico.sk/lg/aj/assets/ukazky/english_unlimited_0.pdf"
+      ],
+      "source_observed_on": "2026-12-05",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side source lead only; Cambridge Learner's Dictionary and Cambridge English Dictionary search-index observations label the selected reading/text noun sense A1. Oxford 3000 lists book n. at A1 as headword/POS corroboration only. Cambridge distinguishes a separate FOR WRITING sense, C2 IN COVER collection sense, plural accounting books, and A2 booking verb. See draft/CEFR-1000-EVIDENCE-2026-12-05-A1-BOOK-EXACT-SENSE.json and .md. Suggested original example: I read a book before bed. Myanmar gloss and sense boundaries require fluent Myanmar and independent review. No WordNet or exhaustive named-entity clearance. All review dimensions remain PENDING; reviewer identity/signature null; approval false; editorial hold unchanged."
     },
     {
       "task_id": "CEFR1000-A1-0031",
@@ -26745,6 +26751,17 @@
       "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-05-A1-A-ARTICLE-EXACT-SENSE.md",
       "notes_commit": "172f77d864cff77c118cc584016c1ae50c474fe6",
       "observed_on": "2026-12-05",
+      "author_side_only": true,
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
+    },
+    {
+      "task_id": "CEFR1000-A1-0030",
+      "headword": "book",
+      "observed_on": "2026-12-05",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-05-A1-BOOK-EXACT-SENSE.json",
+      "packet_commit": "94bf109dcb7b4f2b1b27049a6bd19579ecc0379a",
+      "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-05-A1-BOOK-EXACT-SENSE.md",
+      "notes_commit": "7e8871d11bf84822398dbf87fee7f8a26c99709c",
       "author_side_only": true,
       "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
     }
