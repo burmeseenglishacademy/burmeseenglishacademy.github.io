@@ -2993,3 +2993,12 @@ The inventory remains unchanged: written 200 per level; independently checked 0 
 Run [47444695459](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47444695459) completed with multiple failures. The five structural jobs A1, A2, B1, B2 and C1 all concluded **success**; the run as a whole was not green. Several tranche/source-integrity jobs failed. I inspected the full log for A1 family/relationship job **145431043727**: 23 of 25 tests passed; two failed because the frozen task snapshot for `family`, `mother` and `father` no longer matched the current task source URL/date/provenance fields. The validator explicitly rejected the changed pre-existing snapshots. This indicates a provenance-fixture/reconciliation problem, not a reason to weaken the frozen-source checks. No test or pin was bypassed in this run; remediation requires reconciling the expected snapshots against the authoritative historical packet and preserving the audit trail.
 
 This failure is separate from the new `hello` packet. Its associated workflows remain queued as listed above. No claim of overall CI success is made.
+
+
+### Additional A1 source research — 5 December 2026
+
+Added a seven-record author-side exact-sense packet for **he, she, my, your, yes, no, please**. Cambridge Learner's Dictionary directly labels the selected A1 senses for he/she/my/yes/no/please; Oxford word-list evidence supports A1 for your and yes. The packet records source URLs, observation date, sense boundaries, Burmese register/pragmatic cautions and example review notes. Important distinctions: `yes` contradiction of a negative statement is A2; `no` agreement with a negative statement and `Oh no!` surprise are A2; `no` determiner is a separate A1 POS; `please` verb is B1; `my` is a determiner before a noun, while `mine` is the pronoun; `your` is not `yours`. All seven tasks remain pending, with reviewer identity/signature null and approval false. Historical WordNet and named-entity screening remain incomplete. The shortlist remains unchanged and all editorial holds remain in force.
+
+Research files:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-PRONOUN-POSSESSIVE-RESPONSE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-PRONOUN-POSSESSIVE-RESPONSE-EXACT-SENSE.md`
