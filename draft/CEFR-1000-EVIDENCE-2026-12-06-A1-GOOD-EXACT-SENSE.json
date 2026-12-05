@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "project": "BEA user-approved CEFR 1000 total A1-C1",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "task_id": "CEFR1000-A1-0044",
+  "headword": "good",
+  "level": "A1",
+  "part_of_speech": "adjective",
+  "observed_on": "2026-12-06",
+  "observation_method": "Publisher dictionary search-result extracts and indexed publisher content; author-side research only, not independent review.",
+  "frozen_inputs": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "6314b3245eedc610b591af0aa4b10f5bb75075b6",
+    "source_entry_path": "draft/A1-EDITORIAL-STARTER.json",
+    "source_entry_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "source_index": 44
+  },
+  "exact_sense": {
+    "selected": "A1 adjective: pleasant/enjoyable OR of high quality; the shortlist currently compresses two closely related A1 uses into one gloss.",
+    "Cambridge": "Cambridge Learner's Dictionary labels PLEASANT and HIGH QUALITY adjective senses A1; also SUCCESSFUL, KIND, HEALTHY, POSITIVE and SATISFACTION uses A1.",
+    "contrast": "Cambridge marks SUITABLE/SATISFACTORY A2; BEHAVIOUR A2; MORALLY RIGHT B1; LARGE emphatic quantity C1 in the general dictionary extract. Do not transfer these levels indiscriminately to every use of good.",
+    "Oxford": "Oxford learner entry distinguishes high quality, favourable, skilful, morally right, healthy/useful and suitable meanings. Its CEFR page explicitly says CEFR grades language skills, not individual vocabulary items; Oxford 3000/5000 are aligned lists intended as learner guidance."
+  },
+  "editorial": {
+    "current_english_definition": "Of a high quality or pleasant.",
+    "assessment": "Broad but slightly underspecified: it combines pleasant/enjoyable and high-quality readings without showing that these are related but distinguishable uses.",
+    "proposed_english_definition": "Pleasant or enjoyable, or of a high quality.",
+    "current_myanmar_meaning": "ကောင်းသော",
+    "myanmar_assessment": "A concise and broadly natural Myanmar gloss. Context determines whether it means အရည်အသွေးကောင်းသော, နှစ်သက်ဖွယ်ကောင်းသော or simply ကောင်းသော; do not expand into a long list in the learner-facing field without fluent review.",
+    "current_example": "That is a good idea.",
+    "example_assessment": "Grammatical, but 'good idea' can foreground suitability/usefulness and may blur the A1 pleasant/high-quality senses with Cambridge's A2 suitable use.",
+    "proposed_example": "This is a good book.",
+    "example_grammar": "Simple present with demonstrative subject, copular 'is', indefinite article 'a' before singular count noun 'book', and predicative adjective 'good'. This is an original candidate, not a copied dictionary example."
+  },
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/good",
+      "publisher": "Cambridge Learner's Dictionary",
+      "scope": "A1 PLEASANT, HIGH QUALITY, SUCCESSFUL, KIND, HEALTHY, POSITIVE and SATISFACTION adjective uses; A2 SUITABLE and BEHAVIOUR uses; B1 MORALLY RIGHT use.",
+      "observed_on": "2026-12-06",
+      "access": "publisher search-index extract"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/good",
+      "publisher": "Cambridge English Dictionary",
+      "scope": "A1 and A2 adjective senses and higher-level LARGE / good-deal senses; sense distinctions retained.",
+      "observed_on": "2026-12-06",
+      "access": "publisher search-index extract"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/good_1",
+      "publisher": "Oxford University Press",
+      "scope": "Learner dictionary definitions distinguish high quality, favourable, skilful, morally right, healthy/useful and suitable meanings.",
+      "observed_on": "2026-12-06",
+      "access": "indexed dictionary page content"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/about/wordlists/cefr",
+      "publisher": "Oxford University Press",
+      "scope": "Oxford explains CEFR describes language abilities; its Oxford 3000/5000 lists are aligned to CEFR as learner guidance, not item-by-item CEFR certification.",
+      "observed_on": "2026-12-06",
+      "access": "publisher page search/index content"
+    }
+  ],
+  "risk_notes": [
+    "A1 good is highly polysemous; do not assign one level to every sense or construction.",
+    "The current example 'That is a good idea' may invoke suitability/usefulness; a proposed example 'This is a good book' more directly selects the A1 quality/pleasant family.",
+    "Oxford's CEFR explanation cautions that CEFR itself grades skills, not individual vocabulary items; dictionary/list labels are publisher-specific learning guidance.",
+    "No WordNet synset, version or historical lineage mapping performed.",
+    "No exhaustive named-entity/canonical-form screening performed; common adjective form is not itself proof of completed screening.",
+    "Myanmar gloss and nuance require fluent independent Myanmar review.",
+    "Cambridge observations are search-index extracts, not confirmed direct-page inspection."
+  ],
+  "status": {
+    "editorial_hold": true,
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "reviewed_english": false,
+    "reviewed_myanmar": false,
+    "reviewed_example": false,
+    "reviewed_level": false
+  }
+}
