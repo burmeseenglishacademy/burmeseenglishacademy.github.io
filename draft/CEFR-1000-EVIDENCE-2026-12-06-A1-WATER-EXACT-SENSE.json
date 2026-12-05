@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "project": "user-approved CEFR 1000 total A1-C1",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "task_id": "CEFR1000-A1-0021",
+  "headword": "water",
+  "level": "A1",
+  "part_of_speech": "noun [uncountable]",
+  "observed_on": "2026-12-06",
+  "observation_method": "Web search result extracts from publisher dictionary pages; not independent human review",
+  "frozen_inputs": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "9f2b246bef0381a6a18818c21177522bbb17fcbb",
+    "source_entry_path": "draft/A1-EDITORIAL-STARTER.json",
+    "source_entry_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "source_index": 20
+  },
+  "exact_sense": {
+    "label": "Cambridge Learner's Dictionary: A1 WATER noun [U] (LIQUID)",
+    "paraphrase": "The ordinary liquid found as rain and in seas, lakes and rivers; used for drinking and necessary for animal and plant life.",
+    "distinct_sense": "Cambridge marks an area of sea/river/lake water as A2 (e.g. coastal waters); do not conflate this with the A1 liquid sense.",
+    "corroboration": "Cambridge general dictionary also labels the uncountable liquid sense A1 and a body/area of water sense A2. Oxford 3000 lists water n. at A1 but this is headword/POS corroboration, not proof for each sense."
+  },
+  "editorial": {
+    "current_english_definition": "A clear liquid that people drink.",
+    "issue": "Understandable but narrower than the publisher's A1 liquid sense: it omits rain and natural bodies of water and the fact that living things need it.",
+    "proposed_english_definition": "A clear liquid found in rain, rivers, lakes and seas that people and animals need to live.",
+    "current_myanmar_meaning": "ရေ",
+    "myanmar_assessment": "တိုတောင်းပြီး သဘာဝကျသော အခြေခံအဓိပ္ပာယ်ဖြစ်သည်။ သီးခြား Myanmar review မရှိသေးသဖြင့် မပြင်ဆင်/မအတည်ပြုထား။",
+    "current_example": "I drink water every day.",
+    "example_assessment": "Grammatically correct A1 present simple; water is correctly used as an uncountable noun without an article. Retain as a suitable original example candidate; no approval implied."
+  },
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/water",
+      "publisher": "Cambridge University Press & Assessment",
+      "scope": "Learner dictionary; A1 liquid sense and A2 area/sea sense",
+      "observed_on": "2026-12-06",
+      "access": "search-index extract"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/water?q=water_1",
+      "publisher": "Cambridge University Press & Assessment",
+      "scope": "General English dictionary; A1 uncountable liquid and A2 area-of-water distinction",
+      "observed_on": "2026-12-06",
+      "access": "search-index extract"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.co.uk/definition/english/water_1",
+      "publisher": "Oxford University Press",
+      "scope": "Oxford learner definition of uncountable liquid sense; no CEFR label visible in retrieved extract",
+      "observed_on": "2026-12-06",
+      "access": "search-index extract"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+      "publisher": "Oxford University Press",
+      "scope": "Oxford 3000 A1 list includes water n.; headword/POS corroboration only",
+      "observed_on": "2026-12-06",
+      "access": "search-index extract"
+    }
+  ],
+  "risk_notes": [
+    "Do not transfer A1 liquid sense to A2 area-of-water sense.",
+    "Oxford 3000 headword/POS inclusion is not an exact-sense CEFR label.",
+    "WordNet lineage not established by this packet; no named-entity concern is apparent for the common noun, but no exhaustive legacy-data scan is claimed.",
+    "Cambridge evidence here is search-indexed, not direct-page inspection."
+  ],
+  "status": {
+    "editorial_hold": true,
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "reviewed_english": false,
+    "reviewed_myanmar": false,
+    "reviewed_example": false,
+    "reviewed_level": false
+  }
+}
