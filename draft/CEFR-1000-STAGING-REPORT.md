@@ -3417,3 +3417,16 @@ These are stale fixture/pin assertions, not evidence that the underlying words p
 Author-side source-lead tasks remain A1 64, A2 16, B1 15, B2 23, C1 59 (177 total) only if counting the prior A1 `not` task update recorded in the task manifest; the A1 `water` task already had source URLs, and this run adds a new observation packet without changing that manifest. The earlier AI review register snapshot in this report is dated 2 December and must not be mistaken for current independent review or current release approval.
 
 Audio generation/listening, final browser/mobile regression, physical iPhone Safari evidence, Pages hosting measurements, production-preservation receipt, and confirmed deployment remain blockers. Staging only; no merge, publication, or production deployment.
+
+
+## 6 December 2026 — A1 `on` surface-sense evidence
+
+Added author-side evidence for task `CEFR1000-A1-0033`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ON-SURFACE-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ON-SURFACE-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-index content explicitly labels the SURFACE preposition sense A1 and separates PLACE/recording (A2), SUBJECT/NEXT TO/USING (B1), TOUCHING/result (B2), and DATE/DAY (A1) uses. Cambridge English Dictionary also shows A1 ABOVE/CONNECTED senses. Oxford's entry distinguishes surface contact/support from transport, date, means and subject senses; its A1 date-topic tag is not treated as surface-sense evidence. British Council A1-A2 grammar contrasts on (surface), in (inside a larger space) and at (point/activity).
+
+Unapproved candidates: English “Touching or supported by the surface of something.”; Myanmar “တစ်စုံတစ်ရာရဲ့ မျက်နှာပြင်ပေါ်မှာ ထိလျက် သို့မဟုတ် တင်ထားလျက်ရှိသော။”; example “The cup is on the table.” Myanmar brevity/naturalness still requires fluent review. Cambridge observations are search-index extracts, not confirmed direct-page inspections. No WordNet lineage or exhaustive named-entity screening is claimed. The review task now carries the source URLs and observation date 2026-12-06; every review dimension remains PENDING, reviewer identity/signature null, approval false, editorial hold true.
+
+This is an author-side source lead, not independent review or CEFR approval. The frozen shortlist was not changed.
