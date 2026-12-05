@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "project_scope": "USER-APPROVED CEFR-1000 ONLY",
+  "record_id": "CEFR1000-A1-0036-BUT-CONJUNCTION-EXACT-SENSE",
+  "task_id": "CEFR1000-A1-0036",
+  "level": "A1",
+  "headword": "but",
+  "part_of_speech": "conjunction",
+  "observation_date": "2026-12-06",
+  "source_observations": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/but",
+      "publisher": "Cambridge University Press",
+      "source_type": "Learner's Dictionary",
+      "observed_on": "2026-12-06",
+      "observation": "Search-indexed publisher entry explicitly labels the OPPOSITE INFORMATION conjunction sense A1. It separately labels the preposition meaning 'except' B1. Direct-page retrieval was not independently confirmed in this run.",
+      "scope": "Exact conjunction sense; not all uses of the headword."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/but",
+      "publisher": "Cambridge University Press",
+      "source_type": "English Dictionary",
+      "observed_on": "2026-12-06",
+      "observation": "Search-indexed publisher entry labels the conjunction A1 and the preposition 'except' B1.",
+      "scope": "Exact POS distinction."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions-contrasting",
+      "publisher": "Cambridge University Press",
+      "source_type": "English Grammar Today",
+      "observed_on": "2026-12-06",
+      "observation": "Directly retrieved grammar explanation: but is a coordinating conjunction connecting contrasting items of the same grammatical type; contrasts with subordinating although/though.",
+      "scope": "Grammar and construction evidence only; no CEFR label."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/coordinating-conjunctions",
+      "publisher": "Cambridge University Press",
+      "source_type": "English Grammar Today",
+      "observed_on": "2026-12-06",
+      "observation": "Directly retrieved explanation and examples of coordinating conjunctions joining words, phrases and clauses.",
+      "scope": "Grammar evidence only; no CEFR label."
+    },
+    {
+      "url": "https://www.cambridge.org/elt/commonmistakes/downloads/9780521692465p16-17.pdf",
+      "publisher": "Cambridge University Press",
+      "source_type": "ELT teaching material",
+      "observed_on": "2026-12-06",
+      "observation": "Search-indexed excerpt explains but for contrast between two different ideas and distinguishes it from and/or.",
+      "scope": "Teaching corroboration; no explicit CEFR label."
+    }
+  ],
+  "author_side_assessment": {
+    "exact_sense": "A coordinating conjunction introducing a contrasting or different statement.",
+    "cefr_evidence": "Cambridge Learner's Dictionary explicitly marks this conjunction sense A1. Cambridge's separate B1 preposition sense 'except' must not be conflated with this A1 conjunction entry.",
+    "english_definition_candidate": "Used to join two words, phrases or clauses that express contrasting ideas.",
+    "myanmar_gloss_candidate": "ဒါပေမဲ့၊ သို့သော်",
+    "myanmar_note": "ဒါပေမဲ့ is generally more conversational; သို့သော် is more formal. A fluent Myanmar reviewer should choose the register appropriate to the academy's beginner voice and test whether the gloss conveys contrast rather than simple sequence.",
+    "original_example_candidate": "I like tea, but my sister likes coffee.",
+    "grammar_note": "Two independent clauses share the coordinating conjunction; comma before but is appropriate in this sentence. The clauses contrast preferences. This is an original candidate, not copied from the cited dictionary examples.",
+    "existing_shortlist_example": "I am tired, but I am happy.",
+    "existing_example_assessment": "Grammatical and semantically clear; it demonstrates contrast. The alternative is equally valid, not a mandatory correction.",
+    "cross_level_risk": "The same spelling has a B1 preposition use meaning 'except' and additional adverbial/noun uses. Retain POS and sense boundaries; do not infer a single CEFR level for all uses.",
+    "named_entity_screening": "NOT_PERFORMED",
+    "historical_wordnet_screening": "NOT_PERFORMED",
+    "independent_review": "NOT_PERFORMED",
+    "direct_publisher_page_verification": "Cambridge dictionary evidence came from indexed publisher extracts; direct dictionary-page retrieval is not confirmed. Grammar pages were directly retrieved."
+  },
+  "provenance": {
+    "source_shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "source_task_register_blob_sha": "9f40dac4888f0aa599e5b6911c1b51b3682fe37e",
+    "source_path": "draft/A1-EDITORIAL-STARTER.json",
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "source_index": 35,
+    "branch": "cefr-5000-bilingual-qa-staging"
+  },
+  "release_effect": {
+    "editorial_hold": true,
+    "reviewer_assigned": null,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "all_review_dimensions": "PENDING",
+    "approval": false,
+    "release_approved": false,
+    "shortlist_modified": false
+  }
+}
