@@ -840,7 +840,11 @@
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/dictionary/learner-english/school"
+        "https://dictionary.cambridge.org/dictionary/learner-english/school",
+        "https://dictionary.cambridge.org/dictionary/english/school",
+        "https://dictionary.cambridge.org/dictionary/essential-british-english/school",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/school_1",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr"
       ],
       "source_observed_on": "2026-12-05",
       "reviewer_identity": null,
@@ -849,7 +853,8 @@
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side research lead only (observed 2026-12-05): Cambridge Learner's Dictionary explicitly labels the PLACE noun sense A1 and TIME noun sense A2; Cambridge English and Essential British corroborate the place sense A1. Oxford entry distinguishes the place sense from the uncountable school-as-period/institution sense; Oxford CEFR methodology says CEFR grades language skills and Oxford aligns its lists as learner guidance, not a CEFR grade for each individual vocabulary item. Candidate narrowing: place where children receive education; Burmese ကျောင်း is concise and natural for this sense. Existing example 'Our school is near my home.' is grammatical; it selects the physical-place sense, though 'Our school is near my house.' may be more conversational depending on context. Named school/institution proper-name screening, historical WordNet lineage and all independent review dimensions remain PENDING. No approval or reviewer is claimed."
     },
     {
       "task_id": "CEFR1000-A1-0028",
