@@ -3107,3 +3107,18 @@ These are provenance/validator integration failures, not evidence that the vocab
 | **Total** | **1,000** | **0** | **0** |
 
 All 1,000 remain on editorial hold. George/Emma final audio and real listening signoff, physical iPhone Safari evidence, final browser/mobile regression, GitHub Pages capacity measurements, production asset preservation receipt and confirmed deployment remain release blockers. No production branch or asset was modified.
+
+
+## Follow-up CI verification for the 5 December research commits
+
+The A1 `stand` research files were added in commits `597a4cda03a40632e2d7270fc15d52ac95421885` (JSON) and `bc5cdbe133eb9b48fa7eadbd403ce51855e5126f` (notes). Their push workflows were looked up by exact commit SHA:
+
+- [47487657011](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47487657011) — staging structural checks completed with overall **failure**. All five level-specific structural jobs passed; adversarial fail-closed checks and release-preflight default-deny checks passed. The separate provenance validator failed with 20 pre-existing evidence-note/source-register issues.
+- [47487659370](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47487659370) — authenticated-evidence-missing assertion **success**; this is a controlled denial, not a release pass.
+- [47487659383](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47487659383) — documentary launch gate **failure** at author-side evidence-note provenance validation.
+- [47487657248](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47487657248), [47487657050](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47487657013) — structural workflows queued at the time checked.
+- Report update commit `b41139ec4c38ccbe1d065180f737de25509a7b4f` triggered [47487695984](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47487695984), fail-closed QA, queued at the time checked; no conclusion inferred.
+
+Decoded provenance logs identify the same 20 blockers: missing observation date/source SHA/non-independent-signoff wording in older notes, and source URL/date mismatches for A1 tasks `CEFR1000-A1-0021` and `CEFR1000-A1-0024`. These must be reconciled against the actual historical source snapshots; frozen assertions have not been bypassed. The new `stand` packet includes an observation date, exact source URLs, both frozen input SHAs and an explicit non-independent status.
+
+The independent-evidence gate remains blocked by absent genuine signoffs. Structural success is not editorial verification.
