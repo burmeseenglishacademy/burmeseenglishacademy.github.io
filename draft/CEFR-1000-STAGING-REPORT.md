@@ -3376,3 +3376,44 @@ Cambridge Learner's Dictionary search-index evidence explicitly labels two selec
 Cambridge evidence was obtained from publisher search-index extracts; direct page inspection is not confirmed. British Council grammar content was inspected from returned page extracts. This is author-side evidence only; no WordNet lineage or exhaustive named-entity clearance is claimed. All review fields remain PENDING, reviewer identity/signature null, approval false, editorial hold true.
 
 Current author-side source-lead task counts recalculated from the review-task JSON after this update: A1 64, A2 16, B1 15, B2 23, C1 59; total 177. These counts do not indicate independent verification.
+
+
+## 6 December 2026 update — A1 `water` exact-sense research and CI recheck
+
+A new author-side research packet was added for `CEFR1000-A1-0021` (`water` noun):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-WATER-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-WATER-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary explicitly labels the uncountable LIQUID sense A1 and distinguishes an area/body-of-water sense at A2. The current English gloss (“A clear liquid that people drink.”) is narrower than the A1 publisher definition; the packet records a broader candidate without changing the shortlist. The existing Myanmar gloss `ရေ` remains unchanged and awaits fluent-Myanmar review. The existing example “I drink water every day.” is grammatically sound for the uncountable liquid noun. Oxford 3000 inclusion is treated only as headword/POS corroboration. Cambridge/Oxford dictionary observations are search-index extracts, not direct-page inspection. WordNet lineage and exhaustive legacy/name screening remain unverified.
+
+The research files were committed on this branch:
+- JSON: `15d759128b921b818f591434b56f2a06e6d657ab`
+- Notes: `90fbd2d1c0f482789c3a8c25f0940a15cf01e6f6`
+
+The frozen shortlist and independent-review task manifest were not edited. The A1 water task remains `PENDING_INDEPENDENT_REVIEW`, reviewer identity/signature null, approval false, and editorial hold true.
+
+### Latest actual Actions run inspected
+
+[Run 47540488669](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47540488669), for commit `3fc0ac4000b7a3e287d8fe4e136c97ce752e569a`, concluded **failure**. All five CEFR level-specific structural jobs (A1, A2, B1, B2, C1) succeeded. Multiple historical author-side research-integrity jobs failed because frozen task/shortlist SHA pins and assertions no longer match the current review-task manifest. Examples confirmed in decoded logs:
+
+- B1 early-tranche test: packet-era/current shortlist-task SHA boundary mismatch.
+- A1 school/study test: test still expects the A1 school task source URL list to be empty, but the manifest now contains five dated source URLs.
+- A1 articles/copula/first-person test: current review-task inventory SHA and frozen-input SHA map mismatch.
+
+These are stale fixture/pin assertions, not evidence that the underlying words passed review. No guards were weakened and no reviewer/approval flags were changed. The new A1 water packet is later than this run, so it has not yet been validated by Actions.
+
+### Current counts and blockers
+
+| Level | Written | Independently checked | Independently approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+Author-side source-lead tasks remain A1 64, A2 16, B1 15, B2 23, C1 59 (177 total) only if counting the prior A1 `not` task update recorded in the task manifest; the A1 `water` task already had source URLs, and this run adds a new observation packet without changing that manifest. The earlier AI review register snapshot in this report is dated 2 December and must not be mistaken for current independent review or current release approval.
+
+Audio generation/listening, final browser/mobile regression, physical iPhone Safari evidence, Pages hosting measurements, production-preservation receipt, and confirmed deployment remain blockers. Staging only; no merge, publication, or production deployment.
