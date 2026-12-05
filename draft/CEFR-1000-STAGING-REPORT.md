@@ -3031,3 +3031,19 @@ The two task records now carry their source URLs and observation date. All revie
 ## Additional A1 article research — 5 December 2026
 
 Added an author-side exact-sense packet for **a** (task `CEFR1000-A1-0001`): `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-ARTICLE-A-EXACT-SENSE.json` and companion Markdown. Cambridge Learner's Dictionary search-index evidence labels the selected singular non-specific determiner sense A1 and separately labels an action-noun construction A2. Cambridge Grammar corroborates discourse specificity and sound-based a/an selection. Direct dictionary-page verification is not claimed. Editorial triage recommends clarifying singular countability, avoiding mechanical Burmese insertion of `တစ်`, and keeping action-noun, alphabet-letter, musical-note, grade and each/per uses distinct. Candidate example: `I saw a bird in the garden.` All comments are author-side proposals, not independent review. Task `CEFR1000-A1-0001` now records dated source leads; every review dimension remains PENDING, reviewer identity/signature null, approval false and editorial hold unchanged. No shortlist entry was altered.
+
+
+## Additional substantive A1 research — `a` article (5 December 2026)
+
+A dated exact-sense addendum was added for task `CEFR1000-A1-0001`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-A-ARTICLE-EXACT-SENSE-ADDENDUM.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-A-ARTICLE-EXACT-SENSE-ADDENDUM.md`
+
+Cambridge Learner's Dictionary explicitly labels the selected first-mention/non-specific singular-count-noun determiner sense A1. It distinguishes separate A1 one/each/type senses and A2 action-noun/two-noun uses. British Council grammar references corroborate indefinite reference, countability and sound-based a/an choice; BBC Learning English provides additional grammar context but is not treated as CEFR certification.
+
+Editorial risks recorded: Myanmar has no single obligatory equivalent article, so mechanically translating every `a` as `တစ်ခု/တစ်ယောက်` can be unnatural; a/an selection depends on sound rather than spelling; and the example candidate `I saw a dog near the gate.` uses a contextually identifiable `the gate`. Suggested Myanmar wording and example remain candidates for human review, not approved copy.
+
+The review task gained four source URLs and the addendum pointer. Its English, Myanmar, example, exact-sense CEFR and pronunciation reviews remain PENDING; reviewer identity/signature remain null; approval remains false; editorial hold remains true. No historical WordNet lineage or exhaustive named-entity screening is claimed.
+
+The addendum pins the shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551` and review-task blob `654eda4aa868f33133533d0b2ab03629137c63d8` observed before this update. This is author-side research only, not independent verification.
