@@ -24,3 +24,13 @@ Myanmar explanatory candidate: **“ပြောသူနှင့် မနီ�
 ## Still unresolved
 
 Independent English/Myanmar/example/CEFR signoff; pronunciation; named-entity screening; historical WordNet provenance; cross-level conflict review; and risk review remain pending. No approval or reviewer identity is recorded.
+
+
+## Provenance
+
+- Observation date: 2026-12-05.
+- Review-task register Git blob SHA after this research update: `4f0acd4f79ae10e8eaaf1feb0f64040545240193`.
+- Frozen shortlist Git blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`.
+- Research role: author-side source triage only; this is **not independent signoff**.
+- All human review dimensions remain PENDING; reviewer identity/signature are null; approval is false; editorial hold remains true.
+- No historical WordNet lineage recovery or exhaustive named-entity screening is claimed.
