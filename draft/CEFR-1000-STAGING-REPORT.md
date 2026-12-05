@@ -3070,3 +3070,40 @@ Job-log inspection found repeated frozen-provenance boundary failures after the 
 **Repair decision:** no frozen SHA pins were rewritten or relaxed in this run. Each packet needs an explicit, reviewed migration strategy that distinguishes its original task snapshot from the current task manifest, preserving both hashes and proving the exact task identity; until then the fail-closed failures remain valid blockers. This report update itself does not imply a passing run.
 
 Inventory remains unchanged: A1–C1 each 200 written, 0 independently checked, 0 independently approved; total 1,000 written, 0 checked, 0 approved. All shortlist entries remain on editorial hold. No review/approval flags were promoted. George/Emma complete audio and real listening signoff, physical iPhone Safari evidence, final browser/mobile regression, hosting measurements, preservation receipt and production deployment remain unverified. Staging only; no merge or publication.
+
+
+## Substantive research added — 5 December 2026: A1 `stand` exact-sense conflict
+
+Research packet:
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-STAND-EXACT-SENSE-CONFLICT.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-05-A1-STAND-EXACT-SENSE-CONFLICT.md`
+
+Task `CEFR1000-A1-0197` remains unchanged and pending. The shortlist's A1 verb sense (“to be upright on your feet”; example `I stand near the door.`) conflicts with Cambridge Learner's Dictionary, which labels the exact ON FEET sense A2. Oxford 3000 lists `stand v.` at A1, but that is headword/POS-level evidence and does not independently settle the exact sense. The Cambridge learner page was not directly opened; its indexed extract is explicitly labelled as such. Oxford CEFR methodology, Cambridge general-dictionary sense boundaries and BBC Learning English meaning notes are recorded as supporting context, not substituted CEFR proof.
+
+Editorial candidates: English “To be upright on your feet”; Myanmar `မတ်တတ်ရပ်နေသည်။`; original example `I stand near the door.` The example is grammatical in the present simple, but its habitual/general context should be clear. The Myanmar gloss is more precise than bare `ရပ်သည်`, which can also mean stop/cease. Human fluent-Myanmar and independent exact-sense adjudication remain pending. No WordNet mapping or exhaustive named-entity clearance is claimed. The provisional shortlist and task flags were not changed.
+
+Sources observed 2026-12-05: Cambridge Learner's Dictionary https://dictionary.cambridge.org/dictionary/learner-english/stand ; Oxford 3000 https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf ; Cambridge general dictionary https://dictionary.cambridge.org/dictionary/english/stand ; BBC Learning English https://downloads.bbc.co.uk/learningenglish/eiam/unit-2/210412_5_ways_to_use_stand_as_a_verb.pdf ; Oxford CEFR methodology https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr.html .
+
+## Actual CI audit — run 47476925931
+
+[Run 47476925931](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47476925931) completed with overall failure. All five level-specific structural jobs (A1, A2, B1, B2, C1) passed. Several research-integrity jobs failed against frozen provenance snapshots; examples confirmed from decoded job logs:
+
+- B2 publisher-level/exact-sense integrity: 43 tests; 3 failures/errors. The validator expects `packet_path` while the current author-side evidence-update records do not expose that key, and the frozen review-task SHA pin is stale.
+- A2 noun/function-word integrity: 54 tests; 1 failure because expected review-task blob SHA `b69eb17ce4bef363c774024439c2e2f928e68500` differs from current blob SHA `7960ed7d16628deda149f3863bc7223a346bb2c3`.
+- A1 articles/copula/first-person integrity: 17 tests; baseline fails because frozen review-task inventory SHA and frozen input SHA map no longer match current task inventory.
+- A1 family/relationship integrity: 25 tests; source snapshot tests fail because existing family/mother/father task source URLs/dates/provenance differ from frozen snapshots.
+
+These are provenance/validator integration failures, not evidence that the vocabulary entries are approved. Frozen pins have not been weakened. The latest research packet intentionally leaves the existing task snapshot untouched to avoid silently rewriting prior source history. Structural success does not clear source-integrity failures or release gates.
+
+## Inventory and blockers reaffirmed
+
+| Level | Written | Independently checked | Approved |
+|---|---:|---:|---:|
+| A1 | 200 | 0 | 0 |
+| A2 | 200 | 0 | 0 |
+| B1 | 200 | 0 | 0 |
+| B2 | 200 | 0 | 0 |
+| C1 | 200 | 0 | 0 |
+| **Total** | **1,000** | **0** | **0** |
+
+All 1,000 remain on editorial hold. George/Emma final audio and real listening signoff, physical iPhone Safari evidence, final browser/mobile regression, GitHub Pages capacity measurements, production asset preservation receipt and confirmed deployment remain release blockers. No production branch or asset was modified.
