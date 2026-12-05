@@ -11,12 +11,12 @@
 
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 63 |
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 66 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 16 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **176** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **179** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -45,7 +45,7 @@ The AI-reviewed first-release choice removes independent human vocabulary review
 [AI-reviewed release-readiness run 46838827400](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838827400) passed the updated source-binding/no-approval checks, all five level-structure jobs and the staging-only fail-closed assertion. Its AI release test suite passed 17 tests, including synthetic full-evidence acceptance, missing signoff/device negatives, incomplete 3,992-file/4,000-use listening coverage, and incomplete iPhone route coverage. The final release evidence gate was skipped, as expected for a staging push. No real listening or physical iPhone signoff is present yet. The preceding run [46838548549](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838548549) exposed two synthetic-test-fixture omissions after the stricter listening-coverage gate was added; the fixture was corrected in commit `0c7fd4a7acb2fc134be319d82c427d175f1bc026`, and run 46838827400 passed.
 
 
-The review-task file contains 1,000 tasks, 424 source-URL references (318 unique URLs) across 176 tasks. Per-level source-lead task counts are A1 63, A2 16, B1 15, B2 23 and C1 59. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The review-task file contains 1,000 tasks, 424 source-URL references (318 unique URLs) across 176 tasks. Per-level source-lead task counts are A1 66, A2 16, B1 15, B2 23 and C1 59; 441 URL references (332 unique URLs). These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -3441,3 +3441,13 @@ The current shortlist remains exactly 1,000 provisional entries (A1–C1 200 eac
 Latest push run for report commit `e142f62f222ae78369c143b1230690964e8d5b63` is [run 47553550941](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47553550941). At inspection the run was **pending** and its jobs endpoint returned zero jobs; no PASS/FAIL conclusion or logs are available yet. Do not infer test success from workflow creation.
 
 The new `on` packet adds author-side exact-sense research only. Full WordNet and named-entity screening, independent bilingual/CEFR signoff, complete George/Emma audio and real listening, final browser/mobile regression, physical iPhone Safari evidence, Pages hosting measurements, production preservation evidence and deployment remain blockers.
+
+
+## Additional A1 exact-sense research — `good` (6 December 2026)
+
+A dated packet was added for task `CEFR1000-A1-0044`: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-GOOD-EXACT-SENSE.json` and matching Markdown. Cambridge Learner's Dictionary labels the PLEASANT and HIGH QUALITY adjective uses A1, while SUITABLE/SATISFACTORY is A2, MORALLY RIGHT is B1 and the emphatic LARGE use is C1 in the general-dictionary extract. This is a clear headword-polysemy/cross-level risk: levels must attach to senses/usages, not blindly to the spelling.
+
+The current English definition “Of a high quality or pleasant.” is serviceable but compresses two related A1 uses. Candidate: “Pleasant or enjoyable, or of a high quality.” Myanmar `ကောင်းသော` is concise and natural, but its precise nuance needs fluent review. The existing example “That is a good idea.” is grammatical but may select suitability/usefulness (A2); candidate original example “This is a good book.” more clearly selects the A1 quality/pleasant family. Cambridge sources were observed through search-index extracts, not confirmed direct-page inspection. Oxford corroborates the sense distinctions and explains that CEFR grades language abilities rather than individual vocabulary items; its aligned lists are learner guidance, not item-level certification. No WordNet lineage or exhaustive named-entity audit is claimed.
+
+The task received four source URLs and observation date 2026-12-06 only. All independent review dimensions remain PENDING, reviewer identity/signature remain null, approval remains false and editorial hold remains true. The provisional shortlist was not changed.
+
