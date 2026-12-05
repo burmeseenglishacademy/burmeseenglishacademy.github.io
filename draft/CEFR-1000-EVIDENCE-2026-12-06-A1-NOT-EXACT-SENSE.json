@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "project": "USER-APPROVED CEFR-1000 ONLY",
+  "observed_on": "2026-12-06",
+  "task_id": "CEFR1000-A1-0035",
+  "headword": "not",
+  "part_of_speech": "adverb",
+  "level_candidate": "A1",
+  "frozen_inputs": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "5c9607c2e2e3eea7a567a12db945abb357cb33f4"
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/not",
+      "observation": "Search-index extract explicitly labels two adverb senses A1: negative phrase after verbs such as be/can/have/will/must; and giving following word/group a negative meaning.",
+      "access": "publisher search-index extract; direct page inspection not confirmed",
+      "scope": "selected senses only"
+    },
+    {
+      "source": "Cambridge English Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/not?topic=yes-no-and-not",
+      "observation": "A1 negative phrase and negative meaning senses; A2 short negative replies, if not, or not; B1 polite reply Not at all.",
+      "access": "publisher search-index extract; direct page inspection not confirmed",
+      "scope": "supports cross-level sense separation"
+    },
+    {
+      "source": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives",
+      "observation": "Beginner grammar places not after the first auxiliary; ordinary present/past simple lexical verbs use do/does/did + not.",
+      "access": "search result content inspected",
+      "scope": "grammar construction evidence, not a CEFR label for every construction"
+    },
+    {
+      "source": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple-be",
+      "observation": "A1-A2 present simple be page shows not after am/is/are and gives negative examples.",
+      "access": "search result content inspected",
+      "scope": "be construction"
+    },
+    {
+      "source": "Cambridge Grammar Today",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/imperatives",
+      "observation": "Negative statements use not/n’t after be, modal and auxiliary verbs; negative imperatives use do not/don't + base verb.",
+      "access": "search result content inspected",
+      "scope": "grammar distinction"
+    }
+  ],
+  "editorial_analysis": {
+    "existing_gloss": "မ၊ မဟုတ်",
+    "risk": "Treating not as a standalone Burmese lexical equivalent obscures that Burmese negation is expressed through clause structure and varies by construction.",
+    "english_candidate": "Used to make a verb or phrase negative, or to give the following word or group of words a negative meaning.",
+    "myanmar_candidate": "အငြင်းသဘော ဖော်ပြရန် ကြိယာ သို့မဟုတ် စကားစုနှင့် တွဲသုံးသော စကားလုံး (မြန်မာဘာသာတွင် ဝါကျဖွဲ့စည်းပုံအလိုက် ပြန်ဆိုရသည်)",
+    "example_candidate": "I do not eat meat.",
+    "grammar": "Present simple negative with do-support + not + bare infinitive; contraction 'don't' is a common spoken alternative.",
+    "cross_level": "Do not import A2 'I hope not' short-reply sense, A2 if not/or not uses, or B1 polite 'Not at all' into the selected A1 sense."
+  },
+  "limits": [
+    "CEFR labels are exact-sense dictionary evidence, not a universal CEFR certification of every use.",
+    "Cambridge observations are indexed publisher extracts; direct page inspection is not confirmed.",
+    "No historical WordNet lineage claim.",
+    "No exhaustive named-entity/canonical-form clearance.",
+    "Myanmar wording and example suitability require independent fluent review."
+  ],
+  "review_state": {
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "english_definition_review": "PENDING",
+    "myanmar_meaning_review": "PENDING",
+    "original_example_review": "PENDING",
+    "exact_sense_cefr_review": "PENDING",
+    "pronunciation_review": "PENDING",
+    "named_entity_review": "PENDING",
+    "legacy_wordnet_provenance_review": "PENDING",
+    "cross_level_conflict_review": "PENDING",
+    "unsubstantiated_cefr_risk_review": "PENDING",
+    "approval": false,
+    "editorial_hold": true
+  }
+}
