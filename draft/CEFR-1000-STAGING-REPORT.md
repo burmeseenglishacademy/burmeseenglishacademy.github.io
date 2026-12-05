@@ -3430,3 +3430,14 @@ Cambridge Learner's Dictionary search-index content explicitly labels the SURFAC
 Unapproved candidates: English “Touching or supported by the surface of something.”; Myanmar “တစ်စုံတစ်ရာရဲ့ မျက်နှာပြင်ပေါ်မှာ ထိလျက် သို့မဟုတ် တင်ထားလျက်ရှိသော။”; example “The cup is on the table.” Myanmar brevity/naturalness still requires fluent review. Cambridge observations are search-index extracts, not confirmed direct-page inspections. No WordNet lineage or exhaustive named-entity screening is claimed. The review task now carries the source URLs and observation date 2026-12-06; every review dimension remains PENDING, reviewer identity/signature null, approval false, editorial hold true.
 
 This is an author-side source lead, not independent review or CEFR approval. The frozen shortlist was not changed.
+
+
+## 6 December 2026 — current task-register recount and CI state
+
+After adding dated source leads to A1 task `CEFR1000-A1-0033`, the canonical review-task JSON was parsed again (blob `6314b3245eedc610b591af0aa4b10f5bb75075b6`). It contains 1,000 tasks, 200 at each level. Source-URL-bearing author-side tasks now total **178**: A1 65, A2 16, B1 15, B2 23, C1 59. They contain **437 URL references** and **328 unique URLs**. These are author-side leads, not independent review.
+
+The current shortlist remains exactly 1,000 provisional entries (A1–C1 200 each); all entries remain on editorial hold. Independent checks and approvals remain zero in every level. The shortlist blob was not changed.
+
+Latest push run for report commit `e142f62f222ae78369c143b1230690964e8d5b63` is [run 47553550941](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47553550941). At inspection the run was **pending** and its jobs endpoint returned zero jobs; no PASS/FAIL conclusion or logs are available yet. Do not infer test success from workflow creation.
+
+The new `on` packet adds author-side exact-sense research only. Full WordNet and named-entity screening, independent bilingual/CEFR signoff, complete George/Emma audio and real listening, final browser/mobile regression, physical iPhone Safari evidence, Pages hosting measurements, production preservation evidence and deployment remain blockers.
