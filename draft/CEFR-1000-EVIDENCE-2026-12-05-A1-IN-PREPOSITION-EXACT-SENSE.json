@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "packet_id": "CEFR1000-A1-IN-PREPOSITION-EXACT-SENSE-2026-12-05",
+  "observed_on": "2026-12-05",
+  "branch": "cefr-5000-bilingual-qa-staging",
+  "scope": "CEFR-1000 only; author-side research; not independent review or approval",
+  "provenance": {
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha": "80fa4948277cce00636b69c28c7eed1512967d00",
+    "task_id": "CEFR1000-A1-0032",
+    "task_source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "shortlist_source_path": "draft/A1-EDITORIAL-STARTER.json",
+    "shortlist_source_index": 31,
+    "shortlist_entry_snapshot": {
+      "word": "in",
+      "level": "A1",
+      "part_of_speech": "preposition",
+      "english_definition": "Inside a place or an area.",
+      "burmese_meaning": "အထဲမှာ၊ တွင်",
+      "example_sentence": "The keys are in my bag."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/in",
+      "publisher": "Cambridge Learner's Dictionary",
+      "observation": "Search-index extract labels POSITION sense A1; definition describes inside/towards inside of container, place or area; extract also labels DURING sense A1.",
+      "access": "search-index extract; direct page inspection not confirmed"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/in",
+      "publisher": "Cambridge English Dictionary",
+      "observation": "Search-index extract corroborates A1 POSITION and DURING senses.",
+      "access": "search-index extract; direct page inspection not confirmed"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place",
+      "publisher": "Cambridge English Grammar Today",
+      "observation": "Distinguishes in for locations within a larger area, on for surfaces/lines/floors, and at for point/activity locations.",
+      "access": "search-index extract"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place",
+      "publisher": "British Council LearnEnglish",
+      "observation": "A1-A2 grammar lesson contrasts in/on/at; examples include containment in a kitchen/wardrobe/park.",
+      "access": "search-index extract"
+    },
+    {
+      "url": "https://www.oup.com.cn/oxfordselect/-wen-jian-1-niu-jin-3000ci-zhuan-lian-jie-shang-chuan-the-oxford-3000-by-cefr-level.pdf",
+      "publisher": "Oxford University Press Oxford 3000",
+      "observation": "Oxford 3000 is a broad A1-B2 headword/POS list. This observation does not verify the specific in entry or selected sense.",
+      "access": "search result PDF metadata/extract; no exact-row claim"
+    }
+  ],
+  "exact_sense_assessment": {
+    "selected_pos": "preposition",
+    "selected_sense": "POSITION / containment",
+    "cefr_evidence": "Cambridge Learner's Dictionary exact POSITION sense explicitly labelled A1 in search-index extract; Cambridge general dictionary corroborates. Time/DURING is a separate A1 sense and should not be conflated with location.",
+    "conflicts": "Contrast with on (surface contact) and at (point/activity location). The A1-A2 lesson title alone does not assign a unique CEFR level to every use.",
+    "confidence": "publisher-labelled evidence lead; direct page access and independent adjudication still required"
+  },
+  "editorial_candidates": {
+    "english_definition": "Inside a place or container.",
+    "myanmar_meaning": "အတွင်း၊ ထဲတွင် (တစ်စုံတစ်ရာ၏ အတွင်းဘက်၌ ရှိခြင်းကို ဖော်ပြသည်)",
+    "original_example": "The keys are in my bag.",
+    "grammar_note": "Plural subject 'keys' agrees with 'are'; 'in my bag' expresses containment. This is an author-created example and remains unreviewed.",
+    "myanmar_note": "`ထဲတွင်` is natural for concrete containment; `အတွင်း` is broader/formal. Contextual Myanmar rendering varies, so avoid treating one gloss as universally interchangeable."
+  },
+  "limitations": [
+    "Search-index extracts, not direct publisher-page inspection.",
+    "Oxford list is headword/POS corroboration only; no exact-sense claim.",
+    "No independent English, Myanmar, example or CEFR review.",
+    "No WordNet lineage verification or exhaustive named-entity screening.",
+    "No reviewer assignment, signature or approval."
+  ],
+  "review_state": {
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "reviewer_assigned": null,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "english_definition_review": "PENDING",
+    "myanmar_meaning_review": "PENDING",
+    "original_example_review": "PENDING",
+    "exact_sense_cefr_review": "PENDING",
+    "pronunciation_review": "PENDING",
+    "named_entity_review": "PENDING",
+    "legacy_wordnet_provenance_review": "PENDING",
+    "cross_level_conflict_review": "PENDING",
+    "unsubstantiated_cefr_risk_review": "PENDING",
+    "approval": false,
+    "editorial_hold": true
+  }
+}
