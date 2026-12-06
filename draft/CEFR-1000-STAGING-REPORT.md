@@ -3869,3 +3869,45 @@ The push for task-register commit `106b48b27d9789d6f457020a9f2fb0cc0f66548b` cre
 The evidence-note validator's exact failures are retained as blockers rather than bypassed. A local note metadata correction does not repair the other historical notes or source-register mismatches. The next CI run after the correction must be inspected before claiming that the correction passes.
 
 Current inventory remains 1,000 written (200 each level), 1,000 review tasks, 189 author-side source-lead tasks, 0 independent checks and 0 approvals. All 1,000 remain on editorial hold.
+
+
+## 6 December 2026 — A1 “thank” verb exact-sense / CEFR conflict
+
+Added author-side research for task `CEFR1000-A1-0020`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-THANK-VERB-CEFR-CONFLICT.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-THANK-VERB-CEFR-CONFLICT.md`
+
+**Material finding:** the provisional shortlist places the transitive verb `thank` at A1, but Cambridge Learner’s Dictionary search results explicitly label that verb sense **A2**. Cambridge separately labels the exclamations `thanks` and `thank you` A1; these are different lexical entries/POS and cannot justify A1 for the verb. The fixed expression `thank God/goodness` is separately labelled B1. This is a concrete cross-POS/level conflict and a likely A1 placement risk, not a completed reassignment. The frozen shortlist remains unchanged pending independent adjudication.
+
+Cambridge Grammar distinguishes the verb from the expressions and documents `thank + object`, commonly with `for + noun/-ing`. Existing `I thank my teacher.` is grammatical but formal/habitual in feel without context. Candidate only: `I thanked my teacher for her help.` Myanmar `ကျေးဇူးတင်သည်` is dictionary-style; conversational `ကျေးဇူးတင်ပါတယ်` is register-sensitive and requires fluent review. Cambridge observations were search-result extracts; direct publisher-page access is not claimed. Source URLs and observation date 2026-12-06 are recorded. No WordNet lineage or exhaustive named-entity clearance is claimed.
+
+The review-task register now records five source URLs for this task. Reviewer identity/signature remain null; all review dimensions remain PENDING; approval false; editorial hold true. This is author-side source triage only.
+
+### Fresh canonical inventory recount
+
+Fetched and parsed the current branch shortlist and review-task register after the research update:
+
+| Level | Written | Tasks | Author-side source tasks | Independent checks | Approved | Editorial holds |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 76 | 0 | 0 | 200 |
+| A2 | 200 | 200 | 16 | 0 | 0 | 200 |
+| B1 | 200 | 200 | 15 | 0 | 0 | 200 |
+| B2 | 200 | 200 | 23 | 0 | 0 | 200 |
+| C1 | 200 | 200 | 59 | 0 | 0 | 200 |
+| **Total** | **1000** | **1000** | **189** | **0** | **0** | **1000** |
+
+Source URL references: **487**; unique URLs: **371**. These remain author-side leads, not independent checks.
+
+### Actual CI audit — run 47654396394
+
+[GitHub Actions run 47654396394](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47654396394) completed with overall **FAILURE** on commit `5f0219cb488a674fc71072d1b49e08effaa33a4e`. All five level-specific structural jobs succeeded (A1, A2, B1, B2, C1); the C1 common-word packet integrity job also succeeded. Multiple author-side research integrity jobs failed. Decoded logs inspected:
+
+- A2 contextual nouns/quantifiers job `146098241686`: all 61 unit tests passed; subsequent audit failed because the frozen review-task blob SHA no longer matched the mutable current register.
+- A1 food/animal job `146098241733`: all 26 tests passed; audit then failed because its pinned current review-task inventory SHA expected `9015471d364ed7e6fada2682dcb4e8d537bb868f`, which was superseded by subsequent research updates.
+- Shared source-register/C1 provenance job `146098241828`: 31 evidence-note/source-register provenance failures remain, including missing 40-character SHA markers, missing explicit author-side/non-independent scope, one note without a retained source URL, and date/source-lead mismatches for A1 tasks 0021 and 0024.
+
+Other failed jobs include A2 noun/function-word, A2 cross-publisher and foundational packets, A1 home/room, family/relationship, body-part and locomotion packets, B1 next-tranche, and B2 third-tranche/publisher-conflict integrity. Successful tests do not override subsequent audit failures. These are actual completed job conclusions, not inferred aggregate results. The new `thank` packet was committed after this run and has no CI result yet.
+
+Do not weaken frozen-snapshot or provenance checks. The structural pass establishes only inventory shape, not lexical accuracy or release readiness. The mutable-register SHA coupling in older packet audits needs a deliberate snapshot/version design before it can pass safely.
+
+**Release remains STAGING_HOLD_NOT_RELEASE_READY.** Independent checks/approvals remain 0/1,000. Final George/Emma audio and actual listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages headroom, production-preservation receipt and confirmed deployment remain blockers. Main branch, 54 production lessons, separate IELTS bank and established production audio remain untouched.
