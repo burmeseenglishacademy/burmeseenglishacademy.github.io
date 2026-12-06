@@ -3507,3 +3507,12 @@ Run [47570710036](https://github.com/burmeseenglishacademy/burmeseenglishacademy
 Detailed job-log evidence and per-level recount: [CEFR-1000-CI-INVENTORY-AUDIT-2026-12-06.md](CEFR-1000-CI-INVENTORY-AUDIT-2026-12-06.md), added in commit `08c3418b560453d189cc45218c0d8129b3228e34`.
 
 The 0/1,000 independent human checks, 0 approvals, incomplete George/Emma audio/listening, missing physical iPhone Safari evidence, incomplete final browser/mobile regression, unmeasured hosting limits and unconfirmed production deployment continue to block release. Staging only; no merge or publication.
+
+
+## 6 December 2026 — latest fail-closed Actions audit
+
+Latest completed branch-head workflow inspected: [run 47582573149](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47582573149), commit `07608fccd9dfcd4b057ed3e04519f6cb0577baf8`, conclusion **FAILURE**. It completed 44 jobs: 13 success and 31 failure. All five CEFR-level structural jobs and the whole-manifest structural job passed. The human evidence/production gate failed closed; 30 author-side research-integrity jobs also failed. See [the decoded job-conclusion audit](CEFR-1000-CI-AUDIT-2026-12-06-RUN-47582573149.md), committed as `b6c45be1735384970587d244d4b73f72f9bcb03b`.
+
+Canonical review-task JSON was re-read and parsed: 1,000 tasks, 200 per level. Author-side tasks with at least one source URL: A1 68, A2 16, B1 15, B2 23, C1 59 (181 total; 450 URL references). These are not independent reviews. The shortlist remains 1,000 written entries, 200 per level, and zero independently approved. All entries remain on editorial hold.
+
+The new audit commit's workflow result was not yet present in the inspected Actions run list; no CI result is claimed for that audit commit. The historical failures require snapshot-aware fixture repair, not hash-only pin updates or weakened tests. Human independent review, complete George/Emma audio plus actual listening, final browser/mobile regression, physical iPhone Safari evidence, Pages hosting measurements, preservation evidence and confirmed production deployment remain blockers. Staging only.
