@@ -1232,15 +1232,22 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/me",
+        "https://dictionary.cambridge.org/dictionary/english/me",
+        "https://dictionary.cambridge.org/uk/grammar/british-grammar/personal-pronouns",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+        "https://www.fcc.es/documents/13935105/14003612/A1_Nominal%2Band%2Bmodifiers.pdf/1a150b29-508f-4b63-a813-b57178095752"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "\n\nDated author-side exact-sense research observed 2026-12-06 (packet draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ME-OBJECT-PRONOUN-EXACT-SENSE.json): Cambridge Learner's Dictionary search result explicitly labels first-person singular object-pronoun me A1 and defines it as referring to the speaker/writer after a verb or preposition; Cambridge English Dictionary corroborates the A1 label. Cambridge Grammar distinguishes subject I from object me and explains object positions. British Council beginner personal-pronoun grammar and an A1 institutional grammar resource provide syntax/curriculum corroboration, not item-specific CEFR certification. Existing example 'Please help me.' is grammatical (imperative + object); candidate alternative 'My sister called me.' is simple past with a transitive verb and explicit object. Myanmar gloss 'ကျွန်တော့်ကို၊ ကျွန်မကို' is context/register-sensitive; Burmese may omit the pronoun. Keep me distinct from subject I and possessives my/mine. Cambridge evidence was search-indexed; direct publisher-page inspection is not claimed. No historical WordNet lineage or exhaustive named-entity screening is claimed. All independent review dimensions remain PENDING, reviewer identity/signature null, approval false, editorial hold unchanged."
     },
     {
       "task_id": "CEFR1000-A1-0040",
