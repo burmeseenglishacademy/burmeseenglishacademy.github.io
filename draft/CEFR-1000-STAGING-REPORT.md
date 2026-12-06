@@ -4033,3 +4033,20 @@ Release blockers remain: independent bilingual/example/CEFR review, final George
 | **Total** | **1,000** | **0** | **0** | **1,000** |
 
 These are shortlist/review-register counts, not evidence of linguistic correctness or independent review. No entry has been released from editorial hold.
+
+
+## 2026-12-07 — B1 independent exact-sense cross-level research lead
+
+Added author-side evidence for `CEFR1000-B1-0402` (independent, adjective). Cambridge Learner's Dictionary search-index observations distinguish the B1 NOT HELPED/NEED sense from B2 NOT RULED/NOT CONTROLLED and NOT INFLUENCED senses. The current B1 shortlist definition (“Not controlled by another person or organisation”) and example (“The team made an independent decision.”) appear to select a B2 sense. This is a high-priority cross-level editorial conflict. A candidate B1 definition/example and Myanmar wording are recorded for human consideration only; the shortlist was not changed. Direct publisher-page inspection is not claimed. All review fields remain PENDING, reviewer identity/signature null, approval false, editorial hold true. WordNet and exhaustive named-entity screening remain incomplete.
+
+Evidence: [JSON](CEFR-1000-EVIDENCE-2026-12-07-B1-INDEPENDENT-ADJECTIVE-CROSS-LEVEL.json) · [Notes](CEFR-1000-EVIDENCE-2026-12-07-B1-INDEPENDENT-ADJECTIVE-CROSS-LEVEL.md)
+
+Commits: review-task update `1d4295131cee95c8514d93f3185cbd2dbbeacdf5`; evidence JSON `2b60733b2a3a69232d3e0cf64132f3759b93784d`; notes `715631cc865b461aa2b5b7cf264f3d54695069e2`.
+
+## Verified baseline and CI audit
+
+Canonical shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`: 200 entries per level, 1,000 total. Review-task file initially fetched at blob `c5784762dc4e5e1901e09b4cd1714e3abb1a0e96`; all task dimensions and approvals remain pending/false. The B1 source lead above is not an independent check.
+
+Previously latest completed release-readiness run `47682936298` on commit `f131ffe7041184abdb0b3181e199fa554aedb934` concluded FAILURE. The run exposed 44 jobs; sampled actual job records show B1 and B2 exact-sense research integrity jobs SUCCESS, C1 common-word source packet integrity SUCCESS, while A2 cross-publisher validation and A1 food/animal integrity failed. These are author-side integrity jobs, not independent review. The A2 failure occurred at frozen observation validation despite the adversarial test step succeeding. The new commits have not yet had completed CI conclusions verified.
+
+Release remains fail-closed: 0 independently checked / 1,000 and 0 approved / 1,000. Audio generation/listening, browser/mobile regression, physical iPhone Safari evidence, hosting measurements, production asset preservation and confirmed production deployment remain blockers.
