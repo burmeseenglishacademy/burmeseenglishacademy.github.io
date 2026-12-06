@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "task_id": "CEFR1000-A1-0038",
+  "level": "A1",
+  "headword": "all",
+  "part_of_speech": "determiner",
+  "observed_on": "2026-12-06",
+  "provenance": {
+    "shortlist_path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_task_path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "review_task_blob_sha_before_update": "ba94b9231413238a6ebe98e832363ec5922e126a",
+    "shortlist_source_path": "draft/A1-EDITORIAL-STARTER.json",
+    "source_index": 37,
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+  },
+  "evidence": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/all",
+      "publisher": "Cambridge University Press & Assessment",
+      "observation": "Learner's Dictionary result explicitly labels pronoun/determiner EVERY ONE sense A1; separately labels WHOLE AMOUNT A2 and WHOLE TIME A1.",
+      "role": "primary exact-sense and level evidence",
+      "access_method": "publisher search-index extract; direct page retrieval not confirmed"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/all",
+      "publisher": "Cambridge University Press & Assessment",
+      "observation": "General dictionary labels determiner/pronoun all A1 and gives every one / complete amount / whole meanings together; not sufficient alone to disambiguate learner sense.",
+      "role": "corroborating general entry",
+      "access_method": "publisher search-index extract"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/determiners-and-types-of-determiners",
+      "publisher": "Cambridge University Press & Assessment",
+      "observation": "Determiners include quantifiers; all appears in the determiner inventory.",
+      "role": "grammar/POS corroboration"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/determiners-and-types-of-noun",
+      "publisher": "Cambridge University Press & Assessment",
+      "observation": "All is used with uncountable or plural countable nouns; examples distinguish determiner behaviour.",
+      "role": "grammar and countability evidence"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/specific-general-determiners",
+      "publisher": "British Council",
+      "observation": "Beginner-level grammar reference explains determiner functions and general quantification; no word-specific CEFR assignment.",
+      "role": "beginner grammar corroboration"
+    },
+    {
+      "url": "https://www.languagecert.org/-/media/languagecert/product-information/preparation-material/english/languagecert-tfl/20210930/tfl-qualification-handbook-iesol-speaking---listening-b1ver10#page=37",
+      "publisher": "LanguageCert / PeopleCert",
+      "observation": "Qualification grammar syllabus places 'all' among A2 determiner content, while A1 includes any/some/a lot of. This is a grammar-syllabus progression, not a dictionary word/sense CEFR label; retain as a caution rather than overriding Cambridge exact-sense evidence.",
+      "role": "CEFR-risk / curriculum-scope counter-evidence"
+    }
+  ],
+  "editorial_analysis": {
+    "current_english": "The whole number or amount of something.",
+    "issue": "Conflates Cambridge A1 EVERY ONE sense with the separate A2 WHOLE AMOUNT sense. The existing example 'All students are here.' selects EVERY ONE, not the whole-amount sense.",
+    "proposed_english": "Every person or thing in a group.",
+    "current_myanmar": "အားလုံး၊ အကုန်လုံး",
+    "myanmar_note": "Both are understandable. For this exact group-member sense, a contextual explanation such as 'အုပ်စုတစ်ခုထဲက လူအားလုံး သို့မဟုတ် အရာအားလုံး' may be clearer, but requires fluent Myanmar reviewer approval.",
+    "current_example": "All students are here.",
+    "example_assessment": "Grammatical and aligned with the A1 EVERY ONE group sense.",
+    "alternative_original_example": "All my friends live nearby.",
+    "alternative_note": "Original candidate; determiner all precedes possessive my and plural noun friends. Keep the existing example unless an editor prefers the alternative."
+  },
+  "risk_flags": {
+    "cross_level": "A1 determiner/pronoun EVERY ONE must be separated from A2 determiner/pronoun WHOLE AMOUNT; A1 WHOLE TIME is another sense and should not be silently merged.",
+    "cefr_caution": "LanguageCert's A2 grammar-syllabus placement is a curriculum-scope caution, not a contradiction of Cambridge's A1 lexical sense label. CEFR grades abilities and dictionary labels are evidence, not automatic certification.",
+    "wordnet": "No WordNet lineage verification performed.",
+    "named_entities": "No exhaustive named-entity/canonical-form screening performed.",
+    "direct_publisher_page": "Cambridge dictionary page not directly retrieved in this run; indexed publisher content used."
+  },
+  "review_state": {
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
