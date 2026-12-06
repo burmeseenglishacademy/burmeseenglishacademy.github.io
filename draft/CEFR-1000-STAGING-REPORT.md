@@ -3546,3 +3546,10 @@ Research JSON commit: `ba2932bbd505df2248dfe313f1531b947d970973`; notes commit: 
 The current canonical task register has 1000 tasks. Source-URL-bearing author-side tasks: A1 70, A2 16, B1 15, B2 23, C1 59 (183 total); 459 URL references and 348 unique URLs. These are research leads, not independent checks. Shortlist remains 1,000 provisional entries, 200 per level; independent checks 0/1,000 and approvals 0/1,000.
 
 The report update does not imply CI success. New commits still require their own completed push-run inspection. Release remains staging-only.
+
+
+## Substantive research added — 6 December 2026: A1 `an`
+
+Task `CEFR1000-A1-0002` received a dated author-side evidence addendum and a separate exact-sense packet: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AN-ARTICLE-SOUND-EXACT-SENSE.json`. British Council A1/A2 articles material and its beginner indefinite-article reference were directly inspected. They explain that a/an is used with singular count nouns in non-specific/first-mention contexts and that `an` is selected by the following vowel SOUND, not spelling; examples include `an hour` and `an umbrella`. Cambridge grammar publisher extracts corroborate vowel-sound selection and silent-h exceptions, but direct Cambridge page inspection is not claimed.
+
+Editorial issue: the current definition says `when the next word starts with a vowel sound`, which risks an oversimplified rule and omits singular-count-noun distribution. Candidate wording: `Used before a singular count noun when the next word begins with a vowel sound.` The current example `She has an apple.` is grammatical. An alternative original example, `We waited for an hour.`, demonstrates why spelling is not decisive. A Myanmar explanatory gloss is recorded in the packet, explicitly as a candidate rather than a one-word equivalent; fluent Myanmar review remains necessary. British Council A1/A2 page level is course-material metadata, not an item-specific CEFR certification. All independent dimensions remain PENDING, reviewer identity/signature null, approval false and editorial hold true.
