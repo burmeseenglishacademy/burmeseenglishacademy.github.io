@@ -3704,3 +3704,27 @@ Selected decoded logs confirm:
 The appropriate repair is to distinguish immutable historical snapshots from the current mutable task register and make the historical-update schema validator handle its documented variants. Do not replace historical SHAs with current values indiscriminately, weaken adversarial checks, or treat provenance omissions as harmless.
 
 The new `after` research and report commits were made after this run. A push-run lookup for latest report commit `249fc708e36befcf945596e67988b4ef91ef77fe` returned no workflow run; CI for that latest commit is therefore **NOT VERIFIED**.
+
+
+## 6 December 2026 — A1 `do` exact-sense research and fresh CI audit
+
+A dated author-side research packet was added for task `CEFR1000-A1-0121`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-DO-MAIN-VERB-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-DO-MAIN-VERB-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-index evidence labels the selected main-verb ACTION/JOB sense A1. It separately labels auxiliary question/negative use A1, question-tag use A2, substitute use B1, emphatic use B2, and the main-verb make/prepare sense A2. These are not interchangeable: the shortlist item is POS=verb and must remain scoped to the action/task sense. The existing definition `To perform an action or task.`, Myanmar `လုပ်သည်`, and example `I do my homework.` are plausible candidates; the example is grammatical and uses a natural collocation. `I do my homework after dinner.` is recorded as an original contextual alternative. Fluent Myanmar and independent exact-sense review remain pending.
+
+Sources observed 2026-12-06: [Cambridge Learner's Dictionary](https://dictionary.cambridge.org/us/dictionary/learner-english/do), [Cambridge Grammar Today — do](https://dictionary.cambridge.org/grammar/british-grammar/do), [Cambridge — do or make](https://dictionary.cambridge.org/grammar/british-grammar/do-or-make), and [British Council — do and does](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/do-and-does). Cambridge evidence in this research packet is from search-index extracts; direct publisher-page access is not confirmed. British Council grammar is corroboration, not CEFR certification. No WordNet mapping or named-entity clearance is claimed.
+
+The review task was updated with URLs and observation date only. Reviewer/signature remain null, all review dimensions remain PENDING, approval false and editorial hold true. Shortlist content and approval fields were not changed.
+
+### Fresh canonical task-register recount
+
+The current review-task JSON was parsed after the update (blob SHA `762d322720225a75b22f468bf15b01d1019bd3fb`): 1,000 tasks total, 200 per level. Author-side source-lead tasks: A1 73, A2 16, B1 15, B2 23, C1 59 (186 total). Source URL references: 470; unique URLs: 356. These are research leads, not independent checks. Independent checks and approvals remain 0 in every level. The preceding report's 182/453/343 source-lead snapshot is superseded by this recount.
+
+### Latest inspected Actions run
+
+[Run 47624992285](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47624992285), commit `3e5e612f06d6b160a4f67bdd5929d88f02fa1cf2`: **30 jobs; 11 success, 19 failure**. The five parallel level structural jobs A1–C1 all succeeded. Research-integrity jobs with successful conclusions included C1 common-word, B2 core, A2 exact-sense, C1 second-pass and B1 foundational. Failures remain in A1 common verbs, A1 articles/copula/first-person, A1 body-part provenance, shared source register/C1 provenance, B1 early/cross-publisher, A2 foundational/POS/comparative/noun-function/degree, B2 third-tranche/publisher-conflict, C1 racism/B2 publisher conflict, A1 school/study, A1 home/room, A1 locomotion, A1 food/animal and A1 education/social nouns. The jobs' test and frozen-source validation steps show that failures are mixed: some adversarial test steps fail; others pass tests but fail frozen packet/task binding validation. This is not one blanket SHA-only issue. Do not weaken historical snapshot or adversarial checks. Latest run's actual job conclusions are recorded here; no later commit CI pass is inferred.
+
+Release gates remain fail-closed: 0/1,000 independent reviews/approvals; final George/Emma audio and real listening signoff incomplete; browser/mobile final regression incomplete; physical iPhone Safari evidence missing; GitHub Pages hosting measurements and production-preservation receipts missing; no confirmed production deployment. Main/production lessons/IELTS bank/established production audio remain untouched. Staging only.
