@@ -4050,3 +4050,21 @@ Canonical shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`: 200 entries
 Previously latest completed release-readiness run `47682936298` on commit `f131ffe7041184abdb0b3181e199fa554aedb934` concluded FAILURE. The run exposed 44 jobs; sampled actual job records show B1 and B2 exact-sense research integrity jobs SUCCESS, C1 common-word source packet integrity SUCCESS, while A2 cross-publisher validation and A1 food/animal integrity failed. These are author-side integrity jobs, not independent review. The A2 failure occurred at frozen observation validation despite the adversarial test step succeeding. The new commits have not yet had completed CI conclusions verified.
 
 Release remains fail-closed: 0 independently checked / 1,000 and 0 approved / 1,000. Audio generation/listening, browser/mobile regression, physical iPhone Safari evidence, hosting measurements, production asset preservation and confirmed production deployment remain blockers.
+
+
+## 2026-12-07 — fresh canonical recount and completed Actions audit (run 47688033056)
+
+The branch files were fetched directly before this recount. Canonical shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task blob: `2ce3fabf16a298476a56b76aed547dadcd09707d`. The shortlist remains exactly 1,000 entries and the task register exactly 1,000 tasks. There are 1,000 unique (level, headword, POS) keys and no duplicate keys. Source register: 501 URL references, 382 unique URLs; these are author-side leads, not independent checks.
+
+| Level | Written | Review tasks | Editorial holds | Independently checked | Approved | Author-side source-lead tasks |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 0 | 0 | 76 |
+| A2 | 200 | 200 | 200 | 0 | 0 | 16 |
+| B1 | 200 | 200 | 200 | 0 | 0 | 16 |
+| B2 | 200 | 200 | 200 | 0 | 0 | 23 |
+| C1 | 200 | 200 | 200 | 0 | 0 | 59 |
+| **Total** | **1,000** | **1,000** | **1,000** | **0** | **0** | **190** |
+
+Actual GitHub Actions run [47688033056](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47688033056), triggered for commit `c65650c8775c2e840cc7987899df3c7c4ab1a691`, completed with **failure**. The run exposed 30 jobs: 10 SUCCESS and 20 FAILURE. All five parallel level structural jobs succeeded. Author-side evidence-integrity jobs that succeeded included B2 second-tranche, B1 foundational, C1 common-word, C1 second-pass, and A2 exact-sense checks. Failures include repeated frozen review-task SHA mismatches in A1/A2 audits, a stale B1 cross-publisher packet pin (33 tests ran; 31 passed, 2 failed because the pinned review-task SHA no longer matches the canonical register), and additional A2/B1/B2/C1 tranche/source validators. In A2 cross-publisher, 47 adversarial tests passed, then the audit failed at `actual task blob SHA mismatch`; the test success does not make the job successful. A1 body-part tests passed 28/28 before the audit failed with `tasks Git blob SHA mismatch`. A1 home/room tests passed 26/26 before the same frozen-task SHA audit failure. These checks must be reconciled against immutable packet-era snapshots and current register identity without weakening frozen evidence checks.
+
+The latest staging report is this commit's subject; its own push-triggered CI has not yet been checked. No independent review or approval is claimed. All 1,000 remain on editorial hold. Audio generation/real listening, browser/mobile final regression, physical iPhone Safari review, Pages capacity measurement, production-preservation evidence and confirmed production deployment remain unverified blockers. Main and production assets remain outside this branch's changes.
