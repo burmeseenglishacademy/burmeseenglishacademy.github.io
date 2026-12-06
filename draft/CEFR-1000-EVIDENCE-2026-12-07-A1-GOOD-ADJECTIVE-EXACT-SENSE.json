@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "task_id": "CEFR1000-A1-0044",
+  "headword": "good",
+  "part_of_speech": "adjective",
+  "target_level": "A1",
+  "observed_on": "2026-12-07",
+  "research_scope": "AUTHOR_SIDE_SOURCE_TRIAGE_NOT_INDEPENDENT_REVIEW",
+  "shortlist_snapshot": {
+    "path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
+  },
+  "review_task_snapshot": {
+    "path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "blob_sha": "5a0f697f14177fb04b2bf423a0843d6dfccdcb48"
+  },
+  "source_urls": [
+    "https://dictionary.cambridge.org/dictionary/learner-english/good",
+    "https://dictionary.cambridge.org/dictionary/english/good",
+    "https://dictionary.cambridge.org/us/dictionary/essential-british-english/good",
+    "https://dictionary.cambridge.org/grammar/british-grammar/adjectives",
+    "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/adjectives"
+  ],
+  "findings": [
+    {
+      "sense": "PLEASANT / ENJOYABLE / INTERESTING",
+      "level": "A1",
+      "evidence": "Cambridge Learner's Dictionary search-index result labels this adjective sense A1 and defines it as enjoyable, pleasant or interesting; examples include 'a good book' and 'Did you have a good time?'.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/good"
+    },
+    {
+      "sense": "HIGH QUALITY",
+      "level": "A1",
+      "evidence": "The same Cambridge Learner's Dictionary result labels high quality A1 and gives 'The food at this restaurant is very good.'",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/good"
+    },
+    {
+      "sense": "SUCCESSFUL / ABLE TO DO SOMETHING WELL",
+      "level": "A1",
+      "evidence": "Cambridge learner entry labels successful/able to do something well A1; this is a separate sense, not interchangeable with pleasant or quality.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/good"
+    },
+    {
+      "sense": "KIND / HELPFUL",
+      "level": "A1",
+      "evidence": "Cambridge learner entry labels kind/helpful A1, illustrated by 'a good friend'.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/good"
+    },
+    {
+      "sense": "SUITABLE / SATISFACTORY",
+      "level": "A2",
+      "evidence": "Cambridge learner entry separately labels suitable/satisfactory A2; this creates a material risk for the current example 'That is a good idea' if it is intended to mean suitable/appropriate rather than pleasant or high-quality.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/good"
+    },
+    {
+      "sense": "MORALLY RIGHT",
+      "level": "B1",
+      "evidence": "Cambridge learner entry labels morally right B1; do not use this sense to justify an A1 entry.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/good"
+    }
+  ],
+  "editorial_assessment": {
+    "current_definition": "Of a high quality or pleasant.",
+    "risk": "Combines at least two separately labelled A1 senses; acceptable as a broad learner gloss only if sense separation is explicit elsewhere. The current example 'That is a good idea.' may invite the A2 suitable/appropriate reading and therefore is not a clean test of either shortlisted A1 sense.",
+    "candidate_definition": "Enjoyable or pleasant; of high quality.",
+    "candidate_example": "We had a good time at the park.",
+    "candidate_myanmar_explanation": "ပျော်စရာကောင်းသော၊ အရည်အသွေးကောင်းသော (အသုံးအခြေအနေအလိုက် အဓိပ္ပာယ်ကွဲသည်)",
+    "grammar_note": "Original candidate uses past simple 'had' with the fixed collocation 'have a good time'; grammatical and idiomatic. It tests the pleasant/enjoyable A1 sense rather than the A2 suitability sense.",
+    "myanmar_caveat": "The paired Myanmar gloss is explanatory and lists two meanings; a fluent Myanmar reviewer must choose natural context-specific wording and verify that the example translation does not sound literal or unnatural."
+  },
+  "limitations": [
+    "Cambridge Learner's Dictionary item-level CEFR labels were observed in search-indexed publisher content; this packet does not claim a fresh direct manual page inspection.",
+    "Cambridge general dictionary corroborates the sense distinctions but should not be treated as independent CEFR certification.",
+    "Oxford word-family/wordlist evidence, if later added, must be scoped as headword/POS evidence unless the exact sense is shown.",
+    "Historical WordNet lineage has not been established.",
+    "Named-entity and homonym screening is not exhaustive.",
+    "No independent English, Myanmar, example, pronunciation or CEFR review is claimed.",
+    "This is not independent signoff and does not approve or release the entry."
+  ],
+  "approval": false,
+  "reviewer_identity": null,
+  "reviewer_signed_at": null,
+  "editorial_hold": true
+}
