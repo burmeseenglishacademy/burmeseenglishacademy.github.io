@@ -10868,15 +10868,21 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+        "https://dictionary.cambridge.org/us/dictionary/english/independent",
+        "https://dictionary.cambridge.org/dictionary/essential-british-english/independent",
+        "https://dictionary.cambridge.org/grammar/british-grammar/adjectives"
+      ],
+      "source_observed_on": "2026-12-07",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side source lead only; Cambridge Learner's Dictionary search-index extract labels the self-sufficiency/NOT HELPED NEED sense B1 and the NOT RULED/NOT CONTROLLED sense B2. Current shortlist definition 'Not controlled by another person or organisation' and example 'The team made an independent decision.' appear to select B2 sense while entry is assigned B1. See draft/CEFR-1000-EVIDENCE-2026-12-07-B1-INDEPENDENT-ADJECTIVE-CROSS-LEVEL.json and .md. Candidate B1 definition/example/gloss are editorial suggestions only; independent human decision required. Direct publisher-page inspection, exhaustive WordNet and named-entity checks not claimed. All review dimensions remain PENDING, reviewer identity/signature null, approval false."
     },
     {
       "task_id": "CEFR1000-B1-0403",
