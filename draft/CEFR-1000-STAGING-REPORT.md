@@ -3649,3 +3649,15 @@ The review-task record now contains dated author-side URLs and this research not
 Current canonical recount after this append: 1000 written entries; 1000 review tasks; source-lead tasks A1 71, A2 16, B1 15, B2 23, C1 59; 465 URL references across 351 unique URLs. Per-level written / independent checks / approvals: A1 200/0/0; A2 200/0/0; B1 200/0/0; B2 200/0/0; C1 200/0/0. These URL-bearing tasks are author-side leads only.
 
 The research and task-register commits are `e1764612f3ca78cc6d3080d3f820e44dc2c56bc0`, `ebea32c28fa707f24ef85f9a11145d5a2ed6af4c` and `17e58de4286781721afbaacd5a6e1af97a88e929`. CI for these commits must be checked independently; no test pass is inferred here.
+
+
+## 6 December 2026 — actual job/log inspection of run 47617140563
+
+Inspected [run 47617140563](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47617140563) and downloaded selected job logs. The A1 structural job (job 145979740628) completed SUCCESS and logged `A1=200`. Other level structural jobs in this run were SUCCESS (A2, B1, B2, C1); this establishes structural counts only, not editorial correctness or approval.
+
+Selected author-side research-integrity failures:
+- A1 food/animal job 145979740477: all 26 adversarial unit tests passed, then the audit failed because the current review-task inventory SHA was expected to be a different historical value. This is a fixture/snapshot-boundary failure, not a content test failure.
+- B1 next-tranche job 145979740529: 24 tests ran; the valid-packet test failed solely with `review-task frozen blob SHA mismatch`; the remaining shown tampering/WordNet/conflict tests passed.
+- Shared source register/C1 provenance job 145979740604: audit reported 26 evidence-note provenance failures, including missing 40-character source/provenance SHAs in several Markdown notes, missing explicit author-side/non-independent scope in some notes, and source-register observation-date/task-lead mismatches for tasks A1-0021 and A1-0024. This is broader than a single SHA issue and needs evidence-by-evidence remediation; no bulk rewrite or weakening was made.
+
+The five structural jobs passed; multiple research-integrity jobs failed. The overall run is therefore not a release pass. The new `at` research packet/task/report commits post-date this inspected run. A push-run lookup for report commit `0225eca198c8276ef185ce0bd768d1cd7a3349fd` returned no workflow run, so CI for the latest research/report commits is NOT_VERIFIED. The fail-closed release gate remains required.
