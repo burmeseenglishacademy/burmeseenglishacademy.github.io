@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "task_id": "CEFR1000-A1-0100",
+  "word": "and",
+  "level": "A1",
+  "part_of_speech": "conjunction",
+  "exact_sense": "JOIN: joins two words or two parts of a sentence",
+  "observed_on": "2026-12-06",
+  "evidence_scope": "author-side research leads only; not independent review or approval",
+  "source_observations": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/and",
+      "publisher": "Cambridge Learner's Dictionary",
+      "observation": "Indexed publisher content labels JOIN sense A1; AFTER sense A1; NUMBERS sense A1; AFTER-VERB use A2; repeated-word emphasis B1.",
+      "access": "search-index extract; direct page retrieval not verified",
+      "cefr_scope": "sense-labelled"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/and",
+      "publisher": "Cambridge Learner's Dictionary",
+      "observation": "Same sense-level distinctions: JOIN A1; AFTER A1; NUMBERS A1; AFTER-VERB A2; emphasis B1.",
+      "access": "search-index extract; direct page retrieval not verified",
+      "cefr_scope": "sense-labelled"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/and",
+      "publisher": "Cambridge English Grammar Today",
+      "observation": "Directly retrieved grammar guidance: coordinating and connects words, phrases, clauses and prefixes.",
+      "access": "direct web retrieval",
+      "cefr_scope": "grammar corroboration only; no CEFR claim"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+      "publisher": "Cambridge English Grammar Today",
+      "observation": "Directly retrieved general conjunction guidance; coordinating conjunctions connect items of the same grammatical type.",
+      "access": "direct web retrieval",
+      "cefr_scope": "grammar corroboration only; no CEFR claim"
+    }
+  ],
+  "shortlist_snapshot": {
+    "english_definition": "Used to connect two words or ideas.",
+    "myanmar_meaning": "နှင့်၊ ပြီးတော့",
+    "example_sentence": "My brother and sister are here."
+  },
+  "editorial_analysis": {
+    "sense_alignment": "The selected A1 JOIN sense fits the current definition and example.",
+    "grammar": "The example coordinates the noun phrase 'My brother and sister' as a compound subject with a shared plural predicate 'are here'; grammatical.",
+    "candidate_definition": "Used to join words or parts of a sentence.",
+    "myanmar_note": "'နှင့်' is a concise written connector; 'ပြီးတော့' is more discourse/sequential and may not fit all coordinated noun/adjective examples. Keep both only if register and sense are explained; fluent Myanmar reviewer required.",
+    "cross_level_conflicts": [
+      "AFTER sequence sense is separately A1, but is not the selected shortlist definition.",
+      "AFTER-VERB 'try and eat' use is labelled A2; do not infer it from the A1 JOIN sense.",
+      "Emphatic repeated forms such as 'louder and louder' are labelled B1; do not assign that sense A1.",
+      "NUMBERS use is separately A1; do not conflate it with lexical joining in all contexts."
+    ],
+    "risk_notes": [
+      "CEFR evidence is sense-specific; a headword-level A1 label must not be generalized to every construction.",
+      "Cambridge learner entry was observed through indexed extracts, not a verified direct page read.",
+      "No historical WordNet lineage was recovered or tested in this packet.",
+      "No exhaustive named-entity/homonym screen performed."
+    ]
+  },
+  "status": {
+    "review_dimensions": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true,
+    "release_approved": false
+  },
+  "provenance": {
+    "prepared_by": "author-side research assistant",
+    "independent": false,
+    "source_task_updated_in_commit": "559f1759852c04ce90947e971b1ff9a91e3b7235"
+  }
+}
