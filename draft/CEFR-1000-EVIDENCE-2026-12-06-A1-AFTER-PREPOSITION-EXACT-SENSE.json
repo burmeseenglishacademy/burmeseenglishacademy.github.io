@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "project": "CEFR-1000",
+  "observed_on": "2026-12-06",
+  "level": "A1",
+  "task_id": "CEFR1000-A1-0110",
+  "headword": "after",
+  "part_of_speech": "preposition",
+  "scope": "Author-side source research only; not independent review or approval.",
+  "selected_sense": {
+    "label": "TIME/EVENT",
+    "publisher_cefr": "A1",
+    "publisher_definition": "when a time or event has happened",
+    "candidate_definition": "Later than a particular time or event.",
+    "candidate_myanmar": "အချိန်တစ်ခု သို့မဟုတ် ဖြစ်ရပ်တစ်ခု ဖြစ်ပြီးနောက်",
+    "original_example_candidate": "We eat dinner after work.",
+    "grammar_note": "Present simple subject + verb + object; after + noun phrase (work). A natural, self-contained routine example."
+  },
+  "disambiguation": [
+    {
+      "sense": "TIME/EVENT",
+      "level": "A1",
+      "meaning": "later than a time or event",
+      "example": "We went swimming after lunch."
+    },
+    {
+      "sense": "LIST/order",
+      "level": "A2",
+      "meaning": "following in sequence",
+      "example": "H comes after G in the alphabet."
+    },
+    {
+      "sense": "FOLLOW",
+      "level": "B1",
+      "meaning": "following someone or something",
+      "example": "We ran after him, but he escaped."
+    },
+    {
+      "sense": "CAUSE / DESPITE",
+      "level": "B2",
+      "meaning": "because of something that happened / despite",
+      "example": "Distinct constructions; do not infer from the A1 time sense."
+    }
+  ],
+  "source_observations": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/after?q=after_2",
+      "publisher": "Cambridge Learner's Dictionary",
+      "observed_on": "2026-12-06",
+      "access": "Search-index result returned full sense-labelled extract; direct page open not separately verified.",
+      "supports": "A1 TIME/EVENT; A2 LIST; B1 FOLLOW; B2 CAUSE and DESPITE."
+    },
+    {
+      "url": "https://www.cambridge.org/elt/blog/2019/08/14/teaching-prepositions/",
+      "publisher": "Cambridge English blog",
+      "observed_on": "2026-12-06",
+      "access": "Not relied upon for level assignment.",
+      "supports": "Not used as CEFR evidence."
+    }
+  ],
+  "limitations": [
+    "The Cambridge page extract is publisher-indexed evidence, not a human-independent CEFR decision.",
+    "The shortlist definition/example align to A1 time/event use, but the Myanmar gloss is very compressed and should be checked for natural learner-facing phrasing.",
+    "No WordNet synset/version provenance or exhaustive named-entity screening is claimed.",
+    "The candidate definition, Myanmar wording and example are editorial proposals only."
+  ],
+  "decision": "NO LEVEL CHANGE; NO SHORTLIST EDIT; NO REVIEW OR APPROVAL FLAGS CHANGED.",
+  "reviewer_identity": null,
+  "reviewer_signed_at": null,
+  "approval": false,
+  "editorial_hold": true
+}
