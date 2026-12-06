@@ -3525,3 +3525,24 @@ A dated exact-sense packet was added for task `CEFR1000-A1-0037`: `draft/CEFR-10
 The existing English definition `Used to show a choice.`, Myanmar `သို့မဟုတ်`, and example `Do you want tea or water?` are concise and aligned with the selected sense. The example is grammatical and coordinates two noun phrases in a direct question. Conversational `ဒါမှမဟုတ်` may be suitable in some contexts, but no Myanmar change is made without fluent review. Cambridge exact-sense observation is search-indexed; direct page retrieval is not confirmed. No Oxford CEFR claim, WordNet mapping or exhaustive named-entity screening is made.
 
 Task `CEFR1000-A1-0037` now records three dated author-side source URLs (observed 2026-12-06). Reviewer identity/signature remain null; review dimensions remain PENDING; approval remains false; editorial hold remains true. This is not independent review.
+
+
+## 6 December 2026 — A1 `all` exact-sense evidence and fresh CI result
+
+Added author-side evidence for `CEFR1000-A1-0038`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ALL-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ALL-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary publisher-indexed content explicitly separates the A1 determiner/pronoun EVERY ONE sense (“every person or thing in a group”) from WHOLE AMOUNT (A2) and WHOLE TIME (A1). The provisional English gloss “The whole number or amount of something.” conflates the A1 group-member sense with the A2 amount sense. Existing example “All students are here.” is grammatical and selects the A1 EVERY ONE sense. Candidate English definition: “Every person or thing in a group.” Myanmar `အားလုံး၊ အကုန်လုံး` remains pending fluent review. Cambridge Grammar/British Council sources corroborate determiner usage, not CEFR. LanguageCert's qualification grammar syllabus lists `all` among A2 determiner content; this is recorded as curriculum-scope caution, not exact-sense lexical CEFR classification. Cambridge direct page retrieval was not confirmed. No WordNet lineage or exhaustive named-entity screening is claimed. Frozen shortlist unchanged; task review fields remain PENDING, reviewer identity/signature null, approval false, editorial hold true.
+
+Research JSON commit: `ba2932bbd505df2248dfe313f1531b947d970973`; notes commit: `b0362427fa526dcb6e388ef3d65b5bf8aaa4c6b0`; task-register update commit: `11975924c4f64d1d61158b7d3f18c6664c672d49`.
+
+### Actual Actions run inspection
+
+[Run 47593594653](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47593594653), for commit `ea845d89ed23c41dcd59ec4b5efadb21d392c7e7`, completed **FAILURE**. All five level-specific structural jobs succeeded. The A1 home/room unit's 26 Python tests passed, but its subsequent audit script failed because the current task-register blob SHA no longer matches its frozen expected SHA. The A1 food/animal audit failed on the same current inventory SHA mismatch. B1 next-tranche tests failed on a frozen review-task blob SHA mismatch. Other observed research-integrity failures include A1 education/social, family/relationship, locomotion/daily verbs, school/study; A2 temporal/quantifier; B1 early tranche and Cambridge/Oxford cross-publisher; B2 third tranche; C1 publisher-conflict checks. These are stale snapshot/provenance boundaries; do not fix by weakening checks. The new `all` packet and task update post-date this run and are not yet CI-validated.
+
+### Recount after the new source lead
+
+The current canonical task register has 1000 tasks. Source-URL-bearing author-side tasks: A1 70, A2 16, B1 15, B2 23, C1 59 (183 total); 459 URL references and 348 unique URLs. These are research leads, not independent checks. Shortlist remains 1,000 provisional entries, 200 per level; independent checks 0/1,000 and approvals 0/1,000.
+
+The report update does not imply CI success. New commits still require their own completed push-run inspection. Release remains staging-only.
