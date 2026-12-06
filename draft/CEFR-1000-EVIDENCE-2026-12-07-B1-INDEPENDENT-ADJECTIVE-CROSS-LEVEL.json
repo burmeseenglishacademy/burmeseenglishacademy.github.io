@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "task_id": "CEFR1000-B1-0402",
+  "headword": "independent",
+  "part_of_speech": "adjective",
+  "target_level": "B1",
+  "observation_date": "2026-12-07",
+  "status": "AUTHOR_SIDE_RESEARCH_LEAD_ONLY_NOT_INDEPENDENTLY_VERIFIED",
+  "selected_shortlist_snapshot": {
+    "english_definition": "Not controlled by another person or organisation.",
+    "burmese_meaning": "အမှီအခိုကင်းသော၊ လွတ်လပ်သော",
+    "example_sentence": "The team made an independent decision."
+  },
+  "source_observations": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+      "publisher": "Cambridge University Press",
+      "observation": "Learner's Dictionary search result explicitly labels NEED sense B1: not wanting or needing anyone else to help you; RULE sense B2: not controlled or ruled by anyone else.",
+      "supports": "B1/B2 exact-sense distinction",
+      "access": "search-index extract; direct page inspection not claimed"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/independent",
+      "publisher": "Cambridge University Press",
+      "observation": "US dictionary extract independently displays NOT INFLUENCED B2, NOT RULED B2 and NOT HELPED B1 senses.",
+      "supports": "cross-sense comparison",
+      "access": "search-index extract; direct page inspection not claimed"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/independent",
+      "publisher": "Cambridge University Press",
+      "observation": "Essential British English entry labels independent B1 and supplies the learner-oriented not needing help sense; additional meanings are not assigned that same B1 label in the extract.",
+      "supports": "B1 learner-level corroboration",
+      "access": "search-index extract; direct page inspection not claimed"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/adjectives",
+      "publisher": "Cambridge University Press",
+      "observation": "General adjective grammar reference; not a lexical CEFR label.",
+      "supports": "grammar context only",
+      "access": "URL lead; no CEFR claim"
+    }
+  ],
+  "editorial_risk": {
+    "severity": "HIGH_CROSS_LEVEL_SENSE_MISMATCH",
+    "finding": "The shortlist's current definition 'Not controlled by another person or organisation.' maps to Cambridge's B2 RULE sense, not the Cambridge B1 NEED sense. The example 'The team made an independent decision.' also strongly evokes NOT INFLUENCED/NOT CONTROLLED (B2), rather than the B1 self-sufficient/not needing help sense.",
+    "candidate_only_not_applied": {
+      "definition": "Not needing help from other people; able to do things for yourself.",
+      "burmese": "အခြားသူများ၏ အကူအညီကို မလိုအပ်ဘဲ ကိုယ်တိုင်လုပ်ကိုင်နိုင်သော။",
+      "example": "Maya is independent and can travel alone.",
+      "grammar": "Present simple; adjective complement after be; coordinated predicate."
+    },
+    "myanmar_caution": "အမှီအခိုကင်းသော / ကိုယ်တိုင်ရပ်တည်နိုင်သော are possible depending on context; လွတ်လပ်သော can suggest political/legal freedom or broad freedom and needs native-speaker sense review.",
+    "required_human_decision": "Independent reviewer must decide whether to retain the B1 NEED sense and rewrite definition/example/gloss, or re-level/reselect the entry. Do not change shortlist automatically."
+  },
+  "nonclaims": [
+    "No independent review or approval.",
+    "No exhaustive historical WordNet lineage check.",
+    "No exhaustive named-entity/canonical-form screening.",
+    "No direct Cambridge page access claimed.",
+    "No shortlist mutation."
+  ],
+  "provenance": {
+    "observed_by": "author-side research process",
+    "source_urls": [
+      "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+      "https://dictionary.cambridge.org/us/dictionary/english/independent",
+      "https://dictionary.cambridge.org/dictionary/essential-british-english/independent",
+      "https://dictionary.cambridge.org/grammar/british-grammar/adjectives"
+    ],
+    "observation_date": "2026-12-07"
+  }
+}
