@@ -3688,3 +3688,19 @@ New A1 evidence:
 **Policy clarification:** Any older report language describing an AI-reviewed profile as removing independent vocabulary review as a launch prerequisite is superseded by the user's current explicit release requirement. This project must obtain genuine independent English, Myanmar, example and source-backed CEFR review before launch. AI/author-side assessment cannot substitute for it.
 
 Latest research commits: packet `fe9701661456e36445b22e55c9885dcdc76bfcf8`; notes `3a255411f210a77c43795b9482ee854ea972d233`; task register `546165cfb401e512c3179719de5fa9ffdb2bd26d`. CI for these commits must be checked separately; no pass is inferred.
+
+
+## 6 December 2026 — latest inspected Actions run 47622528985
+
+[Run 47622528985](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47622528985) ran against staging commit `53790a36b86d1cc56b53413898acfd1c425db2bf`. Actual job API conclusions: **30 jobs; 11 success; 19 failure**. All five parallel structural jobs (A1, A2, B1, B2, C1) succeeded. This is not an overall CI pass.
+
+Selected decoded logs confirm:
+- A1 structural job 145997146594 logged `A1=200` and PASS.
+- A1 food/animal job 145997146583: 26/26 adversarial tests passed; its subsequent audit failed because the current task-register blob SHA was `6256e97fba80bf9ef22016383e49d69441adc3ad`, not the historical frozen SHA expected by that audit.
+- A2 foundational job 145997146722: 19/20 tests passed; the valid-packet test failed on the same historical task-blob SHA assumption.
+- B2 publisher-conflict job 145997146728: adversarial suite had a `KeyError: 'packet_path'` in a fixture that assumes every historical update uses that field, and its valid-packet test also failed on the current task blob SHA.
+- Shared source-register/C1 provenance job 145997146717 failed with 27 evidence-note provenance issues: missing 40-character source/provenance SHAs, missing explicit author-side/non-independent wording, and mismatched observation-date/task leads (including A1-0021 and A1-0024).
+
+The appropriate repair is to distinguish immutable historical snapshots from the current mutable task register and make the historical-update schema validator handle its documented variants. Do not replace historical SHAs with current values indiscriminately, weaken adversarial checks, or treat provenance omissions as harmless.
+
+The new `after` research and report commits were made after this run. A push-run lookup for latest report commit `249fc708e36befcf945596e67988b4ef91ef77fe` returned no workflow run; CI for that latest commit is therefore **NOT VERIFIED**.
