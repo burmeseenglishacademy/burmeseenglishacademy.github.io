@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-06 (A1 `after` TIME/EVENT exact-sense research added; canonical files re-counted; independent review remains pending)
+**Latest update:** 2026-12-06 (fresh canonical recount and job-log audit of run 47630330142; no independent review claimed)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -11,12 +11,12 @@
 
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 69 |
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 73 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 16 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **182** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **186** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -3728,3 +3728,39 @@ The current review-task JSON was parsed after the update (blob SHA `762d32272022
 [Run 47624992285](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47624992285), commit `3e5e612f06d6b160a4f67bdd5929d88f02fa1cf2`: **30 jobs; 11 success, 19 failure**. The five parallel level structural jobs A1–C1 all succeeded. Research-integrity jobs with successful conclusions included C1 common-word, B2 core, A2 exact-sense, C1 second-pass and B1 foundational. Failures remain in A1 common verbs, A1 articles/copula/first-person, A1 body-part provenance, shared source register/C1 provenance, B1 early/cross-publisher, A2 foundational/POS/comparative/noun-function/degree, B2 third-tranche/publisher-conflict, C1 racism/B2 publisher conflict, A1 school/study, A1 home/room, A1 locomotion, A1 food/animal and A1 education/social nouns. The jobs' test and frozen-source validation steps show that failures are mixed: some adversarial test steps fail; others pass tests but fail frozen packet/task binding validation. This is not one blanket SHA-only issue. Do not weaken historical snapshot or adversarial checks. Latest run's actual job conclusions are recorded here; no later commit CI pass is inferred.
 
 Release gates remain fail-closed: 0/1,000 independent reviews/approvals; final George/Emma audio and real listening signoff incomplete; browser/mobile final regression incomplete; physical iPhone Safari evidence missing; GitHub Pages hosting measurements and production-preservation receipts missing; no confirmed production deployment. Main/production lessons/IELTS bank/established production audio remain untouched. Staging only.
+
+
+## Fresh canonical recount and CI job-log audit — 6 December 2026
+
+Canonical files were fetched directly from `cefr-5000-bilingual-qa-staging` during this audit:
+- Shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Review-task blob: `762d322720225a75b22f468bf15b01d1019bd3fb`
+- Report blob before this update: `0a143e29a696fd3764132e7138b9868d6948f61f`
+
+Programmatic recount:
+| Level | Written | Review tasks | Author-side source-lead tasks | Independent checks | Approved | Editorial holds |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 73 | 0 | 0 | 200 |
+| A2 | 200 | 200 | 16 | 0 | 0 | 200 |
+| B1 | 200 | 200 | 15 | 0 | 0 | 200 |
+| B2 | 200 | 200 | 23 | 0 | 0 | 200 |
+| C1 | 200 | 200 | 59 | 0 | 0 | 200 |
+| **Total** | **1,000** | **1,000** | **186** | **0** | **0** | **1,000** |
+
+Integrity totals: 1,000 shortlist entries; 1,000 tasks; 1,000 unique (level, lowercase headword, POS) keys; 470 source-URL references across 356 unique URLs; 0 assigned independent reviewers; 0 task approvals. Source leads are author-side research only, not independent evidence review.
+
+### Actual workflow run 47630330142
+
+[GitHub Actions run 47630330142](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47630330142) — 30 completed jobs: 11 success, 19 failure. The five CEFR level structural jobs succeeded (A1, A2, B1, B2, C1: 5/5).
+
+Representative decoded job-log findings:
+- A2 cross-publisher job 146021654077: `actual task blob SHA mismatch`.
+- C1 publisher-level conflict job 146021654112: adversarial test raised `KeyError: 'packet_path'`; baseline also reported current review-task blob SHA and post-research task SHA mismatches.
+- A1 common-verb job 146021654153: packet's `have` record had task source-date mismatch and exact source-URL-list mismatch.
+- A1 food/animal job 146021654184: current review-task inventory SHA mismatch.
+- B2 third-tranche job 146021654253: review-task Git blob SHA mismatch.
+- A1 articles/copula job 146021654296: baseline reported current review-task inventory SHA mismatch and frozen input SHA map mismatch.
+
+These are distinct classes of failures: stale immutable/frozen bindings, packet-to-task provenance/date/URL drift, and a brittle adversarial fixture assumption about optional `packet_path`. Do not suppress SHA/provenance checks or weaken tamper tests. Repair should separate immutable historical snapshots from the current task-register binding, reconcile exact per-task source dates/URLs against packet provenance, and make the adversarial test explicitly handle both packet-path-present and packet-path-absent records without weakening fail-closed validation.
+
+No reviewer identity, signature, review status, or approval field was changed. The shortlist remains provisional and all 1,000 entries remain on editorial hold.
