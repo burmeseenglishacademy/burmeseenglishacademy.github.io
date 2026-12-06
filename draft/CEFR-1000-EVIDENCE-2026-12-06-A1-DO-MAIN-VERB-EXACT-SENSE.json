@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "packet_id": "CEFR1000-A1-DO-MAIN-VERB-EXACT-SENSE",
+  "observation_date": "2026-12-06",
+  "review_task_id": "CEFR1000-A1-0121",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "task_register_blob_sha_before_update": "64713c0657dc748fc786cf37a8e45069c09d8b30",
+  "task_register_commit": "050850d2924ff3865aa6dcaa8ad41a43e204badb",
+  "selected_entry": {
+    "headword": "do",
+    "level": "A1",
+    "part_of_speech": "verb",
+    "current_english_definition": "To perform an action or task.",
+    "current_myanmar_meaning": "လုပ်သည်",
+    "current_example": "I do my homework.",
+    "english_candidate": "To perform an action or task.",
+    "myanmar_candidate": "လုပ်သည်၊ ဆောင်ရွက်သည် (context အလိုက်)",
+    "original_example_candidate": "I do my homework after dinner."
+  },
+  "sense_map": [
+    {
+      "function": "MAIN VERB — perform an action/task",
+      "publisher_level": "A1",
+      "relevance": "Selected shortlist POS=verb; direct exact-sense fit."
+    },
+    {
+      "function": "AUXILIARY — questions and negatives",
+      "publisher_level": "A1",
+      "relevance": "Same spelling but different grammatical function; must not be merged into this verb entry."
+    },
+    {
+      "function": "AUXILIARY — question tags",
+      "publisher_level": "A2",
+      "relevance": "Cross-level conflict risk if broad headword evidence is used."
+    },
+    {
+      "function": "AUXILIARY — substitute for a repeated verb",
+      "publisher_level": "B1",
+      "relevance": "Separate discourse/auxiliary function."
+    },
+    {
+      "function": "AUXILIARY — emphasis",
+      "publisher_level": "B2",
+      "relevance": "Separate emphatic construction."
+    },
+    {
+      "function": "MAIN VERB — make/prepare",
+      "publisher_level": "A2",
+      "relevance": "Different lexical sense; avoid defining A1 action/task entry as make/prepare."
+    }
+  ],
+  "source_observations": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/do",
+      "publisher": "Cambridge Learner's Dictionary",
+      "observed_on": "2026-12-06",
+      "observation": "Search-index extract labels main verb ACTION/JOB A1; separately labels auxiliary QUESTIONS/NEGATIVES A1, question-tag A2, substitute B1, emphasis B2, and make/prepare A2.",
+      "access_limitation": "Search-index result; direct publisher page inspection not independently confirmed."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/do",
+      "publisher": "Cambridge Grammar Today",
+      "observed_on": "2026-12-06",
+      "observation": "Grammar reference distinguishes main verb and auxiliary functions; gives action/task and homework/work collocations.",
+      "access_limitation": "Search-index extract; direct page inspection not independently confirmed."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/do-or-make",
+      "publisher": "Cambridge Grammar Today",
+      "observed_on": "2026-12-06",
+      "observation": "Relevant contrast for do + task/activity versus make + creation/production; retain as a source lead, not a standalone CEFR label."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/do-and-does",
+      "publisher": "British Council LearnEnglish",
+      "observed_on": "2026-12-06",
+      "observation": "Beginner grammar corroboration for do/does auxiliary forms; not direct CEFR certification of the selected main-verb sense."
+    }
+  ],
+  "editorial_findings": [
+    "The existing definition and Myanmar gloss are concise and aligned with the broad action/task sense.",
+    "'I do my homework.' is grammatical and a natural do + homework collocation; adding 'after dinner' creates a fuller but still simple original example candidate.",
+    "Myanmar 'လုပ်သည်' is broad and can be natural; 'ဆောင်ရွက်သည်' is more formal and should not replace it automatically.",
+    "Do not use the A1 auxiliary label to justify the main-verb entry without recording the POS/sense distinction.",
+    "Do not conflate do (perform) with make/prepare; Cambridge labels the latter A2 in the observed extract."
+  ],
+  "provenance_limits": {
+    "direct_publisher_page_access": "NOT_CONFIRMED",
+    "independent_source_review": false,
+    "independent_cefr_approval": false,
+    "wordnet_mapping": "NOT_PERFORMED",
+    "named_entity_screening": "NOT_PERFORMED"
+  },
+  "review_state": {
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "reviewer_assigned": null,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "english_definition_review": "PENDING",
+    "myanmar_meaning_review": "PENDING",
+    "original_example_review": "PENDING",
+    "exact_sense_cefr_review": "PENDING",
+    "named_entity_review": "PENDING",
+    "legacy_wordnet_provenance_review": "PENDING",
+    "cross_level_conflict_review": "PENDING",
+    "unsubstantiated_cefr_risk_review": "PENDING",
+    "approval": false,
+    "editorial_hold": true
+  }
+}
