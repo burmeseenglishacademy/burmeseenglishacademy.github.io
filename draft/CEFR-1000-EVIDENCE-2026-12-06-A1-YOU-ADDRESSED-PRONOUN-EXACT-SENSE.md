@@ -2,7 +2,9 @@
 
 **Observed:** 2026-12-06  
 **Task:** `CEFR1000-A1-0005`  
-**Scope:** author-side research only; not independent review or approval.
+**Scope:** author-side source research only; this is not independent signoff, not independent review and not approval.
+
+**Source/provenance SHA (frozen provisional shortlist blob):** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
 
 ## Selected sense
 
