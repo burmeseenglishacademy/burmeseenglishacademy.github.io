@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-06 (A1 `but` coordinating-conjunction exact-sense research added; independent review remains pending)
+**Latest update:** 2026-12-06 (A1 `or` possibilities-conjunction exact-sense research added; independent review remains pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -11,12 +11,12 @@
 
 | Level | Written shortlist | AI reviewed | AI HOLD | AI PASS | Independent checks completed | Independently approved | Author-side source-lead tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 67 |
+| A1 | 200 | 20 | 20 | 0 | 0 | 0 | 68 |
 | A2 | 200 | 15 | 15 | 0 | 0 | 0 | 16 |
 | B1 | 200 | 20 | 20 | 0 | 0 | 0 | 15 |
 | B2 | 200 | 10 | 10 | 0 | 0 | 0 | 23 |
 | C1 | 200 | 40 | 40 | 0 | 0 | 0 | 59 |
-| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **180** |
+| **Total** | **1,000** | **105** | **105** | **0** | **0** | **0** | **181** |
 
 The separate AI Review Register now contains **105 source-packet-bound AI assessments**: A1 20, A2 15, B1 20, B2 10 and C1 40. All 105 remain **HOLD**; 895 remain pending AI review; AI PASS 0; release-eligible 0. AI review is author-side assistance only and does not count as independent checking or approval.
 
@@ -45,7 +45,7 @@ The AI-reviewed first-release choice removes independent human vocabulary review
 [AI-reviewed release-readiness run 46838827400](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838827400) passed the updated source-binding/no-approval checks, all five level-structure jobs and the staging-only fail-closed assertion. Its AI release test suite passed 17 tests, including synthetic full-evidence acceptance, missing signoff/device negatives, incomplete 3,992-file/4,000-use listening coverage, and incomplete iPhone route coverage. The final release evidence gate was skipped, as expected for a staging push. No real listening or physical iPhone signoff is present yet. The preceding run [46838548549](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/46838548549) exposed two synthetic-test-fixture omissions after the stricter listening-coverage gate was added; the fixture was corrected in commit `0c7fd4a7acb2fc134be319d82c427d175f1bc026`, and run 46838827400 passed.
 
 
-The current review-task file contains 1,000 tasks. After the 6 December A1 `but` update, it contains 446 source-URL references (337 unique URLs) across 180 tasks. Per-level source-lead task counts are A1 67, A2 16, B1 15, B2 23 and C1 59; URL references are A1 202, A2 36, B1 17, B2 54 and C1 137. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
+The current review-task file contains 1,000 tasks. After the 6 December A1 `but` update, it contains 453 source-URL references (343 unique URLs) across 180 tasks. Per-level source-lead task counts are A1 67, A2 16, B1 15, B2 23 and C1 59; URL references are A1 202, A2 36, B1 17, B2 54 and C1 137. These are author-side research leads only, not independent verification. All 1,000 entries remain on editorial hold.
 
 ## Substantive research added this run
 
@@ -3516,3 +3516,12 @@ Latest completed branch-head workflow inspected: [run 47582573149](https://githu
 Canonical review-task JSON was re-read and parsed: 1,000 tasks, 200 per level. Author-side tasks with at least one source URL: A1 68, A2 16, B1 15, B2 23, C1 59 (181 total; 450 URL references). These are not independent reviews. The shortlist remains 1,000 written entries, 200 per level, and zero independently approved. All entries remain on editorial hold.
 
 The new audit commit's workflow result was not yet present in the inspected Actions run list; no CI result is claimed for that audit commit. The historical failures require snapshot-aware fixture repair, not hash-only pin updates or weakened tests. Human independent review, complete George/Emma audio plus actual listening, final browser/mobile regression, physical iPhone Safari evidence, Pages hosting measurements, preservation evidence and confirmed production deployment remain blockers. Staging only.
+
+
+## Additional substantive A1 research — `or` possibilities conjunction (6 December 2026)
+
+A dated exact-sense packet was added for task `CEFR1000-A1-0037`: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-OR-EXACT-SENSE.json` and matching Markdown notes. Cambridge Learner's Dictionary explicitly labels the BETWEEN POSSIBILITIES conjunction sense A1 in the observed indexed publisher result. The same entry distinguishes a NOT EITHER use after a negative verb (A2) and a CHANGE/correction use (B2); these are not interchangeable with the selected A1 affirmative alternatives sense. Cambridge English Grammar Today explains that coordinating conjunctions join items of the same grammatical type; British Council LearnEnglish Teens states that `or` gives alternatives. These grammar sources corroborate function, not CEFR level.
+
+The existing English definition `Used to show a choice.`, Myanmar `သို့မဟုတ်`, and example `Do you want tea or water?` are concise and aligned with the selected sense. The example is grammatical and coordinates two noun phrases in a direct question. Conversational `ဒါမှမဟုတ်` may be suitable in some contexts, but no Myanmar change is made without fluent review. Cambridge exact-sense observation is search-indexed; direct page retrieval is not confirmed. No Oxford CEFR claim, WordNet mapping or exhaustive named-entity screening is made.
+
+Task `CEFR1000-A1-0037` now records three dated author-side source URLs (observed 2026-12-06). Reviewer identity/signature remain null; review dimensions remain PENDING; approval remains false; editorial hold remains true. This is not independent review.
