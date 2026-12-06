@@ -3911,3 +3911,27 @@ Other failed jobs include A2 noun/function-word, A2 cross-publisher and foundati
 Do not weaken frozen-snapshot or provenance checks. The structural pass establishes only inventory shape, not lexical accuracy or release readiness. The mutable-register SHA coupling in older packet audits needs a deliberate snapshot/version design before it can pass safely.
 
 **Release remains STAGING_HOLD_NOT_RELEASE_READY.** Independent checks/approvals remain 0/1,000. Final George/Emma audio and actual listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages headroom, production-preservation receipt and confirmed deployment remain blockers. Main branch, 54 production lessons, separate IELTS bank and established production audio remain untouched.
+
+
+## Fresh automation-run audit — 2026-12-06
+
+This section supersedes earlier headline counts where the live canonical task register has since changed. The provisional shortlist itself remains unchanged.
+
+| Level | Written | Review tasks | Editorial holds | Independent checks | Independent approvals | Author-side source-lead tasks |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 0 | 0 | 76 |
+| A2 | 200 | 200 | 200 | 0 | 0 | 16 |
+| B1 | 200 | 200 | 200 | 0 | 0 | 15 |
+| B2 | 200 | 200 | 200 | 0 | 0 | 23 |
+| C1 | 200 | 200 | 200 | 0 | 0 | 59 |
+| **Total** | **1000** | **1000** | **1000** | **0** | **0** | **189** |
+
+- Level/headword/POS duplicate keys: 0 (computed across the live shortlist).
+- Source URL references in review tasks: 490; unique URLs: 372.
+- Shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task blob SHA: `ce4b22b314b0a53b18b83dda13ad886a5952d7fd`.
+- New author-side packet: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-YOU-ADDRESSED-PRONOUN-EXACT-SENSE.json` and matching Markdown notes. Cambridge Learner's Dictionary search evidence distinguishes addressed-person A1 from generic-you A2. Myanmar pronoun register remains a human-review issue. Direct Cambridge learner-page access, WordNet lineage and exhaustive named-entity screening are not claimed.
+- Task `CEFR1000-A1-0005` gained dated source leads only. Reviewer identity/signature remain null; all independent review fields remain PENDING; approval false; editorial hold true.
+
+### Current gate state
+
+Independent English, Myanmar, example and exact-sense/CEFR review: **0/1,000**. Audio generation/listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages headroom, formal production-preservation receipt and confirmed production deployment remain unverified or incomplete. Continue staging only; do not publish or merge.
