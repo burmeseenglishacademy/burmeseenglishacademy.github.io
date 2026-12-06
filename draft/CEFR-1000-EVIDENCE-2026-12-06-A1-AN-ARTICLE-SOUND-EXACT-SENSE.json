@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000 only",
+  "task_id": "CEFR1000-A1-0002",
+  "headword": "an",
+  "part_of_speech": "article",
+  "observation_date": "2026-12-06",
+  "provenance": "Author-side research lead; not independent review or approval.",
+  "evidence": [
+    {
+      "source": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+      "access": "Direct page inspected",
+      "scope": "Page labels its grammar material A1/A2. It explains a/an with singular count nouns for first mention or group membership; an is selected by following vowel sound, with examples including 'I need an umbrella', 'an hour' and 'a university'."
+    },
+    {
+      "source": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article?page=1",
+      "access": "Direct page inspected",
+      "scope": "Beginner-level explanation: singular non-specific nouns; an before vowel sound, including an orange/an hour; explicitly sound rather than spelling."
+    },
+    {
+      "source": "Cambridge English Grammar Today",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+      "access": "Search-index publisher extract",
+      "scope": "Corroborates an before vowel sounds, including silent-h and consonant-letter/vowel-sound cases; a/an with singular count nouns."
+    },
+    {
+      "source": "Cambridge English Grammar Today",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-the",
+      "access": "Search-index publisher extract",
+      "scope": "Corroborates article function and sound-based a/an selection."
+    }
+  ],
+  "exact_sense": "Indefinite article allomorph used before a following vowel sound with a singular count noun in a non-specific/first-mention reference.",
+  "cefr_caution": "British Council material is labelled A1/A2 as a whole, not an item-specific CEFR assignment. Existing Cambridge learner-dictionary level lead is not converted into direct-page verification. CEFR level decision remains for independent exact-sense review.",
+  "editorial_assessment": {
+    "current_definition": "Used before one person or thing when the next word starts with a vowel sound.",
+    "issue": "'next word starts with a vowel sound' is closer than spelling-based rules but the definition omits the article's grammatical distribution and can sound as though the noun itself must immediately follow; an adjective may intervene.",
+    "candidate_definition": "Used before a singular count noun when the next word begins with a vowel sound.",
+    "current_example": "She has an apple.",
+    "alternative_original_example": "We waited for an hour.",
+    "grammar": "Correct; hour begins with a vowel sound although its first written letter is h.",
+    "myanmar_candidate": "နောက်ကလိုက်လာတဲ့ စကားလုံးရဲ့ အစသရသံရှေ့မှာ သုံးတဲ့ a ရဲ့ပုံစံ။",
+    "myanmar_caveat": "Explanatory gloss, not a one-word Myanmar equivalent. Requires fluent Myanmar reviewer; distinguish sound from spelling and note that an adjective can be the next word."
+  },
+  "limitations": [
+    "No claim of item-specific CEFR certification from British Council A1/A2 material label.",
+    "No claim that Cambridge dictionary page was directly inspected.",
+    "No historical WordNet lineage established.",
+    "No exhaustive named-entity screening claimed.",
+    "No independent English, Myanmar, example or CEFR review.",
+    "No reviewer identity, signature or approval."
+  ],
+  "required_state": {
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "english_definition_review": "PENDING",
+    "myanmar_meaning_review": "PENDING",
+    "original_example_review": "PENDING",
+    "exact_sense_cefr_review": "PENDING",
+    "named_entity_review": "PENDING",
+    "legacy_wordnet_provenance_review": "PENDING",
+    "cross_level_conflict_review": "PENDING",
+    "unsubstantiated_cefr_risk_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  },
+  "sources": [
+    "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+    "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article?page=1",
+    "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+    "https://dictionary.cambridge.org/grammar/british-grammar/a-an-the"
+  ]
+}
