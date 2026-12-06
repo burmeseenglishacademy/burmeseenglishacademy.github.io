@@ -3989,3 +3989,23 @@ These 189 source-lead tasks are author-side research, not independent checks.
 The Markdown evidence-note commit `fda80eaad77ee81d3ddb3a375efd30ac39e20599` triggered six actual GitHub Actions runs: [47669630746](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630746), [47669630711](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630711), [47669630718](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630718), [47669630656](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630656), [47669630655](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630655), and [47669630673](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630673). All six were **queued** when inspected; no job conclusion or log is yet available, so no PASS is claimed. Inspect completed job conclusions and logs before treating the update as validated.
 
 **Release remains `STAGING_HOLD_NOT_RELEASE_READY`.** Independent English, Myanmar, example and source-backed CEFR checks: 0/1,000. All 1,000 remain on editorial hold. Final George/Emma audio generation and real listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages capacity, production preservation receipt and confirmed production deployment remain blockers. Main branch, 54 production lessons, separate IELTS 1,000-word bank and established production audio remain untouched.
+
+
+## 7 December 2026 — A1 `be` main/linking verb exact-sense research
+
+Added dated author-side research for `CEFR1000-A1-0003`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-07-A1-BE-MAIN-VERB-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-07-A1-BE-MAIN-VERB-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search content explicitly labels the DESCRIBE main-verb use A1 and separately labels progressive auxiliary `be + -ing` A2. Cambridge Grammar Today and British Council beginner grammar corroborate the distinction between main/linking be and auxiliary uses. The existing definition (“To exist or to have a particular quality or identity”) may combine separate uses; this is flagged for independent adjudication without changing the frozen shortlist. Existing example “I want to be a teacher.” is grammatical but contains a want + infinitive construction; “She is a teacher.” is recorded only as a simpler reviewer candidate. Myanmar `ဖြစ်သည်၊ ရှိသည်` is context-sensitive and requires fluent independent review.
+
+The task register gained dated source leads and a packet pointer only. Reviewer identity/signature remain null; all independent dimensions remain PENDING; approval false; editorial hold true. Cambridge labels were inspected in publisher search-result content rather than a recorded manual page-opening audit. No historical WordNet lineage or exhaustive named-entity clearance is claimed.
+
+### Inventory and release state
+
+The canonical shortlist remains exactly 1,000 entries (A1 200, A2 200, B1 200, B2 200, C1 200), with 0 independent checks and 0 approvals; all 1,000 remain on editorial hold. This update adds author-side evidence only and does not alter the provisional shortlist. Existing per-level author-side source-task count is not incremented here because task A1-0003 already had source URLs and a 2026-12-05 observation; this update enriches that existing lead.
+
+The new packet and notes commits were accepted; task-register update commit: `f17e377da5159f7980d04c5bc58e3a37aa77ccb2`. The report is updated separately. CI for the new task-register/report commits must be checked after GitHub creates push-triggered runs; no test pass is inferred here.
+
+Release blockers remain: independent bilingual/example/CEFR review, final George/Emma audio plus real listening signoff, browser/mobile regression, physical iPhone Safari evidence, GitHub Pages hosting measurements, production-preservation evidence and confirmed deployment. Staging only; no merge or publication.
