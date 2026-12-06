@@ -3417,15 +3417,21 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/do",
+        "https://dictionary.cambridge.org/grammar/british-grammar/do",
+        "https://dictionary.cambridge.org/grammar/british-grammar/do-or-make",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/do-and-does"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side evidence only. Cambridge Learner's Dictionary labels the selected main-verb ACTION/JOB sense A1 and separately labels auxiliary QUESTION/NEGATIVE use A1, auxiliary question-tag use A2, substitute use B1, emphatic auxiliary use B2, and make/prepare sense A2. Do not merge these senses or POS/function categories. Cambridge Grammar Today distinguishes main-verb do from auxiliary do and notes do + noun collocations such as homework/work. British Council grammar corroborates beginner do/does auxiliary forms. Current shortlist example 'I do my homework.' is grammatical and selects the A1 task/activity collocation; a more contextual original example candidate is 'I do my homework after dinner.' Myanmar 'လုပ်သည်' is concise but context-dependent; fluent Myanmar review remains required. No independent CEFR certification, reviewer signoff, WordNet provenance or named-entity clearance is claimed."
     },
     {
       "task_id": "CEFR1000-A1-0122",
