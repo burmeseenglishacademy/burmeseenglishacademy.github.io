@@ -1334,15 +1334,20 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/time",
+        "https://dictionary.cambridge.org/uk/dictionary/learner-english/time",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/time_1"
+      ],
+      "source_observed_on": "2026-12-07",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "author_research_note": "Author-side exact-sense lead only (observed 2026-12-07): Cambridge Learner's Dictionary labels the particular-point-in-the-day/night noun sense A1 and gives 'What time is it?'; it labels duration/period and occasion senses A2. Oxford Advanced Learner's Dictionary labels the clock-time noun sense Topic Time A1. The current shortlist definition 'What clocks measure in hours and minutes' is broader/less exact than the Cambridge A1 particular-point sense and may blur the A2 measurable-duration sense; the existing example is aligned with the A1 clock-time sense. Consider a narrower definition candidate such as 'A particular point in the day or night, shown on a clock.' This is not an approved edit or CEFR decision. Publisher pages/search-index extracts were consulted as author-side leads, not independently verified; Myanmar gloss remains provisional. All review dimensions remain pending."
     },
     {
       "task_id": "CEFR1000-A1-0043",
