@@ -3553,3 +3553,57 @@ The report update does not imply CI success. New commits still require their own
 Task `CEFR1000-A1-0002` received a dated author-side evidence addendum and a separate exact-sense packet: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AN-ARTICLE-SOUND-EXACT-SENSE.json`. British Council A1/A2 articles material and its beginner indefinite-article reference were directly inspected. They explain that a/an is used with singular count nouns in non-specific/first-mention contexts and that `an` is selected by the following vowel SOUND, not spelling; examples include `an hour` and `an umbrella`. Cambridge grammar publisher extracts corroborate vowel-sound selection and silent-h exceptions, but direct Cambridge page inspection is not claimed.
 
 Editorial issue: the current definition says `when the next word starts with a vowel sound`, which risks an oversimplified rule and omits singular-count-noun distribution. Candidate wording: `Used before a singular count noun when the next word begins with a vowel sound.` The current example `She has an apple.` is grammatical. An alternative original example, `We waited for an hour.`, demonstrates why spelling is not decisive. A Myanmar explanatory gloss is recorded in the packet, explicitly as a candidate rather than a one-word equivalent; fluent Myanmar review remains necessary. British Council A1/A2 page level is course-material metadata, not an item-specific CEFR certification. All independent dimensions remain PENDING, reviewer identity/signature null, approval false and editorial hold true.
+
+
+## 6 December 2026 — staging audit of run 47608741961
+
+Audited against the canonical shortlist and review-task files on `cefr-5000-bilingual-qa-staging`. This is an author-side CI/inventory audit only; it does not alter any editorial or independent-review state.
+
+- Workflow: [CEFR-1000 fail-closed QA run 47608741961](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47608741961)
+- Inspected run conclusion: **FAILURE**
+- Jobs returned: 30; **12 SUCCESS, 18 FAILURE**.
+- Five parallel level structural jobs: A1, A2, B1, B2 and C1 all **SUCCESS**.
+- Fail-closed release/human-evidence gate remains a blocker; no production authorization is inferred from structural tests.
+
+### Canonical manifest re-read
+
+The branch files were fetched directly and parsed on 6 December 2026.
+
+| Level | Written shortlist | Review tasks | Pending independent tasks | Independent checks | Approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **0** | **0** |
+
+Structural inventory checks: 1,000 shortlist entries; 1,000 review tasks; no duplicate task IDs; no duplicate level/headword/POS keys; no malformed required task keys; 1,000 shortlist editorial holds; zero shortlist release flags. The review-task register contains 462 URL references across 349 unique URLs. These are author-side research leads, not independently verified evidence.
+
+Fetched blob identities at audit time:
+- Shortlist: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`
+- Review tasks: `0f2cb178e444300717cbefdf89288c0829a941a0`
+- Staging report before this audit append: `5cb4fbcb13aa50901ffd9451e74a5e240fd6e839`
+
+### Failure diagnosis from actual job logs
+
+The following logs were downloaded and inspected:
+
+- A2 foundational level/sense conflict, job `145953891697`: tests report `independent-review task blob SHA mismatch`.
+- C1 racism/B2 publisher conflict, job `145953891700`: audit reports `frozen review-task blob SHA mismatch`.
+- A1 food/animal, job `145953891707`: audit reports current review-task inventory SHA mismatch; the packet's frozen task snapshot and current mutable register are being conflated by the validator.
+- A1 body parts, job `145953891781`: tests pass, but the audit fails at `tasks Git blob SHA mismatch`.
+- A2 comparative lexical conflicts, job `145953891791`: tests report expected frozen task SHA `b69eb17ce4bef363c774024439c2e2f928e68500`, observed current task SHA `0f2cb178e444300717cbefdf89288c0829a941a0`.
+
+Other failing jobs include A1 locomotion/daily verbs, A1 family, A1 education/social nouns, A1 articles/copula/first-person, A1 common verbs, A2 comparative/contextual/degree/noun-function-word audits, B1 foundational/next-tranche audits, B2 third-tranche audit and C1 publisher-conflict audit. Their job conclusions are failures; not every log was downloaded in this sample.
+
+### Safe repair boundary
+
+The repeated pattern is stale immutable SHA pins against an intentionally updated review-task register. A safe repair must distinguish:
+1. the historical packet-era task snapshot SHA, which remains immutable provenance;
+2. the current review-task file SHA, which changes as dated author-side source leads are appended; and
+3. the current semantic invariants (same 1,000 task identities, level/headword/POS links, all review dimensions pending, reviewer identity/signature null, approval false).
+
+Do not simply replace historical packet SHAs with the current SHA, remove snapshot checks, or weaken adversarial tests. Validators should explicitly validate the frozen snapshot where available and separately validate the current register against the task IDs and pending-state invariants. The current A1 food/animal validator already illustrates separate `TASKS_SHA` and `CURRENT_TASKS_SHA` constants, but its current SHA pin is stale relative to the fetched register; this must be updated only after a reviewed compatibility change and corresponding tests.
+
+No review/approval flags were changed. No production files or main branch were touched. This audit does not claim independent source verification, listening, physical iPhone QA, hosting capacity, or deployment.
