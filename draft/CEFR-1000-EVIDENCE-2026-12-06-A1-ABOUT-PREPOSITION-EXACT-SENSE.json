@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "task_id": "CEFR1000-A1-0109",
+  "headword": "about",
+  "part_of_speech": "preposition",
+  "selected_sense": "SUBJECT — relating to a particular subject or person",
+  "observed_on": "2026-12-06",
+  "evidence_scope": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/about",
+      "publisher": "Cambridge University Press & Assessment",
+      "source_type": "Learner's Dictionary",
+      "observation": "Search result exposes the preposition SUBJECT sense and labels it A1; includes 'a book about the Spanish Civil War' and 'What was she talking about?'.",
+      "cefr_evidence": "Direct sense-specific A1 label in indexed publisher content.",
+      "access_limit": "Search-index result inspected; direct page opening not independently confirmed."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/about",
+      "publisher": "Cambridge University Press & Assessment",
+      "source_type": "English Grammar Today",
+      "observation": "Explains prepositional about as 'on the subject of' or 'connected with'; gives 'Do you know anything about cricket?' and notes collocations.",
+      "cefr_evidence": "Grammar corroboration only; no CEFR label claimed.",
+      "access_limit": "Search-index result inspected."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-prepositions",
+      "publisher": "British Council",
+      "source_type": "A1-A2 grammar",
+      "observation": "Shows about after feeling adjectives such as angry, excited, happy, nervous, sad, stressed and worried to express a cause.",
+      "cefr_evidence": "A1-A2 grammar resource corroborates learner-level use of the preposition, but does not certify this exact lexical sense as A1.",
+      "access_limit": "Search-index result inspected."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions-position",
+      "publisher": "Cambridge University Press & Assessment",
+      "source_type": "English Grammar Today",
+      "observation": "Explains prepositions and their noun-phrase/pronoun complements and lists about among common prepositions.",
+      "cefr_evidence": "Grammar corroboration only; no CEFR label claimed.",
+      "access_limit": "Search-index result inspected."
+    }
+  ],
+  "editorial_analysis": {
+    "current_definition": "On the subject of something.",
+    "current_myanmar": "အကြောင်း",
+    "current_example": "We talk about our family.",
+    "proposed_definition": "Used to say what a book, conversation, or other thing is connected with.",
+    "proposed_myanmar_explanation": "တစ်စုံတစ်ရာနှင့် ပတ်သက်သည့်အကြောင်းအရာကို ဖော်ပြရာတွင် သုံးသည်။",
+    "proposed_original_example": "I read a story about animals.",
+    "grammar_check": "Present simple; transitive verb read + noun phrase a story + preposition about + plural noun animals. Natural, grammatical, and illustrates the SUBJECT sense.",
+    "editorial_caution": "Candidate only. The existing shortlist remains unchanged. Myanmar gloss 'အကြောင်း' is concise but should be checked for naturalness and register by a fluent independent Myanmar reviewer."
+  },
+  "sense_conflicts": [
+    {
+      "sense": "SUBJECT",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "decision": "Selected shortlist sense; supported by Cambridge Learner's Dictionary A1 label."
+    },
+    {
+      "sense": "APPROXIMATELY before a number/time/quantity",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "decision": "Do not use as evidence for this entry because POS differs."
+    },
+    {
+      "sense": "DIRECTION / moving around in a place",
+      "part_of_speech": "preposition/adverb",
+      "level": "B2",
+      "decision": "Keep separate from A1 SUBJECT sense."
+    },
+    {
+      "sense": "what/how about suggestion or opinion uses",
+      "part_of_speech": "fixed interrogative expression",
+      "level": "B1 in Cambridge learner extract",
+      "decision": "Do not collapse into the selected A1 sense."
+    }
+  ],
+  "risk_notes": {
+    "cross_level_conflict": "High polysemy risk: same spelling has preposition and adverb uses; separate exact sense and POS.",
+    "wordnet": "No WordNet synset or historical mapping asserted. Legacy provenance remains unverified.",
+    "named_entity": "No named entity in selected example; full canonical-form screening remains pending.",
+    "cefr": "One direct A1 sense label found in Cambridge indexed learner dictionary. Other sources are grammar corroboration, not independent CEFR certification."
+  },
+  "review_state": {
+    "independent_review": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  }
+}
