@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "project": "USER-APPROVED CEFR-1000 ONLY",
+  "packet_id": "A1-ME-OBJECT-PRONOUN-EXACT-SENSE",
+  "observed_on": "2026-12-06",
+  "task_id": "CEFR1000-A1-0039",
+  "headword": "me",
+  "part_of_speech": "pronoun",
+  "shortlist_snapshot": {
+    "word": "me",
+    "level": "A1",
+    "english_definition": "The object form of I.",
+    "burmese_meaning": "ကျွန်တော့်ကို၊ ကျွန်မကို",
+    "example_sentence": "Please help me.",
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae"
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/me",
+      "observation": "Search-index result explicitly labels the object-pronoun sense A1: used after a verb or preposition to refer to the speaker/writer. Examples include 'She gave me some money' and 'She never gave it to me'.",
+      "access_limit": "Search result inspected; direct publisher-page opening not recorded.",
+      "supports": [
+        "exact_sense",
+        "A1_label",
+        "verb_or_preposition_object"
+      ]
+    },
+    {
+      "source": "Cambridge Dictionary English entry",
+      "url": "https://dictionary.cambridge.org/dictionary/english/me",
+      "observation": "Search-index result independently reproduces A1 and specifies the usual object position after a verb or preposition.",
+      "access_limit": "Search result inspected; direct publisher-page opening not recorded.",
+      "supports": [
+        "A1_label",
+        "exact_sense",
+        "collocation_examples"
+      ]
+    },
+    {
+      "source": "Cambridge Grammar — personal pronouns",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/personal-pronouns",
+      "observation": "Grammar reference distinguishes I as first-person singular subject form and me as object form; object pronouns occur in positions other than subject, including after verbs and prepositions.",
+      "access_limit": "Search-result extract inspected.",
+      "supports": [
+        "grammar",
+        "contrast_with_I",
+        "object_function"
+      ]
+    },
+    {
+      "source": "British Council LearnEnglish — personal pronouns",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+      "observation": "Beginner grammar resource presents object pronouns including me and illustrates object placement in simple clauses.",
+      "access_limit": "Search-result extract inspected; resource is beginner-level corroboration, not an item-specific CEFR certification.",
+      "supports": [
+        "beginner_curriculum",
+        "grammar"
+      ]
+    },
+    {
+      "source": "Escuela Oficial de Idiomas / FCC A1 nominal and modifiers",
+      "url": "https://www.fcc.es/documents/13935105/14003612/A1_Nominal%2Band%2Bmodifiers.pdf/1a150b29-508f-4b63-a813-b57178095752",
+      "observation": "A1-level teaching document lists me as the first-person singular object pronoun and illustrates direct/indirect complement use after verbs.",
+      "access_limit": "Search result extract inspected; institutional teaching material, not a publisher CEFR lexical label.",
+      "supports": [
+        "A1_curriculum_corroboration",
+        "object_pronoun_paradigm"
+      ]
+    }
+  ],
+  "editorial_findings": {
+    "exact_sense_boundary": "This entry is the first-person singular object pronoun me, used in object/complement position after a verb or preposition. It is not the subject pronoun I, possessive determiner my, possessive pronoun mine, or the musical syllable/name Me.",
+    "cefr_assessment": "Cambridge Learner's Dictionary search result explicitly labels the selected object-pronoun sense A1. Cambridge Grammar supports the grammatical distinction; British Council and an A1 institutional grammar resource corroborate beginner teaching relevance. This is author-side evidence only, not independent CEFR approval.",
+    "myanmar_risk": "The gloss 'ကျွန်တော့်ကို၊ ကျွန်မကို' is contextually useful but speaker choices vary by gender, politeness and register; Burmese often omits an explicit pronoun when context is clear. Avoid presenting either form as a universal translation.",
+    "example_assessment": "Existing 'Please help me.' is grammatical: imperative verb help takes the first-person object pronoun me. Original alternative candidate: 'My sister called me.' This is simple past with a clear transitive verb and object; it is a candidate, not a reviewer-approved replacement.",
+    "cross_level_risks": [
+      "Keep A1 object me separate from A1 subject I; do not transfer one form's syntax to the other.",
+      "Do not conflate me with informal standalone responses ('Me, too') or informal coordinated subject use; these require separate register treatment.",
+      "Do not include the musical solfège syllable me or the abbreviation ME."
+    ],
+    "wordnet_and_named_entities": "No historical WordNet lineage was recovered and no exhaustive named-entity screening was performed. These risks remain open."
+  },
+  "provenance": {
+    "repository": "burmeseenglishacademy/burmeseenglishacademy.github.io",
+    "branch": "cefr-5000-bilingual-qa-staging",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha_before_update": "ef874c798e27d65b04d09ae0178ea5e57222e664",
+    "researcher_role": "author-side source triage",
+    "independent_review": false,
+    "approval": false,
+    "editorial_hold": true
+  },
+  "limitations": [
+    "Cambridge CEFR evidence was inspected through search-index extracts, not a recorded direct publisher-page opening.",
+    "Myanmar gloss requires fluent independent review.",
+    "No WordNet lineage or exhaustive named-entity screening is claimed.",
+    "No audio, listening, device, hosting or release evidence is supplied."
+  ]
+}
