@@ -28,3 +28,7 @@ Cambridge evidence was observed in search-index extracts; direct publisher-page 
 ## Review state
 
 All independent review dimensions remain PENDING; reviewer identity/signature remain null; approval remains false; editorial hold remains true. This research packet cannot change those states.
+
+
+**Provenance SHA (shortlist blob):** `475e68ae17ab97bd937e73e5ce4794e0dcd76551`  
+**Scope:** author-side research only; this is not independent signoff or approval.
