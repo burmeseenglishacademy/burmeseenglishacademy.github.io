@@ -3108,8 +3108,13 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/about",
+        "https://dictionary.cambridge.org/grammar/british-grammar/about",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/adjectives-prepositions",
+        "https://dictionary.cambridge.org/grammar/british-grammar/prepositions-position"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
@@ -26871,6 +26876,14 @@
       "observed_on": "2026-12-06",
       "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AFTER-PREPOSITION-EXACT-SENSE.json",
       "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AFTER-PREPOSITION-EXACT-SENSE.md",
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
+    },
+    {
+      "task_id": "CEFR1000-A1-0109",
+      "headword": "about",
+      "observed_on": "2026-12-06",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ABOUT-PREPOSITION-EXACT-SENSE.json",
+      "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ABOUT-PREPOSITION-EXACT-SENSE.md",
       "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
     }
   ]
