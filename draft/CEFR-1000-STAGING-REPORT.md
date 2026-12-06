@@ -4009,3 +4009,17 @@ The canonical shortlist remains exactly 1,000 entries (A1 200, A2 200, B1 200, B
 The new packet and notes commits were accepted; task-register update commit: `f17e377da5159f7980d04c5bc58e3a37aa77ccb2`. The report is updated separately. CI for the new task-register/report commits must be checked after GitHub creates push-triggered runs; no test pass is inferred here.
 
 Release blockers remain: independent bilingual/example/CEFR review, final George/Emma audio plus real listening signoff, browser/mobile regression, physical iPhone Safari evidence, GitHub Pages hosting measurements, production-preservation evidence and confirmed deployment. Staging only; no merge or publication.
+
+
+### Per-level release-count snapshot (2026-12-07)
+
+| Level | Written shortlist | Independent checks | Independent approvals | Editorial holds |
+|---|---:|---:|---:|---:|
+| A1 | 200 | 0 | 0 | 200 |
+| A2 | 200 | 0 | 0 | 200 |
+| B1 | 200 | 0 | 0 | 200 |
+| B2 | 200 | 0 | 0 | 200 |
+| C1 | 200 | 0 | 0 | 200 |
+| **Total** | **1,000** | **0** | **0** | **1,000** |
+
+These are shortlist/review-register counts, not evidence of linguistic correctness or independent review. No entry has been released from editorial hold.
