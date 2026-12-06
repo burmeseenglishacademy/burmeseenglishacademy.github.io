@@ -2863,15 +2863,21 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/and",
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/and",
+        "https://dictionary.cambridge.org/grammar/british-grammar/and",
+        "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side exact-sense evidence update 2026-12-06: Cambridge Learner's Dictionary indexed publisher content labels JOIN sense A1 (join two words/two sentence parts), AFTER sense A1, NUMBERS sense A1, and AFTER-VERB ('try and') sense A2; emphatic repeated-word sense B1. Shortlist entry selects JOIN sense; existing example 'My brother and sister are here.' is grammatical but coordinates noun phrases with shared predication, a valid JOIN construction. Cambridge Grammar page directly retrieved: coordinating and joins words, phrases, clauses or prefixes of matching grammatical type. Cambridge learner entry is search-index evidence, not direct publisher-page inspection; exact CEFR labels are sense-specific and must not be generalized to other uses. No WordNet lineage recovery, exhaustive named-entity screening, independent review, or approval claimed."
     },
     {
       "task_id": "CEFR1000-A1-0101",
