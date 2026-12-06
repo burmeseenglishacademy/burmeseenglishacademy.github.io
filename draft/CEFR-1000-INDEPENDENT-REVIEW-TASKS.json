@@ -1195,15 +1195,23 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/all",
+        "https://dictionary.cambridge.org/dictionary/english/all",
+        "https://dictionary.cambridge.org/grammar/british-grammar/determiners-and-types-of-determiners",
+        "https://dictionary.cambridge.org/grammar/british-grammar/determiners-and-types-of-noun",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/specific-general-determiners",
+        "https://www.languagecert.org/-/media/languagecert/product-information/preparation-material/english/languagecert-tfl/20210930/tfl-qualification-handbook-iesol-speaking---listening-b1ver10#page=37"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side exact-sense packet added 2026-12-06: Cambridge Learner's Dictionary indexed publisher content explicitly labels determiner/pronoun EVERY ONE ('every person or thing in a group') A1, WHOLE AMOUNT A2, and WHOLE TIME A1. Current shortlist gloss 'The whole number or amount of something.' conflates the A1 EVERY ONE group sense with A2 WHOLE AMOUNT; existing example 'All students are here.' selects the A1 group sense and is grammatical. Candidate English 'Every person or thing in a group.' Myanmar 'အားလုံး၊ အကုန်လုံး' remains pending fluent review; contextual expansion may clarify group scope. Cambridge Grammar and British Council corroborate determiner usage, not CEFR. LanguageCert qualification syllabus lists all under A2 grammar content; treat as curriculum-scope CEFR caution, not exact-sense dictionary classification. Cambridge direct page retrieval not confirmed; indexed publisher content used. No WordNet lineage or exhaustive named-entity screening. Evidence packet: draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ALL-EXACT-SENSE.json and matching .md. All independent dimensions remain PENDING; reviewer identity/signature null; approval false; editorial hold unchanged."
     },
     {
       "task_id": "CEFR1000-A1-0039",
