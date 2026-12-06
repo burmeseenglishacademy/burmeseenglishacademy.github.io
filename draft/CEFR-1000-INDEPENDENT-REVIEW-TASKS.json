@@ -16497,15 +16497,22 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/empire",
+        "https://dictionary.cambridge.org/dictionary/english/empire",
+        "https://www.oxfordlearnersdictionaries.co.uk/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/empire",
+        "https://www.oxfordlearnersdictionaries.com/about/wordlists/cefr"
+      ],
+      "source_observed_on": "2026-12-07",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side publisher conflict lead only, observed 2026-12-07. Cambridge Learner's Dictionary search extract distinguishes political/country and business noun senses but displayed no CEFR label. Cambridge English Dictionary labels both corresponding senses C1. Oxford 5000 lists empire noun at B2; Oxford Advanced Learner's Dictionary gives the political sense a History B2 topic tag, which is not a universal exact-sense CEFR certification. This is a material Cambridge C1 versus Oxford B2 conflict; preserve B2 shortlist placement only as provisional and require independent adjudication. Current example selects the political/history sense but assumes a known empire; candidate 'The empire controlled several neighbouring countries.' is author-side only. Candidate narrower definition: 'A group of countries or territories ruled by one person, government, or country.' Myanmar အင်ပါယာ may need a learner-friendly explanation and fluent review. See draft/CEFR-1000-EVIDENCE-2026-12-07-B2-EMPIRE-PUBLISHER-LEVEL-CONFLICT.json and .md. Direct manual publisher-page inspection not claimed. No historical WordNet lineage or exhaustive named-entity screening performed. All review dimensions remain PENDING, reviewer identity/signature null, approval false, editorial hold retained."
     },
     {
       "task_id": "CEFR1000-B2-0616",
