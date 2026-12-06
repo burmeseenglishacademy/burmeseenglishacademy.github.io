@@ -3019,15 +3019,20 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/at",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place",
+        "https://dictionary.cambridge.org/grammar/british-grammar/at"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side research lead only (observed 2026-12-06): Cambridge Learner's Dictionary publisher-indexed entry labels the TIME preposition sense A1 (specific time something happens) and separately labels PLACE A1, DIRECTION A1, CAUSE A2, ABILITY B1 and AMOUNT B2. The provisional definition combines exact place and time senses while its example 'We meet at six.' selects TIME only; consider one-sense wording 'Used before a particular time when something happens.' British Council A1-A2 prepositions-of-place material explains point/activity location and exact positions; Cambridge Grammar Today distinguishes time points from place-as-point uses. These sources support sense distinctions and grammar, not an independent review. Source page observations were retrieved as publisher search extracts; direct page access is not claimed. Myanmar gloss 'မှာ၊ တွင်' is broad; fluent Myanmar review should check whether the time use needs a context-bearing explanatory gloss. All review dimensions remain PENDING, reviewer identity/signature null, approval false, editorial hold unchanged. No WordNet lineage or exhaustive named-entity screening is claimed. See draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AT-PREPOSITION-EXACT-SENSE.json and matching Markdown."
     },
     {
       "task_id": "CEFR1000-A1-0107",
