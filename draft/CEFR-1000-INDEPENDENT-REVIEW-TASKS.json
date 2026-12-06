@@ -3128,15 +3128,18 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/after?q=after_2"
+      ],
+      "source_observed_on": "2026-12-06",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side Cambridge Learner's Dictionary search-index evidence explicitly labels the selected TIME/EVENT preposition sense A1 and distinguishes LIST/order A2, FOLLOW B1, and CAUSE/DESpite B2 senses. Candidate Myanmar explanatory gloss and original example are documented in draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AFTER-PREPOSITION-EXACT-SENSE.json and .md. Direct page open not separately verified. No WordNet lineage or exhaustive named-entity screening claimed. All review dimensions remain PENDING; reviewer identity/signature null; approval false; editorial hold true."
     },
     {
       "task_id": "CEFR1000-A1-0111",
@@ -26848,6 +26851,14 @@
       "observed_on": "2026-12-06",
       "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-OR-EXACT-SENSE.json",
       "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-OR-EXACT-SENSE.md",
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
+    },
+    {
+      "task_id": "CEFR1000-A1-0110",
+      "headword": "after",
+      "observed_on": "2026-12-06",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AFTER-PREPOSITION-EXACT-SENSE.json",
+      "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AFTER-PREPOSITION-EXACT-SENSE.md",
       "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
     }
   ]
