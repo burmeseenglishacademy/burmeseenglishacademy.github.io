@@ -1,5 +1,40 @@
 # CEFR-1000 staging report
 
+**Current snapshot:** 2026-12-07; branch head at audit: `12ff8c4dd489fa3d603c59f63d9dfebe21e55e3d`.
+**Branch:** `cefr-5000-bilingual-qa-staging`
+**Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.
+**Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
+
+## Current verified snapshot — 7 December 2026
+
+- Canonical shortlist blob: `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; 1,000 entries total.
+- Review-task register: 1,000 tasks. Per-level recount from the canonical shortlist and task file: A1 200, A2 200, B1 200, B2 200, C1 200.
+- Exact level/headword/POS keys: 1,000 unique; duplicate keys: 0.
+- All 1,000 shortlist entries retain `editorial_hold: true`; all retain `release_approved: false`. All 1,000 review tasks remain pending; independent checks 0 and independent approvals 0 at every level.
+- Separate AI Review Register snapshot: 105 AI-assisted assessments (A1 20, A2 15, B1 20, B2 10, C1 40); all 105 HOLD, 895 pending, 0 AI PASS. AI review is explicitly non-independent and does not change the 0 human-independent checks/approvals.
+- The task register contains the existing 7 December author-side `empire` conflict note (task `CEFR1000-B2-0615`). Cambridge English labels the political/business senses C1, while Oxford 5000 places the noun at B2 and Oxford tags the political sense History B2. Preserve this publisher/methodology conflict for independent adjudication; do not move or approve the shortlist entry. Its candidate wording is not an approved replacement.
+- Source leads and observation dates are author-side research only; they are not direct publisher verification or independent signoff.
+
+### Latest inspected Actions evidence
+
+- [Fail-closed QA run 47700792516](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47700792516), head SHA `12ff8c4dd489fa3d603c59f63d9dfebe21e55e3d`: **FAILURE**. Job-level inspection: 44 jobs; 11 SUCCESS and 33 FAILURE. The five parallel A1–C1 structural jobs and whole-manifest structural job succeeded. The human evidence/production release gate failed as intended because the required real evidence is absent. Multiple historical source-tranche validators also failed on frozen snapshot/provenance assertions.
+- [Independent evidence gate run 47700769480](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47700769480): **SUCCESS** means the staging-only negative gate completed successfully; it does not mean any vocabulary item was independently approved.
+- [AI review-register integrity run 47700769531](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47700769531): **FAILURE**, frozen input/source binding validation.
+- [AI-reviewed release-readiness run 47700769475](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47700769475): five structural jobs SUCCESS; AI source-binding job FAILURE; final release evidence gate SKIPPED.
+- [Five-level structural workflow run 47700769476](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47700769476): five structural jobs SUCCESS, but multiple source-packet integrity jobs FAILURE. Structural pass does not override provenance failures.
+- [Staging structural QA run 47700769477](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47700769477): five structural jobs and adversarial preflight SUCCESS; provisional evidence provenance job FAILURE.
+- [Go-live evidence QC run 47700769614](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47700769614): **FAILURE** at author-side provenance evidence validation; no deployment.
+
+### Release blockers remain
+
+Independent English, Myanmar, example and source-backed CEFR review: 0/1,000 each. Historical WordNet lineage and exhaustive named-entity/canonical-form screening remain incomplete. Final George/Emma audio generation and actual full-listening signoff are incomplete; no physical iPhone Safari evidence; final browser/mobile regression is incomplete; GitHub Pages build/artifact/bandwidth headroom has not been measured; production-preservation hashes are not confirmed; production deployment is not confirmed. Keep the release fail-closed and staging-only.
+
+No merge, publication, main-branch change or production deployment was performed. The 54 production lessons, separate IELTS 1,000-word bank and established George/Emma production audio remain protected.
+
+---
+
+# CEFR-1000 staging report
+
 **Latest update:** 2026-12-07 (A1 `good` exact-sense research, canonical recount, and job-log audit of run 47675953894; no independent review claimed)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
