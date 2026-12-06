@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "scope": "A1 single provisional headword/sense research; author-side only",
+  "task_id": "CEFR1000-A1-0106",
+  "headword": "at",
+  "part_of_speech": "preposition",
+  "observation_date": "2026-12-06",
+  "frozen_shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "observed_shortlist_snapshot": {
+    "english_definition": "Used to show an exact place or time.",
+    "myanmar_meaning": "မှာ၊ တွင်",
+    "example_sentence": "We meet at six."
+  },
+  "exact_sense_analysis": [
+    {
+      "sense": "TIME",
+      "level_label": "A1",
+      "source": "Cambridge Learner's Dictionary",
+      "observation": "Used to show the time something happens; example 'The meeting starts at three.'",
+      "scope": "Exact-sense publisher label observed in indexed result."
+    },
+    {
+      "sense": "PLACE",
+      "level_label": "A1",
+      "source": "Cambridge Learner's Dictionary",
+      "observation": "Used to show place or position; examples include 'at the station' and 'at the table'.",
+      "scope": "Separate sense; do not merge with TIME."
+    },
+    {
+      "sense": "DIRECTION",
+      "level_label": "A1",
+      "source": "Cambridge Learner's Dictionary",
+      "observation": "Towards or in the direction of.",
+      "scope": "Separate sense, not selected by shortlist example."
+    },
+    {
+      "sense": "CAUSE",
+      "level_label": "A2",
+      "source": "Cambridge Learner's Dictionary",
+      "observation": "Cause of a reaction/feeling.",
+      "scope": "Cross-level distinction."
+    },
+    {
+      "sense": "ABILITY",
+      "level_label": "B1",
+      "source": "Cambridge Learner's Dictionary",
+      "observation": "After adjective for ability.",
+      "scope": "Cross-level distinction."
+    },
+    {
+      "sense": "AMOUNT",
+      "level_label": "B2",
+      "source": "Cambridge Learner's Dictionary",
+      "observation": "Price, speed or level.",
+      "scope": "Cross-level distinction."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/at",
+      "publisher": "Cambridge University Press & Assessment",
+      "use": "Exact-sense CEFR labels and examples",
+      "access": "Publisher search-index extract; direct page retrieval not asserted"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place",
+      "publisher": "British Council LearnEnglish",
+      "use": "A1-A2 grammar explanation of at for activity/place and exact positions",
+      "access": "Search result content retrieved"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/at",
+      "publisher": "Cambridge Grammar Today",
+      "use": "Time-point and place-as-point grammar distinction",
+      "access": "Publisher search-index extract; direct page retrieval not asserted"
+    }
+  ],
+  "editorial_findings": {
+    "definition_issue": "Current gloss combines place and time senses; current example selects TIME only.",
+    "candidate_english_definition": "Used before a particular time when something happens.",
+    "example_assessment": "'We meet at six.' is grammatical and selects the A1 TIME sense.",
+    "myanmar_review_note": "'မှာ၊ တွင်' is broad; a fluent Myanmar reviewer should assess a natural explanatory gloss for the time use and avoid implying one-to-one article/preposition equivalence.",
+    "no_shortlist_mutation": true
+  },
+  "limits": [
+    "CEFR source labels are publisher dictionary labels, not independent CEFR certification.",
+    "British Council A1-A2 lesson metadata is curriculum-level context, not proof for every sense.",
+    "No WordNet synset/version provenance was recovered.",
+    "No exhaustive named-entity/canonical-form screening was performed.",
+    "No independent human review or signoff is claimed."
+  ],
+  "review_state": {
+    "review_status": "PENDING_INDEPENDENT_REVIEW",
+    "reviewer_assigned": null,
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "english_definition_review": "PENDING",
+    "myanmar_meaning_review": "PENDING",
+    "original_example_review": "PENDING",
+    "exact_sense_cefr_review": "PENDING",
+    "pronunciation_review": "PENDING",
+    "named_entity_review": "PENDING",
+    "legacy_wordnet_provenance_review": "PENDING",
+    "cross_level_conflict_review": "PENDING",
+    "unsubstantiated_cefr_risk_review": "PENDING",
+    "approval": false,
+    "editorial_hold": true
+  }
+}
