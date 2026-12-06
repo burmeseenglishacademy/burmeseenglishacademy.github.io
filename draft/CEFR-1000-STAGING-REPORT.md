@@ -3638,3 +3638,14 @@ All 1000 shortlist entries remain on editorial hold; 0 release-approved flags ar
 4. Keep the human-evidence/production gate failing until genuine independent signoff, actual full audio listening, physical iPhone Safari evidence, final browser/mobile regression, Pages measurements, preservation receipt and confirmed deployment exist.
 
 No merge, publication, production deployment or main-branch change was made. This report append itself has not yet been validated by a subsequent completed Actions run.
+
+
+## 6 December 2026 — A1 `at` preposition exact-sense research
+
+Added dated author-side research for task `CEFR1000-A1-0106` in `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AT-PREPOSITION-EXACT-SENSE.json` and its Markdown companion. Cambridge Learner's Dictionary publisher-indexed content distinguishes A1 TIME, PLACE and DIRECTION senses, A2 CAUSE, B1 ABILITY and B2 AMOUNT senses. The provisional definition “Used to show an exact place or time.” combines two A1 senses, but the existing example “We meet at six.” selects TIME only. Candidate definition: “Used before a particular time when something happens.” British Council A1–A2 and Cambridge Grammar Today materials corroborate the grammar distinction; they are not independent CEFR certification. The Myanmar gloss `မှာ၊ တွင်` remains broad and requires fluent review. Cambridge direct page access is not claimed. No WordNet lineage or exhaustive named-entity screening is claimed.
+
+The review-task record now contains dated author-side URLs and this research note. All review dimensions remain PENDING; reviewer assignment/identity/signature remain null; approval remains false. The provisional shortlist was not changed. This is not independent review.
+
+Current canonical recount after this append: 1000 written entries; 1000 review tasks; source-lead tasks A1 71, A2 16, B1 15, B2 23, C1 59; 465 URL references across 351 unique URLs. Per-level written / independent checks / approvals: A1 200/0/0; A2 200/0/0; B1 200/0/0; B2 200/0/0; C1 200/0/0. These URL-bearing tasks are author-side leads only.
+
+The research and task-register commits are `e1764612f3ca78cc6d3080d3f820e44dc2c56bc0`, `ebea32c28fa707f24ef85f9a11145d5a2ed6af4c` and `17e58de4286781721afbaacd5a6e1af97a88e929`. CI for these commits must be checked independently; no test pass is inferred here.
