@@ -120,16 +120,19 @@
         "https://dictionary.cambridge.org/us/dictionary/english/be?q=be_1",
         "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
         "https://dictionary.cambridge.org/grammar/british-grammar/be-",
-        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-be"
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-be",
+        "https://dictionary.cambridge.org/grammar/british-grammar/be",
+        "https://dictionary.cambridge.org/us/dictionary/english/be"
       ],
-      "source_observed_on": "2026-12-05",
+      "source_observed_on": "2026-12-07",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "Author-side source triage only. Cambridge Learner's Dictionary search content explicitly labels the DESCRIBE main-verb use A1 and separately labels progressive auxiliary be + -ing A2; Cambridge Grammar Today and British Council beginner grammar distinguish main/linking be from auxiliary functions. Current definition may combine description/identity with existential uses; current example is grammatical but contains want + infinitive, so a simpler alternative is offered only for independent reviewer consideration. Myanmar 'ဖြစ်သည်၊ ရှိသည်' is context-sensitive and requires fluent review. See draft/CEFR-1000-EVIDENCE-2026-12-07-A1-BE-MAIN-VERB-EXACT-SENSE.json and draft/CEFR-1000-EVIDENCE-2026-12-07-A1-BE-MAIN-VERB-EXACT-SENSE.md. Direct manual publisher-page verification, historical WordNet lineage and exhaustive named-entity screening are not claimed. All review fields remain PENDING, reviewer identity/signature null, approval false, editorial hold true."
     },
     {
       "task_id": "CEFR1000-A1-0004",
@@ -26904,6 +26907,15 @@
       "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ABOUT-PREPOSITION-EXACT-SENSE.json",
       "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ABOUT-PREPOSITION-EXACT-SENSE.md",
       "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW"
+    },
+    {
+      "task_id": "CEFR1000-A1-0003",
+      "headword": "be",
+      "observed_on": "2026-12-07",
+      "packet_path": "draft/CEFR-1000-EVIDENCE-2026-12-07-A1-BE-MAIN-VERB-EXACT-SENSE.json",
+      "notes_path": "draft/CEFR-1000-EVIDENCE-2026-12-07-A1-BE-MAIN-VERB-EXACT-SENSE.md",
+      "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+      "note": "Cambridge A1 DESCRIBE main-verb vs A2 progressive auxiliary distinction; definition granularity, example focus and Burmese equivalence risks flagged. No review/approval/hold change."
     }
   ]
 }
