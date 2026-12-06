@@ -3823,3 +3823,34 @@ These are distinct issues: stale immutable snapshot bindings, incomplete evidenc
 Latest source files at recount time: shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task register after the new research `ef874c798e27d65b04d09ae0178ea5e57222e664`. Latest report commit CI must be checked after the report push; no pass is inferred.
 
 Release blockers remain unchanged: 0/1,000 independently checked/approved; final George/Emma audio and actual listening signoff incomplete; browser/mobile final regression incomplete; physical iPhone Safari evidence missing; GitHub Pages hosting measurements and production-preservation evidence missing; no confirmed production deployment. Main branch, 54 lessons, IELTS bank and established production audio remain untouched. Staging only.
+
+
+## Additional substantive A1 exact-sense research — 6 December 2026
+
+A dated author-side evidence packet was added for **me** (first-person singular object pronoun), task `CEFR1000-A1-0039`:
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ME-OBJECT-PRONOUN-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ME-OBJECT-PRONOUN-EXACT-SENSE.md`
+
+Cambridge Learner's Dictionary search-index evidence explicitly labels the selected object-pronoun sense A1 and defines it as referring to the speaker/writer after a verb or preposition. Cambridge Grammar distinguishes subject **I** from object **me**. British Council beginner grammar and an A1 institutional grammar resource corroborate the syntax/curriculum, not an item-specific publisher CEFR label. The existing example “Please help me.” is grammatical (imperative + object); “My sister called me.” is recorded only as an original alternative candidate. Myanmar gloss remains context/register-sensitive; Burmese may omit the explicit pronoun. Cambridge pages were observed through search-index extracts, not claimed as direct page openings. No historical WordNet lineage or exhaustive named-entity screening is claimed.
+
+The task register received source URLs, observation date and a research note only. All independent dimensions remain PENDING, reviewer identity/signature null, approval false and editorial hold unchanged.
+
+## Latest canonical recount after A1 me source-lead update
+
+| Level | Written | Review tasks | Author-side source tasks | Independent checks | Approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 76 | 0 | 0 |
+| A2 | 200 | 200 | 16 | 0 | 0 |
+| B1 | 200 | 200 | 15 | 0 | 0 |
+| B2 | 200 | 200 | 23 | 0 | 0 |
+| C1 | 200 | 200 | 59 | 0 | 0 |
+| **Total** | **1000** | **1000** | **189** | **0** | **0** |
+
+Source URL references: **483**; unique source URLs: **368**. Source leads are author-side research, not independent checks.
+
+## Latest push CI for this update
+
+Task-register update commit: `106b48b27d9789d6f457020a9f2fb0cc0f66548b`. GitHub accepted **13** push-triggered workflow runs; all were still **queued** at inspection, so no conclusions or job logs can yet be reported. In particular, no CI pass is claimed for this update. The runs include parallel five-level structural QA, independent-evidence fail-closed gates, and staging/release regression workflows. The run list is available from the commit's Actions page. Re-check conclusions and job logs after completion.
+
+**Release remains STAGING_HOLD_NOT_RELEASE_READY.** No independent review, audio listening, physical iPhone testing, hosting signoff or production deployment is claimed.
