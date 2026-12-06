@@ -1,6 +1,6 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-06 (A1 `or` possibilities-conjunction exact-sense research added; independent review remains pending)
+**Latest update:** 2026-12-06 (A1 `after` TIME/EVENT exact-sense research added; canonical files re-counted; independent review remains pending)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
@@ -3661,3 +3661,30 @@ Selected author-side research-integrity failures:
 - Shared source register/C1 provenance job 145979740604: audit reported 26 evidence-note provenance failures, including missing 40-character source/provenance SHAs in several Markdown notes, missing explicit author-side/non-independent scope in some notes, and source-register observation-date/task-lead mismatches for tasks A1-0021 and A1-0024. This is broader than a single SHA issue and needs evidence-by-evidence remediation; no bulk rewrite or weakening was made.
 
 The five structural jobs passed; multiple research-integrity jobs failed. The overall run is therefore not a release pass. The new `at` research packet/task/report commits post-date this inspected run. A push-run lookup for report commit `0225eca198c8276ef185ce0bd768d1cd7a3349fd` returned no workflow run, so CI for the latest research/report commits is NOT_VERIFIED. The fail-closed release gate remains required.
+
+
+## 6 December 2026 — current canonical recount and A1 `after` evidence
+
+The current branch files were fetched again after the A1 `after` task update. This recount supersedes earlier source-lead totals in this report:
+
+| Level | Written | Review tasks | Author-side source-lead tasks | Independently checked | Independently approved | Editorial holds |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 71 | 0 | 0 | 200 |
+| A2 | 200 | 200 | 16 | 0 | 0 | 200 |
+| B1 | 200 | 200 | 15 | 0 | 0 | 200 |
+| B2 | 200 | 200 | 23 | 0 | 0 | 200 |
+| C1 | 200 | 200 | 59 | 0 | 0 | 200 |
+| **Total** | **1,000** | **1,000** | **184** | **0** | **0** | **1,000** |
+
+The current review-task register contains 465 source-URL references across 351 unique URLs. The shortlist has 1,000 entries and 1,000 unique level/headword/POS keys (zero duplicate keys). All 1,000 shortlist entries remain on editorial hold; all release approval flags remain false. URL-bearing tasks are author-side research leads, not independent checks.
+
+New A1 evidence:
+- Task: `CEFR1000-A1-0110` — `after`, preposition.
+- Packet: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AFTER-PREPOSITION-EXACT-SENSE.json`
+- Notes: `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-AFTER-PREPOSITION-EXACT-SENSE.md`
+- Cambridge Learner's Dictionary search-index extract labels TIME/EVENT A1, LIST/order A2, FOLLOW B1, and CAUSE/DESPiTE B2. Direct page opening is not claimed.
+- The provisional entry remains unchanged. Suggested clearer Myanmar explanation and an original example are candidates only; no review or approval flags changed.
+
+**Policy clarification:** Any older report language describing an AI-reviewed profile as removing independent vocabulary review as a launch prerequisite is superseded by the user's current explicit release requirement. This project must obtain genuine independent English, Myanmar, example and source-backed CEFR review before launch. AI/author-side assessment cannot substitute for it.
+
+Latest research commits: packet `fe9701661456e36445b22e55c9885dcdc76bfcf8`; notes `3a255411f210a77c43795b9482ee854ea972d233`; task register `546165cfb401e512c3179719de5fa9ffdb2bd26d`. CI for these commits must be checked separately; no pass is inferred.
