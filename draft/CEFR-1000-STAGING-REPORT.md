@@ -3854,3 +3854,18 @@ Source URL references: **483**; unique source URLs: **368**. Source leads are au
 Task-register update commit: `106b48b27d9789d6f457020a9f2fb0cc0f66548b`. GitHub accepted **13** push-triggered workflow runs; all were still **queued** at inspection, so no conclusions or job logs can yet be reported. In particular, no CI pass is claimed for this update. The runs include parallel five-level structural QA, independent-evidence fail-closed gates, and staging/release regression workflows. The run list is available from the commit's Actions page. Re-check conclusions and job logs after completion.
 
 **Release remains STAGING_HOLD_NOT_RELEASE_READY.** No independent review, audio listening, physical iPhone testing, hosting signoff or production deployment is claimed.
+
+
+## Follow-up CI inspection — 6 December 2026
+
+The push for task-register commit `106b48b27d9789d6f457020a9f2fb0cc0f66548b` created 13 workflow runs. Job-level inspection found:
+
+- [Go-live evidence QC run 47654267094](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47654267094) — **FAILURE**. Its provisional inventory guard passed (22/22 synthetic forgeries rejected; exact 1,000 structure and zero-approval hold confirmed). The evidence-note validator failed with **32 provenance/note errors**: several earlier notes lack a dated observation, 40-character source/provenance SHA, explicit author-side/non-independent scope, or retained source URL; source-register date/lead mismatches were reported for A1 tasks 0021 and 0024. The new `me` note initially lacked a SHA in Markdown; it was corrected in commit `4a476ba9511c8c3c79abd70caac8e8567872871f` by adding the pinned shortlist blob SHA and an explicit author-side/no-independent-signoff statement. The other reported failures remain unresolved; no validation pass is claimed.
+- [Source-scope guard run 47654267130](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47654267130) — its sole `approved-1000-scope-only` job completed **SUCCESS**.
+- [Fail-closed regression run 47654267146](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47654267146) — A1, A2, B2 and C1 completed **SUCCESS**; B1 was still queued at inspection.
+- [AI-reviewed release readiness run 47654267112](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47654267112) — B1, A2 and B2 structural jobs completed **SUCCESS**; source-binding integrity was in progress and A1/C1 jobs queued.
+- Remaining structural, evidence, regression and independent-evidence workflows were still queued/in progress at inspection. No aggregate success is claimed.
+
+The evidence-note validator's exact failures are retained as blockers rather than bypassed. A local note metadata correction does not repair the other historical notes or source-register mismatches. The next CI run after the correction must be inspected before claiming that the correction passes.
+
+Current inventory remains 1,000 written (200 each level), 1,000 review tasks, 189 author-side source-lead tasks, 0 independent checks and 0 approvals. All 1,000 remain on editorial hold.
