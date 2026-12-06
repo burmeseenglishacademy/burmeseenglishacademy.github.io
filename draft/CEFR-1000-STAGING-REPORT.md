@@ -1,9 +1,19 @@
 # CEFR-1000 staging report
 
-**Latest update:** 2026-12-06 (fresh canonical recount and job-log audit of run 47630330142; no independent review claimed)
+**Latest update:** 2026-12-07 (A1 `good` exact-sense research, canonical recount, and job-log audit of run 47675953894; no independent review claimed)
 **Branch:** `cefr-5000-bilingual-qa-staging`  
 **Scope:** user-approved 1,000-word CEFR A1–C1 project only; not the superseded 5,000-word plan.  
 **Release state:** `STAGING_HOLD_NOT_RELEASE_READY`
+
+
+## 7 December 2026 staging continuation — author-side A1 exact-sense evidence
+
+- Latest author-side research: A1 `good` adjective, task `CEFR1000-A1-0044`; packet `draft/CEFR-1000-EVIDENCE-2026-12-07-A1-GOOD-ADJECTIVE-EXACT-SENSE.json` and accompanying Markdown note. Cambridge Learner's Dictionary search-index evidence separates A1 pleasant/enjoyable, high-quality, successful/able, and kind/helpful senses from A2 suitable/satisfactory and B1 morally-right senses. The current example “That is a good idea” risks the A2 suitable reading; “We had a good time at the park” is recorded only as an A1 example candidate. Myanmar wording remains provisional. No independent review or approval is claimed.
+- Evidence packet commit: `9b4b854ace533fbc2990b6c789ec014db9d3f426`; notes commit: `166a1da66f1ac543e1463dc2c30940b14da68f79`; review-task register commit: `5be719d3410f50066836573be1a0eac61202183b`.
+- Canonical recount after the register update: A1–C1 each have 200 written entries and 200 review tasks; each level has 200 editorial holds, 0 independently checked and 0 approved. Total 1,000 entries, 1,000 tasks, 1,000 unique level/headword/POS keys, 0 duplicate keys. The register contains 497 source-URL references across 379 unique URLs. These source leads are author-side evidence, not independent checks.
+- Actual Actions run [47675953894](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47675953894), commit `58a4e2e85bc8e5540203c538316851c198f0844f`: **failure**, 29 jobs; 11 success and 18 failure. All five parallel A1–C1 structural jobs succeeded. Failures include the shared provenance audit (32 evidence-note provenance failures), frozen task/register SHA mismatches in A1/B1/C1 tranche tests, stale fixture expectations, and additional A2/B1/B2/C1 evidence validators. Several adversarial tests passed before their subsequent audit step failed; this does not make the job successful.
+- The shared provenance log specifically flags missing 40-character source/provenance SHA markers in numerous Markdown evidence notes, missing explicit author-side/non-independent scope labels in some notes, a missing source URL in one note, and date/source-lead mismatches for A1 tasks 0021 and 0024. The A1 article adversarial suite passed 16/17 tests; its baseline failed on current review-task inventory SHA and frozen input SHA map mismatch. The B1 cross-publisher suite passed 31/33; two packet checks failed because the frozen review-task blob pin is stale. These frozen pins must be reconciled with immutable snapshots deliberately, not bypassed or weakened.
+- This run predates the latest A1 `good` evidence/register commits. No push-triggered CI result for those latest commits has been verified yet. Staging only; no merge, publication, production deployment, or main-branch change.
 
 ## Written and independently checked counts
 
