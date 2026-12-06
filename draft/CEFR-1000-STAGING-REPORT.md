@@ -3949,3 +3949,43 @@ Inspected actual job conclusions and decoded logs from these staging runs:
 The newly added A1 `you` Markdown note initially lacked the validator's required explicit non-independent-signoff sentence and 40-character source/provenance SHA. This was repaired in commit `d5f80e657c6be496c482e6b387d13c3f7e1ba303`. The older failed runs predate that correction; a subsequent passing result has not yet been observed. Other legacy evidence-note failures and the two task/date mismatches remain unresolved. No validation rule was weakened.
 
 The staging-report update itself is not a deployment or final release verification. The latest observed report commit remains staging-only.
+
+
+## Fresh automation-run research and recount — 2026-12-06
+
+Added an author-side exact-sense packet for `CEFR1000-A1-0021` (`water`, noun):
+
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-WATER-NOUN-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-WATER-NOUN-EXACT-SENSE.md`
+
+**Finding:** Cambridge Learner's Dictionary search evidence explicitly labels the selected liquid noun [U] A1, while a distinct area/body-of-water noun sense is A2. Cambridge Essential British English corroborates A1/no plural for the liquid. BBC Learning English explains ordinary water is uncountable (e.g. “some water”, “a glass of water”) and distinguishes plural `waters` for a particular sea, river or lake. The B2 verb `water` (“pour water over plants”) is a separate POS. This prevents a single headword from being assigned one level across unrelated senses.
+
+The shortlist definition (“A clear liquid that people drink”), Myanmar gloss `ရေ`, and example “I drink water every day.” remain unchanged. The example is grammatical, natural present simple and uses the uncountable A1 liquid sense correctly. `ရေ` is an accurate concise everyday gloss; contextual compounds may specify drinking/hot/clean water but are not needed in the base entry. Fluent independent Myanmar review remains pending. Cambridge evidence was observed through search-result extracts; direct publisher-page opening is not claimed. BBC corroborates grammar/countability, not CEFR. No WordNet lineage or exhaustive named-entity screening is claimed.
+
+The task register now records four additional source URLs for A1-0021, observation date 2026-12-06, and an explicit author-side/non-independent note. Reviewer identity/signature remain null; every review dimension remains PENDING; approval false; editorial hold true. The frozen shortlist was not changed.
+
+### Fresh canonical inventory recount
+
+Fetched and parsed the live branch shortlist and review-task register after the update:
+
+| Level | Written | Review tasks | Editorial holds | Author-side source-lead tasks | Independent checks | Approved |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 200 | 76 | 0 | 0 |
+| A2 | 200 | 200 | 200 | 16 | 0 | 0 |
+| B1 | 200 | 200 | 200 | 15 | 0 | 0 |
+| B2 | 200 | 200 | 200 | 23 | 0 | 0 |
+| C1 | 200 | 200 | 200 | 59 | 0 | 0 |
+| **Total** | **1,000** | **1,000** | **1,000** | **189** | **0** | **0** |
+
+- Unique level/headword/POS keys: 1,000; duplicates: 0.
+- Source URL references: 492; unique URLs: 374.
+- Current shortlist blob SHA: `475e68ae17ab97bd937e73e5ce4794e0dcd76551` (unchanged).
+- Current review-task blob SHA after A1-0021 evidence update: `337a0452197c1204d6b2a8f292a5de22ba1710e3`.
+
+These 189 source-lead tasks are author-side research, not independent checks.
+
+### CI status for this research update
+
+The Markdown evidence-note commit `fda80eaad77ee81d3ddb3a375efd30ac39e20599` triggered six actual GitHub Actions runs: [47669630746](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630746), [47669630711](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630711), [47669630718](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630718), [47669630656](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630656), [47669630655](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630655), and [47669630673](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47669630673). All six were **queued** when inspected; no job conclusion or log is yet available, so no PASS is claimed. Inspect completed job conclusions and logs before treating the update as validated.
+
+**Release remains `STAGING_HOLD_NOT_RELEASE_READY`.** Independent English, Myanmar, example and source-backed CEFR checks: 0/1,000. All 1,000 remain on editorial hold. Final George/Emma audio generation and real listening signoff, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages capacity, production preservation receipt and confirmed production deployment remain blockers. Main branch, 54 production lessons, separate IELTS 1,000-word bank and established production audio remain untouched.
