@@ -3607,3 +3607,34 @@ The repeated pattern is stale immutable SHA pins against an intentionally update
 Do not simply replace historical packet SHAs with the current SHA, remove snapshot checks, or weaken adversarial tests. Validators should explicitly validate the frozen snapshot where available and separately validate the current register against the task IDs and pending-state invariants. The current A1 food/animal validator already illustrates separate `TASKS_SHA` and `CURRENT_TASKS_SHA` constants, but its current SHA pin is stale relative to the fetched register; this must be updated only after a reviewed compatibility change and corresponding tests.
 
 No review/approval flags were changed. No production files or main branch were touched. This audit does not claim independent source verification, listening, physical iPhone QA, hosting capacity, or deployment.
+
+
+## 6 December 2026 — fresh branch-head CI audit (run 47613922604)
+
+The authorized staging branch was re-read before this audit. Branch head at inspection: `adba999c83e43d3c73d113cd2847463db21715bd`. The latest completed fail-closed workflow inspected was [run 47613922604](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47613922604), for that commit; conclusion **FAILURE**. The run returned 44 jobs: 13 SUCCESS and 31 FAILURE. All five level-specific structural jobs and the whole-manifest structural job succeeded. The human evidence/production release gate failed closed, as required.
+
+Job-level results were inspected from the Actions jobs endpoint. Research-integrity jobs passing: A2 exact-sense; C1 common-word; B2 core; B1 foundational; A1 SMALL; B1 foundational level/sense; C1 second-pass; B2 second-tranche. The remaining research-integrity jobs failed at their named validation/test step, including A2 contextual nouns/quantifiers, comparative conflicts, foundational noun/polysemy, POS conflicts and temporal/quantifier; C1 publisher conflicts; B1 Cambridge/Oxford, foundational conflicts and early/next tranches; B2 publisher conflicts and third tranche; and A1 articles/copula, locomotion/daily verbs, common verbs, home/room, school/study, food/animal, family, education/social, body parts. This is a precise job-conclusion inventory; it does not infer that every failure has the same root cause. The failing logs must be inspected individually before repair. Do not bulk-repin historical SHAs or weaken frozen provenance/adversarial checks.
+
+### Canonical manifest recount from current branch files
+
+Both canonical JSON files were fetched directly from this branch and parsed. Results: {"shortlist":1000,"uniqueKeys":1000,"holds":1000,"releaseApproved":0,"taskCount":1000,"counts":{"A1":{"tasks":200,"sourceLeadTasks":70,"approved":0,"reviewed":0},"A2":{"tasks":200,"sourceLeadTasks":16,"approved":0,"reviewed":0},"B1":{"tasks":200,"sourceLeadTasks":15,"approved":0,"reviewed":0},"B2":{"tasks":200,"sourceLeadTasks":23,"approved":0,"reviewed":0},"C1":{"tasks":200,"sourceLeadTasks":59,"approved":0,"reviewed":0}},"sourceUrlRefs":462,"uniqueUrls":349}. Counts by level:
+
+| Level | Written shortlist | Review tasks | Tasks with source leads | Independently checked | Approved |
+|---|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 70 | 0 | 0 |
+| A2 | 200 | 200 | 16 | 0 | 0 |
+| B1 | 200 | 200 | 15 | 0 | 0 |
+| B2 | 200 | 200 | 23 | 0 | 0 |
+| C1 | 200 | 200 | 59 | 0 | 0 |
+| **Total** | **1000** | **1000** | **183** | **0** | **0** |
+
+All 1000 shortlist entries remain on editorial hold; 0 release-approved flags are present. Review-task reviewer identities/signatures remain unassigned and approvals remain false. Source URLs are author-side research leads only, not independent evidence signoff. No review flags were promoted.
+
+### Safe next repair sequence
+
+1. Group each failing audit's frozen packet SHA, current task-register SHA and semantic invariants separately; retain historical packet identity.
+2. For each validator, identify whether it intentionally pins an immutable snapshot or accidentally compares against the mutable current register. Add a versioned fixture/compatibility layer only with tests proving both historical provenance and current task identity/state.
+3. Run the relevant adversarial tests and audit script for each repaired tranche, then re-run the parallel five-level structural suite and inspect completed run/job conclusions.
+4. Keep the human-evidence/production gate failing until genuine independent signoff, actual full audio listening, physical iPhone Safari evidence, final browser/mobile regression, Pages measurements, preservation receipt and confirmed deployment exist.
+
+No merge, publication, production deployment or main-branch change was made. This report append itself has not yet been validated by a subsequent completed Actions run.
