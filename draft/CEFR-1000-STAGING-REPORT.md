@@ -3778,3 +3778,48 @@ Source-task register now has 1,000 tasks, exactly 200 per level. Author-side sou
 Latest inspected workflow: [run 47640075669](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47640075669), commit `c9e67634bbc9c0bde61338b107067106f16d01e7`: 30 jobs, 10 SUCCESS and 20 FAILURE. The five level-specific structural jobs succeeded. Ten research-integrity jobs succeeded; twenty failed. Actual logs show multiple distinct issues, including frozen task-blob SHA assertions after mutable-register updates, stale expected source URL lists, and 29 shared evidence-note provenance failures (missing 40-character source/provenance SHA, missing explicit non-independent wording, observation-date/task mismatches). Do not remove historical integrity checks or treat these failures as harmless. A1 body-part audit explicitly failed “tasks Git blob SHA mismatch”; A2 noun/function-word tests expected frozen blob `b69eb17...` but observed `762d322...`; A1 school/study fixture expected five URLs but observed an empty list. The shared register log reports 29 provenance failures. This run is a failure, not a release pass.
 
 The latest report itself must still receive a new push-triggered workflow result after this commit. Current independent checks: 0/1,000; independently approved: 0/1,000. All 1,000 remain on editorial hold. Audio generation/listening, final browser/mobile regression, physical iPhone Safari evidence, measured GitHub Pages headroom, production preservation receipt and confirmed deployment remain blockers. No production assets, main branch, lessons or IELTS bank were changed.
+
+
+## 6 December 2026 — A1 “about” preposition SUBJECT-sense research
+
+Added a dated author-side research packet for `CEFR1000-A1-0109`:
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ABOUT-PREPOSITION-EXACT-SENSE.json`
+- `draft/CEFR-1000-EVIDENCE-2026-12-06-A1-ABOUT-PREPOSITION-EXACT-SENSE.md`
+
+Cambridge Learner’s Dictionary indexed content explicitly labels the preposition SUBJECT sense (“relating to a particular subject or person”) A1 and gives subject-related examples. Cambridge English Grammar Today corroborates “on the subject of / connected with”. British Council A1–A2 grammar illustrates “about” after feeling adjectives, but this is grammatical corroboration, not a separate CEFR certification. The source search results were inspected on 2026-12-06; direct publisher-page opening is not claimed.
+
+Exact-sense disambiguation recorded: the A1 adverb sense APPROXIMATELY is not evidence for this preposition task; the directional preposition/adverb use is separately labelled B2; “what/how about” interrogative uses must not be collapsed into the basic A1 SUBJECT sense. No WordNet mapping or named-entity clearance is claimed.
+
+Editorial candidates (not applied to the provisional shortlist): clearer learner definition “Used to say what a book, conversation, or other thing is connected with”; explanatory Myanmar “တစ်စုံတစ်ရာနှင့် ပတ်သက်သည့်အကြောင်းအရာကို ဖော်ပြရာတွင် သုံးသည်။”; original example “I read a story about animals.” The example is grammatical present simple and selects the SUBJECT sense. The existing Myanmar gloss “အကြောင်း” remains unreviewed; fluent independent Myanmar review is still required.
+
+The task register records four source URLs and observation date for `CEFR1000-A1-0109`. Reviewer identity/signature remain null; English, Myanmar, example, CEFR, pronunciation, named-entity, WordNet, cross-level and CEFR-risk review statuses remain pending; approval false; editorial hold true.
+
+### Fresh canonical recount after this research update
+
+Shortlist and review-task files were fetched directly from `cefr-5000-bilingual-qa-staging` and parsed:
+
+| Level | Written | Tasks | Author-side source-lead tasks | Independent checks | Approved | Editorial holds |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 200 | 200 | 75 | 0 | 0 | 200 |
+| A2 | 200 | 200 | 16 | 0 | 0 | 200 |
+| B1 | 200 | 200 | 15 | 0 | 0 | 200 |
+| B2 | 200 | 200 | 23 | 0 | 0 | 200 |
+| C1 | 200 | 200 | 59 | 0 | 0 | 200 |
+| **Total** | **1,000** | **1,000** | **188** | **0** | **0** | **1,000** |
+
+Source URL references: 478; unique source URLs: 364. These are author-side research leads only, not independent checks.
+
+### Actual CI job audit — run 47640075669
+
+[GitHub Actions run 47640075669](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47640075669) was inspected through the job API and decoded logs. It completed 30 jobs: 11 SUCCESS and 19 FAILURE. The five CEFR-level structural jobs all succeeded. This is not an overall CI pass.
+
+Representative actual log details:
+- A1 body-parts job 146052215534: all 28 adversarial tests passed; subsequent audit failed with `tasks Git blob SHA mismatch`.
+- Shared source-register/C1 provenance job 146052215568: 29 provenance failures, including missing 40-character source/provenance SHAs, missing explicit author-side/non-independent scope statements, and task/date/source-lead mismatches.
+- B2 publisher-level/sense-conflict job 146052215662: two adversarial fixture errors raised `KeyError: 'packet_path'` where historical updates omit that optional field; valid-packet validation also failed on current review-task blob SHA mismatch.
+
+These are distinct issues: stale immutable snapshot bindings, incomplete evidence-note provenance, and a brittle fixture assumption about optional historical schema. Preserve the frozen historical hashes and fail-closed checks; repair the fixture to handle documented optional-field variants without relaxing validation. The new “about” packet was added after this inspected run, so its CI status is not yet established.
+
+Latest source files at recount time: shortlist blob `475e68ae17ab97bd937e73e5ce4794e0dcd76551`; review-task register after the new research `ef874c798e27d65b04d09ae0178ea5e57222e664`. Latest report commit CI must be checked after the report push; no pass is inferred.
+
+Release blockers remain unchanged: 0/1,000 independently checked/approved; final George/Emma audio and actual listening signoff incomplete; browser/mobile final regression incomplete; physical iPhone Safari evidence missing; GitHub Pages hosting measurements and production-preservation evidence missing; no confirmed production deployment. Main branch, 54 lessons, IELTS bank and established production audio remain untouched. Staging only.
