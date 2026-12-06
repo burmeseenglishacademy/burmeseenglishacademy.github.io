@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "project": "USER-APPROVED CEFR-1000 ONLY",
+  "packet_id": "A1-BE-MAIN-VERB-EXACT-SENSE",
+  "observed_on": "2026-12-07",
+  "task_id": "CEFR1000-A1-0003",
+  "headword": "be",
+  "part_of_speech": "verb",
+  "shortlist_snapshot": {
+    "word": "be",
+    "level": "A1",
+    "part_of_speech": "verb",
+    "english_definition": "To exist or to have a particular quality or identity.",
+    "burmese_meaning": "ဖြစ်သည်၊ ရှိသည်",
+    "example_sentence": "I want to be a teacher.",
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary — be",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/be?q=be_1",
+      "observation": "Publisher result explicitly labels the verb sense DESCRIBE A1 and defines it as used to describe or give information about someone or something; examples include I'm Andy, Her mother is a teacher, He's German, She's tall and Are you ready. It separately labels the existential construction there is/there are A1 and the POSITION sense A1. The same entry labels be as an auxiliary with the present participle for continuing actions A2.",
+      "access_limit": "Search result page retrieved 2026-12-07; dictionary content visible in search result, not recorded as a direct manual page inspection.",
+      "supports": [
+        "exact_sense",
+        "A1_label",
+        "A2_auxiliary_boundary",
+        "description_and_identity"
+      ]
+    },
+    {
+      "source": "Cambridge English Grammar Today — Be",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/be",
+      "observation": "Grammar reference distinguishes be as a main verb from be as an auxiliary. Main-verb examples cover qualities/states, nationality and group identity, jobs, age, relationships, place, time, behaviour and feelings; auxiliary be forms continuous aspect and passive voice.",
+      "access_limit": "Publisher grammar page content retrieved 2026-12-07.",
+      "supports": [
+        "main_vs_auxiliary",
+        "semantic_scope",
+        "British_grammar"
+      ]
+    },
+    {
+      "source": "British Council LearnEnglish — The verb be",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-be",
+      "observation": "Resource is explicitly labelled beginner and lists present/past forms, questions and negatives. It describes be as a link verb used with noun phrases, adjectives and prepositional phrases; its intermediate section introduces continuous and passive auxiliary uses.",
+      "access_limit": "Publisher page content retrieved 2026-12-07.",
+      "supports": [
+        "beginner_grammar_corroboration",
+        "forms",
+        "link_verb"
+      ]
+    },
+    {
+      "source": "Cambridge English Dictionary — be",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/be",
+      "observation": "The DESCRIPTION verb sense is explicitly labelled A1 [L] and describes permanent or temporary qualities, states and jobs. Other uses, including position and auxiliary constructions, are separate senses/functions.",
+      "access_limit": "Publisher result retrieved 2026-12-07; search-result content inspected.",
+      "supports": [
+        "A1_label",
+        "exact_sense",
+        "sense_separation"
+      ]
+    }
+  ],
+  "editorial_findings": {
+    "exact_sense_boundary": "The selected shortlist POS is verb. The Cambridge A1 DESCRIPTION use is a linking/main-verb function that gives information about a person or thing (identity, job, quality or state). The same lemma also has distinct A1 POSITION and existential there is/are functions; the A2 progressive auxiliary is not evidence for this selected main-verb use. Avoid treating every grammatical function of be as one CEFR-labelled sense.",
+    "cefr_assessment": "Strong publisher evidence supports A1 for the description/linking use and separately identifies the progressive auxiliary use as A2. The current shortlist definition combines 'exist' with 'particular quality or identity'; those components should be disaggregated during independent review rather than silently accepted as a single precise gloss. This is an author-side evidence lead, not independent approval.",
+    "grammar_and_example": "The existing example 'I want to be a teacher.' is grammatical: want + to-infinitive, with be as the infinitive linking verb and a teacher as the subject complement. It demonstrates occupation/identity but also contains a want-complement structure, so a reviewer may prefer a simpler independent example such as 'She is a teacher.' for an isolated A1 illustration. The alternative is a candidate only and does not replace the frozen shortlist.",
+    "myanmar_assessment": "The paired gloss 'ဖြစ်သည်၊ ရှိသည်' covers multiple Burmese renderings of English be, but they are not interchangeable in every context. 'သူက ဆရာမတစ်ယောက် ဖြစ်တယ်' can express identity/profession; 'ရှိသည်' is more suitable for existence/location in other constructions. A fluent Myanmar reviewer must decide whether the compact pair misleads learners and whether an example-specific translation is needed.",
+    "cross_level_risks": [
+      "A1 main/linking verb be for identity, job, quality or state must be separated from A2 auxiliary be + -ing for continuing actions.",
+      "A1 position and there is/are constructions are separate uses and should not be treated as proof that all be senses share one level.",
+      "Be as an auxiliary in passive constructions is a distinct grammatical function; do not import it into the selected A1 main-verb sense."
+    ],
+    "wordnet_and_named_entities": "No historical WordNet lineage has been recovered for this task and no exhaustive named-entity/canonical-form screening has been performed."
+  },
+  "provenance": {
+    "repository": "burmeseenglishacademy/burmeseenglishacademy.github.io",
+    "branch": "cefr-5000-bilingual-qa-staging",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha_before_update": "337a0452197c1204d6b2a8f292a5de22ba1710e3",
+    "researcher_role": "author-side source triage",
+    "independent_review": false,
+    "approval": false,
+    "editorial_hold": true
+  },
+  "limitations": [
+    "Cambridge learner-dictionary CEFR labels were inspected in publisher search-result content; no manual page-opening audit is claimed.",
+    "Cambridge and British Council grammar pages corroborate grammatical function and level context, not independent CEFR certification for every use.",
+    "Myanmar gloss and example suitability require fluent independent review.",
+    "No historical WordNet lineage or exhaustive named-entity screening is claimed.",
+    "No audio generation/listening, browser/mobile, physical iPhone, hosting or release evidence is supplied."
+  ]
+}
