@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "project": "USER-APPROVED CEFR-1000 ONLY",
+  "packet_id": "A1-WATER-NOUN-EXACT-SENSE",
+  "observed_on": "2026-12-06",
+  "task_id": "CEFR1000-A1-0021",
+  "headword": "water",
+  "part_of_speech": "noun",
+  "shortlist_snapshot": {
+    "word": "water",
+    "level": "A1",
+    "part_of_speech": "noun",
+    "english_definition": "A clear liquid that people drink.",
+    "burmese_meaning": "ရေ",
+    "example_sentence": "I drink water every day.",
+    "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
+  },
+  "evidence": [
+    {
+      "source": "Cambridge Learner's Dictionary — water",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/water",
+      "observation": "Search result labels water noun [U] (LIQUID) A1 and separately labels water noun [U] (SEA: an area in the sea, river or lake) A2. The selected everyday liquid sense is explicitly A1; the geographic body-of-water sense is a distinct A2 sense.",
+      "access_limit": "Search result inspected 2026-12-06; direct publisher-page opening not recorded.",
+      "supports": [
+        "exact_sense",
+        "A1_label",
+        "A2_sense_boundary",
+        "uncountable_noun"
+      ]
+    },
+    {
+      "source": "Cambridge Essential British English — water",
+      "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/water",
+      "observation": "Search result labels the liquid noun A1 and marks it no plural, corroborating the basic learner sense and ordinary uncountable use.",
+      "access_limit": "Search result inspected 2026-12-06; direct publisher-page opening not recorded.",
+      "supports": [
+        "A1_label",
+        "British_learner_lexicon",
+        "uncountable_noun"
+      ]
+    },
+    {
+      "source": "Cambridge English Dictionary — water",
+      "url": "https://dictionary.cambridge.org/dictionary/english/water",
+      "observation": "Search result distinguishes A1 [U] liquid from A2 [U] an area of water such as sea, lake or swimming pool. This corroborates that CEFR labels are sense-specific.",
+      "access_limit": "Search result inspected 2026-12-06; direct publisher-page opening not recorded.",
+      "supports": [
+        "cross_level_sense_disambiguation",
+        "uncountable_noun"
+      ]
+    },
+    {
+      "source": "BBC Learning English — Ask About English: Waters",
+      "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/ask_about_english/pdfs/aae_071210_waters.pdf",
+      "observation": "PDF text explains ordinary water is generally uncountable (some water; a glass of water), whereas waters is used for a particular body/area such as a river, lake or sea. This supports countability and the plural-sense boundary, not an item-specific CEFR label.",
+      "access_limit": "PDF text surfaced in search result; no human listening or independent editorial review claimed.",
+      "supports": [
+        "grammar",
+        "plural_sense_boundary",
+        "example_validation"
+      ]
+    }
+  ],
+  "editorial_findings": {
+    "exact_sense_boundary": "The shortlist selects the everyday liquid noun: the substance people drink. Keep separate from the A2 count noun/area sense (waters, e.g. coastal waters or the waters of a river/lake) and the B2 verb water (to pour water over plants). Ordering shorthand such as 'a water' can mean a bottle/glass in a service context; it does not make the basic substance sense countable.",
+    "cefr_assessment": "Strong publisher dictionary evidence supports A1 for the selected liquid noun, while the same headword has a separately labelled A2 geographic sense. Do not assign one CEFR level indiscriminately to every sense. This supports the provisional A1 placement as an author-side evidence lead, not independent approval.",
+    "grammar_and_example": "'I drink water every day.' is grammatical and natural present simple; water is correctly uncountable with no article or plural ending. The example cleanly selects the A1 liquid sense and does not illustrate A2 waters.",
+    "myanmar_assessment": "'ရေ' is concise and natural for the everyday liquid sense. Contextual compounds such as 'သောက်ရေ' (drinking water), 'ရေပူ' (hot water) or 'သန့်ရှင်းသောရေ' (clean water) add specification; they are not necessary in the base gloss. Fluent independent Myanmar review remains required.",
+    "cross_level_risks": [
+      "A1 liquid noun water [U] must not be conflated with A2 water/waters meaning an area or body of water.",
+      "The B2 verb water (to pour water over plants) is a separate POS and sense.",
+      "Plural waters is not the ordinary plural of the everyday drinking-liquid sense.",
+      "Service-context 'a water/two waters' is container ellipsis, not evidence that the substance sense is countable."
+    ],
+    "wordnet_and_named_entities": "No historical WordNet lineage was recovered and no exhaustive named-entity screening was performed; both remain open."
+  },
+  "provenance": {
+    "repository": "burmeseenglishacademy/burmeseenglishacademy.github.io",
+    "branch": "cefr-5000-bilingual-qa-staging",
+    "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+    "review_tasks_blob_sha_before_update": "ce4b22b314b0a53b18b83dda13ad886a5952d7fd",
+    "review_tasks_blob_sha_after_update": "337a0452197c1204d6b2a8f292a5de22ba1710e3",
+    "researcher_role": "author-side source triage",
+    "independent_review": false,
+    "approval": false,
+    "editorial_hold": true
+  },
+  "limitations": [
+    "Cambridge CEFR and sense labels were inspected in search-result extracts, not by recorded direct publisher-page opening.",
+    "BBC corroborates countability and grammar but does not certify CEFR.",
+    "Myanmar equivalence requires fluent independent review.",
+    "No historical WordNet lineage or exhaustive named-entity screening is claimed.",
+    "No audio generation/listening, browser/mobile, physical iPhone, hosting or release evidence is supplied."
+  ]
+}
