@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "task_id": "CEFR1000-A1-0002",
+  "headword": "an",
+  "part_of_speech": "article",
+  "observation_date": "2026-12-07",
+  "evidence_scope": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "question": "Does the shortlist's current definition and example teach the sound-based allomorph accurately, and what does the source evidence actually establish about CEFR?",
+  "findings": [
+    {
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article?page=1",
+      "publisher": "British Council",
+      "observed_on": "2026-12-07",
+      "evidence": "Beginner-level grammar page says a/an are used with singular nouns when the referent is not exactly known; a precedes consonant sounds and an precedes vowel sounds; explicitly says choice depends on sound, not spelling; gives an orange and an hour.",
+      "limit": "Beginner is a resource-level label, not an item-specific CEFR certification for the headword an."
+    },
+    {
+      "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+      "publisher": "British Council",
+      "observed_on": "2026-12-07",
+      "evidence": "A1-A2 grammar resource explicitly teaches the indefinite article with singular count nouns and the vowel-sound rule; examples include I need an umbrella and It took me an hour to get home.",
+      "limit": "A1-A2 describes the resource scope, not an exact-sense CEFR assignment to an."
+    },
+    {
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+      "publisher": "Cambridge Dictionary",
+      "observed_on": "2026-12-07",
+      "evidence": "Grammar Today distinguishes vowel sound from vowel letter and shows an before apple, old shoe, orchestra, umbrella and hour; a before university and one-year-old.",
+      "limit": "Grammar guidance supports the usage rule, not an item-specific CEFR label."
+    },
+    {
+      "source": "https://dictionary.cambridge.org/uk/grammar/british-grammar/a-an-and-the?q=When+do+we+use+articles",
+      "publisher": "Cambridge Dictionary",
+      "observed_on": "2026-12-07",
+      "evidence": "Explains indefinite versus definite reference and the sound-based selection of a/an.",
+      "limit": "No item-specific CEFR certification claimed."
+    }
+  ],
+  "editorial_assessment": {
+    "current_shortlist_definition": "Used before one person or thing when the next word starts with a vowel sound.",
+    "issue": "The phrase 'next word' is too broad: a/an precede singular count nouns (or noun phrases) in the relevant indefinite-article use, not arbitrary words. The sound rule is correctly based on pronunciation, not spelling.",
+    "current_example": "She has an apple.",
+    "example_assessment": "Grammatical and clear, but it only illustrates an ordinary vowel-initial spelling; it does not guard against the common spelling-versus-sound misconception.",
+    "candidate_definition": "The form of a used before a singular count noun when the next sound is a vowel sound.",
+    "candidate_example": "We waited for an hour.",
+    "candidate_myanmar_explanation": "နောက်ကလိုက်လာတဲ့ စကားစုရဲ့ အစသံက သရသံဖြစ်တဲ့အခါ singular count noun ရှေ့မှာ သုံးတဲ့ a ရဲ့ပုံစံ။",
+    "myanmar_limit": "Myanmar has no direct one-word equivalent article; this is an explanatory candidate, not a final translation. Fluent Myanmar review is required.",
+    "grammar_note": "'hour' begins with a vowel sound although it begins with the consonant letter h; this makes the example diagnostically useful."
+  },
+  "provenance": {
+    "method": "Publisher grammar pages inspected through web search extracts on the observation date; source URLs retained.",
+    "direct_page_verification": "Not claimed for any page where only a search extract was available.",
+    "independent_review": "Not performed.",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "wordnet_lineage": "Not investigated in this packet.",
+    "named_entity_screening": "Not performed; article is a common grammatical form, but no exhaustive screening claim is made."
+  },
+  "decision": "RESEARCH_LEAD_ONLY_KEEP_EDITORIAL_HOLD",
+  "approval": false
+}
