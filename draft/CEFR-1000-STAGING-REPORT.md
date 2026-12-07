@@ -1,3 +1,11 @@
+## 7 December 2026 continuation — A1 `thank` verb publisher CEFR conflict
+
+- Added dated author-side evidence packet `draft/CEFR-1000-EVIDENCE-2026-12-07-A1-THANK-VERB-OXFORD-CAMBRIDGE-CONFLICT.json` (evidence commit `884f0be53a8c64262da4ffa272b9159ceae90539`).
+- Material finding: Cambridge Learner's Dictionary and Cambridge Essential English Dictionary classify the transitive verb `thank` as A2; Oxford 3000 lists `thank v.` at A1. Cambridge separately labels `thanks` and `thank you` exclamations A1. Those are different lexical entries/POS and cannot be used to erase the verb-level publisher conflict.
+- Cambridge Grammar Today documents `thank + object`, commonly followed by `for + noun/-ing`, and distinguishes the verb from the exclamations. The provisional example `I thank my teacher.` is grammatical but formal/habitual; `I thanked my teacher for her help.` is recorded only as an original candidate for independent review. Myanmar register and naturalness remain unreviewed.
+- Review task register update commit: `a714232f854f2163323ac33f2c2ee4237af1c7af`. Task `CEFR1000-A1-0020` remains `PENDING_INDEPENDENT_REVIEW`; reviewer identity/signature null; approval false; editorial hold true.
+- Push-triggered workflow lookup for register commit `a714232f854f2163323ac33f2c2ee4237af1c7af` returned no runs at audit time. No CI PASS is claimed. This research is author-side, not independent verification. WordNet lineage and exhaustive named-entity screening remain unverified.
+
 ## 7 December 2026 continuation — B1 `independent` exact-sense mismatch
 
 - Added author-side research packet `draft/CEFR-1000-EVIDENCE-2026-12-07-B1-INDEPENDENT-ADJECTIVE-EXACT-SENSE.json` and notes `.md`. Cambridge Learner's Dictionary explicitly labels the self-sufficiency/NOT HELPED adjective sense B1 and NOT RULED B2; Cambridge English separately labels NOT INFLUENCED B2. Oxford distinguishes person, country and separate/not-influenced senses; its topic tags are not treated as interchangeable with Cambridge CEFR sense labels.
