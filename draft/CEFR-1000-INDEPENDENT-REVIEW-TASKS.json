@@ -995,16 +995,21 @@
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
       "source_evidence_urls": [
-        "https://dictionary.cambridge.org/us/dictionary/english/read"
+        "https://dictionary.cambridge.org/us/dictionary/english/read",
+        "https://dictionary.cambridge.org/us/dictionary/learner-english/read",
+        "https://dictionary.cambridge.org/dictionary/english/read",
+        "https://dictionary.cambridge.org/dictionary/essential-british-english/read",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/read_1"
       ],
-      "source_observed_on": "2026-12-02",
+      "source_observed_on": "2026-12-07",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "author_research_note": "Author-side research packet draft/CEFR-1000-EVIDENCE-2026-12-07-A1-READ-VERB-A1-A2-SENSE-DISTINCTION.json (commit 6e70eb86e8039087c629d5a25e98f2370f3b6bb6): Cambridge Learner's and Essential classify the written-words-understanding verb sense A1; Cambridge separately classifies reading written words aloud A2. Oxford definition supports the A1 sense but observed entry has no explicit CEFR label. These are research leads only; no independent review, reviewer assignment, or approval."
     },
     {
       "task_id": "CEFR1000-A1-0032",
