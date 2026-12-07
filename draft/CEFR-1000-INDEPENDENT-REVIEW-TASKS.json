@@ -1837,15 +1837,21 @@
       "original_example_review": "PENDING",
       "exact_sense_cefr_review": "PENDING",
       "pronunciation_review": "PENDING",
-      "source_evidence_urls": [],
-      "source_observed_on": null,
+      "source_evidence_urls": [
+        "https://dictionary.cambridge.org/dictionary/learner-english/old",
+        "https://dictionary.cambridge.org/dictionary/english/old",
+        "https://dictionary.cambridge.org/dictionary/essential-british-english/old",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/old"
+      ],
+      "source_observed_on": "2026-12-07",
       "reviewer_identity": null,
       "reviewer_signed_at": null,
       "approval": false,
       "named_entity_review": "PENDING",
       "legacy_wordnet_provenance_review": "PENDING",
       "cross_level_conflict_review": "PENDING",
-      "unsubstantiated_cefr_risk_review": "PENDING"
+      "unsubstantiated_cefr_risk_review": "PENDING",
+      "research_note": "\n\nAuthor-side exact-sense addendum observed 2026-12-07; see draft/CEFR-1000-EVIDENCE-2026-12-07-A1-OLD-ADJECTIVE-EXACT-SENSE.json. Cambridge Learner's Dictionary distinguishes A1 lived-long and age-description senses from A2 used/owned-long, former, and old-friend senses. The current example is grammatical but may sound blunt; candidate example 'The old woman lives near our school.' targets the A1 lived-long person sense. Myanmar wording remains provisional and requires fluent native review. Oxford corroborates age/not-young distinctions but no item-level CEFR label is claimed from the retrieved Oxford extract. No WordNet lineage or exhaustive named-entity screening claimed. All independent review dimensions remain PENDING; reviewer identity/signature null; approval false; editorial hold unchanged."
     },
     {
       "task_id": "CEFR1000-A1-0061",
