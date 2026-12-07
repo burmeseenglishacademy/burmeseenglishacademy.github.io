@@ -1,3 +1,12 @@
+## 7 December 2026 continuation — A1 `read` verb exact-sense distinction
+
+- Added author-side packet `draft/CEFR-1000-EVIDENCE-2026-12-07-A1-READ-VERB-A1-A2-SENSE-DISTINCTION.json` (commit `6e70eb86e8039087c629d5a25e98f2370f3b6bb6`).
+- Cambridge Learner's Dictionary and Cambridge Essential classify the written-words-understanding verb sense as A1; Cambridge separately classifies saying written words aloud as A2. This distinction matters because the shortlist's A1 entry is the understanding sense, not oral reading. Oxford's observed verb entry supports the written-word sense but has no explicit CEFR label in the retrieved entry.
+- Existing example `I read a book every night.` is grammatical and selects the ordinary comprehension sense. Myanmar gloss `ဖတ်သည်` remains provisional; fluent Myanmar review is still required. A candidate alternative example is recorded only for human review.
+- Updated task `CEFR1000-A1-0031` with source URLs, observation date 2026-12-07 and author-side note (register commit `d7c8a37ea76837f5403e978cbb885ac3079d7a10`). All review dimensions remain PENDING; reviewer null; approval false; editorial hold unchanged. Research is not independent signoff.
+- Actual Actions audit for prior branch head `3c38428804521d854e3bc229a573915afcd2887c`: [fail-closed QA run 47763817843](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47763817843) completed FAILURE. Five level structural jobs A1–C1 succeeded. Research-integrity failures include stale frozen-source assertions. A1 education/social noun job 146445170471 log shows tests hard-code empty source URL fields for several tasks and frozen shortlist/task SHA mismatch; the failure is in provenance fixtures, not a reason to erase real author-side source leads. No validator was weakened.
+- Register commit `d7c8a37ea76837f5403e978cbb885ac3079d7a10` and packet commit `6e70eb86e8039087c629d5a25e98f2370f3b6bb6` have not yet been assigned a verified push-triggered CI conclusion at report-writing time.
+
 ## 7 December 2026 continuation — A1 `thank` verb publisher CEFR conflict
 
 - Added dated author-side evidence packet `draft/CEFR-1000-EVIDENCE-2026-12-07-A1-THANK-VERB-OXFORD-CAMBRIDGE-CONFLICT.json` (evidence commit `884f0be53a8c64262da4ffa272b9159ceae90539`).
