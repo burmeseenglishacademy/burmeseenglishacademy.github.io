@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "project": "CEFR-1000",
+  "task_id": "CEFR1000-A1-0031",
+  "headword": "read",
+  "part_of_speech": "verb",
+  "target_level": "A1",
+  "observation_date": "2026-12-07",
+  "evidence_type": "AUTHOR_SIDE_PUBLISHER_RESEARCH_NOT_INDEPENDENT_REVIEW",
+  "publisher_findings": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/read",
+      "sense": "WORDS: look at words and understand what they mean",
+      "level": "A1"
+    },
+    {
+      "publisher": "Cambridge English Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/read",
+      "sense": "UNDERSTAND: look at words or symbols and understand what they mean",
+      "level": "A1"
+    },
+    {
+      "publisher": "Cambridge English Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/read",
+      "sense": "SAY: say written words aloud",
+      "level": "A2"
+    },
+    {
+      "publisher": "Cambridge Essential British English",
+      "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/read",
+      "sense": "look at words and understand what they mean",
+      "level": "A1"
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/read_1",
+      "sense": "look at and understand written or printed words or symbols",
+      "level": "NO_EXPLICIT_CEFR_LABEL_IN_OBSERVED_ENTRY"
+    }
+  ],
+  "cross_level_risk": "The A1 sense is understanding written words. The related but distinct act of reading written words aloud is explicitly A2 in Cambridge Learner's and Essential entries. Do not conflate the two senses or use A2 aloud examples as evidence for the A1 entry.",
+  "shortlist_snapshot": {
+    "english_definition": "To look at written words and understand them.",
+    "myanmar_meaning": "ဖတ်သည်",
+    "example_sentence": "I read a book every night."
+  },
+  "editorial_observations": {
+    "definition": "Current wording is aligned with Cambridge A1 WORDS sense; exact-sense match should remain explicit.",
+    "myanmar": "ဖတ်သည် is a concise dictionary gloss but needs a fluent Myanmar reviewer to check contextual breadth and naturalness.",
+    "example": "I read a book every night. is grammatical and selects silent/ordinary reading for comprehension, not reading aloud. Pronunciation distinction between present /riːd/ and past /red/ belongs in later audio QA.",
+    "candidate_example_for_human_review": "I read the news every morning."
+  },
+  "limitations": [
+    "Oxford page supplies lexical definition and usage but no explicit CEFR label in the observed entry.",
+    "Cambridge labels are publisher-specific; they do not constitute a universal CEFR certification.",
+    "No WordNet lineage clearance or exhaustive named-entity clearance is claimed.",
+    "No independent English, Myanmar, example, CEFR, or pronunciation review is claimed."
+  ],
+  "source_urls": [
+    "https://dictionary.cambridge.org/us/dictionary/learner-english/read",
+    "https://dictionary.cambridge.org/dictionary/english/read",
+    "https://dictionary.cambridge.org/dictionary/essential-british-english/read",
+    "https://www.oxfordlearnersdictionaries.com/definition/english/read_1"
+  ],
+  "status": "RESEARCH_LEAD_ONLY_PENDING_INDEPENDENT_HUMAN_REVIEW",
+  "reviewer": null,
+  "approved": false,
+  "editorial_hold": true
+}
