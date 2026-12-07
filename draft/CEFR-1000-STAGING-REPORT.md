@@ -4123,3 +4123,22 @@ The latest staging report is this commit's subject; its own push-triggered CI ha
 - Task-register update commit: `cbb980369328acfb7c1c7343afa12019a38c85d5` (blob `994800093d23bdbcea296176ef2292dcaa3811b7`).
 - Inventory remains A1–C1 200 written entries and 200 tasks per level; 1,000 total; 0 independent checks and 0 approvals. This one added source-lead task raises the author-side source-lead count by one; source leads are not reviews.
 - No merge, publication, main-branch change or production deployment. Protected 54 lessons, IELTS 1,000-word bank and established George/Emma production audio remain untouched.
+
+
+
+## 7 December 2026 continuation — A1 “an” article sound-rule evidence
+
+- Added author-side research packet `draft/CEFR-1000-EVIDENCE-2026-12-07-A1-AN-ARTICLE-SOUND-RULE.json` and notes `.md`. Commits: packet `b3d70f1704a1e38f550825681b3c0dbc0c2cd8e9`; notes `b737b20207b035ed43ec66915aad462f720fc33e`.
+- Updated only task `CEFR1000-A1-0002` in the separate review-task register with dated source leads and the research note. Register commit `1d959d83cc3dc6d3708f84ac9477b0d6aec42ec9`; new register blob `c299b450b08e9ad0b9a4e327ff8ca35a3650c238`.
+- British Council beginner and A1–A2 grammar pages and Cambridge Grammar Today support the sound-not-spelling rule and the singular-count-noun context. Their beginner/A1–A2 labels are resource-level descriptions, not item-specific CEFR certification. The existing example “She has an apple” is grammatical; the candidate “We waited for an hour” tests silent-h/vowel-sound selection. The current definition's phrase “next word” is underspecified. Myanmar candidate is explanatory only; no direct Myanmar article equivalent is asserted. Sources observed 2026-12-07: https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/indefinite-article?page=1 ; https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the ; https://dictionary.cambridge.org/grammar/british-grammar/a-an ; https://dictionary.cambridge.org/uk/grammar/british-grammar/a-an-and-the?q=When+do+we+use+articles .
+- Review fields remain PENDING; reviewer identity/signature null; approval false. No shortlist wording or editorial-hold flag changed.
+
+### Actual Actions audit for register commit `cbb980369328acfb7c1c7343afa12019a38c85d5`
+
+- [Five-level structural QA run 47715904365](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47715904365): all five level structural jobs SUCCESS. Of 30 jobs, 13 SUCCESS and 17 FAILURE. Failed source-integrity jobs include A1 article/copula/first-person, A1 school/study and locomotion, B1 foundational, C1 publisher conflict and other historical tranches. A1 baseline log: current review-task inventory SHA mismatch and frozen input SHA map mismatch; B1 foundational baseline: packet-era/current review-task SHA boundary mismatch; C1 conflict suite: current review-task blob SHA mismatch, post-research task SHA mismatch, and a test KeyError because one expected evidence-update object lacked `packet_path`.
+- [Independent evidence gate run 47715904421](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47715904421): SUCCESS; the negative assertion correctly confirms authenticated independent evidence is missing. This is not an approval.
+- [AI review-register integrity run 47715904330](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47715904330): FAILURE; logs show frozen `review_tasks_blob_sha` and `source_register_blob_sha` mismatches.
+- [Source-scope guard run 47715904267](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47715904267): SUCCESS.
+- [A2 exact-sense integrity run 47715904283](https://github.com/burmeseenglishacademy/burmeseenglishacademy.github.io/actions/runs/47715904283): SUCCESS.
+
+These CI failures are preserved as genuine failures. Frozen snapshot/provenance pins must be reconciled deliberately; no tests or integrity guards were weakened. This report update itself has not yet been validated by a subsequent push-triggered run.
