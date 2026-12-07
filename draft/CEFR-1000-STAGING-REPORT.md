@@ -1,3 +1,12 @@
+## 7 December 2026 continuation — B1 `independent` exact-sense mismatch
+
+- Added author-side research packet `draft/CEFR-1000-EVIDENCE-2026-12-07-B1-INDEPENDENT-ADJECTIVE-EXACT-SENSE.json` and notes `.md`. Cambridge Learner's Dictionary explicitly labels the self-sufficiency/NOT HELPED adjective sense B1 and NOT RULED B2; Cambridge English separately labels NOT INFLUENCED B2. Oxford distinguishes person, country and separate/not-influenced senses; its topic tags are not treated as interchangeable with Cambridge CEFR sense labels.
+- Material mismatch: the provisional B1 definition “Not controlled by another person or organisation” selects Cambridge's B2 NOT RULED sense; “The team made an independent decision” can select B2 NOT INFLUENCED. A candidate B1 self-sufficiency definition/example and provisional Myanmar gloss are recorded for human adjudication only. No shortlist edit, level move, or duplicate headword was made.
+- Evidence URLs observed 2026-12-07: https://dictionary.cambridge.org/us/dictionary/learner-english/independent ; https://dictionary.cambridge.org/us/dictionary/english/independent ; https://dictionary.cambridge.org/dictionary/essential-british-english/independent ; https://www.oxfordlearnersdictionaries.com/definition/english/independent_1 . Research is author-side, not independent verification. Exhaustive WordNet and named-entity screening are not claimed.
+- Evidence packet commit: `3e9e33005c44b697c3263b8a30169bfd24fa7ef3`; notes commit: `1ad9821e2998bbb694dceb26caedb5744a3abb2f`; review-task register commit: `7b2aab437a283816028e22e3436e141254a2e196`.
+- The register still has 1,000 tasks. Task `CEFR1000-B1-0402` remains `PENDING_INDEPENDENT_REVIEW`; reviewer identity/signature null; approval false. All shortlist holds and flags remain unchanged.
+- Push-triggered workflow runs queried for register commit `7b2aab437a283816028e22e3436e141254a2e196`: none returned at audit time. CI status for these changes is therefore not yet verified; no PASS claimed.
+
 # CEFR-1000 staging report
 
 **Current snapshot:** 2026-12-07; branch head at audit: `12ff8c4dd489fa3d603c59f63d9dfebe21e55e3d`.
