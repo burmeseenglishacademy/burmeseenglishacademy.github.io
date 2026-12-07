@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "project": "BEA CEFR-1000",
+  "task_id": "CEFR1000-A1-0020",
+  "headword": "thank",
+  "part_of_speech": "verb",
+  "observation_date": "2026-12-07",
+  "evidence_type": "AUTHOR_SIDE_PUBLISHER_CONFLICT_TRIAGE",
+  "finding": {
+    "shortlist_claim": "A1 verb",
+    "cambridge_learner": "A2 transitive verb: tell someone you are grateful for something they have done or given you.",
+    "cambridge_essential_printed_dictionary": "A2 verb; the same source lists thank you and thanks as A1 exclamations.",
+    "oxford_3000": "thank v. A1; thanks exclam., n. A1.",
+    "conflict": "Cambridge assigns the verb A2 while Oxford 3000 assigns the verb A1. These are genuinely conflicting publisher classifications for the same POS; neither is silently preferred. Oxford 3000 is a headword/POS CEFR list rather than a sense-by-sense explanation, while Cambridge Learner's Dictionary supplies an explicit verb definition and A2 label.",
+    "grammar": "Cambridge English Grammar Today says thank is a verb used with an object, often followed by for + noun or -ing. Its examples include 'I thank you for your advice' (formal) and 'We would like to thank everyone for their generosity'. It distinguishes thank (verb) from thank you / thanks (exclamations).",
+    "example_assessment": "The shortlist example 'I thank my teacher.' is grammatical but sounds formal or habitual in ordinary conversation. Candidate original example for reviewer consideration: 'I thanked my teacher for her help.' This illustrates thank + object + for + noun, but past tense is not a CEFR claim.",
+    "myanmar_note": "ကျေးဇူးတင်သည် is a dictionary-style gloss; ကျေးဇူးတင်ပါတယ် is a natural polite spoken form in many contexts. Register, subject omission and naturalness require a fluent Myanmar reviewer. Do not conflate the verb thank with the separate exclamation thank you or thanks."
+  },
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/thank",
+      "publisher": "Cambridge Learner's Dictionary",
+      "supports": "A2 transitive verb sense",
+      "access": "search-indexed publisher content",
+      "observed_on": "2026-12-07"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/thank",
+      "publisher": "Cambridge Essential British English",
+      "supports": "A2 verb classification",
+      "access": "publisher result",
+      "observed_on": "2026-12-07"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf",
+      "publisher": "Oxford 3000",
+      "supports": "thank v. A1; thanks exclam./n. A1",
+      "access": "PDF search extract",
+      "observed_on": "2026-12-07"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/thank-thanks",
+      "publisher": "Cambridge English Grammar Today",
+      "supports": "verb complementation and distinction from thank you/thanks",
+      "access": "page content",
+      "observed_on": "2026-12-07"
+    },
+    {
+      "url": "https://download.s21i.co99.net/32919420/0/0/ABUIABA9GAAggq_MvQYo-cDZoQQ.pdf?f=29.01.30+Cambridge+Essential+English+Dictionary+%282e%2C+2011%29.pdf&v=1738741634#page=434",
+      "publisher": "Cambridge Essential English Dictionary (2nd ed.)",
+      "supports": "thank verb A2; thanks exclamation A1; thank you exclamation A1",
+      "access": "PDF search extract",
+      "observed_on": "2026-12-07"
+    }
+  ],
+  "provenance": "Author-side research and source triage only. Search-index/PDF extracts are not represented as full manual verification of every source page. This is not independent review.",
+  "review_state": {
+    "english": "PENDING",
+    "myanmar": "PENDING",
+    "example": "PENDING",
+    "exact_sense_cefr": "PENDING",
+    "reviewer_identity": null,
+    "reviewer_signed_at": null,
+    "approval": false,
+    "editorial_hold": true
+  },
+  "risks": [
+    "publisher CEFR disagreement",
+    "POS confusion: thank verb versus thank you/thanks exclamations",
+    "historical WordNet lineage not checked",
+    "named-entity screening not performed",
+    "CEFR alignment is publisher-specific; no universal single label inferred"
+  ]
+}
