@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "scope": "CEFR-1000 ONLY",
+  "task_id": "CEFR1000-A1-0060",
+  "headword": "old",
+  "part_of_speech": "adjective",
+  "target_level": "A1",
+  "observed_on": "2026-12-07",
+  "research_scope": "AUTHOR_SIDE_SOURCE_TRIAGE_NOT_INDEPENDENT_REVIEW",
+  "shortlist_snapshot": {
+    "path": "draft/CEFR-1000-PROVISIONAL-SHORTLIST.json",
+    "blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551"
+  },
+  "review_task_snapshot": {
+    "path": "draft/CEFR-1000-INDEPENDENT-REVIEW-TASKS.json",
+    "blob_sha": "c299b450b08e9ad0b9a4e327ff8ca35a3650c238"
+  },
+  "source_urls": [
+    "https://dictionary.cambridge.org/dictionary/learner-english/old",
+    "https://dictionary.cambridge.org/dictionary/english/old",
+    "https://dictionary.cambridge.org/dictionary/essential-british-english/old",
+    "https://www.oxfordlearnersdictionaries.com/definition/english/old"
+  ],
+  "findings": [
+    {
+      "sense": "LIVED LONG / EXISTED FOR A LONG TIME",
+      "level": "A1",
+      "evidence": "Cambridge Learner's Dictionary explicitly labels the adjective sense A1: having lived or existed for a long time; examples include an old man/woman and an old house.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/old"
+    },
+    {
+      "sense": "DESCRIBING OR ASKING SOMEONE'S AGE",
+      "level": "A1",
+      "evidence": "Cambridge Learner's Dictionary separately labels the age-question/description sense A1 and illustrates it with 'How old are you?' and 'She'll be 3 years old this month.'",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/old"
+    },
+    {
+      "sense": "USED OR OWNED FOR A LONG TIME",
+      "level": "A2",
+      "evidence": "Cambridge Learner's Dictionary labels this distinct sense A2; 'old clothes' may refer to clothes used or owned for a long time, not necessarily aged people or objects.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/old"
+    },
+    {
+      "sense": "FORMER / FROM A PREVIOUS TIME",
+      "level": "A2",
+      "evidence": "Cambridge Learner's Dictionary labels 'used before or in the past' A2. The English Dictionary and Oxford also distinguish the former/previous sense from age.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/old"
+    },
+    {
+      "sense": "KNOWN FOR A LONG TIME (OLD FRIEND)",
+      "level": "A2",
+      "evidence": "Cambridge Learner's Dictionary labels 'an old friend' A2, meaning a person known for a long time; this is not the same as a friend who is elderly.",
+      "source": "https://dictionary.cambridge.org/dictionary/learner-english/old"
+    }
+  ],
+  "editorial_assessment": {
+    "current_shortlist_definition": "Having lived or existed for a long time.",
+    "current_shortlist_example": "My grandfather is old.",
+    "risk": "The definition and example target the A1 LIVED LONG sense, but the broad Myanmar gloss 'ဟောင်းသော၊ အသက်ကြီးသော' combines the age-of-person and old/used/former readings. Cambridge separates A1 lived-long from A2 used/owned-long and former; a reviewer should ensure the Burmese wording does not silently import those A2 senses. 'My grandfather is old' is grammatical but may sound blunt or insensitive depending on context.",
+    "candidate_definition": "Having lived for a long time; no longer young.",
+    "candidate_example": "The old woman lives near our school.",
+    "candidate_myanmar_explanation": "အသက်အရွယ် ကြီးရင့်သော (လူ/သက်ရှိကို ရည်ညွှန်းရာတွင်)",
+    "grammar_note": "The candidate uses an adjective before a singular count noun ('old woman') and a present-simple main verb ('lives'); the sentence is syntactically complete and tests the lived-long/person sense.",
+    "myanmar_caveat": "This is a provisional explanatory gloss, not a final translation. A fluent Myanmar reviewer should judge register, respectfulness, and whether 'အသက်ကြီးသော' is more natural than 'အိုသော' in the intended learner context."
+  },
+  "limitations": [
+    "Cambridge Learner's Dictionary result directly exposes item-specific A1/A2 sense labels; Cambridge general and Essential British entries corroborate sense distinctions but are not independent CEFR certifications.",
+    "Oxford entry supports age and not-young senses but the retrieved extract does not provide item-specific CEFR labels.",
+    "A1/A2 labels must remain attached to the exact sense, not transferred to all uses of the lemma.",
+    "Historical WordNet lineage has not been established.",
+    "Named-entity and homonym screening is not exhaustive.",
+    "No independent English, Myanmar, example, pronunciation or CEFR review is claimed.",
+    "This author-side evidence packet does not approve or release the entry."
+  ],
+  "approval": false,
+  "reviewer_identity": null,
+  "reviewer_signed_at": null,
+  "editorial_hold": true
+}
