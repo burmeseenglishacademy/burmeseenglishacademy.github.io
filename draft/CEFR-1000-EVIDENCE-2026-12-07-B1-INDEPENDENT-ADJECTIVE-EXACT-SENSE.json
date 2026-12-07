@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "project_scope": "USER-APPROVED CEFR-1000 ONLY; author-side research, not independent review or approval",
+  "task_id": "CEFR1000-B1-0402",
+  "headword": "independent",
+  "shortlist_level": "B1",
+  "part_of_speech": "adjective",
+  "observed_on": "2026-12-07",
+  "evidence_class": "AUTHOR_SIDE_PUBLISHER_RESEARCH_LEAD",
+  "source_observations": [
+    {
+      "publisher": "Cambridge Learner's Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/independent",
+      "accessed_on": "2026-12-07",
+      "observation": "Explicitly labels adjective sense NOT HELPED B1 (not wanting or needing anyone else to help you) and NOT RULE B2 (not controlled or ruled by anyone else)."
+    },
+    {
+      "publisher": "Cambridge English Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/independent",
+      "accessed_on": "2026-12-07",
+      "observation": "Separates NOT HELPED B1 (not taking help or money from other people), NOT RULED B2 (country not governed by another country), and NOT INFLUENCED B2 (not influenced or controlled by other people, events or things)."
+    },
+    {
+      "publisher": "Cambridge Essential British English",
+      "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/independent",
+      "accessed_on": "2026-12-07",
+      "observation": "B1 entry starts with not wanting or needing anyone else to help you; separately gives not controlled/ruled and not influenced senses without an explicit separate CEFR label in this entry."
+    },
+    {
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/independent_1",
+      "accessed_on": "2026-12-07",
+      "observation": "Separates person sense (confident and free to do things without needing help; Topic Personal qualities B1) from country sense (Topic Politics A2), and separate/not influenced sense. Topic labels are not identical to Cambridge exact-sense CEFR labels."
+    }
+  ],
+  "exact_sense_analysis": {
+    "shortlist_definition": "Not controlled by another person or organisation.",
+    "shortlist_example": "The team made an independent decision.",
+    "mismatch": "The definition selects the NOT RULED/NOT CONTROLLED meaning, and the example can naturally select NOT INFLUENCED. Cambridge labels these B2, not the B1 NOT HELPED sense.",
+    "b1_sense": "A person who can do things without needing other people to help.",
+    "b1_definition_candidate": "Able to do things for yourself without needing other people to help you.",
+    "b1_example_candidate": "Nila is independent and can travel alone.",
+    "burmese_gloss_candidate": "အခြားသူများ၏ အကူအညီကို အမြဲမလိုအပ်ဘဲ မိမိကိစ္စကို ကိုယ်တိုင်လုပ်ကိုင်နိုင်သော။",
+    "burmese_risk": "Independent does not mean never receiving help. Native Myanmar review should assess naturalness and avoid overstating absolute self-sufficiency.",
+    "cross_level_recommendation": "Do not treat the current B1 entry as evidence for the B2 political or NOT INFLUENCED senses. Independent reviewer should decide whether to retain B1 with the self-sufficiency sense, or reselect/reallocate under the project's cross-level policy. Do not duplicate the headword as an extra row without explicit manifest policy."
+  },
+  "limitations": [
+    "Publisher dictionary evidence is author-side research, not independent verification.",
+    "No reviewer identity, signature, approval, or reviewed flag is supplied.",
+    "No exhaustive historical WordNet lineage or named-entity/homonym screening is claimed.",
+    "Oxford topic tags describe topic association and are not asserted as direct equivalence to Cambridge sense-level CEFR labels."
+  ],
+  "release_effect": "NONE; shortlist unchanged; all review dimensions pending; editorial hold remains true; approval remains false"
+}
