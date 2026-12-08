@@ -1,0 +1,99 @@
+{
+  "observed_on": "2026-12-08",
+  "method": "Author-side inspection of retrieved Cambridge dictionary search excerpts; not human-independent review.",
+  "shortlist_blob": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "hold": 200
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "hold": 200
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "hold": 200
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "hold": 200
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "hold": 200
+    }
+  },
+  "findings": [
+    {
+      "word": "superfluous",
+      "url": "https://dictionary.cambridge.org/dictionary/english/superfluous",
+      "observed_level": "C2",
+      "finding": "Exact adjective sense is explicitly C2, outside approved scope. Recommend replacement pending review; do not silently reclassify.",
+      "myanmar_candidate": "လိုအပ်သည်ထက် ပိုလျှံ၍ မလိုအပ်သော",
+      "example_candidate": "Remove any superfluous information from the form.",
+      "original": {
+        "word": "superfluous",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "More than is needed and therefore unnecessary.",
+        "burmese_meaning": "လိုအပ်သည်ထက် ပိုနေ၍ မလိုအပ်သော",
+        "example_sentence": "The editor removed superfluous details from the final report.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 48,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "independent_approval": false
+    },
+    {
+      "word": "perpetuate",
+      "url": "https://dictionary.cambridge.org/dictionary/english/perpetuate",
+      "additional_url": "https://dictionary.cambridge.org/us/dictionary/learner-english/perpetuate",
+      "observed_level": null,
+      "finding": "Transitive formal verb sense matches; neither observed entry displays a CEFR label. Learner dictionary notes frequent negative context. C1 remains unsupported by these sources.",
+      "myanmar_candidate": "အခြေအနေတစ်ခုကို ဆက်လက်တည်ရှိနေစေသည်",
+      "example_candidate": "Ignoring the problem may perpetuate the cycle of debt.",
+      "original": {
+        "word": "perpetuate",
+        "level": "C1",
+        "part_of_speech": "verb",
+        "english_definition": "To cause a situation or belief to continue for a long time.",
+        "burmese_meaning": "အခြေအနေ သို့မဟုတ် ယုံကြည်ချက်တစ်ခုကို ကြာရှည်ဆက်လက်တည်ရှိစေသည်",
+        "example_sentence": "Repeating the rumour will only perpetuate the misunderstanding.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 46,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "independent_approval": false
+    }
+  ],
+  "release_status": "HOLD",
+  "limitations": "No new CI, audio, physical device or deployment evidence; canonical register unchanged."
+}
