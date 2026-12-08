@@ -1,0 +1,100 @@
+{
+  "observed_on": "2026-12-08",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "status": "AUTHOR_RESEARCH_ONLY_NOT_INDEPENDENT_APPROVAL",
+  "entries": [
+    {
+      "entry": {
+        "word": "signature",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "A person's name written in their own handwriting.",
+        "burmese_meaning": "လက်မှတ်ရေးထိုးချက်",
+        "example_sentence": "Please add your signature at the bottom of the form.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 75,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_level": "B1",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/signature",
+        "https://dictionary.cambridge.org/dictionary/learner-english/signature",
+        "https://www.collinsdictionary.com/dictionary/english/signature"
+      ],
+      "finding": "Exact current sense is labelled below C1; do not silently relevel or substitute a different sense. Preserve hold pending balanced replacement or independently reviewed swap.",
+      "candidate_myanmar": "လက်မှတ်",
+      "example_assessment": "Existing example matches the observed lower-level sense; grammar appears sound, independent review pending."
+    },
+    {
+      "entry": {
+        "word": "diverse",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Including people or things of many different types.",
+        "burmese_meaning": "အမျိုးမျိုးကွဲပြားသော",
+        "example_sentence": "The conference brought together a diverse group of researchers.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 115,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_level": "B2",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/diverse?topic=different-and-difference",
+        "https://dictionary.cambridge.org/dictionary/learner-english/diverse"
+      ],
+      "finding": "Exact current sense is labelled below C1; do not silently relevel or substitute a different sense. Preserve hold pending balanced replacement or independently reviewed swap.",
+      "candidate_myanmar": "အမျိုးအစားစုံလင်သော၊ အမျိုးမျိုးကွဲပြားသော",
+      "example_assessment": "Existing example matches the observed lower-level sense; grammar appears sound, independent review pending."
+    }
+  ],
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    }
+  },
+  "release": "BLOCKED; no independent signoff, listening, physical iPhone or deployment evidence established in this run."
+}
