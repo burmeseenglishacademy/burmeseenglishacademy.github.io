@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "observed_on": "2026-12-09",
+  "shortlist_blob": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "review_flags_true": 0
+    },
+    "A2": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "review_flags_true": 0
+    },
+    "B1": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "review_flags_true": 0
+    },
+    "B2": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "review_flags_true": 0
+    },
+    "C1": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "review_flags_true": 0
+    }
+  },
+  "unique_normalized_headwords": 1000,
+  "status": "AUTHOR_SIDE_EVIDENCE_ONLY_DO_NOT_PUBLISH",
+  "entries": [
+    {
+      "original": {
+        "word": "gradually",
+        "level": "C1",
+        "part_of_speech": "adverb",
+        "english_definition": "Slowly over a period of time rather than suddenly.",
+        "burmese_meaning": "တဖြည်းဖြည်း",
+        "example_sentence": "The water level gradually returned to normal.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 736,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+      "observed_level": "B2",
+      "url": "https://dictionary.cambridge.org/dictionary/english/gradually",
+      "sense": "Change taking place little by little over time or distance.",
+      "candidate_myanmar": "တဖြည်းဖြည်း၊ တစ်စတစ်စ",
+      "candidate_example": "The room gradually became warmer after sunrise.",
+      "disposition": "LEVEL_CONFLICT_REVIEW_REPLACEMENT_OR_BALANCED_SWAP",
+      "independent_review": false,
+      "release_approved": false
+    },
+    {
+      "original": {
+        "word": "repeatedly",
+        "level": "C1",
+        "part_of_speech": "adverb",
+        "english_definition": "Many times, often in the same way.",
+        "burmese_meaning": "အကြိမ်ကြိမ်",
+        "example_sentence": "The safety instructions were repeatedly explained to the team.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 737,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source": "Cambridge Advanced Learner's Dictionary & Thesaurus",
+      "observed_level": "C1",
+      "url": "https://dictionary.cambridge.org/dictionary/english/repeatedly?topic=continually-and-repeatedly",
+      "sense": "An action occurring again and again.",
+      "candidate_myanmar": "အကြိမ်ကြိမ်၊ ထပ်ခါထပ်ခါ",
+      "candidate_example": "The machine repeatedly stopped during the afternoon.",
+      "disposition": "SOURCE_LEVEL_MATCH_PENDING_INDEPENDENT_REVIEW",
+      "independent_review": false,
+      "release_approved": false
+    }
+  ],
+  "blockers": [
+    "Independent human signoff absent",
+    "Historical provenance not cleared",
+    "Audio generation and listening not verified",
+    "Physical iPhone and browser regression not verified",
+    "CI and hosting not refreshed",
+    "Production deployment prohibited pending gates"
+  ]
+}
