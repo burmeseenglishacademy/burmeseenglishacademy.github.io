@@ -1,0 +1,128 @@
+{
+  "observed_on": "2026-12-09",
+  "shortlist_blob": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "status": "AUTHOR_RESEARCH_ONLY_DO_NOT_PUBLISH",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    }
+  },
+  "entries": [
+    {
+      "original": {
+        "word": "salience",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "The quality of being especially noticeable or important in a particular situation.",
+        "burmese_meaning": "အခြေအနေတစ်ခုတွင် အထူးထင်ရှားပြီး အရေးပါနေမှု",
+        "example_sentence": "The salience of safety concerns increased after the accident.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 49,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/salience",
+      "source_observation": "Cambridge English dictionary entry, uncountable noun; no explicit CEFR label observed in retrieved text",
+      "cefr_status": "UNSUBSTANTIATED",
+      "sense_note": "Importance or relevance to the matter at hand; the existing definition's noticeability is broader than the retrieved primary sense.",
+      "proposed_myanmar": "ဆွေးနွေးနေသည့် အကြောင်းအရာနှင့် သက်ဆိုင်အရေးပါမှု",
+      "original_example_candidate": "The report explains the salience of housing costs in the election.",
+      "independent_review": false
+    },
+    {
+      "original": {
+        "word": "adulation",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "Excessive praise or admiration directed towards someone.",
+        "burmese_meaning": "တစ်စုံတစ်ဦးကို အလွန်အကျွံ ချီးမွမ်းလေးစားခြင်း",
+        "example_sentence": "The singer found the constant adulation difficult to handle.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+        "source_index": 27,
+        "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/adulation",
+      "source_observation": "Cambridge English dictionary entry, uncountable noun; no explicit CEFR label observed in retrieved text",
+      "cefr_status": "UNSUBSTANTIATED",
+      "sense_note": "Intense admiration or praise, often undeserved; retain the negative nuance.",
+      "proposed_myanmar": "အထင်ကြီးလေးစားမှုနှင့် အလွန်အကျွံ ချီးကျူးမှု",
+      "original_example_candidate": "The actor grew uncomfortable with the adulation of his fans.",
+      "independent_review": false
+    },
+    {
+      "original": {
+        "word": "alacrity",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "Cheerful willingness and speed in doing something.",
+        "burmese_meaning": "အလုပ်တစ်ခုကို စိတ်အားထက်သန်ပျော်ရွှင်စွာနှင့် လျင်မြန်စွာ ဆောင်ရွက်လိုစိတ်",
+        "example_sentence": "The volunteers responded with alacrity when help was requested.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH59.json",
+        "source_index": 29,
+        "source_blob_sha": "228c772697e4879f6b8a30f85709d188a1df266c",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/alacrity",
+      "source_observation": "Cambridge English dictionary entry, uncountable noun; no explicit CEFR label observed in retrieved text",
+      "cefr_status": "UNSUBSTANTIATED",
+      "sense_note": "Promptness combined with eagerness; formal uncountable noun, commonly with alacrity.",
+      "proposed_myanmar": "စိတ်အားထက်သန်စွာ လျင်မြန်စွာ ဆောင်ရွက်မှု",
+      "original_example_candidate": "The team accepted the challenge with alacrity.",
+      "independent_review": false
+    }
+  ],
+  "blockers": "Independent review, historical provenance, audio generation/listening, physical iPhone, CI and production gates not verified by this packet."
+}
