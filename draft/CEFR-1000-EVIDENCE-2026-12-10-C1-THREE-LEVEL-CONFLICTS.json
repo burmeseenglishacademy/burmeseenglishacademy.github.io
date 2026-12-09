@@ -1,0 +1,139 @@
+{
+  "observed_on": "2026-12-10",
+  "status": "EDITORIAL_RESEARCH_ONLY_DO_NOT_PUBLISH",
+  "shortlist_blob": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200
+    },
+    "A2": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200
+    },
+    "B1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200
+    },
+    "B2": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200
+    },
+    "C1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200
+    }
+  },
+  "unique_normalized_headwords": 1000,
+  "findings": [
+    {
+      "original": {
+        "word": "identical",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Exactly the same in every detail.",
+        "burmese_meaning": "လုံးဝတူညီသော",
+        "example_sentence": "The two documents looked identical, but one had a missing signature.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 462,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/identical",
+      "source_publisher": "Cambridge Dictionary",
+      "observed_cefr": "B2",
+      "sense_alignment": "Source label applies to the intended sense in the existing definition and example; conflicts with C1.",
+      "proposed_myanmar": "ထပ်တူကျသော၊ လုံးဝတူညီသော",
+      "proposed_original_example": "Both boxes contain identical sets of tools.",
+      "action": "Hold; consider balanced reassignment or replacement after independent review. No canonical change.",
+      "independent_review": false
+    },
+    {
+      "original": {
+        "word": "deliberately",
+        "level": "C1",
+        "part_of_speech": "adverb",
+        "english_definition": "In a way that is planned or intentional.",
+        "burmese_meaning": "ရည်ရွယ်ချက်ရှိရှိ၊ တမင်တကာ",
+        "example_sentence": "She deliberately left extra time for questions.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 654,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/deliberately",
+      "source_publisher": "Cambridge Dictionary",
+      "observed_cefr": "B2",
+      "sense_alignment": "Source label applies to the intended sense in the existing definition and example; conflicts with C1.",
+      "proposed_myanmar": "ရည်ရွယ်ချက်ရှိရှိ၊ တမင်တကာ",
+      "proposed_original_example": "The designer deliberately left space for a larger screen.",
+      "action": "Hold; consider balanced reassignment or replacement after independent review. No canonical change.",
+      "independent_review": false
+    },
+    {
+      "original": {
+        "word": "unexpected",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Not anticipated or predicted.",
+        "burmese_meaning": "မမျှော်လင့်ထားသော",
+        "example_sentence": "An unexpected power failure interrupted the experiment.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 738,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/unexpected",
+      "source_publisher": "Cambridge Dictionary",
+      "observed_cefr": "B1",
+      "sense_alignment": "Source label applies to the intended sense in the existing definition and example; conflicts with C1.",
+      "proposed_myanmar": "မမျှော်လင့်ထားသော၊ မထင်မှတ်ထားသော",
+      "proposed_original_example": "An unexpected delay forced us to change our plans.",
+      "action": "Hold; consider balanced reassignment or replacement after independent review. No canonical change.",
+      "independent_review": false
+    }
+  ],
+  "blockers": [
+    "Independent English, Myanmar, example and CEFR review",
+    "Historical provenance reconciliation",
+    "Actual audio generation and listening",
+    "Physical iPhone Safari evidence",
+    "Hosting and production verification",
+    "Fresh CI not inspected in this run"
+  ]
+}
