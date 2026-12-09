@@ -1,0 +1,108 @@
+{
+  "status": "EDITORIAL_EVIDENCE_ONLY",
+  "shortlist_blob": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    }
+  },
+  "unique_normalized_headwords": 1000,
+  "entries": [
+    {
+      "original": {
+        "word": "popularity",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "The condition of being liked by many people.",
+        "burmese_meaning": "လူကြိုက်များမှု",
+        "example_sentence": "The programme grew in popularity.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 156,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/popularity",
+      "observed_on": "2026-12-09",
+      "source": "Cambridge Learner's Dictionary",
+      "observed_cefr": "B2",
+      "sense_match": true,
+      "disposition": "C1 conflict; retain hold; balanced replacement or reassignment subject to independent review",
+      "proposed_myanmar": "လူကြိုက်များမှု",
+      "proposed_original_example": "The popularity of the local market grew after it extended its opening hours.",
+      "independent_review": false
+    },
+    {
+      "original": {
+        "word": "continuous",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Happening or existing without interruption.",
+        "burmese_meaning": "မပြတ်မတောက်ဖြစ်သော၊ အဆက်မပြတ်သော",
+        "example_sentence": "The machine requires continuous monitoring during the test.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 340,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/continuous",
+      "observed_on": "2026-12-09",
+      "source": "Cambridge Learner's Dictionary",
+      "observed_cefr": "B2",
+      "sense_match": true,
+      "disposition": "C1 conflict; retain hold; balanced replacement or reassignment subject to independent review",
+      "proposed_myanmar": "အဆက်မပြတ်ဖြစ်နေသော",
+      "proposed_original_example": "The machine requires a continuous supply of clean water.",
+      "independent_review": false
+    }
+  ],
+  "blockers": [
+    "Independent human review",
+    "Audio generation and listening signoff",
+    "Physical iPhone Safari QA",
+    "CI and hosting verification",
+    "Production deployment verification"
+  ],
+  "limitations": "No canonical register or shortlist changes; CI not checked in this packet."
+}
