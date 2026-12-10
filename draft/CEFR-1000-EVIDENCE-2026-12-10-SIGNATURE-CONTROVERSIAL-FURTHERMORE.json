@@ -1,0 +1,143 @@
+{
+  "observed_on": "2026-12-10",
+  "status": "RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "shortlist_blob": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "A2": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "B1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "B2": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "C1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    }
+  },
+  "unique_normalized_headwords": 1000,
+  "findings": [
+    {
+      "original": {
+        "word": "signature",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "A person's name written in their own handwriting.",
+        "burmese_meaning": "လက်မှတ်ရေးထိုးချက်",
+        "example_sentence": "Please add your signature at the bottom of the form.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 75,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_level": "B1",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/signature",
+      "publisher": "Cambridge Dictionary",
+      "observation": "Explicit CEFR label for matching intended sense in retrieved dictionary text; conflicts with C1 assignment.",
+      "proposal": {
+        "english_definition": "A person's handwritten name used to identify them or confirm agreement.",
+        "burmese_meaning": "လက်မှတ်၊ မိမိအမည်ကို ကိုယ်တိုင်ရေးထိုးထားသည့် အမှတ်အသား",
+        "example_sentence": "The receptionist checked my signature on the form."
+      },
+      "disposition": "Hold; independently review and balance replacement or reassignment without changing level totals."
+    },
+    {
+      "original": {
+        "word": "controversial",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Causing strong disagreement among people.",
+        "burmese_meaning": "အငြင်းပွားဖွယ်ဖြစ်သော",
+        "example_sentence": "The proposal remains controversial.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 273,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_level": "B2",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/controversial",
+      "publisher": "Cambridge Dictionary",
+      "observation": "Explicit CEFR label for matching intended sense in retrieved dictionary text; conflicts with C1 assignment.",
+      "proposal": {
+        "english_definition": "Likely to provoke disagreement among people.",
+        "burmese_meaning": "အငြင်းပွားမှု ဖြစ်စေသော",
+        "example_sentence": "The council postponed its controversial plan to close the library."
+      },
+      "disposition": "Hold; independently review and balance replacement or reassignment without changing level totals."
+    },
+    {
+      "original": {
+        "word": "furthermore",
+        "level": "C1",
+        "part_of_speech": "adverb",
+        "english_definition": "Used to add another reason or piece of information.",
+        "burmese_meaning": "ထို့အပြင်",
+        "example_sentence": "The plan is costly; furthermore, it will take months to finish.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 278,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_level": "B2",
+      "url": "https://dictionary.cambridge.org/dictionary/english/furthermore",
+      "publisher": "Cambridge Dictionary",
+      "observation": "Explicit CEFR label for matching intended sense in retrieved dictionary text; conflicts with C1 assignment.",
+      "proposal": {
+        "english_definition": "Used formally to introduce an additional supporting point.",
+        "burmese_meaning": "ထို့ပြင်၊ ထို့အပြင်",
+        "example_sentence": "The new system saves time. Furthermore, it reduces waste."
+      },
+      "disposition": "Hold; independently review and balance replacement or reassignment without changing level totals."
+    }
+  ],
+  "limitations": "Historical source blobs not revalidated; no independent human review, audio listening, physical iPhone or fresh CI evidence. No canonical changes. Source observations are not approval."
+}
