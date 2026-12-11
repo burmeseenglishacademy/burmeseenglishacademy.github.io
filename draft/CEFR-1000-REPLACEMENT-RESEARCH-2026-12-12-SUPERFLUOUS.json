@@ -1,0 +1,96 @@
+{
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_DO_NOT_PUBLISH",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200
+    }
+  },
+  "original_entry": {
+    "word": "superfluous",
+    "level": "C1",
+    "part_of_speech": "adjective",
+    "english_definition": "More than is needed and therefore unnecessary.",
+    "burmese_meaning": "လိုအပ်သည်ထက် ပိုနေ၍ မလိုအပ်သော",
+    "example_sentence": "The editor removed superfluous details from the final report.",
+    "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+    "source_index": 48,
+    "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+    "editorial_hold": true,
+    "reviewed_english": false,
+    "reviewed_burmese": false,
+    "reviewed_example": false,
+    "reviewed_level": false,
+    "reviewed_pronunciation": false,
+    "release_approved": false,
+    "source_english": "",
+    "source_burmese": "",
+    "source_level": "",
+    "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+  },
+  "candidates": [
+    {
+      "word": "excessive",
+      "part_of_speech": "adjective",
+      "english_definition": "Greater in amount or degree than is reasonable.",
+      "burmese_meaning": "သင့်တော်သည့် ပမာဏထက် လွန်ကဲသော",
+      "example_sentence": "The council received complaints about excessive noise at night.",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/excessive?topic=too-much-and-unnecessary",
+      "observed_level": "C1",
+      "observed_on": "2026-12-12",
+      "source_method": "Cambridge dictionary search result text",
+      "existing_shortlist_matches": [],
+      "independent_review": false
+    },
+    {
+      "word": "unnecessarily",
+      "part_of_speech": "adverb",
+      "english_definition": "In a manner that serves no necessary purpose.",
+      "burmese_meaning": "မလိုအပ်ဘဲ၊ အကြောင်းမရှိဘဲ",
+      "example_sentence": "The extra approval step delayed the shipment unnecessarily.",
+      "url": "https://dictionary.cambridge.org/dictionary/english/unnecessarily",
+      "observed_level": "C1",
+      "observed_on": "2026-12-12",
+      "source_method": "Cambridge dictionary search result text",
+      "existing_shortlist_matches": [],
+      "independent_review": false
+    },
+    {
+      "word": "redundancy",
+      "part_of_speech": "noun",
+      "english_definition": "Loss of employment because the employer no longer requires the job.",
+      "burmese_meaning": "အလုပ်ရှင်က အလုပ်နေရာကို မလိုအပ်တော့သဖြင့် အလုပ်ဆုံးရှုံးရခြင်း",
+      "example_sentence": "Several employees faced redundancy after the factory closed.",
+      "url": "https://dictionary.cambridge.org/dictionary/english/redundancy?topic=too-much-and-unnecessary",
+      "note": "C1 applies to UK employment sense, not the unnecessary repetition sense.",
+      "observed_level": "C1",
+      "observed_on": "2026-12-12",
+      "source_method": "Cambridge dictionary search result text",
+      "existing_shortlist_matches": [],
+      "independent_review": false
+    }
+  ],
+  "decision": "No substitution. Prefer an unused adjective if available; other candidates change part of speech or topic. Independent review and historical exclusion checks required. No audio, physical device, CI or production verification in this run."
+}
