@@ -1,0 +1,143 @@
+{
+  "scope": 1000,
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "observed_on": "2026-12-13",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW_DO_NOT_PUBLISH",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "A2": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "B1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "B2": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    },
+    "C1": {
+      "written": 200,
+      "release_approved": 0,
+      "held": 200,
+      "all_review_flags_true": 0
+    }
+  },
+  "entries": [
+    {
+      "original": {
+        "word": "signature",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "A person's name written in their own handwriting.",
+        "burmese_meaning": "လက်မှတ်ရေးထိုးချက်",
+        "example_sentence": "Please add your signature at the bottom of the form.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 75,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_cefr": "B1",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/english/signature",
+      "observed_on": "2026-12-13",
+      "source_sense": "NAME, countable noun",
+      "proposed_definition": "A name written by its owner to identify themselves or indicate agreement.",
+      "proposed_myanmar": "လက်မှတ်၊ ကိုယ်တိုင်ရေးထိုးထားသော အမည်",
+      "proposed_example": "Your signature is required on the consent form.",
+      "decision": "Hold C1 assignment; independent reviewer must reconcile exact sense and select a replacement or balanced swap without duplicates."
+    },
+    {
+      "original": {
+        "word": "diverse",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Including people or things of many different types.",
+        "burmese_meaning": "အမျိုးမျိုးကွဲပြားသော",
+        "example_sentence": "The conference brought together a diverse group of researchers.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 115,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_cefr": "B2",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/diverse",
+      "observed_on": "2026-12-13",
+      "source_sense": "adjective, variety of types",
+      "proposed_definition": "Made up of a variety of different kinds of people or things.",
+      "proposed_myanmar": "အမျိုးအစားစုံလင်သော",
+      "proposed_example": "The library serves a diverse community.",
+      "decision": "Hold C1 assignment; independent reviewer must reconcile exact sense and select a replacement or balanced swap without duplicates."
+    },
+    {
+      "original": {
+        "word": "popularity",
+        "level": "C1",
+        "part_of_speech": "noun",
+        "english_definition": "The condition of being liked by many people.",
+        "burmese_meaning": "လူကြိုက်များမှု",
+        "example_sentence": "The programme grew in popularity.",
+        "source_path": "draft/A2-C1-EDITORIAL-STARTER.json",
+        "source_index": 156,
+        "source_blob_sha": "b04dd85db5cfae131c25aa4c73109778991b6fdc",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_cefr": "B2",
+      "source_url": "https://dictionary.cambridge.org/us/dictionary/english/popularity",
+      "observed_on": "2026-12-13",
+      "source_sense": "uncountable noun, being widely liked",
+      "proposed_definition": "The extent to which people like or support someone or something.",
+      "proposed_myanmar": "လူကြိုက်များမှု",
+      "proposed_example": "The new bus service gained popularity among commuters.",
+      "decision": "Hold C1 assignment; independent reviewer must reconcile exact sense and select a replacement or balanced swap without duplicates."
+    }
+  ],
+  "blockers": [
+    "Independent human signoff absent",
+    "Audio listening and physical iPhone Safari unverified",
+    "Historical provenance and CI failures not repaired or freshly checked in this run",
+    "Hosting and production deployment unverified"
+  ],
+  "canonical_changes": false
+}
