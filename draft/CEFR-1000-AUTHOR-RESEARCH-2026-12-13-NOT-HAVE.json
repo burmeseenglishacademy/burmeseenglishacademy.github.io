@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-13",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW",
+  "shortlist_blob": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "fully_reviewed_flags": 0
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "fully_reviewed_flags": 0
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "fully_reviewed_flags": 0
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "fully_reviewed_flags": 0
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "fully_reviewed_flags": 0
+    }
+  },
+  "entries": [
+    {
+      "original": {
+        "word": "not",
+        "level": "A1",
+        "part_of_speech": "adverb",
+        "english_definition": "Used to make a statement negative.",
+        "burmese_meaning": "မ၊ မဟုတ်",
+        "example_sentence": "I am not tired.",
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 34,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/not?topic=yes-no-and-not",
+      "observed_level": "A1",
+      "observation": "Adverb, negation following be or auxiliary/modal verbs; short replies after hope are separately A2.",
+      "proposed_definition": "Used after be or a helping verb to make a statement negative.",
+      "proposed_myanmar": "မ…ဘူး၊ မဟုတ်ဘူး (အငြင်းဝါကျဖွဲ့ရာတွင် သုံးသည်)",
+      "proposed_example": "The shop is not open today."
+    },
+    {
+      "original": {
+        "word": "have",
+        "level": "A1",
+        "part_of_speech": "verb",
+        "english_definition": "To own or possess something.",
+        "burmese_meaning": "ရှိသည်၊ ပိုင်ဆိုင်သည်",
+        "example_sentence": "I have two sisters.",
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 33,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/learner-english/have",
+      "observed_level": "A1",
+      "observation": "OWN sense explicitly A1; HOLD sense B1. Existing example describes family relationship rather than ownership; replace for tighter sense alignment.",
+      "proposed_definition": "To own something.",
+      "proposed_myanmar": "ပိုင်ဆိုင်သည်၊ ကိုယ်ပိုင်ရှိသည်",
+      "proposed_example": "I have a blue bicycle."
+    }
+  ],
+  "limitations": "Fresh search excerpts observed 2026-12-13; not a historical observation-date repair. No canonical flags changed. Central provenance reconciliation and fresh CI logs not completed. Human review, audio generation/listening, physical iPhone, hosting and deployment remain blocked."
+}
