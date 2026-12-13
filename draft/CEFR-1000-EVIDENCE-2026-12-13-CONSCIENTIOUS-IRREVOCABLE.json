@@ -1,0 +1,106 @@
+{
+  "observed_on": "2026-12-13",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_DO_NOT_PUBLISH",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "all_review_flags_true": 0
+    },
+    "A2": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "all_review_flags_true": 0
+    },
+    "B1": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "all_review_flags_true": 0
+    },
+    "B2": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "all_review_flags_true": 0
+    },
+    "C1": {
+      "written": 200,
+      "held": 200,
+      "release_approved": 0,
+      "all_review_flags_true": 0
+    }
+  },
+  "limitations": "No independent signoff, CI rerun or listening/device/hosting verification performed. No canonical edits. Separate evidence packet pending central register reconciliation.",
+  "entries": [
+    {
+      "original": {
+        "word": "conscientious",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Careful to do work thoroughly and responsibly.",
+        "burmese_meaning": "အလုပ်ကို တာဝန်သိစွာ အသေးစိတ် ဂရုတစိုက် ဆောင်ရွက်သော",
+        "example_sentence": "A conscientious inspector records even small defects in the report.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 29,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/conscientious?q=Conscientious",
+      "observed_cefr": "C1",
+      "observation": "Work-related diligence sense explicitly labelled C1; responsibility nuance also supported by American dictionary section.",
+      "proposed": {
+        "english_definition": "Taking care and making a serious effort to do work well.",
+        "burmese_meaning": "အလုပ်ကို တာဝန်ကျေပွန်အောင် စေ့စေ့စပ်စပ် ကြိုးစားလုပ်ကိုင်သော",
+        "example_sentence": "A conscientious technician checks every connection before starting the machine."
+      },
+      "editorial_hold": true
+    },
+    {
+      "original": {
+        "word": "irrevocable",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Impossible to change, cancel or take back.",
+        "burmese_meaning": "ပြန်လည်ပြောင်းလဲ၊ ပယ်ဖျက် သို့မဟုတ် ရုပ်သိမ်း၍ မရနိုင်သော",
+        "example_sentence": "The agreement becomes irrevocable after the final deadline.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 43,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/irrevocable",
+      "observed_cefr": null,
+      "observation": "Decision sense supported; no explicit CEFR label observed. Do not infer from irreversible.",
+      "proposed": {
+        "english_definition": "Unable to be reversed or withdrawn, especially a decision.",
+        "burmese_meaning": "ပြန်လည်ပြောင်းလဲ၍ဖြစ်စေ၊ ရုပ်သိမ်း၍ဖြစ်စေ မရနိုင်သော",
+        "example_sentence": "The board understood that its decision would be irrevocable."
+      },
+      "editorial_hold": true
+    }
+  ]
+}
