@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "scope": 1000,
+  "observed_on": "2026-12-13",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_DO_NOT_PUBLISH",
+  "disclaimer": "No independent English, Myanmar, example, CEFR or pronunciation review. No explicit CEFR label observed in retrieved extracts. Proposed text only; no canonical changes.",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "held": 200,
+      "approved": 0,
+      "any_review_flag": 0
+    },
+    "A2": {
+      "written": 200,
+      "held": 200,
+      "approved": 0,
+      "any_review_flag": 0
+    },
+    "B1": {
+      "written": 200,
+      "held": 200,
+      "approved": 0,
+      "any_review_flag": 0
+    },
+    "B2": {
+      "written": 200,
+      "held": 200,
+      "approved": 0,
+      "any_review_flag": 0
+    },
+    "C1": {
+      "written": 200,
+      "held": 200,
+      "approved": 0,
+      "any_review_flag": 0
+    }
+  },
+  "normalized_unique_headwords": 1000,
+  "entries": [
+    {
+      "original": {
+        "word": "irrevocable",
+        "level": "C1",
+        "part_of_speech": "adjective",
+        "english_definition": "Impossible to change, cancel or take back.",
+        "burmese_meaning": "ပြန်လည်ပြောင်းလဲ၊ ပယ်ဖျက် သို့မဟုတ် ရုပ်သိမ်း၍ မရနိုင်သော",
+        "example_sentence": "The agreement becomes irrevocable after the final deadline.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 43,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/irrevocable",
+      "observed_on": "2026-12-13",
+      "observation_method": "Retrieved Cambridge dictionary search extract",
+      "cefr_label_observed": null,
+      "semantic_note": "Adjective; decision/commitment sense; do not transfer the C2 label of irreversible.",
+      "proposed": {
+        "english_definition": "A decision or commitment that cannot be reversed or withdrawn.",
+        "burmese_meaning": "ပြန်လည်ပြောင်းလဲ၍ဖြစ်စေ၊ ရုပ်သိမ်း၍ဖြစ်စေ မရနိုင်သော",
+        "example_sentence": "Once the appeal period ends, the decision is irrevocable."
+      },
+      "independent_review": false,
+      "release_approved": false,
+      "editorial_hold": true
+    },
+    {
+      "original": {
+        "word": "misconstrue",
+        "level": "C1",
+        "part_of_speech": "verb",
+        "english_definition": "To understand someone's words or actions in the wrong way.",
+        "burmese_meaning": "တစ်စုံတစ်ဦး၏ စကား သို့မဟုတ် လုပ်ရပ်ကို အဓိပ္ပာယ်လွဲမှားစွာ နားလည်သည်",
+        "example_sentence": "Please do not misconstrue my question as criticism of your work.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 44,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/misconstrue",
+      "observed_on": "2026-12-13",
+      "observation_method": "Retrieved Cambridge dictionary search extract",
+      "cefr_label_observed": null,
+      "semantic_note": "Formal transitive verb; misconstrue X as Y.",
+      "proposed": {
+        "english_definition": "To interpret the meaning or purpose of someone's words or behaviour incorrectly.",
+        "burmese_meaning": "သူတစ်ပါး၏ စကား သို့မဟုတ် အပြုအမူ၏ ဆိုလိုရင်းကို လွဲမှားစွာ နားလည်သည်",
+        "example_sentence": "Please do not misconstrue her silence as agreement."
+      },
+      "independent_review": false,
+      "release_approved": false,
+      "editorial_hold": true
+    },
+    {
+      "original": {
+        "word": "obfuscate",
+        "level": "C1",
+        "part_of_speech": "verb",
+        "english_definition": "To make information deliberately difficult to understand.",
+        "burmese_meaning": "သတင်းအချက်အလက်ကို ရည်ရွယ်ချက်ရှိရှိ နားလည်ရခက်အောင် ရှုပ်ထွေးစေသည်",
+        "example_sentence": "Technical jargon can obfuscate the real reasons for a delay.",
+        "source_path": "draft/A2-C1-SOURCE-RECOVERY-EDITORIAL-BATCH58.json",
+        "source_index": 45,
+        "source_blob_sha": "da7df62123acfac89a0acedad4652ec499c7ed3d",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/obfuscate",
+      "observed_on": "2026-12-13",
+      "observation_method": "Retrieved Cambridge dictionary search extract",
+      "cefr_label_observed": null,
+      "semantic_note": "Formal verb; intentionality is typical, not obligatory; exclude computing and privacy senses.",
+      "proposed": {
+        "english_definition": "To make a matter harder to understand, often on purpose.",
+        "burmese_meaning": "အကြောင်းအရာတစ်ခုကို နားလည်ရခက်အောင် ရှုပ်ထွေးစေသည် (အထူးသဖြင့် တမင်တကာ)",
+        "example_sentence": "The lengthy explanation only served to obfuscate the issue."
+      },
+      "independent_review": false,
+      "release_approved": false,
+      "editorial_hold": true
+    }
+  ],
+  "blockers": [
+    "CEFR evidence and independent human signoff",
+    "Provenance reconciliation and current CI conclusions not verified in this run",
+    "Final audio generation and real listening",
+    "Physical iPhone Safari and browser regression",
+    "Hosting limits and production deployment verification"
+  ],
+  "production_changes": false
+}
