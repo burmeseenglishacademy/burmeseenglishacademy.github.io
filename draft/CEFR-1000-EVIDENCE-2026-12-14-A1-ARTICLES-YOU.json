@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "observed_on": "2026-12-14",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_INDEPENDENT_REVIEW_PENDING",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "entries": [
+    {
+      "word": "a",
+      "level": "A1",
+      "source_path": "draft/A1-EDITORIAL-STARTER.json",
+      "source_index": 0,
+      "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/a?topic=letters-of-alphabets",
+      "observed_on": "2026-12-14",
+      "observed_cefr": "A1",
+      "sense": "NOT PARTICULAR",
+      "proposed": {
+        "english_definition": "An indefinite article before a singular countable noun when no particular person or thing is identified.",
+        "burmese_meaning": "သီးခြားသတ်မှတ်မထားသော လူတစ်ယောက် သို့မဟုတ် အရာတစ်ခုကို ဖော်ပြရာတွင် သုံးသည်။",
+        "example_sentence": "There is a cup on my desk."
+      },
+      "note": "Use before a consonant sound; not necessarily a consonant letter.",
+      "editorial_hold": true,
+      "independent_approval": false
+    },
+    {
+      "word": "an",
+      "level": "A1",
+      "source_path": "draft/A1-EDITORIAL-STARTER.json",
+      "source_index": 1,
+      "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/an",
+      "observed_on": "2026-12-14",
+      "observed_cefr": "A1",
+      "sense": "indefinite article",
+      "proposed": {
+        "english_definition": "The form of the indefinite article used before a vowel sound.",
+        "burmese_meaning": "သရသံဖြင့် စသော စကားလုံးရှေ့တွင် a အစား သုံးသည်။",
+        "example_sentence": "He has an umbrella in his bag."
+      },
+      "note": "Sound, not spelling, determines choice; article is a subtype of determiner.",
+      "editorial_hold": true,
+      "independent_approval": false
+    },
+    {
+      "word": "you",
+      "level": "A1",
+      "source_path": "draft/A1-EDITORIAL-STARTER.json",
+      "source_index": 4,
+      "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/you",
+      "observed_on": "2026-12-14",
+      "observed_cefr": "A1",
+      "sense": "PERSON/PEOPLE ADDRESSED",
+      "proposed": {
+        "english_definition": "Refers to one or more people being addressed in speech or writing.",
+        "burmese_meaning": "သင်၊ သင်တို့၊ မင်း၊ မင်းတို့ (ပြောဆိုရေးသားရာတွင် တစ်ဖက်လူကို ရည်ညွှန်းသည်)",
+        "example_sentence": "You can sit next to me, May."
+      },
+      "note": "Generic people-in-general sense is explicitly A2, excluded here; Myanmar pronoun choice depends on relationship and politeness.",
+      "editorial_hold": true,
+      "independent_approval": false
+    }
+  ],
+  "grammar_source": "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+  "limitations": "Author-side evidence only; no independent signoff, no canonical changes, no audio or release approval. a/an are distinct surface forms of one article; independent curriculum reviewer must decide whether both qualify under deduplication policy."
+}
