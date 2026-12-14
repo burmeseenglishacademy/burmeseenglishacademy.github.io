@@ -1,0 +1,115 @@
+{
+  "observed_on": "2026-12-14",
+  "status": "AUTHOR_SIDE_RESEARCH_ONLY_NOT_INDEPENDENT_REVIEW_DO_NOT_PUBLISH",
+  "shortlist_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_text_review_flags": 0
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_text_review_flags": 0
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_text_review_flags": 0
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_text_review_flags": 0
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_text_review_flags": 0
+    }
+  },
+  "unique_casefolded_headwords": 1000,
+  "entries": [
+    {
+      "word": "not",
+      "url": "https://dictionary.cambridge.org/dictionary/english/not?topic=yes-no-and-not",
+      "sense": "Negation following be or an auxiliary/modal verb; A1 explicitly shown. Short replies such as hope not are separately A2.",
+      "english": "Used after a verb such as be or can to say that something is not true or does not happen.",
+      "myanmar": "မ…ဘူး၊ မ…ပါ (အငြင်းဝါကျ ဖွဲ့ရာတွင် သုံးသည်)",
+      "example": "The door is not open.",
+      "example_myanmar": "တံခါးက ဖွင့်မထားဘူး။",
+      "note": "Existing example matches the A1 sense; missing URL can be reconciled using this new dated observation, not backdated.",
+      "original": {
+        "word": "not",
+        "level": "A1",
+        "part_of_speech": "adverb",
+        "english_definition": "Used to make a statement negative.",
+        "burmese_meaning": "မ၊ မဟုတ်",
+        "example_sentence": "I am not tired.",
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 34,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_cefr": "A1",
+      "independent_approval": false
+    },
+    {
+      "word": "i",
+      "url": "https://dictionary.cambridge.org/dictionary/english/i",
+      "sense": "Personal subject pronoun I explicitly A1; exclude alphabet and Roman numeral senses.",
+      "english": "The word you use as the subject when speaking or writing about yourself.",
+      "myanmar": "ကျွန်တော်၊ ကျွန်မ၊ ငါ (မိမိကိုယ်ကို ဝါကျ၏ ကတ္တားအဖြစ် ရည်ညွှန်းရာတွင် သုံးသည်)",
+      "example": "I live near the school.",
+      "example_myanmar": "ကျွန်တော် ကျောင်းနားမှာ နေတယ်။",
+      "note": "Display and audio input must use uppercase I; retain lowercase internal deduplication key if required by schema.",
+      "original": {
+        "word": "i",
+        "level": "A1",
+        "part_of_speech": "pronoun",
+        "english_definition": "The person who is speaking or writing.",
+        "burmese_meaning": "ကျွန်တော်၊ ကျွန်မ (မိမိကိုယ်ကို ရည်ညွှန်းသောစကား)",
+        "example_sentence": "I am a student.",
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 3,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "observed_cefr": "A1",
+      "independent_approval": false
+    }
+  ],
+  "blockers": [
+    "Central provenance/register reconciliation not completed; historical observations not reconstructed.",
+    "Current CI conclusions not verified in this run.",
+    "Independent English, Myanmar, example and CEFR signoff missing.",
+    "Final audio generation and real listening, physical iPhone Safari, hosting and deployment not verified."
+  ],
+  "production_changes": false
+}
