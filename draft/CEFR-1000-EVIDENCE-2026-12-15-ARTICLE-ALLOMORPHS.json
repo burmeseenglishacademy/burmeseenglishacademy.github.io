@@ -1,0 +1,149 @@
+{
+  "observed_on": "2026-12-15",
+  "scope": "Author-side research only; no independent review or release approval.",
+  "manifest_blob_sha": "475e68ae17ab97bd937e73e5ce4794e0dcd76551",
+  "counts": {
+    "A1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_review_flags": 0
+    },
+    "A2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_review_flags": 0
+    },
+    "B1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_review_flags": 0
+    },
+    "B2": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_review_flags": 0
+    },
+    "C1": {
+      "written": 200,
+      "approved": 0,
+      "held": 200,
+      "all_review_flags": 0
+    }
+  },
+  "normalized_unique_headwords": 1000,
+  "sources": [
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an",
+      "observation": "Supports article usage, sound-conditioned forms and countability."
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+      "observation": "A1–A2 grammar lesson supports basic article usage; does not establish exact A1 lexical classification."
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/abs/grammar-for-english-language-teachers/articles/46602560504BC46DD02D7D2CB51A7125",
+      "observation": "Treats a and an as two forms of one article, raising a manifest deduplication policy question."
+    }
+  ],
+  "entries": [
+    {
+      "original": {
+        "word": "a",
+        "level": "A1",
+        "part_of_speech": "article",
+        "english_definition": "Used before one person or thing when it is not specified.",
+        "burmese_meaning": "တစ်ခု၊ တစ်ယောက် (မသတ်မှတ်ရသေးသော)",
+        "example_sentence": "I have a book.",
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 0,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "proposal": {
+        "english_definition": "Used before a singular countable noun phrase when no particular member is specified and the next sound is a consonant.",
+        "burmese_meaning": "သီးခြားမသတ်မှတ်ထားသော လူ သို့မဟုတ် အရာတစ်ခုကို ညွှန်းရာတွင် ဗျည်းသံဖြင့် စသော နာမ်စုရှေ့၌ သုံးသည်။",
+        "example_sentence": "I need a pencil."
+      },
+      "cefr_status": "A1 plausible; exact lexical classification not established",
+      "decision": "HOLD"
+    },
+    {
+      "original": {
+        "word": "an",
+        "level": "A1",
+        "part_of_speech": "article",
+        "english_definition": "Used before one person or thing when the next word starts with a vowel sound.",
+        "burmese_meaning": "တစ်ခု၊ တစ်ယောက် (သရသံဖြင့်စသော စကားလုံးရှေ့တွင်)",
+        "example_sentence": "She has an apple.",
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 1,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "proposal": {
+        "english_definition": "The form of the indefinite article used when the next sound is a vowel.",
+        "burmese_meaning": "သီးခြားမသတ်မှတ်ထားသော လူ သို့မဟုတ် အရာတစ်ခုကို ညွှန်းရာတွင် သရသံဖြင့် စသော နာမ်စုရှေ့၌ သုံးသည်။",
+        "example_sentence": "He is an artist."
+      },
+      "cefr_status": "A1 plausible; exact lexical classification not established",
+      "decision": "HOLD"
+    },
+    {
+      "original": {
+        "word": "the",
+        "level": "A1",
+        "part_of_speech": "article",
+        "english_definition": "Used to refer to a particular person or thing.",
+        "burmese_meaning": "အတိအကျသတ်မှတ်ထားသော အရာကို ညွှန်းသည့်စကား",
+        "example_sentence": "The book is on the table.",
+        "source_path": "draft/A1-EDITORIAL-STARTER.json",
+        "source_index": 6,
+        "source_blob_sha": "ff1e93f60828ef2f94c9146522ce94075183b0ae",
+        "editorial_hold": true,
+        "reviewed_english": false,
+        "reviewed_burmese": false,
+        "reviewed_example": false,
+        "reviewed_level": false,
+        "reviewed_pronunciation": false,
+        "release_approved": false,
+        "source_english": "",
+        "source_burmese": "",
+        "source_level": "",
+        "status": "PROVISIONAL_SHORTLIST_INDEPENDENT_REVIEW_PENDING"
+      },
+      "proposal": {
+        "english_definition": "Used before a noun phrase when the listener or reader can identify the person or thing meant.",
+        "burmese_meaning": "မည်သည့်လူ သို့မဟုတ် အရာကို ဆိုလိုကြောင်း နားထောင်သူ သို့မဟုတ် ဖတ်သူ သိနိုင်သည့်အခါ နာမ်စုရှေ့၌ သုံးသည်။",
+        "example_sentence": "Please close the window."
+      },
+      "cefr_status": "A1 plausible; exact lexical classification not established",
+      "decision": "HOLD"
+    }
+  ],
+  "deduplication_issue": "a/an may count as one lexical article rather than two headwords. Do not remove or replace without a documented policy and independent review; maintain 200 slots pending resolution.",
+  "blockers": "Independent signoff, exact CEFR evidence, current CI conclusions, audio generation/listening, physical iPhone QA, hosting and deployment not verified in this run."
+}
